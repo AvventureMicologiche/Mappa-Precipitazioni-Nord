@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-11-27",
+ "fine": "2026-11-28",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -481,18 +481,23 @@
   {
    "mese": "2026-11",
    "dal": "2026-11-01",
-   "al": "2026-11-27",
+   "al": "2026-11-28",
    "intero": false,
-   "giorni": 27,
+   "giorni": 28,
    "stimati": 0,
    "stazioni": 282,
-   "media": 106.1,
+   "media": 106.3,
    "giorniPioggia": 18,
    "giornoPiovoso": {
     "g": "2026-11-12",
     "mm": 23.9
    },
    "top": [
+    {
+     "n": "VALDIERI",
+     "p": "Cuneo",
+     "mm": 255.3
+    },
     {
      "n": "FRACONALTO",
      "p": "Alessandria",
@@ -501,17 +506,12 @@
     {
      "n": "PIAGGIA",
      "p": "Cuneo",
-     "mm": 246.1
-    },
-    {
-     "n": "VALDIERI",
-     "p": "Cuneo",
-     "mm": 240.5
+     "mm": 246.3
     },
     {
      "n": "PIANI DI CARREGA",
      "p": "Alessandria",
-     "mm": 236.3
+     "mm": 238.5
     },
     {
      "n": "DIGA DEL CHIOTAS",
@@ -520,25 +520,25 @@
     }
    ],
    "province": {
-    "Cuneo": 128.9,
-    "Torino": 102.7,
+    "Cuneo": 129.3,
+    "Torino": 103,
     "Vercelli": 74.1,
-    "Verbano-Cusio-Ossola": 57.7,
-    "Alessandria": 145,
+    "Verbano-Cusio-Ossola": 58.1,
+    "Alessandria": 145.1,
     "Asti": 93.8,
     "Novara": 88.2,
-    "Biella": 85.5
+    "Biella": 85.9
    },
    "zone": {
-    "val-d-ala": 102.8,
-    "valle-sessera": 83.2,
+    "val-d-ala": 103.4,
+    "valle-sessera": 84.3,
     "valle-vermenagna": 152.1,
     "valle-di-viu": 107.1,
     "val-borbera": 176.7,
-    "valle-po": 109.5,
+    "valle-po": 109.8,
     "val-mastallone": 73.5,
-    "val-loana": 58.9,
-    "valle-germanasca": 128.1,
+    "val-loana": 59,
+    "valle-germanasca": 128.8,
     "val-clarea": 119.1
    },
    "record": {
@@ -551,5 +551,5 @@
    }
   }
  ],
- "aggiornato": "2026-11-28"
+ "aggiornato": "2026-11-29"
 }
