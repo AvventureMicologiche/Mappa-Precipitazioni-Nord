@@ -6,7 +6,8 @@
      Archie che abbraccia il libro, dopo 2,6 s arriva nell'angolo della foto il libro che gira (come la vetrina del PC).
    - Testi SCELTI DA LUI, tali e quali: «Questo sito è gratis e senza pubblicità.» / «Regala il nostro libro a un amico:
      un piccolo gesto che ci aiuta ad andare avanti.» / tasto «Il nostro libro su Amazon».
-   - QUANDO: 10 s (con la pagina in vista) dopo la prima analisi, anche partita da un link; senza analisi a 60 s. Non
+   - QUANDO: 10 s (con la pagina in vista) dopo la prima analisi, anche partita da un link; senza analisi a 60 s solo al
+     telefono (al computer nella vista Italia c'è la vetrina del libro: mai tutte e due, suo 29/11). Non
      mentre la pioggia carica (tetto 30 s), non sopra le Novità o la cassetta dei video, non mentre si scrive.
    - DOVE: SOLO NELLO STORICO (suo, 29/11). Nei boschi (col loro satellite), nel radar e nelle previsioni aspetta che si
      torni allo storico; se è già fuori e si cambia sezione, si nasconde e ricompare al ritorno.
@@ -140,7 +141,8 @@
     if (!o) return;
     var s = o.style, H = innerHeight, mapR = box('#map') || { bottom: H }, tq = box('#tq-btn'), leg = box('#legend-panel'), attr = box('.leaflet-control-attribution');
     if (tel()) { s.left = '10px'; s.right = '10px'; s.width = ''; s.bottom = (H - (tq ? tq.top : (leg ? leg.top : mapR.bottom)) + 12) + 'px'; }
-    else { s.left = ''; s.right = '14px'; s.width = '452px'; s.bottom = (H - (attr ? attr.top : mapR.bottom) + 12) + 'px'; }
+    else { s.left = ''; s.right = '14px'; s.width = '452px'; s.bottom = (H - (attr ? attr.top : mapR.bottom) + 12) + 'px';
+      s.visibility = box('#channel-logo') ? 'hidden' : ''; }   // computer: se si torna alla vista Italia c'è la vetrina, la scheda si fa da parte
   }
 
   function parti() {
@@ -176,7 +178,8 @@
       if (document.visibilityState === 'hidden') return;
       s++;
       if (da < 0 && window._analisiN > 0) da = s;
-      var ora = forza ? s >= 2 : (da >= 0 ? (s - da >= DOPO && (!carica() || s - da >= TETTO)) : s >= SENZA);
+      // al computer MAI senza analisi (suo, 29/11): nella vista Italia c'è già la vetrina del libro, insieme sarebbero due
+      var ora = forza ? s >= 2 : (da >= 0 ? (s - da >= DOPO && (!carica() || s - da >= TETTO)) : (tel() && s >= SENZA));
       if (ora && libero() && storico()) { clearInterval(t); parti(); }
     }, 1000);
   }
