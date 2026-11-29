@@ -1,42 +1,42 @@
 {
  "regione": "trentino",
- "generato": "2026-11-28T04:15:42.415Z",
+ "generato": "2026-11-29T04:15:46.609Z",
  "periodi": {
   "1": {
-   "media": 1,
+   "media": 0.4,
    "giorni": 1,
-   "stazioni": 102,
-   "primo": "2026-11-27",
-   "ultimo": "2026-11-27",
+   "stazioni": 101,
+   "primo": "2026-11-28",
+   "ultimo": "2026-11-28",
    "top": [
     {
-     "n": "Val D'Ambiez",
-     "mm": 33
-    },
-    {
-     "n": "Ronchi Valsugana (Malga Casapinello)",
-     "mm": 21.2
-    },
-    {
-     "n": "Pian Palù (Malga Giumella)",
-     "mm": 15.2
-    },
-    {
-     "n": "Rovereto (Malga Zugna)",
-     "mm": 13.8
+     "n": "Monte Ruioch (Rifugio Tonini)",
+     "mm": 12.4
     },
     {
      "n": "Val Genova (Malga Caret)",
-     "mm": 9.6
+     "mm": 8.6
+    },
+    {
+     "n": "Pian Palù (Malga Giumella)",
+     "mm": 4
+    },
+    {
+     "n": "Val D'Ambiez",
+     "mm": 3.8
+    },
+    {
+     "n": "Cima Cavaion",
+     "mm": 3.4
     }
    ]
   },
   "7": {
-   "media": 35.1,
+   "media": 35.4,
    "giorni": 7,
    "stazioni": 102,
-   "primo": "2026-11-21",
-   "ultimo": "2026-11-27",
+   "primo": "2026-11-22",
+   "ultimo": "2026-11-28",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
@@ -47,12 +47,12 @@
      "mm": 65.2
     },
     {
-     "n": "Molveno",
-     "mm": 58.4
+     "n": "Val D'Ambiez",
+     "mm": 60.2
     },
     {
-     "n": "Val D'Ambiez",
-     "mm": 56.4
+     "n": "Molveno",
+     "mm": 58.4
     },
     {
      "n": "Dos Del Sabion (Monte Grual)",
@@ -61,11 +61,11 @@
    ]
   },
   "20": {
-   "media": 72.7,
+   "media": 72.8,
    "giorni": 20,
    "stazioni": 103,
-   "primo": "2026-11-08",
-   "ultimo": "2026-11-27",
+   "primo": "2026-11-09",
+   "ultimo": "2026-11-28",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
@@ -84,17 +84,17 @@
      "mm": 106.2
     },
     {
-     "n": "Daone (Pracul)",
-     "mm": 102.8
+     "n": "Val D'Ambiez",
+     "mm": 105
     }
    ]
   },
   "30": {
-   "media": 74.8,
+   "media": 75.1,
    "giorni": 30,
    "stazioni": 104,
-   "primo": "2026-10-29",
-   "ultimo": "2026-11-27",
+   "primo": "2026-10-30",
+   "ultimo": "2026-11-28",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
@@ -109,17 +109,18 @@
      "mm": 119.8
     },
     {
-     "n": "Vallarsa (Parrocchia)",
-     "mm": 108.6
+     "n": "Val D'Ambiez",
+     "mm": 109.4
     },
     {
-     "n": "Daone (Pracul)",
-     "mm": 108.4
+     "n": "Vallarsa (Parrocchia)",
+     "mm": 108.6
     }
    ]
   }
  },
  "serie": [
+  0.4,
   1,
   20.3,
   5.5,
@@ -148,18 +149,17 @@
   0,
   0.2,
   0.1,
-  0,
   0
  ],
- "serieDa": "2026-11-27",
+ "serieDa": "2026-11-28",
  "zone": [
   {
    "s": "valle-del-chiese",
    "n": "Valle del Chiese",
-   "ultimo": "2026-11-27",
+   "ultimo": "2026-11-28",
    "m1": 0.2,
-   "m7": 50.8,
-   "m30": 115.9,
+   "m7": 51.1,
+   "m30": 116.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,7 +167,7 @@
   {
    "s": "altopiano-del-tesino",
    "n": "Altopiano del Tesino",
-   "ultimo": "2026-11-27",
+   "ultimo": "2026-11-28",
    "m1": 0,
    "m7": 32.1,
    "m30": 81.7,
@@ -178,7 +178,7 @@
   {
    "s": "val-terragnolo",
    "n": "Val Terragnolo",
-   "ultimo": "2026-11-27",
+   "ultimo": "2026-11-28",
    "m1": 0,
    "m7": 33.6,
    "m30": 86.9,
@@ -189,7 +189,7 @@
   {
    "s": "val-di-non",
    "n": "Val di Non",
-   "ultimo": "2026-11-27",
+   "ultimo": "2026-11-28",
    "m1": 0,
    "m7": 29.9,
    "m30": 55,
@@ -200,9 +200,9 @@
   {
    "s": "giudicarie",
    "n": "Giudicarie",
-   "ultimo": "2026-11-27",
+   "ultimo": "2026-11-28",
    "m1": 0,
-   "m7": 42.7,
+   "m7": 42.6,
    "m30": 76.7,
    "p1": false,
    "p7": true,
@@ -211,7 +211,7 @@
   {
    "s": "valle-dei-laghi",
    "n": "Valle dei Laghi",
-   "ultimo": "2026-11-27",
+   "ultimo": "2026-11-28",
    "m1": 0,
    "m7": 47.3,
    "m30": 91.3,

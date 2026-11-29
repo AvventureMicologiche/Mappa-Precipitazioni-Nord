@@ -1,72 +1,72 @@
 {
  "regione": "toscana",
- "generato": "2026-11-28T04:15:42.416Z",
+ "generato": "2026-11-29T04:15:46.609Z",
  "periodi": {
   "1": {
-   "media": 1.2,
+   "media": 0.1,
    "giorni": 1,
-   "stazioni": 374,
-   "primo": "2026-11-27",
-   "ultimo": "2026-11-27",
+   "stazioni": 373,
+   "primo": "2026-11-28",
+   "ultimo": "2026-11-28",
    "top": [
     {
-     "n": "Lago (GR)",
-     "nb": "Lago",
-     "mm": 22.9
+     "n": "Monte Faggiola (FI)",
+     "nb": "Monte Faggiola",
+     "mm": 6.2
     },
     {
-     "n": "Casaglia (FI)",
-     "nb": "Casaglia",
-     "mm": 8.4
+     "n": "Treppio (PT)",
+     "nb": "Treppio",
+     "mm": 5.6
     },
     {
-     "n": "Sovicille (SI)",
-     "nb": "Sovicille",
-     "mm": 8.2
+     "n": "Bibbiana (FI)",
+     "nb": "Bibbiana",
+     "mm": 3.6
     },
     {
-     "n": "Gerfalco (GR)",
-     "nb": "Gerfalco",
-     "mm": 8
+     "n": "Piancaldoli (FI)",
+     "nb": "Piancaldoli",
+     "mm": 3.6
     },
     {
-     "n": "Pentolina (SI)",
-     "nb": "Pentolina",
-     "mm": 7.6
+     "n": "Gavigno (PO)",
+     "nb": "Gavigno",
+     "mm": 3.2
     }
    ]
   },
   "7": {
-   "media": 58.2,
+   "media": 58.1,
    "giorni": 7,
    "stazioni": 372,
-   "primo": "2026-11-21",
-   "ultimo": "2026-11-27",
+   "primo": "2026-11-22",
+   "ultimo": "2026-11-28",
    "top": [
     {
      "n": "Orto di Donna (LU)",
      "nb": "Orto di Donna",
-     "mm": 232.8
+     "mm": 233
     },
     {
      "n": "Campagrina (LU)",
      "nb": "Campagrina",
-     "mm": 231.8
+     "mm": 231.4
     },
     {
      "n": "Fornovolasco (LU)",
      "nb": "Fornovolasco",
-     "mm": 209.2
+     "mm": 208.6
     },
     {
      "n": "Palagnana (LU)",
      "nb": "Palagnana",
-     "mm": 176.6
+     "mm": 174.4
     },
     {
      "n": "Parana (MS)",
      "nb": "Parana",
-     "mm": 171.1
+     "mm": 170.7
     }
    ]
   },
@@ -74,52 +74,52 @@
    "media": 274.7,
    "giorni": 20,
    "stazioni": 372,
-   "primo": "2026-11-08",
-   "ultimo": "2026-11-27",
+   "primo": "2026-11-09",
+   "ultimo": "2026-11-28",
    "top": [
     {
      "n": "Fornovolasco (LU)",
      "nb": "Fornovolasco",
-     "mm": 1137
+     "mm": 1136
     },
     {
      "n": "Orto di Donna (LU)",
      "nb": "Orto di Donna",
-     "mm": 1077.7
+     "mm": 1078.3
     },
     {
      "n": "Palagnana (LU)",
      "nb": "Palagnana",
-     "mm": 1032.1
+     "mm": 1031.3
     },
     {
      "n": "Vagli di Sotto (LU)",
      "nb": "Vagli di Sotto",
-     "mm": 922.1
+     "mm": 921.7
     },
     {
      "n": "Fabbriche di Vallico (LU)",
      "nb": "Fabbriche di Vallico",
-     "mm": 905.4
+     "mm": 905.6
     }
    ]
   },
   "30": {
-   "media": 289.6,
+   "media": 289.8,
    "giorni": 30,
    "stazioni": 372,
-   "primo": "2026-10-29",
-   "ultimo": "2026-11-27",
+   "primo": "2026-10-30",
+   "ultimo": "2026-11-28",
    "top": [
     {
      "n": "Fornovolasco (LU)",
      "nb": "Fornovolasco",
-     "mm": 1142.2
+     "mm": 1142
     },
     {
      "n": "Orto di Donna (LU)",
      "nb": "Orto di Donna",
-     "mm": 1077.7
+     "mm": 1078.3
     },
     {
      "n": "Palagnana (LU)",
@@ -140,6 +140,7 @@
   }
  },
  "serie": [
+  0.1,
   1.2,
   21.3,
   14.4,
@@ -168,40 +169,39 @@
   0.6,
   3.7,
   0,
-  0,
   0
  ],
- "serieDa": "2026-11-27",
+ "serieDa": "2026-11-28",
  "zone": [
   {
    "s": "val-di-magra",
    "n": "Val di Magra",
-   "ultimo": "2026-11-27",
-   "m1": 0.2,
+   "ultimo": "2026-11-28",
+   "m1": 0,
    "m7": 102.6,
    "m30": 431.1,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "lunigiana",
    "n": "Lunigiana",
-   "ultimo": "2026-11-27",
-   "m1": 0.1,
-   "m7": 100.8,
+   "ultimo": "2026-11-28",
+   "m1": 0,
+   "m7": 100.7,
    "m30": 531.7,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "garfagnana",
    "n": "Garfagnana",
-   "ultimo": "2026-11-27",
-   "m1": 0.7,
-   "m7": 119.4,
-   "m30": 618.5,
+   "ultimo": "2026-11-28",
+   "m1": 0.2,
+   "m7": 119.5,
+   "m30": 618.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -209,7 +209,7 @@
   {
    "s": "stretti-di-giaredo",
    "n": "Stretti di Giaredo",
-   "ultimo": "2026-11-27",
+   "ultimo": "2026-11-28",
    "m1": 0.1,
    "m7": 124.7,
    "m30": 378.2,
@@ -220,10 +220,10 @@
   {
    "s": "mugello",
    "n": "Mugello",
-   "ultimo": "2026-11-27",
-   "m1": 3,
-   "m7": 65.5,
-   "m30": 353.4,
+   "ultimo": "2026-11-28",
+   "m1": 1.3,
+   "m7": 66.8,
+   "m30": 354.7,
    "p1": true,
    "p7": true,
    "p30": true
@@ -231,10 +231,10 @@
   {
    "s": "casentino",
    "n": "Casentino",
-   "ultimo": "2026-11-27",
-   "m1": 1.9,
-   "m7": 59.8,
-   "m30": 276.7,
+   "ultimo": "2026-11-28",
+   "m1": 0.3,
+   "m7": 60.1,
+   "m30": 277,
    "p1": true,
    "p7": true,
    "p30": true
@@ -242,10 +242,10 @@
   {
    "s": "calvana",
    "n": "Calvana",
-   "ultimo": "2026-11-27",
-   "m1": 1.2,
-   "m7": 85.3,
-   "m30": 472.6,
+   "ultimo": "2026-11-28",
+   "m1": 1.1,
+   "m7": 86.4,
+   "m30": 473.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -253,10 +253,10 @@
   {
    "s": "val-di-luce",
    "n": "Val di Luce",
-   "ultimo": "2026-11-27",
-   "m1": 1.4,
+   "ultimo": "2026-11-28",
+   "m1": 0.2,
    "m7": 109.6,
-   "m30": 596.9,
+   "m30": 597.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -264,32 +264,32 @@
   {
    "s": "val-d-orcia",
    "n": "Val d'Orcia",
-   "ultimo": "2026-11-27",
-   "m1": 2,
+   "ultimo": "2026-11-28",
+   "m1": 0,
    "m7": 24.5,
    "m30": 220.2,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "valdinievole",
    "n": "Valdinievole",
-   "ultimo": "2026-11-27",
-   "m1": 0.8,
-   "m7": 72.8,
+   "ultimo": "2026-11-28",
+   "m1": 0,
+   "m7": 72.6,
    "m30": 453.6,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "alpe-di-poti",
    "n": "Alpe di Poti",
-   "ultimo": "2026-11-27",
-   "m1": 1.4,
+   "ultimo": "2026-11-28",
+   "m1": 0.2,
    "m7": 43.1,
-   "m30": 213.9,
+   "m30": 214.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -297,10 +297,10 @@
   {
    "s": "colline-metallifere",
    "n": "Colline Metallifere",
-   "ultimo": "2026-11-27",
-   "m1": 3.2,
-   "m7": 36,
-   "m30": 132.9,
+   "ultimo": "2026-11-28",
+   "m1": 0.1,
+   "m7": 35.4,
+   "m30": 133,
    "p1": true,
    "p7": true,
    "p30": true
@@ -308,20 +308,20 @@
   {
    "s": "alpi-apuane",
    "n": "Alpi Apuane",
-   "ultimo": "2026-11-27",
-   "m1": 0.2,
-   "m7": 123.3,
+   "ultimo": "2026-11-28",
+   "m1": 0,
+   "m7": 122.6,
    "m30": 670.1,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "valdarno",
    "n": "Valdarno",
-   "ultimo": "2026-11-27",
-   "m1": 2.4,
-   "m7": 44.9,
+   "ultimo": "2026-11-28",
+   "m1": 0,
+   "m7": 44.5,
    "m30": 163.9,
    "p1": true,
    "p7": true,
@@ -330,9 +330,9 @@
   {
    "s": "media-valle-del-serchio",
    "n": "Media Valle del Serchio",
-   "ultimo": "2026-11-27",
-   "m1": 0.2,
-   "m7": 91.6,
+   "ultimo": "2026-11-28",
+   "m1": 0,
+   "m7": 91.3,
    "m30": 554.9,
    "p1": true,
    "p7": true,
@@ -341,9 +341,9 @@
   {
    "s": "valdelsa",
    "n": "Valdelsa",
-   "ultimo": "2026-11-27",
-   "m1": 0.9,
-   "m7": 35.1,
+   "ultimo": "2026-11-28",
+   "m1": 0,
+   "m7": 35,
    "m30": 109.5,
    "p1": true,
    "p7": true,
@@ -352,9 +352,9 @@
   {
    "s": "candalla",
    "n": "Candalla",
-   "ultimo": "2026-11-27",
-   "m1": 0.2,
-   "m7": 145.3,
+   "ultimo": "2026-11-28",
+   "m1": 0,
+   "m7": 144.6,
    "m30": 789.3,
    "p1": true,
    "p7": true,
@@ -363,10 +363,10 @@
   {
    "s": "colline-metallifere-grossetane",
    "n": "Colline Metallifere grossetane",
-   "ultimo": "2026-11-27",
-   "m1": 1.5,
+   "ultimo": "2026-11-28",
+   "m1": 0.1,
    "m7": 33.6,
-   "m30": 196.9,
+   "m30": 197,
    "p1": true,
    "p7": true,
    "p30": true
@@ -374,33 +374,33 @@
   {
    "s": "monte-pisano",
    "n": "Monte Pisano",
-   "ultimo": "2026-11-27",
-   "m1": 1.5,
-   "m7": 48.9,
+   "ultimo": "2026-11-28",
+   "m1": 0,
+   "m7": 48.5,
    "m30": 265.9,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "colline-livornesi",
    "n": "Colline Livornesi",
-   "ultimo": "2026-11-27",
-   "m1": 0.1,
+   "ultimo": "2026-11-28",
+   "m1": 0,
    "m7": 40.5,
    "m30": 150.6,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-di-merse",
    "n": "Val di Merse",
-   "ultimo": "2026-11-27",
-   "m1": 4.3,
-   "m7": 33.1,
+   "ultimo": "2026-11-28",
+   "m1": 0,
+   "m7": 32.8,
    "m30": 149.5,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   }
