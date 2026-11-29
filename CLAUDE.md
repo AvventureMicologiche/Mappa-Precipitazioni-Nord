@@ -154,6 +154,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - Il bottone «Radar pioggia» nelle Previsioni (28/11, 144 bis): riquadro, e scheda al telefono
 - Il bordo scuro sul mare dallo zoom 11 al 13 (28/11, 145 bis): tessere 11-13 ripulite
 - I buchi di Sentinel-2 sui ghiacciai dallo zoom 11 al 13 (28/11, 145 bis): scena serena
+- La pillola del telefono solo col libro (29/11, 146 ter): niente video al telefono
 
 ### `CLAUDE-pagine.md`: le pagine del sito (regioni, zone, funghi, SEO)
 

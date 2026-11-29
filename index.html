@@ -13316,8 +13316,14 @@ function loadDefaultMarkers(){
   var _tel={i:-1};
   function giroTelefono(){
     var cfg=_cfgMontata||RIPIEGO, vv=(cfg&&cfg.vetrine)||{}, voci=[], VT={}, ora=Date.now();
+    // ⚠️ 29/11/2026 (scheda 146 ter, suo: «togliamo i video e lasciamo solo la pillola» del libro): con `mostra`
+    // inchiodata su una voce (oggi «libro») la pillola mostra solo quella, come la scheda del computer e come gia'
+    // `aspettaFeed`. Fino al 29/11 girava lo stesso su tutto il sorteggio, video compresi. Il sorteggio non si tocca:
+    // lo legge anche la cassetta dei video (`curata`, copertine e titoli scelti da lui; `videoDiRiserva`).
+    var elenco=cfg.sorteggio||[];
+    if(cfg.mostra && cfg.mostra!=='alterna' && vv[cfg.mostra]) elenco=[cfg.mostra];
     // le stesse voci, nello stesso ordine, della scheda del computer (vedi `costruisci`, ramo 'alterna')
-    (cfg.sorteggio||[]).forEach(function(k){
+    elenco.forEach(function(k){
       var v=vv[k]; if(!v){ if(k==='iscriviti') voci.push(k); return; }
       if(primaDiDa(v, ora) || ora > new Date(v.fino).getTime()) return;
       VT[k]=v; voci.push(k);

@@ -2442,3 +2442,12 @@ estate (Earth Search su AWS, «visual», letta a 20 m una volta per zona, colori
 `ghiacci-tutti.py`, unione col mare `mare2.py unisci`; deploy `326f6e93`, crediti in `fonti.html`. ⚠️ Solo buchi sulla TERRA
 della carta WorldCover (`acqua12` in `buchi.py`): in mare aperto e sui laghi Sentinel-2 ha buchi che col modo C diventavano
 chiazze grigie. Scene: prima quelle intere, perche' quella a meta' (orlo dell'orbita) lasciava il Bernina senza foto.
+
+## La pillola del telefono solo col libro (29/11/2026, scheda 146 ter)
+
+- Suo, nella GA4 5 (pillola senza clic dal 26/11): «togliamo i video e lasciamo solo la pillola» del libro. `giroTelefono()`
+  segue `mostra` quando è inchiodata su una voce (oggi «libro»), come la scheda del PC e come già `aspettaFeed`; con
+  `mostra` di nuovo `alterna` la pillola rigira tutto il sorteggio. Il turno col giallo resta: pillola alla 2a, 4a, 6a analisi.
+- ⚠️ Il `sorteggio` di `data/vetrina.json` non si tocca: lo legge anche la cassetta dei video (`curata`, `videoDiRiserva`),
+  e senza i video perderebbe copertine e titoli scelti da lui.
+- L'anteprima a tutto schermo la rifà la 145 quater (forma B, scheda in un angolo).
