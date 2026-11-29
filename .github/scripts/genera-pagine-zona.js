@@ -400,7 +400,9 @@ ${JS_FREDDO}
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    /* 15 minuti di tolleranza sotto lo zero (29/11/2026, scheda 146 bis): con l orologio del telefono indietro
+       il file appena scritto sembrava dal futuro e usciva il guasto al posto del riquadro */
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   /* ⚠️ UNA ZONA STA ANCHE A CAVALLO DI PIU REGIONI: i file sono da uno a
      quattro, si aspettano tutti e si uniscono. Se ne manca uno si va sul

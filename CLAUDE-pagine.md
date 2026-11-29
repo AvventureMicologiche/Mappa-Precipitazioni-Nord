@@ -1446,3 +1446,12 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
   con la copertina «Tartufi a gennaio». La fascia del titolo, per tutti i mesi: titolo centrato, mese piccolo in cima.
 - ⚠️ Le specie e i video li sceglie LUI: si chiede, niente proposte. Copertine in `maxresdefault`: nella `hqdefault` le
   scritte in alto escono tagliate. `?v=` non serve: il sito risponde `max-age=0, must-revalidate`.
+
+## L'orologio del telefono indietro e il guasto delle pagine funghi (29/11/2026, scheda 146 bis)
+
+- Pagine funghi di paese e di zona: con l'orologio del dispositivo indietro, nei minuti dopo ogni giro dei riepiloghi, il
+  file dei dati sembrava «dal futuro» e usciva «Non riesco a leggere l'archivio» al posto del riquadro blu.
+- `fresco(j)` in `genera-pagine-localita.js` e `genera-pagine-zona.js`: `eta >= -15*60*1000` invece di `eta >= 0`; il
+  tetto delle 36 h resta. Prova `claudio\check-146bis\prova-fresco-146bis.js`: 5 min indietro ora riquadro, 20 min e
+  file di 37 h guasto come prima.
+- ⚠️ Il codice sta dentro le pagine: escono col rinnovo `rinnova-pagine.yml` del 2-6/12, non rifatte a mano.

@@ -589,7 +589,9 @@ ${JS_STIME}
   function fresco(j){
     if (!j || !j.generato || !j.serie || !j.anagrafe || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    /* 15 minuti di tolleranza sotto lo zero (29/11/2026, scheda 146 bis): con l orologio del telefono indietro
+       il file appena scritto sembrava dal futuro e usciva il guasto al posto del riquadro */
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   /* serie[0] e' IERI; n va dal piu' lontano al piu' vicino. */
   function somma(s, da, a){ var t=0; for (var n=da; n>=a; n--) t += (s[n-1]||0); return uno(t); }
