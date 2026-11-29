@@ -2451,3 +2451,11 @@ chiazze grigie. Scene: prima quelle intere, perche' quella a meta' (orlo dell'or
 - ⚠️ Il `sorteggio` di `data/vetrina.json` non si tocca: lo legge anche la cassetta dei video (`curata`, `videoDiRiserva`),
   e senza i video perderebbe copertine e titoli scelti da lui.
 - L'anteprima a tutto schermo la rifà la 145 quater (forma B, scheda in un angolo).
+
+## L'anteprima del libro diventa una scheda piccola (29/11/2026, scheda Promo libro)
+
+- `uscita-libro.js` riscritto: niente piu' tutto schermo (27-28/11: 357 viste, 2 clic, 287 chiusure). Scheda in basso (telefono a tutta larghezza, PC a destra): prima la foto di Archie (`data/vetrine/libro-archie-muso.jpg`), dopo 2,6 s il libro che gira nell'angolo. Testi suoi: «Questo sito è gratis e senza pubblicità.» / «Regala il nostro libro a un amico: un piccolo gesto che ci aiuta ad andare avanti.» / «Il nostro libro su Amazon».
+- Quando: 10 s dopo la prima analisi (anche da link), 60 s senza; SOLO nello storico (boschi col satellite, radar, previsioni: aspetta); ogni 2 giorni (localStorage `libroSchedaVista`, segnato quando esce davvero).
+- Telefono: chiusa la scheda, nel posto dell'invito previsioni / pillola il PROMEMORIA «Se ci ripensi, siamo qui.» / «La mappa resta gratis lo stesso.», via alla prossima analisi. Lo script riscrive `window._turnoPillola`: giorno con scheda pillola sulle dispari dalla 3a, giorno senza scheda sulle dispari dalla 1a.
+- TOLTO il velo nero del `<head>` e lo script ha il percorso ASSOLUTO `/uscita-libro.js` (immagini comprese): su /previsioni/ dava 404 e nero fino a 8 s (check 146 bis).
+- GA4: libro_anteprima, libro_amazon_anteprima, libro_anteprima_chiusa, libro_promemoria, libro_amazon_promemoria. Da togliere finita la promo: il file e la riga <script> in fondo a index.html.

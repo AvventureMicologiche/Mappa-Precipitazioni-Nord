@@ -1,202 +1,185 @@
-/* L'anteprima dell'uscita su Amazon, nella home (26/11/2026, scheda «Promo libro»; scelta da lui: variante 3 con la nebbia).
-   Si mostra UNA volta per visita (sessionStorage «uscitaLibro»), non se si arriva col link #libro; ?anteprima=1 la forza (per le prove).
-   Conteggi GA4: libro_anteprima (mostrata), libro_amazon_anteprima (clic verso Amazon), libro_anteprima_chiusa.
-   Bozza e prove in promo-libro\ (uscita-amazon.js, serve-uscita.js). Testo sotto (originale):
-   All'ingresso: il libro gira, si mette di fronte e si polverizza; poi il testo del retro e «ora su Amazon».
-   Tre varianti con ?v=1|2|3 (solo nel mockup):
-     1 = la polvere vola via, poi le righe compaiono una alla volta;
-     2 = la polvere si ricompone nelle parole «Una valle,», poi il resto;
-     3 = il libro si sbriciola e sotto c'e' gia' il testo, tutto insieme.
-   Clic sul titolo o sul bottone = Amazon in una scheda nuova. × , «Entra nel sito» o Esc = chiude.
-   Nel sito vero si mostrerebbe una volta per visita (sessionStorage); con «riduci animazioni» parte gia' dalla fine. */
+/* L'ANTEPRIMA DEL LIBRO SULLA MAPPA: LA SCHEDA PICCOLA (29/11/2026, scheda Promo libro, mockup approvato da lui).
+   Prende il posto dell'anteprima a tutto schermo del 27/11 (vista da 357 persone in due giorni, 2 clic, 287 chiusure).
+
+   COSA FA
+   - Una scheda sopra la mappa (al telefono in basso a tutta larghezza, al computer in basso a destra): PRIMA la foto di
+     Archie che abbraccia il libro, dopo 2,6 s arriva nell'angolo della foto il libro che gira (come la vetrina del PC).
+   - Testi SCELTI DA LUI, tali e quali: «Questo sito è gratis e senza pubblicità.» / «Regala il nostro libro a un amico:
+     un piccolo gesto che ci aiuta ad andare avanti.» / tasto «Il nostro libro su Amazon».
+   - QUANDO: 10 s (con la pagina in vista) dopo la prima analisi, anche partita da un link; senza analisi a 60 s. Non
+     mentre la pioggia carica (tetto 30 s), non sopra le Novità o la cassetta dei video, non mentre si scrive.
+   - DOVE: SOLO NELLO STORICO (suo, 29/11). Nei boschi (col loro satellite), nel radar e nelle previsioni aspetta che si
+     torni allo storico; se è già fuori e si cambia sezione, si nasconde e ricompare al ritorno.
+   - OGNI 2 GIORNI (suo, 29/11): localStorage «libroSchedaVista», segnato quando esce davvero. Se non esce, non conta.
+   - Mai: browser automatici, dentro un iframe (le pagine funghi incorporano la mappa), con #libro. ?anteprima=1 la fa
+     uscire dopo 1,5 s (prove).
+
+   IL PROMEMORIA (solo telefono, suo 29/11): chiusa la scheda con la ×, nel posto sotto la legenda dove al telefono si
+   danno il turno il tasto «E nei prossimi giorni? Previsioni» e la pillola, compare «Se ci ripensi, siamo qui.» /
+   «La mappa resta gratis lo stesso.» con la copertina e la freccia (→ Amazon). Se ne va alla prossima analisi.
+
+   IL TURNO DELLA PILLOLA AL TELEFONO (suo, 29/11; riscrive window._turnoPillola di index.html):
+   - giorno CON la scheda: 1a analisi previsioni (+ scheda, promemoria se chiusa), 2a ancora previsioni, 3a pillola,
+     4a previsioni, poi alternanza (pillola sulle dispari dalla 3a);
+   - giorno SENZA scheda (vista meno di 2 giorni fa): pillola alla 1a analisi, poi alternanza (dispari = pillola).
+
+   GA4: libro_anteprima (uscita), libro_amazon_anteprima, libro_anteprima_chiusa, libro_promemoria, libro_amazon_promemoria.
+   Percorsi ASSOLUTI (/data/vetrine/...): lo stesso index.html è servito anche su /previsioni/ (difetto del check 146 bis:
+   col percorso relativo lo script dava 404). Se un'immagine non arriva, la scheda non esce.
+   Classi e id col prefisso ul- (il 27/11 l'anteprima si era stirata per classi uguali a quelle della vetrina).
+   Da togliere quando finisce la promo: questo file + la riga <script src="/uscita-libro.js"> in fondo a index.html. */
 (function () {
   var AMAZON = 'https://www.amazon.it/dp/B0HSZ41P8S';
-  var V = 3;
-  var forza = /[?&]anteprima=1/.test(location.search);
-  // ⚠️ 28/11/2026 (scheda 143): mai nei browser automatici (le foto `anteprime/<regione>.jpg` di genera-anteprime.js
-  // prendevano il libro al posto della mappa, in ~1.370 pagine) né dentro un iframe. Stesso controllo nel velo del <head>.
-  if (!forza) { try { if (navigator.webdriver || window.self !== window.top) return; } catch (e) { return; } }
-  if (!forza) { if (location.hash === '#libro') return; try { if (sessionStorage.getItem('uscitaLibroMappa')) return; sessionStorage.setItem('uscitaLibroMappa', '1'); } catch (e) {} }
-  function conta(n) { try { if (typeof gtag === 'function') gtag('event', n); } catch (e) {} }
-  var fermo = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var COP = 'data/vetrine/libro-copertina.webp', DORSO = 'data/vetrine/libro-dorso.webp';
+  var Q = location.search, forza = /[?&]anteprima=1/.test(Q);
+  // sessionStorage «uscitaLibroMappa»: la mettono genera-anteprime.js e prove-veloci.js per avere le foto senza scheda
+  try { if (!forza && (navigator.webdriver || window.self !== window.top || location.hash === '#libro' || sessionStorage.getItem('uscitaLibroMappa'))) return; } catch (e) { return; }
+  function tel() { return innerWidth <= 600; }
 
-  var f = document.createElement('link'); f.rel = 'stylesheet';
-  f.href = 'https://fonts.googleapis.com/css2?family=Bebas+Neue&family=EB+Garamond:ital,wght@1,500&display=swap';
-  document.head.appendChild(f);
+  var CHIAVE = 'libroSchedaVista', GIORNI = 2;
+  var vistaDaPoco = false;
+  try { vistaDaPoco = Date.now() - (+localStorage.getItem(CHIAVE) || 0) < GIORNI * 864e5; } catch (e) {}
+
+  // il turno della pillola al telefono: lo si rimette anche dopo, nel caso index.html lo riscriva più tardi
+  var turno = vistaDaPoco && !forza
+    ? function () { var n = window._analisiN || 0; return tel() && n % 2 === 1; }                 // giorno senza scheda
+    : function () { var n = window._analisiN || 0; return tel() && n >= 3 && n % 2 === 1; };     // giorno con la scheda
+  function metti() { window._turnoPillola = turno; }
+  metti(); document.addEventListener('DOMContentLoaded', metti); addEventListener('load', metti); setTimeout(metti, 3000);
+  if (vistaDaPoco && !forza) return;
+
+  var COP = '/data/vetrine/libro-copertina.webp', DORSO = '/data/vetrine/libro-dorso.webp', FOTO = '/data/vetrine/libro-archie-muso.jpg';
+  var TIT = 'Questo sito è gratis e senza pubblicità.';
+  var TXT = 'Regala il nostro libro a un amico: un piccolo gesto che ci aiuta ad andare avanti.';
+  var BTN = 'IL NOSTRO LIBRO SU AMAZON';
+  function conta(n) { try { if (typeof gtag === 'function') gtag('event', n); } catch (e) {} }
+  function storico() { var b = document.body.classList; return !b.contains('modo-boschi') && !b.contains('modo-radar') && !b.contains('modo-prev') && !b.contains('sat-on'); }
 
   var css = document.createElement('style');
   css.textContent =
-    '#usc{position:fixed;inset:0;z-index:99999;background:#050505;color:#f5f5f7;display:flex;align-items:center;justify-content:center;overflow:hidden;font-family:"SF Pro Text",-apple-system,"Segoe UI",Arial,sans-serif;transition:opacity .6s}' +
-    '#usc.via{opacity:0;pointer-events:none}' +
-    '#usc .alone{position:absolute;inset:0;background:radial-gradient(closest-side at 50% 46%,rgba(236,185,26,.30),rgba(236,185,26,.08) 55%,rgba(0,0,0,0));transition:opacity 1.2s}' +
-    '#usc .chiudi{position:absolute;top:14px;right:16px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.10);color:#fff;font-size:26px;line-height:44px;cursor:pointer;z-index:5}' +
-    '#usc .scena{position:relative;width:min(760px,92vw);min-height:min(640px,86vh);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 0}' +
-    '#usc .u-lb{position:absolute;left:50%;top:50%;width:min(270px,48vw);height:calc(min(270px,48vw) * 1.6);aspect-ratio:auto;margin:0;padding:0;transform:translate(-50%,-50%);perspective:1400px}' +
-    '#usc .u-l3{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(50deg) rotateX(3deg);transition:transform 1.6s cubic-bezier(.4,0,.2,1)}' +
-    '#usc .u-lf,#usc .u-ld,#usc .u-lr{position:absolute;top:0;height:100%}' +
-    '#usc .u-lf{left:0;width:100%;transform:translateZ(13px);border-radius:1px 4px 4px 1px;overflow:hidden;box-shadow:inset 0 -1px 0 rgba(255,236,170,.4)}' +
-    '#usc .u-lf img{width:100%;height:100%;display:block}' +
-    '#usc .u-ld{left:0;width:26px;transform:translateX(-50%) rotateY(-90deg);background:url(' + DORSO + ') center/100% 100%}' +
-    '#usc .u-ld::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.45),rgba(0,0,0,.25))}' +
-    '#usc .u-lr{left:0;width:100%;transform:translateZ(-13px);background:#b98f12;box-shadow:24px 34px 60px rgba(0,0,0,.7)}' +
-    '@keyframes uscGira{0%,100%{transform:rotateY(50deg) rotateX(3deg)}50%{transform:rotateY(22deg) rotateX(1deg)}}' +
-    '#usc .u-l3.gira{animation:uscGira 3.2s ease-in-out infinite}' +
-    '#usc canvas{position:absolute;inset:0;pointer-events:none;z-index:3}' +
-    '#usc .testo{position:relative;z-index:2;text-align:center;font-family:"EB Garamond",Georgia,serif;font-style:italic;font-weight:500;padding:0 10px}' +
-    '#usc .r{display:block;font-size:clamp(21px,3.3vw,31px);line-height:1.38;color:#e9e6dc;opacity:0;transform:translateY(10px);transition:opacity 1s,transform 1s}' +
-    '#usc .r.su{opacity:1;transform:none}' +
-    '#usc .r0{font-size:clamp(46px,8vw,78px);line-height:1;margin-bottom:14px;color:#fff}' +
-    '#usc .r1,#usc .r2,#usc .r4,#usc .r5{max-width:640px;margin-left:auto;margin-right:auto}' +
-    '#usc .r3{font-size:clamp(30px,4.6vw,44px);color:#fff;margin:10px 0 16px}' +
-    '#usc .r4{font-style:normal;font-size:clamp(18px,2.6vw,24px);margin-top:24px}' +
-    '#usc .r5{font-style:normal;font-size:clamp(18px,2.6vw,24px)}' +
-    '#usc .fine{position:relative;margin-top:30px;z-index:4;text-align:center;opacity:0;transform:translateY(14px);transition:opacity 1s,transform 1s}' +
-    '#usc .fine.su{opacity:1;transform:none}' +
-    '#usc br.tel{display:none}#usc .r5{text-wrap:balance}' +
-    '#usc .tit{display:block;font-family:"Bebas Neue",Impact,sans-serif;font-size:clamp(44px,7.4vw,74px);line-height:1;letter-spacing:.01em;color:#ecb91a;text-decoration:none;' +
-      'text-shadow:0 1px 0 #b8890c,0 2px 0 #a67b09,0 3px 0 #946d07,0 4px 0 #7a5905,0 8px 16px rgba(0,0,0,.6)}' +
-    '#usc .ora{display:block;margin-top:6px;font-size:clamp(15px,2vw,18px);letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:#f5f5f7}' +
-    '#usc .bot{display:inline-flex;align-items:center;gap:10px;margin-top:22px;min-height:50px;padding:12px 30px;border-radius:980px;background:#ecb91a;color:#111;font-weight:800;font-size:18px;text-decoration:none;box-shadow:0 10px 28px rgba(236,185,26,.25)}' +
-    '#usc .bot:hover{background:#f6c938}' +
-    '#usc .entra{display:block;margin:16px auto 0;background:none;border:0;color:#aaa;font-size:14px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}' +
-    '@media (max-width:600px){#usc br.tel{display:inline}#usc .scena{min-height:88vh}#usc .r{font-size:18px}#usc .r0{font-size:40px}#usc .r3{font-size:28px}#usc .r4,#usc .r5{font-size:17px}#usc .r4{margin-top:18px}#usc .tit{font-size:40px}#usc .bot{font-size:17px;padding:12px 24px}}' +
-    '@media (max-height:700px){#usc .r{font-size:16px}#usc .r0{font-size:34px}#usc .r3{font-size:24px;margin:6px 0 10px}#usc .r4,#usc .r5{font-size:15px}#usc .tit{font-size:34px}#usc .fine{margin-top:18px}#usc .bot{margin-top:14px;min-height:44px}#usc .entra{margin-top:10px}}';
-  document.head.appendChild(css);
+    '#ul-sch{position:fixed;z-index:1200;box-sizing:border-box;font-family:"Segoe UI",-apple-system,Arial,sans-serif;display:flex;align-items:center;gap:22px;' +
+      'padding:14px 16px 15px 14px;background:linear-gradient(160deg,#24507f 0%,#1b3f6e 55%,#15325a 100%);border-radius:13px;box-shadow:0 8px 26px rgba(0,0,0,.38);' +
+      'opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s cubic-bezier(.2,.8,.2,1)}' +
+    'body.modo-boschi #ul-sch,body.modo-radar #ul-sch,body.modo-prev #ul-sch,body.sat-on #ul-sch{display:none !important}' +
+    '#ul-sch.ul-su{opacity:1;transform:none}#ul-sch.ul-via{opacity:0;transform:translateY(14px);pointer-events:none}' +
+    '#ul-sch .ul-x{position:absolute;top:-10px;right:-10px;width:28px;height:28px;border-radius:50%;border:2px solid #fff;background:#1b3f6e;color:#fff;' +
+      'font:700 18px/23px Arial,sans-serif;padding:0;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.35);z-index:3}' +
+    '#ul-sch .ul-x::before{content:"";position:absolute;inset:-9px}' +
+    '#ul-sch .ul-vis{position:relative;flex:none;width:128px;height:186px;display:block}' +
+    '#ul-sch .ul-foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;border-radius:10px;border:2px solid #ecb91a;' +
+      'box-sizing:border-box;box-shadow:0 4px 14px rgba(0,0,0,.45)}' +
+    '#ul-sch .ul-lb{position:absolute;right:-14px;bottom:-10px;height:96px;aspect-ratio:5/8;perspective:700px;opacity:0;transform:scale(.4);transform-origin:100% 100%;' +
+      'filter:drop-shadow(0 3px 6px rgba(0,0,0,.55));transition:opacity .6s,transform .9s cubic-bezier(.2,.9,.3,1.2)}' +
+    '#ul-sch.ul-poi .ul-lb{opacity:1;transform:none}' +
+    '@keyframes ulGira{0%,100%{transform:rotateY(42deg) rotateX(3deg)}50%{transform:rotateY(16deg) rotateX(1deg)}}' +
+    '#ul-sch .ul-l3{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(32deg) rotateX(3deg)}' +
+    '@media (prefers-reduced-motion:no-preference){#ul-sch .ul-l3{animation:ulGira 7s ease-in-out infinite}}' +
+    '#ul-sch .ul-lf,#ul-sch .ul-ld,#ul-sch .ul-lr{position:absolute;top:0;height:100%}' +
+    '#ul-sch .ul-lf{left:0;width:100%;background:#ecb91a url(' + COP + ') center/100% 100% no-repeat;border-radius:1px 2px 2px 1px}' +
+    '#ul-sch .ul-lf::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.28) 0,rgba(255,255,255,.18) 2%,rgba(255,255,255,0) 8%,rgba(0,0,0,.12) 100%)}' +
+    '#ul-sch .ul-ld{left:0;background:#b98f12 url(' + DORSO + ') center/100% 100% no-repeat;filter:brightness(.7)}' +
+    '#ul-sch .ul-lr{left:0;width:100%;background:#b98f12;box-shadow:3px 5px 9px rgba(0,0,0,.45)}' +
+    '#ul-sch .ul-dx{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center}' +
+    '#ul-sch .ul-tit{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:30px;line-height:.98;letter-spacing:.04em;color:#fff;text-transform:uppercase;text-wrap:balance;' +
+      'text-shadow:1px 1px 0 #0e2747,2px 2px 0 #0e2747,3px 3px 0 #0e2747,4px 4px 0 #091b33,6px 6px 8px rgba(0,0,0,.5)}' +
+    '#ul-sch .ul-txt{margin:9px 0 12px;font-size:14.5px;line-height:1.38;color:#e9eef6;text-wrap:balance}' +
+    '#ul-sch .ul-btn{display:block;box-sizing:border-box;width:100%;padding:9px 8px 10px;color:#1a1a1a;font-size:15px;font-weight:800;letter-spacing:.02em;white-space:nowrap;' +
+      'text-decoration:none;border-radius:8px;border:1px solid #C99A0C;background:linear-gradient(#F7C93A,#E3A812);box-shadow:0 3px 0 #A87A06}' +
+    '#ul-sch .ul-btn:active{transform:translateY(2px);box-shadow:0 1px 0 #A87A06}' +
+    '@media (max-width:600px){#ul-sch{gap:16px;padding:11px 12px 12px 10px}#ul-sch .ul-vis{width:88px;height:128px}#ul-sch .ul-lb{height:68px;right:-10px;bottom:-8px}' +
+      '#ul-sch .ul-tit{font-size:22px}#ul-sch .ul-txt{font-size:12.5px;line-height:1.33;margin:6px 0 9px}#ul-sch .ul-btn{font-size:13px;padding:7px 6px 8px}}' +
+    // il promemoria del telefono
+    'body.ul-prom-on #legend-panel .inv-prev,body.ul-prom-on #channel-pill{display:none !important}' +
+    '#ul-prom{display:flex;align-items:center;gap:10px;margin:10px 10px 0;padding:8px 12px 8px 8px;border-radius:12px;text-decoration:none;' +
+      'background:linear-gradient(160deg,#24507f 0%,#1b3f6e 55%,#15325a 100%);box-shadow:0 3px 10px rgba(0,0,0,.25);opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}' +
+    '#ul-prom.ul-su{opacity:1;transform:none}' +
+    '#ul-prom img{width:38px;height:54px;object-fit:cover;border-radius:3px;flex:none;box-shadow:0 2px 5px rgba(0,0,0,.4)}' +
+    '#ul-prom .ul-pt{flex:1;min-width:0;color:#fff;font:700 17px/1.15 "Segoe UI",Arial,sans-serif}' +
+    '#ul-prom .ul-pt small{display:block;font-weight:400;font-size:13.5px;line-height:1.3;opacity:.9;margin-top:2px}' +
+    '#ul-prom .ul-pf{color:#F7C93A;font:700 30px/1 Arial,sans-serif;padding-bottom:3px}';
 
-  var o = document.createElement('div'); o.id = 'usc';
-  o.innerHTML =
-    '<div class="alone"></div><button class="chiudi" aria-label="Chiudi">×</button>' +
-  '<div class="u-lb"><div class="u-l3"><div class="u-lr"></div><div class="u-ld"></div><div class="u-lf"><img src="' + COP + '" alt=""></div></div></div>' +
-    '<canvas></canvas>' +
-    '<div class="scena">' +
-      '<div class="testo">' +
-        '<span class="r r0">Novembre 2002.</span>' +
-        '<span class="r r1">La cena sociale del Gruppo Micologico.</span>' +
-        '<span class="r r2">Vent’anni di amicizia, segreti da nascondere e un buon motivo per uccidere.</span>' +
-        '<span class="r r4">Il primo caso del conte<br class="tel"> Edoardo Doglio di Valdilupo,<br>cercatore pigro e gourmet testardo.</span>' +
-        '<span class="r r5">Al suo fianco, un lagotto romagnolo con un ottimo naso e molte opinioni.</span>' +
-      '</div>' +
-      '<div class="fine">' +
-        '<a class="tit" href="' + AMAZON + '" target="_blank" rel="noopener">«A funghi con delitto»</a>' +
-        '<span class="ora">ora su Amazon</span>' +
-        '<a class="bot" href="' + AMAZON + '" target="_blank" rel="noopener">Compralo su Amazon <span aria-hidden="true">›</span></a>' +
-        '<button class="entra">Entra nel sito</button>' +
-      '</div>' +
-    '</div>';
+  function libro() { var T = Math.max(3, Math.round(176 * 0.625 * 0.088));
+    return '<div class="ul-lb"><div class="ul-l3">' +
+      '<div class="ul-lr" style="transform:translateZ(' + (-T / 2) + 'px)"></div>' +
+      '<div class="ul-ld" style="width:' + T + 'px;transform:translateX(-50%) rotateY(-90deg)"></div>' +
+      '<div class="ul-lf" style="transform:translateZ(' + (T / 2) + 'px)"></div></div></div>'; }
 
-  function $(s) { return o.querySelector(s); }
-  function righe() { return o.querySelectorAll('.r'); }
-  var vecchioOverflow;
-  function chiudi() { conta('libro_anteprima_chiusa'); o.classList.add('via'); document.documentElement.style.overflow = vecchioOverflow || ''; setTimeout(function () { o.remove(); }, 650); document.removeEventListener('keydown', esc); }
-  function esc(e) { if (e.key === 'Escape') chiudi(); }
+  var o, giroColloca;
+  function costruisci() {
+    o = document.createElement('div'); o.id = 'ul-sch';
+    o.setAttribute('role', 'complementary'); o.setAttribute('aria-label', 'Il nostro libro');
+    o.innerHTML = '<button class="ul-x" aria-label="Chiudi">×</button>' +
+      '<a class="ul-vis" href="' + AMAZON + '" target="_blank" rel="noopener"><img class="ul-foto" src="' + FOTO + '" alt="Archie abbraccia il libro">' + libro() + '</a>' +
+      '<div class="ul-dx"><div class="ul-tit">' + TIT + '</div><div class="ul-txt">' + TXT + '</div>' +
+        '<a class="ul-btn" href="' + AMAZON + '" target="_blank" rel="noopener">' + BTN + '</a></div>';
+    o.querySelector('.ul-x').onclick = function (e) { e.stopPropagation(); chiudi(); };
+    o.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { conta('libro_amazon_anteprima'); }); });
+    document.body.appendChild(o);
+  }
+  function chiudi() {
+    if (!o) return; conta('libro_anteprima_chiusa'); clearInterval(giroColloca); o.classList.add('ul-via');
+    setTimeout(function () { o && o.remove(); o = null; }, 550);
+    if (tel()) setTimeout(promemoria, 650);
+  }
+  function promemoria() {
+    var lp = document.getElementById('legend-panel'); if (!lp || document.getElementById('ul-prom')) return;
+    var a = document.createElement('a'); a.id = 'ul-prom'; a.href = AMAZON; a.target = '_blank'; a.rel = 'noopener';
+    a.innerHTML = '<img src="' + COP + '" alt=""><span class="ul-pt">Se ci ripensi, siamo qui.<small>La mappa resta gratis lo stesso.</small></span><span class="ul-pf">›</span>';
+    a.addEventListener('click', function () { conta('libro_amazon_promemoria'); });
+    var inv = lp.querySelector('.inv-prev'), pill = document.getElementById('channel-pill');
+    var prima = inv || (pill && pill.parentNode === lp ? pill : null);
+    if (prima) lp.insertBefore(a, prima); else lp.appendChild(a);
+    document.body.classList.add('ul-prom-on'); conta('libro_promemoria');
+    requestAnimationFrame(function () { requestAnimationFrame(function () { a.classList.add('ul-su'); }); });
+    // se ne va alla prossima analisi, poi riprende il giro normale (previsioni / pillola)
+    var n0 = window._analisiN || 0, via = setInterval(function () {
+      if ((window._analisiN || 0) > n0) { clearInterval(via); a.remove(); document.body.classList.remove('ul-prom-on'); } }, 500);
+  }
+  function box(sel) { var e = document.querySelector(sel); if (!e) return null; var c = getComputedStyle(e); if (c.display === 'none' || c.visibility === 'hidden') return null; var r = e.getBoundingClientRect(); return r.width && r.height ? r : null; }
+  // telefono: in basso a tutta larghezza, sopra il tasto delle temperature («ieri») e i crediti; computer: in basso a destra
+  function colloca() {
+    if (!o) return;
+    var s = o.style, H = innerHeight, mapR = box('#map') || { bottom: H }, tq = box('#tq-btn'), leg = box('#legend-panel'), attr = box('.leaflet-control-attribution');
+    if (tel()) { s.left = '10px'; s.right = '10px'; s.width = ''; s.bottom = (H - (tq ? tq.top : (leg ? leg.top : mapR.bottom)) + 12) + 'px'; }
+    else { s.left = ''; s.right = '14px'; s.width = '452px'; s.bottom = (H - (attr ? attr.top : mapR.bottom) + 12) + 'px'; }
+  }
 
   function parti() {
-    document.body.appendChild(o);
-    document.documentElement.classList.remove('usc-velo'); // il velo nero messo nel <head> di index.html (27/11, scheda 143)
-    vecchioOverflow = document.documentElement.style.overflow; document.documentElement.style.overflow = 'hidden';
-    $('.chiudi').onclick = chiudi; $('.entra').onclick = chiudi; conta('libro_anteprima');
-    [$('.tit'), $('.bot')].forEach(function (a) { a.addEventListener('click', function () { conta('libro_amazon_anteprima'); }); }); document.addEventListener('keydown', esc);
-    // (il testo resta nel flusso: il titolo arriva sotto, senza sovrapporsi)
-    if (fermo) { righe().forEach(function (r) { r.classList.add('su'); }); $('.u-lb').style.display = 'none'; $('.fine').classList.add('su'); return; }
-    if (V === 3) preparaTesto();
-    // il libro parte inclinato, si raddrizza una volta sola e poi esplode; si parte solo a copertina caricata
-    var l3 = $('.u-l3'), img = $('.u-lf img'); l3.style.transition = 'none'; l3.style.transform = 'rotateY(52deg) rotateX(3deg)';
-    $('.u-lb').style.opacity = 0;
-    function via() {
-      $('.u-lb').style.transition = 'opacity .4s'; $('.u-lb').style.opacity = 1; void l3.offsetWidth;
-      l3.style.transition = 'transform 1.7s cubic-bezier(.4,0,.2,1)';
-      setTimeout(function () { l3.style.transform = 'rotateY(0deg) rotateX(0deg)'; }, 900);
-      setTimeout(polvere, 3000);
+    var mancano = 4, fatto = false, rotto = false;
+    function uno() { if (--mancano <= 0) entra(); }
+    function carattere() { try { document.fonts.load('400 30px "Bebas Neue"').then(uno, uno); } catch (e) { uno(); } }
+    if (!document.getElementById('font-libro')) { var fl = document.createElement('link'); fl.id = 'font-libro'; fl.rel = 'stylesheet'; fl.onload = carattere; fl.onerror = uno;
+      fl.href = 'https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap'; document.head.appendChild(fl); } else carattere();
+    [COP, DORSO, FOTO].forEach(function (u) { var i = new Image(); i.onload = uno; i.onerror = function () { rotto = true; uno(); }; i.src = u; });
+    function entra() {
+      if (fatto) return;
+      if (rotto) { fatto = true; return; }                       // un'immagine non è arrivata: niente scheda
+      if (!storico()) { setTimeout(entra, 1000); return; }      // aspetta che si torni allo storico
+      fatto = true;
+      try { if (!forza) localStorage.setItem(CHIAVE, String(Date.now())); } catch (e) {}
+      document.head.appendChild(css); costruisci(); colloca(); giroColloca = setInterval(colloca, 700);
+      requestAnimationFrame(function () { requestAnimationFrame(function () { o && o.classList.add('ul-su'); }); });
+      setTimeout(function () { o && o.classList.add('ul-poi'); }, 2600);      // prima Archie, poi il libro
+      conta('libro_anteprima');
     }
-    if (img.complete && img.naturalWidth) via(); else { img.onload = via; img.onerror = chiudi; }
+    setTimeout(entra, 4000);                                     // i caratteri lenti non la tengono ferma
   }
 
-  /* variante 3: il testo arriva tutto insieme, in tre modi (?t=1 zoom, ?t=2 nebbia, ?t=3 tendina) */
-  var TT = 2, SU = 0;
-  function preparaTesto() {
-    var te = $('.testo');
-    righe().forEach(function (r) { r.style.transition = 'none'; r.classList.add('su'); });
-    if (TT === 1) { te.style.opacity = 0; te.style.transform = 'translateY(-' + SU + 'px) scale(.45)'; te.style.filter = 'blur(6px)'; }
-    if (TT === 2) { te.style.opacity = 0; te.style.filter = 'blur(18px)'; te.style.transform = 'scale(1.06)'; }
-    if (TT === 3) { te.style.webkitMaskImage = te.style.maskImage = 'linear-gradient(to bottom,#000 0%,transparent 0%)'; }
+  var DOPO = 10, TETTO = 30, SENZA = 60;                        // secondi con la pagina in vista
+  function libero() {
+    var a = document.activeElement;
+    if (a && (/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) || a.isContentEditable)) return false;
+    return !document.querySelector('#nv-velo.su, .cas.on');
   }
-  function scopriTesto() {
-    var te = $('.testo');
-    if (TT === 1) { te.style.transition = 'opacity 1.4s, transform 1.9s cubic-bezier(.16,1,.3,1), filter 1.4s'; te.style.opacity = 1; te.style.transform = 'translateY(-' + SU + 'px) scale(1)'; te.style.filter = 'none'; }
-    if (TT === 2) { te.style.transition = 'opacity 2s, filter 2.2s ease-out, transform 2.4s cubic-bezier(.16,1,.3,1)'; te.style.opacity = 1; te.style.filter = 'blur(0)'; te.style.transform = 'scale(1)'; }
-    if (TT === 3) {                                   // la tendina scende insieme al libro che si sbriciola
-      var t0 = performance.now();
-      (function g(ora) { var a = Math.min(1, (ora - t0) / 1700), e = 1 - Math.pow(1 - a, 2), p = e * 115;
-        te.style.webkitMaskImage = te.style.maskImage = 'linear-gradient(to bottom,#000 ' + (p - 15) + '%,transparent ' + p + '%)';
-        if (a < 1) requestAnimationFrame(g); else te.style.webkitMaskImage = te.style.maskImage = 'none'; })(t0);
-    }
+  function carica() { var s = document.getElementById('map-spinner'); return !!s && s.style.display === 'flex'; }
+  function aspetta() {
+    var s = 0, da = -1, t = setInterval(function () {
+      if (document.visibilityState === 'hidden') return;
+      s++;
+      if (da < 0 && window._analisiN > 0) da = s;
+      var ora = forza ? s >= 2 : (da >= 0 ? (s - da >= DOPO && (!carica() || s - da >= TETTO)) : s >= SENZA);
+      if (ora && libero() && storico()) { clearInterval(t); parti(); }
+    }, 1000);
   }
-
-  /* ---------- la polvere ---------- */
-  function polvere() {
-    var cv = $('canvas'), sc = o.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1);
-    cv.width = sc.width * dpr; cv.height = sc.height * dpr; cv.style.width = sc.width + 'px'; cv.style.height = sc.height + 'px';
-    var x = cv.getContext('2d'); x.scale(dpr, dpr);
-    // misure del libro DRITTO (il contenitore non ruota): se il raddrizzamento e' in ritardo la copertina non si deforma
-    var l3f = $('.u-l3'); l3f.style.transition = 'none'; l3f.style.transform = 'rotateY(0deg) rotateX(0deg)';
-    var img = $('.u-lf img'), rb = $('.u-lb').getBoundingClientRect();
-    var bx = rb.left - sc.left, by = rb.top - sc.top, bw = rb.width, bh = rb.height;
-    var t = document.createElement('canvas'), tw = Math.round(bw), th = Math.round(bh); t.width = tw; t.height = th;
-    var tx = t.getContext('2d'); tx.drawImage(img, 0, 0, tw, th);
-    var d = tx.getImageData(0, 0, tw, th).data, PASSO = 2, P = [];
-    var cx = bx + bw / 2, cy = by + bh / 2, seme = 7;
-    function rnd() { seme = (seme * 16807) % 2147483647; return (seme - 1) / 2147483646; }
-    for (var yy = 0; yy < th; yy += PASSO) for (var xx = 0; xx < tw; xx += PASSO) {
-      var i = (yy * tw + xx) * 4, X = bx + xx, Y = by + yy, dx = X - cx, dy = Y - cy, r = Math.sqrt(dx * dx + dy * dy) || 1;
-      var v = 60 + rnd() * 260;
-      P.push({ x: X, y: Y, c: [d[i], d[i + 1], d[i + 2]], vx: dx / r * v * .7 + (rnd() - .5) * 440, vy: dy / r * v * .3 + (rnd() - .5) * 150 - 15,
-        rit: (V === 3 ? (Y - by) / bh * .5 : r / Math.max(bw, bh) * .45) + rnd() * .15, vita: .7 + rnd() * .6 });
-    }
-    // variante 2: i punti delle parole «Una valle,» dove la polvere va a posarsi
-    var T = [];
-    if (V === 2) {
-      var r0 = $('.r0').getBoundingClientRect(), cs = getComputedStyle($('.r0'));
-      var m = document.createElement('canvas'); m.width = Math.ceil(sc.width); m.height = Math.ceil(sc.height);
-      var mx = m.getContext('2d'); mx.fillStyle = '#fff'; mx.textAlign = 'center'; mx.textBaseline = 'middle';
-      mx.font = 'italic 500 ' + cs.fontSize + ' "EB Garamond", Georgia, serif';
-      mx.fillText($('.r0').textContent,r0.left - sc.left + r0.width / 2, r0.top - sc.top + r0.height / 2);
-      var md = mx.getImageData(0, 0, m.width, m.height).data, SP = innerWidth < 600 ? 2 : 3;
-      for (var y2 = 0; y2 < m.height; y2 += SP) for (var x2 = 0; x2 < m.width; x2 += SP) if (md[(y2 * m.width + x2) * 4 + 3] > 128) T.push([x2, y2]);
-      for (var k = T.length - 1; k > 0; k--) { var j = Math.floor(rnd() * (k + 1)), s = T[k]; T[k] = T[j]; T[j] = s; }
-      for (var n = 0; n < P.length; n++) if (n < T.length) P[n].bersaglio = T[n];
-    }
-    $('.u-lb').style.visibility = 'hidden';
-    var t0 = performance.now(), DUR = V === 2 ? 2.8 : 2.2;
-    if (V === 3) setTimeout(scopriTesto, TT === 3 ? 100 : 350);
-    (function giro(ora) {
-      var tt = (ora - t0) / 1000; x.clearRect(0, 0, sc.width, sc.height);
-      for (var n = 0; n < P.length; n++) {
-        var p = P[n], u = tt - p.rit;
-        if (u <= 0) { x.fillStyle = 'rgb(' + p.c + ')'; x.fillRect(p.x, p.y, PASSO, PASSO); continue; }
-        if (p.bersaglio) {                                         // variante 2: vola e poi si posa sulla lettera
-          var a = Math.min(1, u / 1.9), e = a < .5 ? 4 * a * a * a : 1 - Math.pow(-2 * a + 2, 3) / 2;
-          var sp = (1 - Math.exp(-1.6 * u)) / 1.6, lx = p.x + p.vx * sp, ly = p.y + p.vy * sp;
-          var px = lx + (p.bersaglio[0] - lx) * e, py = ly + (p.bersaglio[1] - ly) * e;
-          var mix = e, cc = [Math.round(p.c[0] + (255 - p.c[0]) * mix), Math.round(p.c[1] + (255 - p.c[1]) * mix), Math.round(p.c[2] + (255 - p.c[2]) * mix)];
-          x.fillStyle = 'rgb(' + cc + ')'; var s2 = PASSO - (PASSO - 2) * e; x.fillRect(px, py, s2, s2); continue;
-        }
-        var f2 = u / p.vita; if (f2 >= 1) continue;
-        var sp2 = (1 - Math.exp(-1.4 * u)) / 1.4, qx = p.x + p.vx * sp2, qy = p.y + p.vy * sp2 + 70 * u * u, s3 = PASSO * (1 - .4 * f2);
-        x.fillStyle = 'rgba(' + p.c + ',' + (1 - f2 * f2) + ')'; x.fillRect(qx, qy, s3, s3);
-      }
-      if (tt < DUR) requestAnimationFrame(giro); else dopo(cv);
-    })(t0);
-  }
-
-  function dopo(cv) {
-    var R = righe(), passo = V === 3 ? 0 : 650, da = 0;
-    if (V === 2) { R[0].style.transition = 'none'; R[0].classList.add('su'); cv.style.transition = 'opacity .5s'; cv.style.opacity = 0; da = 1; }
-    else cv.style.opacity = 0;
-    if (V !== 3) for (var i = da; i < R.length; i++) (function (r, k) { setTimeout(function () { r.classList.add('su'); }, k * passo + (k >= 4 ? 500 : 0)); })(R[i], i - da);
-    var att = V === 3 ? 900 : (R.length - da) * passo + 1300;
-    setTimeout(function () { $('.fine').classList.add('su'); }, att);
-  }
-
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', parti); else parti();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', aspetta); else aspetta();
+  addEventListener('resize', function () { colloca(); });
 })();

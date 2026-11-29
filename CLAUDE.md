@@ -150,6 +150,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - La vetrina del libro (20/11, Promo libro): libro 3D, giro uno su tre
 - ⚠️ «Piogge per funghi» stagionale (20/11, 139): da dicembre a febbraio il tasto non c'è
 - L'anteprima del libro e il velo nero (27/11, 143): da togliere finita la promo
+- L'anteprima del libro diventa una scheda piccola (29/11, Promo libro): promemoria, turno pillola, niente velo
 - ⚠️ Via Esri (28/11, 143 bis): foto nostra fino al 13, Mapbox nel satellite dei boschi dallo zoom 14
 - Il bottone «Radar pioggia» nelle Previsioni (28/11, 144 bis): riquadro, e scheda al telefono
 - Il bordo scuro sul mare dallo zoom 11 al 13 (28/11, 145 bis): tessere 11-13 ripulite
