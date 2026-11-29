@@ -1,12 +1,6 @@
 {
   "giri": [
     {
-      "quando": "2026-11-17T06:00:38.976Z",
-      "inRitardo": [],
-      "lanciati": [],
-      "mancanti": []
-    },
-    {
       "quando": "2026-11-17T06:30:39.626Z",
       "inRitardo": [],
       "lanciati": [],
@@ -2604,8 +2598,20 @@
           "buco": 1
         }
       ]
+    },
+    {
+      "quando": "2026-11-29T06:00:38.995Z",
+      "inRitardo": [],
+      "lanciati": [],
+      "mancanti": [
+        {
+          "dir": "meteohub-puglia",
+          "giorno": "2026-11-28",
+          "buco": 1
+        }
+      ]
     }
   ],
-  "aggiornato": "2026-11-29T05:30:38.281Z",
-  "riassunto": "27 giri con qualcosa ri-lanciato su 120 · 30 con qualche giorno mancante · 0 con un buco di 2+ giorni"
+  "aggiornato": "2026-11-29T06:00:38.995Z",
+  "riassunto": "27 giri con qualcosa ri-lanciato su 120 · 31 con qualche giorno mancante · 0 con un buco di 2+ giorni"
 }
