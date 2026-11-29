@@ -586,9 +586,9 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
 <tr data-id="41.99972_13.01694"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lazio/aniene-a-marano-equo/"><b>Aniene a Marano Equo</b></a><span class="com">RM · 431 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="42.03389_13.01694"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lazio/arsoli/"><b>Arsoli</b></a><span class="com">RM · 375 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="42.03389_13.01694"><td><b style="display:block">Arsoli</b><span class="com">RM · 375 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="41.98278_13.10167"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lazio/campaegli/"><b>Campaegli</b></a><span class="com">RM · 1345 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="42.13556_13.03389"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lazio/collalto-sabino/"><b>Collalto Sabino</b></a><span class="com">RI · 656 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="42.13556_13.03389"><td><b style="display:block">Collalto Sabino</b><span class="com">RI · 656 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="42.10167_13.00000"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lazio/vivaro-romano/"><b>Vivaro Romano</b></a><span class="com">RM · 786 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
@@ -620,10 +620,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/piana-del-cavaliere/">dove ha piovuto nella Piana del Cavaliere</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da luglio 2026 a novembre 2026, in 130 giorni di misura, i 5 pluviometri
+<p>Da luglio 2026 a novembre 2026, in 138 giorni di misura, i 5 pluviometri
 della Piana del Cavaliere hanno contato
-<b>376 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Vivaro Romano</b> con
-480 mm, il più asciutto Arsoli con 301 mm.
+<b>423 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Vivaro Romano</b> con
+533 mm, il più asciutto Arsoli con 329 mm.
 La giornata più piovosa è stata il <b>13 novembre 2026</b> a Collalto Sabino,
 con <b>64,0 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -932,7 +932,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

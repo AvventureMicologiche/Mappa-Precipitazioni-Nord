@@ -587,8 +587,8 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <tbody id="tabella">
 <tr data-id="340"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/cicogna/"><b>Cicogna</b></a><span class="com">VB · 753 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="129"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/druogno/"><b>Druogno</b></a><span class="com">VB · 840 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="326"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/someraro/"><b>Someraro</b></a><span class="com">VB · 425 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="S4124"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/unchio-trobaso/"><b>Unchio Trobaso</b></a><span class="com">VB · 302 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="326"><td><b style="display:block">Someraro</b><span class="com">VB · 425 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="S4124"><td><b style="display:block">Unchio Trobaso</b><span class="com">VB · 302 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -619,10 +619,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-loana/">dove ha piovuto in Val Loana</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 146 giorni di misura, i 4 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 154 giorni di misura, i 4 pluviometri
 della Val Loana hanno contato
-<b>627 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Cicogna</b> con
-731 mm, il più asciutto Druogno con 402 mm.
+<b>651 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Cicogna</b> con
+755 mm, il più asciutto Druogno con 423 mm.
 La giornata più piovosa è stata il <b>25 agosto 2026</b> a Unchio Trobaso,
 con <b>117,9 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -931,7 +931,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

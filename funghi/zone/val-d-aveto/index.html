@@ -619,10 +619,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-d-aveto/">dove ha piovuto in Val d'Aveto</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 155 giorni di misura, i 4 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 163 giorni di misura, i 4 pluviometri
 della Val d'Aveto hanno contato
-<b>1.025 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Cabanne</b> con
-1.207 mm, il più asciutto Santo Stefano d'Aveto con 753 mm.
+<b>1.135 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Cabanne</b> con
+1.325 mm, il più asciutto Santo Stefano d'Aveto con 841 mm.
 La giornata più piovosa è stata il <b>9 settembre 2026</b> a Cabanne,
 con <b>219,6 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -931,7 +931,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

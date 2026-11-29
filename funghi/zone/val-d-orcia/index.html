@@ -586,10 +586,10 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
 <tr data-id="TOS07000001"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/abbadia-san-salvatore/"><b>Abbadia San Salvatore</b></a><span class="com">SI · 855 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="TOS11000114"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/abbadia-san-salvatore-laghetto-verde-1/"><b>Abbadia San Salvatore - Laghetto Verde 1</b></a><span class="com">SI · 910 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="TOS11000058"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/castiglione-d-orcia/"><b>Castiglione d'Orcia</b></a><span class="com">SI · 672 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="TOS11000059"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/ripa-d-orcia/"><b>Ripa d'Orcia</b></a><span class="com">SI · 506 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="TOS03002819"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/spineta/"><b>Spineta</b></a><span class="com">SI · 633 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="TOS11000114"><td><b style="display:block">Abbadia San Salvatore - Laghetto Verde 1</b><span class="com">SI · 910 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="TOS11000058"><td><b style="display:block">Castiglione d'Orcia</b><span class="com">SI · 672 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="TOS11000059"><td><b style="display:block">Ripa d'Orcia</b><span class="com">SI · 506 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="TOS03002819"><td><b style="display:block">Spineta</b><span class="com">SI · 633 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="TOS10002910"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/vivo-d-orcia/"><b>Vivo d'Orcia</b></a><span class="com">SI · 842 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
@@ -621,10 +621,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-d-orcia/">dove ha piovuto in Val d'Orcia</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da luglio 2026 a novembre 2026, in 132 giorni di misura, i 5 pluviometri
+<p>Da luglio 2026 a novembre 2026, in 140 giorni di misura, i 5 pluviometri
 della Val d'Orcia hanno contato
-<b>517 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Abbadia San Salvatore - Laghetto Verde 1</b> con
-654 mm, il più asciutto Ripa d'Orcia con 355 mm.
+<b>541 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Abbadia San Salvatore - Laghetto Verde 1</b> con
+685 mm, il più asciutto Ripa d'Orcia con 370 mm.
 La giornata più piovosa è stata il <b>12 novembre 2026</b> ad Abbadia San Salvatore - Laghetto Verde 1,
 con <b>108,4 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -933,7 +933,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

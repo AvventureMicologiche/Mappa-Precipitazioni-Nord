@@ -68,6 +68,8 @@ const ZONE = JSON.parse(fs.readFileSync(path.join(__dirname, 'funghi-zone.json')
 // del Grappa in Veneto, e la pagina di Crodo finiva sui Colli Asolani. Vedi lib-nomi.js.
 const { zonaDelPosto, artNum, vocaleNum, diEnte, diZona, postiDellaZona } = require('./lib-nomi.js');   // «l'81%», «l'8º» (18/10/2026)
 const { scriviSitemap } = require('./genera-sitemap.js');
+// le pagine di paese tolte (29/11/2026, scheda 147): qui non si scrivono e non stanno fra i vicini, vedi lib-paesi-tolti.js
+const { haPagina } = require('./lib-paesi-tolti.js');
 
 const RADICE = path.join(__dirname, '..', '..');
 const POSTI = JSON.parse(fs.readFileSync(path.join(__dirname, 'funghi-posti.json'), 'utf8'));
@@ -234,7 +236,9 @@ function pagina(r, posto, slug, sl) {
   // entrata in tutto il sito, quello dell'elenco della sua regione. Google i
   // link nel javascript li segue, ma dopo, e pesano meno. I mm restano al
   // javascript: quelli cambiano ogni giorno, i vicini no.
+  // ⚠️ solo i posti che hanno ancora la pagina (29/11/2026, scheda 147): e' un elenco di link, i tolti non ci stanno
   const VICINI5 = POSTI[REG]
+    .filter(p => haPagina(REG, sl[p[0]]))
     .map(p => ({ id: p[0], n: bello(p[1]), sig: p[2], q: p[3], slug: sl[p[0]],
                  d: kmFra(lat, lon, p[4], p[5]) }))
     .filter(x => x.id !== ID)
@@ -825,15 +829,17 @@ ${JS_STIME}
     }
 
     /* ── vicini e posti piu' bagnati ──
-       L'anagrafe arriva dal file: [id, nome, sigla, quota, lat, lon, bosco%, slug] */
+       L'anagrafe arriva dal file: [id, nome, sigla, quota, lat, lon, bosco%, slug, 1 se senza pagina] */
     var tutti = j.anagrafe.map(function(p){
       if (sospesi[p[0]]) return null;
       var ss = j.serie[p[0]];
       /* chi ha troppi giorni senza dato non entra: in classifica sembrerebbe il piu' asciutto */
       // W0: d'inverno gli ultimi 20 giorni (20/11/2026, pausa d'inverno)
-      return ss && coperto(ss,25,1) && coperto(ss,20,W0) ? { id:p[0], n:p[1], sig:p[2], q:p[3], slug:p[7], mm:somma(ss,20,W0), d:km(LAT, LON, p[4], p[5]) } : null;
+      return ss && coperto(ss,25,1) && coperto(ss,20,W0) ? { id:p[0], n:p[1], sig:p[2], q:p[3], slug:p[7], np:p[8] === 1, mm:somma(ss,20,W0), d:km(LAT, LON, p[4], p[5]) } : null;
     }).filter(Boolean);
     function pag(x){ return SITO + '/funghi/' + REG + '/' + x.slug + '/'; }
+    /* un posto senza pagina (29/11/2026, scheda 147, lib-paesi-tolti.js) resta in classifica col nome, senza link */
+    function nomeLink(x){ return x.np ? '<b style="display:block">' + esc(x.n) + '</b>' : '<a class="loc" href="' + pag(x) + '"><b>' + esc(x.n) + '</b></a>'; }
     var perId = {};
     for (var iv = 0; iv < tutti.length; iv++) perId[tutti[iv].id] = tutti[iv];
 
@@ -863,7 +869,7 @@ ${JS_STIME}
       + primi.map(function(x){
           var qui = x.id === ID;
           return '<tr' + (qui ? ' class="qui"' : '') + '><td>' + (qui ? '<b>' + esc(x.n) + '</b> <span class="com">(sei qui)</span>'
-              : '<a class="loc" href="' + pag(x) + '"><b>' + esc(x.n) + '</b></a>')
+              : nomeLink(x))
             + '<span class="com">' + esc(x.sig) + ' · ' + x.q + ' m</span></td>'
             + '<td>' + (qui ? '—' : num(x.d) + ' km') + '</td>'
             + '<td class="mm"><span class="barra" style="width:' + Math.round(x.mm / mxp * 100) + '%"></span>'
@@ -946,9 +952,10 @@ ${JS_STIME}
     if (sT && window.freddoFunghi) freddoFunghi(sT, j.oggi, '');
 
     /* ⚠️ L'elenco delle sorelle si disegna DAL FILE: un posto nuovo compare
-       in tutte senza rigenerarne nessuna. Ordinato per nome. */
+       in tutte senza rigenerarne nessuna. Ordinato per nome. Senza i posti che non hanno piu' la pagina
+       (29/11/2026, scheda 147): e' un elenco di link. */
     document.getElementById('altri').innerHTML =
-      '<p>' + tutti.slice().sort(function(a,b){ return a.n.localeCompare(b.n,'it'); })
+      '<p>' + tutti.filter(function(x){ return !x.np; }).sort(function(a,b){ return a.n.localeCompare(b.n,'it'); })
         .map(function(x){
           return x.id === ID ? '<span class="io">' + esc(x.n) + '</span>'
             : '<a href="' + pag(x) + '">' + esc(x.n) + '</a>';
@@ -971,7 +978,7 @@ ${strisciaScript({ reg: REG, tipo: 'punto', lat: +lat, lon: +lon, ga: 'localita-
 if (require.main === module) {
   // SOLO=liguria/sassello: una pagina sola, per i campioni (niente sitemap), come le zone (20/10/2026)
   const SOLO = process.env.SOLO || '';
-  let scritte = 0;
+  let scritte = 0, cancellate = 0;
   for (const k of LOCALITA) {
     if (SOLO && SOLO.split('/')[0] !== k) continue;
     const r = REGIONI.find(x => x.k === k);
@@ -988,6 +995,17 @@ if (require.main === module) {
       '{\n' + Object.keys(paesi).sort().map(s => JSON.stringify(s) + ':' + JSON.stringify(paesi[s])).join(',\n') + '\n}\n', 'utf8');
     for (const p of POSTI[k]) {
       if (SOLO && SOLO !== k + '/' + sl[p[0]]) continue;
+      // ⚠️ PAGINA TOLTA (29/11/2026, scheda 147, lib-paesi-tolti.js): non si scrive, e se la cartella c'e' ancora si
+      // cancella, se no la sitemap (che guarda le cartelle) la rimetterebbe. Il 301 verso la regione sta in _redirects.
+      if (!haPagina(k, sl[p[0]])) {
+        const via = path.join(RADICE, 'funghi', k, sl[p[0]]);
+        if (fs.existsSync(path.join(via, 'index.html'))) {
+          fs.unlinkSync(path.join(via, 'index.html'));
+          try { fs.rmdirSync(via); } catch (e) { /* non vuota: resta, ma senza index.html la sitemap la salta */ }
+          cancellate++;
+        }
+        continue;
+      }
       // ⚠️ L'OTTAVO CAMPO SI PORTA DIETRO (20/10/2026, sesto check, bug 3): e' la regione della rete (lib-posti.js),
       // e senza regioneDati() dentro pagina() rispondeva sempre la regione del paese: Bagnone «di SIR Toscana».
       const posto = [p[0], bello(p[1]), p[2], p[3], p[4], p[5], p[6]].concat(p.length > 7 ? [p[7]] : []);
@@ -1010,11 +1028,11 @@ if (require.main === module) {
       fs.writeFileSync(path.join(dir, 'index.html'), senzaCommenti(html), 'utf8');
       scritte++;
     }
-    console.log(`  /funghi/${k}/  ${POSTI[k].length} posti`);
+    console.log(`  /funghi/${k}/  ${POSTI[k].length} posti, ${POSTI[k].filter(p => !haPagina(k, sl[p[0]])).length} senza pagina`);
   }
   if (SOLO) { console.log(`${scritte} pagina scritta (SOLO=${SOLO}), sitemap non toccata.`); process.exit(scritte ? 0 : 1); }
   const voci = scriviSitemap(SITO, RADICE);
-  console.log(`\n${scritte} pagine scritte, sitemap.xml con ${voci} indirizzi.`);
+  console.log(`\n${scritte} pagine scritte` + (cancellate ? `, ${cancellate} tolte cancellate` : '') + `, sitemap.xml con ${voci} indirizzi.`);
 }
 
 module.exports = { GENITIVO };

@@ -192,6 +192,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - «Ieri in Italia», la classifica misurata di ieri (21/11, 142): una pagina, valori falsi filtrati
 - Il fungo di gennaio, bianchetto e nero pregiato (28/11, 144 ter): le specie le sceglie lui
 - L'orologio del telefono indietro e il guasto delle pagine funghi (29/11, 146 bis): 15 minuti di tolleranza
+- Le pagine paese con zero clic o quasi tolte (29/11, 147): 497 su 985, `paesi-tolti.json`
 
 ### `CLAUDE-previsioni.md`: le previsioni meteo
 

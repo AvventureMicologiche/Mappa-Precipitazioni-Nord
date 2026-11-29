@@ -575,9 +575,9 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="46.58555_12.83911"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/friuli/collina-forni-avoltri/"><b>Collina (Forni Avoltri)</b></a><span class="com">UD · 1278 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="46.58674_12.77375"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/friuli/forni-avoltri/"><b>Forni Avoltri</b></a><span class="com">UD · 895 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="46.52188_12.77518"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/friuli/pesariis/"><b>Pesariis</b></a><span class="com">UD · 776 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="46.58555_12.83911"><td><b style="display:block">Collina (Forni Avoltri)</b><span class="com">UD · 1278 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="46.58674_12.77375"><td><b style="display:block">Forni Avoltri</b><span class="com">UD · 895 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="46.52188_12.77518"><td><b style="display:block">Pesariis</b><span class="com">UD · 776 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -608,10 +608,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-pesarina/">dove ha piovuto in Val Pesarina</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da luglio 2026 a novembre 2026, in 115 giorni di misura, i 3 pluviometri
+<p>Da luglio 2026 a novembre 2026, in 123 giorni di misura, i 3 pluviometri
 della Val Pesarina hanno contato
-<b>410 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Collina (Forni Avoltri)</b> con
-451 mm, il più asciutto Pesariis con 343 mm.
+<b>433 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Collina (Forni Avoltri)</b> con
+471 mm, il più asciutto Pesariis con 369 mm.
 La giornata più piovosa è stata il <b>21 ottobre 2026</b> a Pesariis,
 con <b>85,9 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -918,7 +918,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

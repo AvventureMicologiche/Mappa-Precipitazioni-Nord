@@ -586,10 +586,10 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
 <tr data-id="3025"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/emilia/calestano/"><b>Calestano</b></a><span class="com">PR · 381 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="5469"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/emilia/casaselvatica/"><b>Casaselvatica</b></a><span class="com">PR · 834 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="5549"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/emilia/mormorola/"><b>Mormorola</b></a><span class="com">PR · 556 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="5537"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/emilia/pessola/"><b>Pessola</b></a><span class="com">PR · 803 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="14327"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/emilia/ravarano/"><b>Ravarano</b></a><span class="com">PR · 748 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="5469"><td><b style="display:block">Casaselvatica</b><span class="com">PR · 834 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="5549"><td><b style="display:block">Mormorola</b><span class="com">PR · 556 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="5537"><td><b style="display:block">Pessola</b><span class="com">PR · 803 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="14327"><td><b style="display:block">Ravarano</b><span class="com">PR · 748 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -620,10 +620,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-di-taro/">dove ha piovuto in Val di Taro</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 163 giorni di misura, i 4 pluviometri
-della Val di Taro che leggiamo dallo stesso giorno hanno contato
-<b>349 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Mormorola</b> con
-437 mm, il più asciutto Calestano con 272 mm.
+<p>Da giugno 2026 a novembre 2026, in 154 giorni di misura, i 5 pluviometri
+della Val di Taro hanno contato
+<b>406 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Mormorola</b> con
+529 mm, il più asciutto Casaselvatica con 336 mm.
 La giornata più piovosa è stata il <b>17 settembre 2026</b> a Pessola,
 con <b>49,8 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -932,7 +932,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

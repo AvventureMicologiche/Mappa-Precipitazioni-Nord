@@ -586,7 +586,7 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
 <tr data-id="41.00833_14.62417"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/campania/cervinara/"><b>Cervinara</b></a><span class="com">AV · 549 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="41.02083_14.59833"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/campania/rotondi/"><b>Rotondi</b></a><span class="com">AV · 380 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="41.02083_14.59833"><td><b style="display:block">Rotondi</b><span class="com">AV · 380 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="41.01028_14.66861"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/campania/san-martino-valle-caudina/"><b>San Martino Valle Caudina</b></a><span class="com">AV · 591 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
@@ -618,12 +618,12 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/valle-caudina/">dove ha piovuto in Valle Caudina</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da luglio 2026 a novembre 2026, in 121 giorni di misura, i 3 pluviometri
+<p>Da luglio 2026 a novembre 2026, in 123 giorni di misura, i 3 pluviometri
 della Valle Caudina hanno contato
-<b>414 mm</b> di pioggia a testa, in media. Il più bagnato è <b>San Martino Valle Caudina</b> con
-492 mm, il più asciutto Rotondi con 365 mm.
-La giornata più piovosa è stata il <b>16 novembre 2026</b> a San Martino Valle Caudina,
-con <b>70,6 mm</b>.</p>
+<b>493 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Rotondi</b> con
+501 mm, il più asciutto Cervinara con 483 mm.
+La giornata più piovosa è stata il <b>26 novembre 2026</b> a Rotondi,
+con <b>83,8 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
 valgono regole proprie.</p>
 <p>Dati di MeteoHub via il nostro archivio. Le percentuali di bosco vengono dalle
@@ -930,7 +930,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

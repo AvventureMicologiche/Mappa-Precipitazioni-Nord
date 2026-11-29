@@ -584,9 +584,9 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="151"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/gad/"><b>Gad</b></a><span class="com">TO · 1055 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="151"><td><b style="display:block">Gad</b><span class="com">TO · 1055 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="150"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/salbertrand/"><b>Salbertrand</b></a><span class="com">TO · 1010 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="149"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/val-clarea/"><b>Val Clarea</b></a><span class="com">TO · 1040 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="149"><td><b style="display:block">Val Clarea</b><span class="com">TO · 1040 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -617,10 +617,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-clarea/">dove ha piovuto in Val Clarea</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 162 giorni di misura, i 3 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 170 giorni di misura, i 3 pluviometri
 della Val Clarea hanno contato
-<b>284 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Val Clarea</b> con
-328 mm, il più asciutto Gad con 246 mm.
+<b>312 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Val Clarea</b> con
+367 mm, il più asciutto Gad con 262 mm.
 La giornata più piovosa è stata il <b>28 agosto 2026</b> a Gad,
 con <b>25,2 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -929,7 +929,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

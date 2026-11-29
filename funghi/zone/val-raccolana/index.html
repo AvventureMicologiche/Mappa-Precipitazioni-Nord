@@ -574,10 +574,10 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="46.45216_13.37191"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/friuli/chiout/"><b>Chiout</b></a><span class="com">UD · 904 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="46.50789_13.44178"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/friuli/malborghetto-f-fella/"><b>Malborghetto F.Fella</b></a><span class="com">UD · 761 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="46.40279_13.37535"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/friuli/saletto/"><b>Saletto</b></a><span class="com">UD · 501 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="46.46221_13.44854"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/friuli/sella-di-sompdogna/"><b>Sella di Sompdogna</b></a><span class="com">UD · 1394 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="46.45216_13.37191"><td><b style="display:block">Chiout</b><span class="com">UD · 904 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="46.50789_13.44178"><td><b style="display:block">Malborghetto F.Fella</b><span class="com">UD · 761 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="46.40279_13.37535"><td><b style="display:block">Saletto</b><span class="com">UD · 501 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="46.46221_13.44854"><td><b style="display:block">Sella di Sompdogna</b><span class="com">UD · 1394 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -608,10 +608,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-raccolana/">dove ha piovuto in Val Raccolana</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da luglio 2026 a novembre 2026, in 112 giorni di misura, i 4 pluviometri
+<p>Da luglio 2026 a novembre 2026, in 117 giorni di misura, i 4 pluviometri
 della Val Raccolana hanno contato
-<b>509 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Saletto</b> con
-589 mm, il più asciutto Malborghetto F.Fella con 419 mm.
+<b>533 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Saletto</b> con
+630 mm, il più asciutto Malborghetto F.Fella con 451 mm.
 La giornata più piovosa è stata il <b>20 agosto 2026</b> a Saletto,
 con <b>98,9 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -918,7 +918,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

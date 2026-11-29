@@ -574,8 +574,8 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="75600MS"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/altoadige/fie-allo-sciliar/"><b>Fiè allo Sciliar</b></a><span class="com">BZ · 840 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="78305MS"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/altoadige/nova-levante/"><b>Nova Levante</b></a><span class="com">BZ · 1126 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="75600MS"><td><b style="display:block">Fiè allo Sciliar</b><span class="com">BZ · 840 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="78305MS"><td><b style="display:block">Nova Levante</b><span class="com">BZ · 1126 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="79300MS"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/altoadige/renon-siffian/"><b>Renon Siffian</b></a><span class="com">BZ · 989 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
@@ -607,10 +607,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-di-tires/">dove ha piovuto in Val di Tires</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 170 giorni di misura, i 3 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 178 giorni di misura, i 3 pluviometri
 della Val di Tires hanno contato
-<b>524 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Renon Siffian</b> con
-541 mm, il più asciutto Nova Levante con 499 mm.
+<b>539 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Renon Siffian</b> con
+554 mm, il più asciutto Nova Levante con 517 mm.
 La giornata più piovosa è stata il <b>10 giugno 2026</b> a Renon Siffian,
 con <b>82,4 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -917,7 +917,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

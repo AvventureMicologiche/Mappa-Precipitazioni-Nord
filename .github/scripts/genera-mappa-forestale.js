@@ -44,6 +44,9 @@ const { TESTATA_CSS, TESTATA_CSS_FUNGHI, testata } = require('./lib-testata.js')
 const path = require('path');
 const { REGIONI, briciolaJson } = require('./genera-pagine-regione.js');
 const { slug, slugRegione, artNum, bello } = require('./lib-nomi.js');   // artNum: «l'81%», «sull'87%» (18/10/2026)
+// le pagine di paese tolte (29/11/2026, scheda 147, lib-paesi-tolti.js): il paese resta in elenco col suo bosco, senza link
+const { haPagina } = require('./lib-paesi-tolti.js');
+const nomePaese = p => haPagina(p.reg, p.slug) ? `<a href="${SITO}/funghi/${p.reg}/${p.slug}/"><b>${esc(p.n)}</b></a>` : `<b>${esc(p.n)}</b>`;
 const { scriviSitemap } = require('./genera-sitemap.js');
 const { senzaCommenti } = require('./lib-senza-commenti.js');   // i commenti restano qui, non nelle pagine (2/11/2026)
 
@@ -382,7 +385,7 @@ ${meteoHtml({ k: z.reg }, 'Che tempo farà ' + esc(z.dove), 'Sto leggendo le pre
 <h2>I paesi intorno alla valle</h2>
 <p class="breve">Che bosco c'è entro 3 km da ogni paese, dal più basso al più alto. Il nome porta alla sua pagina con la pioggia per i funghi.</p>
 <ul class="paesi">
-${paesi.map(p => `<li><span class="quota">${p.q ? p.q + ' m' : ''}</span><div><a href="${SITO}/funghi/${p.reg}/${p.slug}/"><b>${esc(p.n)}</b></a><br><span class="pc">${tipiInLinea(p.tipi) || 'poco bosco intorno'}</span></div></li>`).join('\n')}
+${paesi.map(p => `<li><span class="quota">${p.q ? p.q + ' m' : ''}</span><div>${nomePaese(p)}<br><span class="pc">${tipiInLinea(p.tipi) || 'poco bosco intorno'}</span></div></li>`).join('\n')}
 </ul>
 `;
   const zfunghi = fs.existsSync(path.join(RADICE, 'funghi', 'zone', s, 'index.html'));
@@ -534,7 +537,7 @@ ${zone.map(z => `<li>${zlink(z).replace(/>([^<]+)<\/a>$/, '><b>$1</b></a>')} <sp
 <h2>${tit('paesi: titolo')}</h2>
 ${paragrafiT(B['paesi: testo'], V, 'breve')}
 <ul class="paesi">
-${paesi.map(p => `<li><span class="quota">${p.q} m</span><div><a href="${SITO}/funghi/${p.reg}/${p.slug}/"><b>${esc(p.n)}</b></a> <span class="pc">· ${esc(DI_REG[p.reg] ? DI_REG[p.reg].nome : p.reg)}</span><br><span class="pc"><span class="fr-sw" style="background:${COL[T]}"></span>${esc(NT)} ${Math.round(somma(p.tipi))}% del bosco intorno</span></div></li>`).join('\n')}
+${paesi.map(p => `<li><span class="quota">${p.q} m</span><div>${nomePaese(p)} <span class="pc">· ${esc(DI_REG[p.reg] ? DI_REG[p.reg].nome : p.reg)}</span><br><span class="pc"><span class="fr-sw" style="background:${COL[T]}"></span>${esc(NT)} ${Math.round(somma(p.tipi))}% del bosco intorno</span></div></li>`).join('\n')}
 </ul>
 `;
   h += `

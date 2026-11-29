@@ -575,8 +575,8 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
 <tr data-id="46.52811_13.01204"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/friuli/paluzza/"><b>Paluzza</b></a><span class="com">UD · 577 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="46.57636_13.00688"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/friuli/timau/"><b>Timau</b></a><span class="com">UD · 816 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="osmer_343700"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/friuli/tolmezzo-meteo/"><b>Tolmezzo Meteo</b></a><span class="com">UD · 350 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="46.57636_13.00688"><td><b style="display:block">Timau</b><span class="com">UD · 816 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="osmer_343700"><td><b style="display:block">Tolmezzo Meteo</b><span class="com">UD · 350 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -911,7 +911,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

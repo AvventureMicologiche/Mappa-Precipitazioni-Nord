@@ -586,11 +586,11 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
 <tr data-id="TOS01000621"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/badia-prataglia/"><b>Badia Prataglia</b></a><span class="com">AR · 845 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="3031"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/emilia/corsicchie/"><b>Corsicchie</b></a><span class="com">FC · 1200 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="3031"><td><b style="display:block">Corsicchie</b><span class="com">FC · 1200 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="TOS01000639"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/la-verna/"><b>La Verna</b></a><span class="com">AR · 1125 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="TOS01000601"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/ortignano/"><b>Ortignano</b></a><span class="com">AR · 346 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="TOS01000651"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/salutio/"><b>Salutio</b></a><span class="com">AR · 315 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="53138"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/emilia/verghereto/"><b>Verghereto</b></a><span class="com">FC · 805 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="TOS01000651"><td><b style="display:block">Salutio</b><span class="com">AR · 315 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="53138"><td><b style="display:block">Verghereto</b><span class="com">FC · 805 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -621,10 +621,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/casentino/">dove ha piovuto nel Casentino</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da luglio 2026 a novembre 2026, in 132 giorni di misura, i 4 pluviometri
+<p>Da luglio 2026 a novembre 2026, in 140 giorni di misura, i 4 pluviometri
 del Casentino che leggiamo dallo stesso giorno hanno contato
-<b>511 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Badia Prataglia</b> con
-540 mm, il più asciutto Salutio con 457 mm.
+<b>572 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Badia Prataglia</b> con
+613 mm, il più asciutto Salutio con 509 mm.
 La giornata più piovosa è stata il <b>12 novembre 2026</b> a Ortignano,
 con <b>73,6 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -933,7 +933,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

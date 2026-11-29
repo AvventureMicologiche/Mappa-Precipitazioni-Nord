@@ -586,12 +586,12 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
 <tr data-id="S6159"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/bric-castellaro/"><b>Bric Castellaro</b></a><span class="com">AL · 415 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="227"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/brignano-frascata/"><b>Brignano Frascata</b></a><span class="com">AL · 512 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="227"><td><b style="display:block">Brignano Frascata</b><span class="com">AL · 512 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="228"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/fraconalto/"><b>Fraconalto</b></a><span class="com">AL · 725 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="S3216"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/garbagna/"><b>Garbagna</b></a><span class="com">AL · 410 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="S4109"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/lavagnina-lago/"><b>Lavagnina Lago</b></a><span class="com">AL · 343 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="222"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/roccaforte-ligure/"><b>Roccaforte Ligure</b></a><span class="com">AL · 770 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="229"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/sardigliano/"><b>Sardigliano</b></a><span class="com">AL · 320 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="222"><td><b style="display:block">Roccaforte Ligure</b><span class="com">AL · 770 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="229"><td><b style="display:block">Sardigliano</b><span class="com">AL · 320 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -622,10 +622,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-borbera/">dove ha piovuto in Val Borbera</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 150 giorni di misura, i 7 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 158 giorni di misura, i 7 pluviometri
 della Val Borbera hanno contato
-<b>358 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Fraconalto</b> con
-542 mm, il più asciutto Garbagna con 266 mm.
+<b>440 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Fraconalto</b> con
+645 mm, il più asciutto Garbagna con 336 mm.
 La giornata più piovosa è stata il <b>20 ottobre 2026</b> a Fraconalto,
 con <b>79,7 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -934,7 +934,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

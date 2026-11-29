@@ -585,11 +585,11 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="41.93194_13.08472"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lazio/aniene-a-subiaco/"><b>Aniene a Subiaco</b></a><span class="com">RM · 473 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="41.91500_13.01694"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lazio/rocca-santo-stefano/"><b>Rocca Santo Stefano</b></a><span class="com">RM · 491 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="41.99972_12.94889"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lazio/sambuci/"><b>Sambuci</b></a><span class="com">RM · 610 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="41.93194_13.08472"><td><b style="display:block">Aniene a Subiaco</b><span class="com">RM · 473 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="41.91500_13.01694"><td><b style="display:block">Rocca Santo Stefano</b><span class="com">RM · 491 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="41.99972_12.94889"><td><b style="display:block">Sambuci</b><span class="com">RM · 610 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="41.88111_12.98278"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lazio/san-vito-romano/"><b>San Vito Romano</b></a><span class="com">RM · 647 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="41.93194_13.10167"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lazio/subiaco-scolastica/"><b>Subiaco (Scolastica)</b></a><span class="com">RM · 560 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="41.93194_13.10167"><td><b style="display:block">Subiaco (Scolastica)</b><span class="com">RM · 560 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -620,10 +620,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/monti-prenestini/">dove ha piovuto sui Monti Prenestini</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da luglio 2026 a novembre 2026, in 131 giorni di misura, i 5 pluviometri
+<p>Da luglio 2026 a novembre 2026, in 139 giorni di misura, i 5 pluviometri
 dei Monti Prenestini hanno contato
-<b>333 mm</b> di pioggia a testa, in media. Il più bagnato è <b>San Vito Romano</b> con
-396 mm, il più asciutto Aniene a Subiaco con 294 mm.
+<b>382 mm</b> di pioggia a testa, in media. Il più bagnato è <b>San Vito Romano</b> con
+456 mm, il più asciutto Aniene a Subiaco con 341 mm.
 La giornata più piovosa è stata il <b>12 agosto 2026</b> a San Vito Romano,
 con <b>56,4 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -932,7 +932,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

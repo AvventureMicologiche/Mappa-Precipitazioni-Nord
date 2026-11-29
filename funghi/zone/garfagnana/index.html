@@ -663,7 +663,7 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <tr data-id="TOS02000221"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/casone-di-profecchia/"><b>Casone di Profecchia</b></a><span class="com">LU · 1297 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="5509"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/emilia/civago/"><b>Civago</b></a><span class="com">RE · 1051 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="TOS09001210"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/minucciano/"><b>Minucciano</b></a><span class="com">LU · 666 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="TOS02000171"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/monte-castellino/"><b>Monte Castellino</b></a><span class="com">LU · 858 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="TOS02000171"><td><b style="display:block">Monte Castellino</b><span class="com">LU · 858 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="TOS11000097"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/orecchiella/"><b>Orecchiella</b></a><span class="com">LU · 1169 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="TOS02000177"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/orto-di-donna/"><b>Orto di Donna</b></a><span class="com">LU · 1070 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="5569"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/emilia/passo-delle-radici/"><b>Passo delle Radici</b></a><span class="com">MO · 1535 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
@@ -701,10 +701,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/garfagnana/">dove ha piovuto in Garfagnana</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da luglio 2026 a novembre 2026, in 132 giorni di misura, i 12 pluviometri
+<p>Da luglio 2026 a novembre 2026, in 140 giorni di misura, i 12 pluviometri
 della Garfagnana che leggiamo dallo stesso giorno hanno contato
-<b>964 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Vagli di Sotto</b> con
-1.389 mm, il più asciutto Monte Castellino con 550 mm.
+<b>1.084 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Vagli di Sotto</b> con
+1.548 mm, il più asciutto Monte Castellino con 662 mm.
 La giornata più piovosa è stata l’<b>11 novembre 2026</b> a Orto di Donna,
 con <b>276,1 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -1056,7 +1056,9 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    /* 15 minuti di tolleranza sotto lo zero (29/11/2026, scheda 146 bis): con l orologio del telefono indietro
+       il file appena scritto sembrava dal futuro e usciva il guasto al posto del riquadro */
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   /* ⚠️ UNA ZONA STA ANCHE A CAVALLO DI PIU REGIONI: i file sono da uno a
      quattro, si aspettano tutti e si uniscono. Se ne manca uno si va sul

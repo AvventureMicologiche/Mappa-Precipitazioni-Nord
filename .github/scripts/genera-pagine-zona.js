@@ -49,6 +49,7 @@ const fs = require('fs');
 const path = require('path');
 const { REGIONI, GEN, briciolaJson } = require('./genera-pagine-regione.js');
 const { bello, slug, slugRegione, elenco, diZona, postiDellaZona, diEnte } = require('./lib-nomi.js');
+const { haPagina } = require('./lib-paesi-tolti.js');   // le pagine di paese tolte (29/11/2026, scheda 147)
 const { rigaStagione, JS_FREDDO } = require('./lib-stagione.js');
 const { perLink } = require('./lib-vicine.js');
 const { scriviSitemap } = require('./genera-sitemap.js');
@@ -218,9 +219,12 @@ function pagina(z) {
   // nasceva a pagina aperta: nell'HTML servito la zona non linkava NESSUNA
   // delle sue localita', e le 114 zone erano un vicolo cieco per chi indicizza.
   // I millimetri e l'ordine restano al javascript: quelli cambiano ogni giorno.
+  // ⚠️ 29/11/2026 (scheda 147): un pluviometro senza pagina di paese (lib-paesi-tolti.js) resta in tabella, perche' la
+  // media della zona lo conta, ma col nome senza link.
   const righeTab = anag.slice().sort((a, b) => a[1].localeCompare(b[1], 'it'))
-    .map(a => '<tr data-id="' + esc(a[0]) + '"><td><a class="loc" href="' + SITO + '/funghi/' +
-      a[7] + '/' + a[6] + '/"><b>' + esc(a[1]) + '</b></a><span class="com">' + esc(a[2]) +
+    .map(a => '<tr data-id="' + esc(a[0]) + '"><td>' + (haPagina(a[7], a[6])
+      ? '<a class="loc" href="' + SITO + '/funghi/' + a[7] + '/' + a[6] + '/"><b>' + esc(a[1]) + '</b></a>'
+      : '<b style="display:block">' + esc(a[1]) + '</b>') + '<span class="com">' + esc(a[2]) +
       ' · ' + a[3] + ' m</span></td>' +
       '<td class="mm"><span class="v">…</span></td>' +
       '<td class="mm"><span class="v">…</span></td>' +

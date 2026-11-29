@@ -35,6 +35,7 @@ const path = require('path');
 const { REGIONI, COTTE, briciolaJson } = require('./genera-pagine-regione.js');
 const { oggiItalia, giorniIndietro } = require('./lib-giorni.js');
 const { bello, slug, slugRegione, elenco, diZona, postiDellaZona, diEnte } = require('./lib-nomi.js');
+const { haPagina } = require('./lib-paesi-tolti.js');   // le pagine di paese tolte (29/11/2026, scheda 147)
 const { perLink } = require('./lib-vicine.js');
 const { retiDei, regioneDati } = require('./lib-posti.js');   // l'ente dei posti con la rete di un'altra regione (20/10/2026)
 const { scriviSitemap } = require('./genera-sitemap.js');
@@ -287,7 +288,9 @@ function pagina(z) {
   const V = id => (RIP && RIP.posti && RIP.posti[id]) || [null, null, null];
   const righe = ids.map(id => ANAG(id)).sort((a, b) => bello(a[1]).localeCompare(bello(b[1]), 'it'))
     .sort((a, b) => !RIP ? 0 : V(a[0])[1] == null ? 1 : V(b[0])[1] == null ? -1 : V(b[0])[1] - V(a[0])[1])   // come il browser
-    .map(p => `<tr data-id="${esc(p[0])}"><td><a href="${SITO}/funghi/${REG_DI[p[0]]}/${SLUG_DI(p[0])}/">${esc(bello(p[1]))}</a>` +
+    // senza pagina di paese (29/11/2026, scheda 147) il pluviometro resta in tabella col nome, senza link
+    .map(p => `<tr data-id="${esc(p[0])}"><td>${haPagina(REG_DI[p[0]], SLUG_DI(p[0]))
+      ? `<a href="${SITO}/funghi/${REG_DI[p[0]]}/${SLUG_DI(p[0])}/">${esc(bello(p[1]))}</a>` : esc(bello(p[1]))}` +
       `<span class="com">${esc(p[2])} · ${p[3]} m</span></td>` +
       `<td class="mm v1">${cCella(V(p[0])[0])}</td><td class="mm v7">${cCella(V(p[0])[1])}</td><td class="mm v30">${cCella(V(p[0])[2])}</td></tr>`).join('\n');
 

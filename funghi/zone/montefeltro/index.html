@@ -584,9 +584,9 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="5360"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/emilia/casteldelci/"><b>Casteldelci</b></a><span class="com">RN · 720 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="53446"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/emilia/diga-di-quarto/"><b>Diga di Quarto</b></a><span class="com">FC · 336 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="3047"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/emilia/maiano/"><b>Maiano</b></a><span class="com">RN · 570 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="5360"><td><b style="display:block">Casteldelci</b><span class="com">RN · 720 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="53446"><td><b style="display:block">Diga di Quarto</b><span class="com">FC · 336 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="3047"><td><b style="display:block">Maiano</b><span class="com">RN · 570 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="43.58673_12.51520"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/marche/piobbico/"><b>Piobbico</b></a><span class="com">PU · 333 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
@@ -618,10 +618,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/montefeltro/">dove ha piovuto nel Montefeltro</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 167 giorni di misura, i 3 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 175 giorni di misura, i 3 pluviometri
 del Montefeltro che leggiamo dallo stesso giorno hanno contato
-<b>343 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Casteldelci</b> con
-476 mm, il più asciutto Maiano con 247 mm.
+<b>376 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Casteldelci</b> con
+538 mm, il più asciutto Maiano con 263 mm.
 La giornata più piovosa è stata il <b>26 luglio 2026</b> a Casteldelci,
 con <b>79,2 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -930,7 +930,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

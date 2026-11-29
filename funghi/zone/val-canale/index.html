@@ -576,7 +576,7 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
 <tr data-id="73"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/veneto/contra-doppio-posina/"><b>Contrà Doppio (Posina)</b></a><span class="com">VI · 724 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="T0425"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/passo-pian-delle-fugazze/"><b>Passo Pian Delle Fugazze</b></a><span class="com">TN · 1170 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="T0425"><td><b style="display:block">Passo Pian Delle Fugazze</b><span class="com">TN · 1170 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="135"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/veneto/rifugio-la-guardia-recoaro-terme/"><b>Rifugio la Guardia (Recoaro Terme)</b></a><span class="com">VI · 1130 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="625"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/veneto/staro-valli-del-pasubio/"><b>Staro (Valli del Pasubio)</b></a><span class="com">VI · 602 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="76"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/veneto/turcati-recoaro-terme/"><b>Turcati (Recoaro Terme)</b></a><span class="com">VI · 714 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
@@ -613,8 +613,8 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <h2>L'archivio della zona</h2>
 <p>Da giugno 2026 a novembre 2026, in 164 giorni di misura, i 6 pluviometri
 della Val Canale hanno contato
-<b>550 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Passo Pian Delle Fugazze</b> con
-633 mm, il più asciutto Contrà Doppio (Posina) con 450 mm.
+<b>611 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Passo Pian Delle Fugazze</b> con
+702 mm, il più asciutto Contrà Doppio (Posina) con 510 mm.
 La giornata più piovosa è stata il <b>21 ottobre 2026</b> a Passo Pian Delle Fugazze,
 con <b>129,8 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -921,7 +921,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

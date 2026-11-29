@@ -585,7 +585,7 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="SALBE"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/bargagli/"><b>Bargagli</b></a><span class="com">GE · 702 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="SALBE"><td><b style="display:block">Bargagli</b><span class="com">GE · 702 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="DAVAG"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/davagna/"><b>Davagna</b></a><span class="com">GE · 467 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="VIGAN"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/viganego/"><b>Viganego</b></a><span class="com">GE · 430 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
@@ -618,10 +618,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-bisagno/">dove ha piovuto in Val Bisagno</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 155 giorni di misura, i 3 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 163 giorni di misura, i 3 pluviometri
 della Val Bisagno hanno contato
-<b>776 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Bargagli</b> con
-823 mm, il più asciutto Viganego con 736 mm.
+<b>906 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Bargagli</b> con
+959 mm, il più asciutto Viganego con 867 mm.
 La giornata più piovosa è stata il <b>12 novembre 2026</b> a Viganego,
 con <b>109,4 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -930,7 +930,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

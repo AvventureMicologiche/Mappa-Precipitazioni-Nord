@@ -56,6 +56,8 @@ const path = require('path');
 const { REGIONI } = require('./genera-pagine-regione.js');
 const { DATI, oggiItalia, giorniIndietro, leggi } = require('./lib-giorni.js');
 const { LOCALITA, bello, slugRegione, idDoppi } = require('./lib-nomi.js');
+// le pagine di paese tolte (29/11/2026, scheda 147): il posto resta nei dati, ma col segno «senza pagina»
+const { haPagina } = require('./lib-paesi-tolti.js');
 
 const POSTI = JSON.parse(fs.readFileSync(path.join(__dirname, 'funghi-posti.json'), 'utf8'));
 const { cartelleDi, cartelleConRete, regioneDati } = require('./lib-posti.js');   // posti con la rete di un'altra regione (bug 17)
@@ -383,7 +385,9 @@ for (const k of Object.keys(POSTI)) {
       if (l.length) stime[p[0]] = l;
     }
     const sl = slugRegione(POSTI[k]);
-    const anagrafe = POSTI[k].map(p => [p[0], bello(p[1]), p[2], p[3], p[4], p[5], p[6], sl[p[0]]]);
+    // il nono campo, 1, solo per i posti senza pagina (29/11/2026, scheda 147): la pagina di paese non fa il link
+    const anagrafe = POSTI[k].map(p => [p[0], bello(p[1]), p[2], p[3], p[4], p[5], p[6], sl[p[0]]]
+      .concat(haPagina(k, sl[p[0]]) ? [] : [1]));
     /* ⚠️ L'ULTIMA PIOGGIA FORTE VA SCRITTA QUI, non lasciata calcolare alla
        pagina dalla serie: la serie e' di 25 giorni e la pagina di zona non
        potrebbe mai dire «21 giorni fa» per una valle asciutta da un mese.
@@ -452,6 +456,7 @@ for (const k of Object.keys(POSTI)) {
     for (const g of recenti.slice().reverse()) for (const d of cartelleDi(r, POSTI[k], REGIONI))
       for (const s of leggi(d, g) || []) if (s.lat != null && s.lon != null) dove[String(s.id)] = [+s.lat, +s.lon];
     for (const p of (POSTI[k] || [])) {
+      if (!haPagina(k, sl[p[0]])) continue;   // pagina tolta (29/11/2026, scheda 147): in mappa niente «vai alla scheda»
       indice[p[4].toFixed(4) + ',' + p[5].toFixed(4)] = k + '/' + sl[p[0]];
       const c = dove[String(p[0])];
       if (c) indice[c[0].toFixed(4) + ',' + c[1].toFixed(4)] = k + '/' + sl[p[0]];
@@ -533,8 +538,10 @@ for (const k of Object.keys(POSTI)) {
   const tenute20 = tieni(italia20).tenute;
   const riga = r => {
     const x = [r[0], r[1], r[2], r[3], uno(r[4])];
-    if (r[7] || r[8]) x.push(r[7] ? 1 : 0);
-    if (r[8]) x.push(r[8]);
+    const senza = !haPagina(r[2], r[3]);   // pagina di paese tolta (29/11/2026, scheda 147)
+    if (r[7] || r[8] || senza) x.push(r[7] ? 1 : 0);
+    if (r[8] || senza) x.push(r[8] || null);
+    if (senza) x.push(1);
     return x;
   };
 
@@ -546,6 +553,8 @@ for (const k of Object.keys(POSTI)) {
     // il sesto, 1, solo per i posti con giorni stimati nella finestra: la pagina indice li segna con l'asterisco.
     // Il settimo (7/11/2026, scheda 126): la notte piu' fredda [minima, notti di gelo] degli ultimi 10 giorni, per la
     // colonna della pagina /funghi/ da novembre al 20 dicembre; quando c'e', il sesto si scrive sempre (0 o 1).
+    // L'ottavo (29/11/2026, scheda 147), 1, solo per i posti senza pagina di paese: /funghi/ scrive il nome senza link.
+    // Allora sesto e settimo ci sono sempre (0 e null), perche' l'ottavo stia al suo posto.
     primi: tenute.slice(0, 25).map(riga),
     // LA PAUSA D'INVERNO (20/11/2026, scheda 139): la stessa classifica sugli ultimi 20 giorni, che /funghi/ mostra
     // da dicembre a febbraio al posto di primi (lib-stagione.js, INVERNO). Stesse gemelle, stesso formato.

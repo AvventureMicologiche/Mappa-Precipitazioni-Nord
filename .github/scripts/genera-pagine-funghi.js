@@ -39,6 +39,7 @@ const fs = require('fs');
 const path = require('path');
 const { REGIONI, GEN, navAltre, briciolaJson, stazDi } = require('./genera-pagine-regione.js');
 const { LOCALITA, bello, slug, slugRegione, postiDellaZona, diEnte, elenco } = require('./lib-nomi.js');
+const { haPagina } = require('./lib-paesi-tolti.js');   // le pagine di paese tolte (29/11/2026, scheda 147)
 const { rigaStagione, JS_FREDDO } = require('./lib-stagione.js');
 // 24/9/2026: verdetto, barre e finestra comuni con le pagine di zona
 const { STILE_NUOVO, JS_COMUNE, JS_STIME, RILIEVO, QUIZ_REGIONI, QUIZ_CSS, coppiaQuiz } = require('./lib-pagina-funghi.js');
@@ -459,11 +460,12 @@ ${/* ⚠️ Il titolo dice «quanto ha piovuto» perche' sono le parole con cui 
      giusto ma muto, senza la parola pioggia e senza un verbo. Il criterio
      del bosco resta spiegato piu' sotto, dove si racconta come scegliamo. */''}
 <h2 style="margin-top:30px">Quanto ha piovuto? Trova la località più vicina</h2>
-<p class="nota">Ogni posto ha la sua pagina, con la pioggia giorno per giorno e i
-pluviometri vicini. Sono i pluviometri in mezzo al bosco ${gen}.</p>
+<p class="nota">Ognuno ha la sua pagina, con la pioggia giorno per giorno e i
+pluviometri vicini. Sono pluviometri in mezzo al bosco ${gen}.</p>
 <nav class="altre"><p>${(function(){
   const sl = slugRegione(posti);
-  return posti.map(p => [bello(p[1]), sl[p[0]]])
+  // solo i posti che hanno ancora la pagina (29/11/2026, scheda 147, lib-paesi-tolti.js): e' un elenco di link
+  return posti.filter(p => haPagina(r.k, sl[p[0]])).map(p => [bello(p[1]), sl[p[0]]])
     .sort((a, b) => a[0].localeCompare(b[0], 'it'))
     .map(([n, s]) => `<a href="${SITO}/funghi/${r.k}/${s}/">${n}</a>`).join(' · ');
 }())}</p></nav>` : ''}

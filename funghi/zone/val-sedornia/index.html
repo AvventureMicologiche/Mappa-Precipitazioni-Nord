@@ -585,8 +585,8 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
 <tr data-id="9092"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/castione-della-presolana/"><b>Castione della Presolana</b></a><span class="com">BG · 1180 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="9104"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/gandellino-grabiasca/"><b>Gandellino Grabiasca</b></a><span class="com">BG · 738 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="31094"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/gandellino-tezzi/"><b>Gandellino Tezzi</b></a><span class="com">BG · 1000 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="9104"><td><b style="display:block">Gandellino Grabiasca</b><span class="com">BG · 738 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="31094"><td><b style="display:block">Gandellino Tezzi</b><span class="com">BG · 1000 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -617,10 +617,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-sedornia/">dove ha piovuto in Val Sedornia</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da gennaio 2026 a novembre 2026, in 319 giorni di misura, i 3 pluviometri
+<p>Da gennaio 2026 a novembre 2026, in 327 giorni di misura, i 3 pluviometri
 della Val Sedornia hanno contato
-<b>1.317 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Gandellino Tezzi</b> con
-1.369 mm, il più asciutto Castione della Presolana con 1.223 mm.
+<b>1.358 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Gandellino Tezzi</b> con
+1.420 mm, il più asciutto Castione della Presolana con 1.254 mm.
 La giornata più piovosa è stata il <b>20 agosto 2026</b> a Gandellino Tezzi,
 con <b>105,1 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -929,7 +929,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

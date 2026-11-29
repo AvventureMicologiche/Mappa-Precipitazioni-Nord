@@ -588,14 +588,14 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <tr data-id="PRMLO"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/pratomollo/"><b>Pratomollo</b></a><span class="com">GE · 1520 m</span></td>
 <td>4,6 km</td>
 <td class="mm"><span class="v">…</span></td></tr>
-<tr data-id="LGIAC"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/giacopiane-diga/"><b>Giacopiane - Diga</b></a><span class="com">GE · 1007 m</span></td>
-<td>7,5 km</td>
-<td class="mm"><span class="v">…</span></td></tr>
-<tr data-id="GIACO"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/giacopiane-lago/"><b>Giacopiane - Lago</b></a><span class="com">GE · 1040 m</span></td>
-<td>8,0 km</td>
-<td class="mm"><span class="v">…</span></td></tr>
 <tr data-id="CABAN"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/cabanne/"><b>Cabanne</b></a><span class="com">GE · 809 m</span></td>
 <td>8,9 km</td>
+<td class="mm"><span class="v">…</span></td></tr>
+<tr data-id="ROVEG"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/rovegno/"><b>Rovegno</b></a><span class="com">GE · 650 m</span></td>
+<td>15,3 km</td>
+<td class="mm"><span class="v">…</span></td></tr>
+<tr data-id="BRGEL"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/barbagelata/"><b>Barbagelata</b></a><span class="com">GE · 1100 m</span></td>
+<td>17,3 km</td>
 <td class="mm"><span class="v">…</span></td></tr>
 </tbody></table>
 
@@ -630,7 +630,7 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 in Val d'Aveto: <a href="https://precipitazioni.avventuremicologiche.it/funghi/zone/val-d-aveto/">guarda tutta la zona</a>,
 con i suoi 4 pluviometri insieme.</p>
 <h2>L'archivio di questo pluviometro</h2>
-<p><b>Da giugno 2026 a novembre 2026</b>, in 155 giorni di misura, ha contato <b>951 mm</b> di pioggia in <b>40 giornate</b> bagnate. Nelle altre 115 non è caduto niente, o così poco da non contare.
+<p><b>Da giugno 2026 a novembre 2026</b>, in 163 giorni di misura, ha contato <b>1.069 mm</b> di pioggia in <b>44 giornate</b> bagnate. Nelle altre 119 non è caduto niente, o così poco da non contare.
 Il giorno più bagnato è stato il <b>9 settembre 2026</b>, con
 <b>174,8 mm</b>. Il mese più piovoso,
 fra quelli che abbiamo per intero, è <b>settembre 2026</b> con
@@ -821,7 +821,7 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
   function fresco(j){
     if (!j || !j.generato || !j.serie || !j.anagrafe || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   function somma(s, da, a){ var t=0; for (var n=da; n>=a; n--) t += (s[n-1]||0); return uno(t); }
   function conDati(s, da, a){ var c=0; for (var n=da; n>=a; n--) if (s[n-1] != null) c++; return c; }
@@ -1014,9 +1014,10 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
     var tutti = j.anagrafe.map(function(p){
       if (sospesi[p[0]]) return null;
       var ss = j.serie[p[0]];
-      return ss && coperto(ss,25,1) && coperto(ss,20,W0) ? { id:p[0], n:p[1], sig:p[2], q:p[3], slug:p[7], mm:somma(ss,20,W0), d:km(LAT, LON, p[4], p[5]) } : null;
+      return ss && coperto(ss,25,1) && coperto(ss,20,W0) ? { id:p[0], n:p[1], sig:p[2], q:p[3], slug:p[7], np:p[8] === 1, mm:somma(ss,20,W0), d:km(LAT, LON, p[4], p[5]) } : null;
     }).filter(Boolean);
     function pag(x){ return SITO + '/funghi/' + REG + '/' + x.slug + '/'; }
+    function nomeLink(x){ return x.np ? '<b style="display:block">' + esc(x.n) + '</b>' : '<a class="loc" href="' + pag(x) + '"><b>' + esc(x.n) + '</b></a>'; }
     var perId = {};
     for (var iv = 0; iv < tutti.length; iv++) perId[tutti[iv].id] = tutti[iv];
 
@@ -1041,7 +1042,7 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
       + primi.map(function(x){
           var qui = x.id === ID;
           return '<tr' + (qui ? ' class="qui"' : '') + '><td>' + (qui ? '<b>' + esc(x.n) + '</b> <span class="com">(sei qui)</span>'
-              : '<a class="loc" href="' + pag(x) + '"><b>' + esc(x.n) + '</b></a>')
+              : nomeLink(x))
             + '<span class="com">' + esc(x.sig) + ' · ' + x.q + ' m</span></td>'
             + '<td>' + (qui ? '—' : num(x.d) + ' km') + '</td>'
             + '<td class="mm"><span class="barra" style="width:' + Math.round(x.mm / mxp * 100) + '%"></span>'
@@ -1119,7 +1120,7 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
     if (sT && window.freddoFunghi) freddoFunghi(sT, j.oggi, '');
 
     document.getElementById('altri').innerHTML =
-      '<p>' + tutti.slice().sort(function(a,b){ return a.n.localeCompare(b.n,'it'); })
+      '<p>' + tutti.filter(function(x){ return !x.np; }).sort(function(a,b){ return a.n.localeCompare(b.n,'it'); })
         .map(function(x){
           return x.id === ID ? '<span class="io">' + esc(x.n) + '</span>'
             : '<a href="' + pag(x) + '">' + esc(x.n) + '</a>';

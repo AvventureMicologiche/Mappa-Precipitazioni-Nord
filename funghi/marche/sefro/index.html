@@ -583,20 +583,20 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <tr class="qui" data-id="43.15903_12.97075"><td><b>Sefro</b> <span class="com">(sei qui)</span><span class="com">MC · 477 m</span></td>
 <td>—</td>
 <td class="mm"><span class="v">…</span></td></tr>
-<tr data-id="43.18112_12.97333"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/marche/pioraco-2/"><b>Pioraco 2</b></a><span class="com">MC · 451 m</span></td>
-<td>2,5 km</td>
+<tr data-id="42.94360_13.14250"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/marche/ussita/"><b>Ussita</b></a><span class="com">MC · 732 m</span></td>
+<td>27,7 km</td>
 <td class="mm"><span class="v">…</span></td></tr>
-<tr data-id="43.11957_12.95295"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/marche/sorti/"><b>Sorti</b></a><span class="com">MC · 666 m</span></td>
-<td>4,6 km</td>
+<tr data-id="42.88622_13.16578"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/marche/gualdo/"><b>Gualdo</b></a><span class="com">MC · 987 m</span></td>
+<td>34,2 km</td>
 <td class="mm"><span class="v">…</span></td></tr>
-<tr data-id="43.19405_12.90042"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/marche/spindoli/"><b>Spindoli</b></a><span class="com">MC · 472 m</span></td>
-<td>6,9 km</td>
+<tr data-id="43.49750_12.93670"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/marche/arcevia/"><b>Arcevia</b></a><span class="com">AN · 536 m</span></td>
+<td>37,7 km</td>
 <td class="mm"><span class="v">…</span></td></tr>
-<tr data-id="43.31030_12.82420"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/marche/campodiegoli/"><b>Campodiegoli</b></a><span class="com">AN · 478 m</span></td>
-<td>20,6 km</td>
+<tr data-id="42.89970_13.32530"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/marche/montemonaco/"><b>Montemonaco</b></a><span class="com">AP · 982 m</span></td>
+<td>40,8 km</td>
 <td class="mm"><span class="v">…</span></td></tr>
-<tr data-id="43.38860_13.04170"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/marche/san-giovanni/"><b>San Giovanni</b></a><span class="com">AN · 592 m</span></td>
-<td>26,2 km</td>
+<tr data-id="43.51215_12.55335"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/marche/pianello-di-cagli/"><b>Pianello di Cagli</b></a><span class="com">PU · 396 m</span></td>
+<td>51,8 km</td>
 <td class="mm"><span class="v">…</span></td></tr>
 </tbody></table>
 
@@ -629,12 +629,12 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/marche/">dove ha piovuto nelle Marche</a>.</p>
 <h2>L'archivio di questo pluviometro</h2>
-<p><b>Da luglio 2026 a novembre 2026</b>, in 125 giorni di misura, ha contato <b>422 mm</b> di pioggia in <b>33 giornate</b> bagnate. Nelle altre 92 non è caduto niente, o così poco da non contare.
+<p><b>Da luglio 2026 a novembre 2026</b>, in 132 giorni di misura, ha contato <b>489 mm</b> di pioggia in <b>38 giornate</b> bagnate. Nelle altre 94 non è caduto niente, o così poco da non contare.
 Il giorno più bagnato è stato il <b>13 novembre 2026</b>, con
 <b>69,2 mm</b>. Il mese più piovoso,
 fra quelli che abbiamo per intero, è <b>agosto 2026</b> con
-106 mm. Su 27 pluviometri
-da bosco delle Marche con lo stesso periodo alle spalle, questo è il <b>15º</b>
+106 mm. Su 29 pluviometri
+da bosco delle Marche con lo stesso periodo alle spalle, questo è il <b>14º</b>
 per acqua caduta.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
 valgono regole proprie.</p>
@@ -820,7 +820,7 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
   function fresco(j){
     if (!j || !j.generato || !j.serie || !j.anagrafe || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   function somma(s, da, a){ var t=0; for (var n=da; n>=a; n--) t += (s[n-1]||0); return uno(t); }
   function conDati(s, da, a){ var c=0; for (var n=da; n>=a; n--) if (s[n-1] != null) c++; return c; }
@@ -1013,9 +1013,10 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
     var tutti = j.anagrafe.map(function(p){
       if (sospesi[p[0]]) return null;
       var ss = j.serie[p[0]];
-      return ss && coperto(ss,25,1) && coperto(ss,20,W0) ? { id:p[0], n:p[1], sig:p[2], q:p[3], slug:p[7], mm:somma(ss,20,W0), d:km(LAT, LON, p[4], p[5]) } : null;
+      return ss && coperto(ss,25,1) && coperto(ss,20,W0) ? { id:p[0], n:p[1], sig:p[2], q:p[3], slug:p[7], np:p[8] === 1, mm:somma(ss,20,W0), d:km(LAT, LON, p[4], p[5]) } : null;
     }).filter(Boolean);
     function pag(x){ return SITO + '/funghi/' + REG + '/' + x.slug + '/'; }
+    function nomeLink(x){ return x.np ? '<b style="display:block">' + esc(x.n) + '</b>' : '<a class="loc" href="' + pag(x) + '"><b>' + esc(x.n) + '</b></a>'; }
     var perId = {};
     for (var iv = 0; iv < tutti.length; iv++) perId[tutti[iv].id] = tutti[iv];
 
@@ -1040,7 +1041,7 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
       + primi.map(function(x){
           var qui = x.id === ID;
           return '<tr' + (qui ? ' class="qui"' : '') + '><td>' + (qui ? '<b>' + esc(x.n) + '</b> <span class="com">(sei qui)</span>'
-              : '<a class="loc" href="' + pag(x) + '"><b>' + esc(x.n) + '</b></a>')
+              : nomeLink(x))
             + '<span class="com">' + esc(x.sig) + ' · ' + x.q + ' m</span></td>'
             + '<td>' + (qui ? '—' : num(x.d) + ' km') + '</td>'
             + '<td class="mm"><span class="barra" style="width:' + Math.round(x.mm / mxp * 100) + '%"></span>'
@@ -1118,7 +1119,7 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
     if (sT && window.freddoFunghi) freddoFunghi(sT, j.oggi, '');
 
     document.getElementById('altri').innerHTML =
-      '<p>' + tutti.slice().sort(function(a,b){ return a.n.localeCompare(b.n,'it'); })
+      '<p>' + tutti.filter(function(x){ return !x.np; }).sort(function(a,b){ return a.n.localeCompare(b.n,'it'); })
         .map(function(x){
           return x.id === ID ? '<span class="io">' + esc(x.n) + '</span>'
             : '<a href="' + pag(x) + '">' + esc(x.n) + '</a>';

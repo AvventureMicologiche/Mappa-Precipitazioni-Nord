@@ -582,20 +582,20 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <tr class="qui" data-id="9092"><td><b>Castione della Presolana</b> <span class="com">(sei qui)</span><span class="com">BG · 1180 m</span></td>
 <td>—</td>
 <td class="mm"><span class="v">…</span></td></tr>
-<tr data-id="8171"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/azzone-dezzo-di-scalve/"><b>Azzone Dezzo di Scalve</b></a><span class="com">BG · 746 m</span></td>
-<td>6,2 km</td>
+<tr data-id="8172"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/bovegno-ponte-zigole/"><b>Bovegno ponte Zigole</b></a><span class="com">BS · 572 m</span></td>
+<td>22,5 km</td>
 <td class="mm"><span class="v">…</span></td></tr>
-<tr data-id="31094"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/gandellino-tezzi/"><b>Gandellino Tezzi</b></a><span class="com">BG · 1000 m</span></td>
-<td>11,3 km</td>
+<tr data-id="24416"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/grone-san-fermo/"><b>Grone San Fermo</b></a><span class="com">BG · 1246 m</span></td>
+<td>22,7 km</td>
 <td class="mm"><span class="v">…</span></td></tr>
-<tr data-id="14384"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/clusone-sp-671/"><b>Clusone SP 671</b></a><span class="com">BG · 564 m</span></td>
-<td>11,4 km</td>
+<tr data-id="113"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/branzi-caserma-carabinieri/"><b>Branzi Caserma Carabinieri</b></a><span class="com">BG · 830 m</span></td>
+<td>24,9 km</td>
 <td class="mm"><span class="v">…</span></td></tr>
-<tr data-id="9104"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/gandellino-grabiasca/"><b>Gandellino Grabiasca</b></a><span class="com">BG · 738 m</span></td>
-<td>12,5 km</td>
+<tr data-id="14128"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/teglio-san-giacomo/"><b>Teglio San Giacomo</b></a><span class="com">SO · 357 m</span></td>
+<td>25,6 km</td>
 <td class="mm"><span class="v">…</span></td></tr>
-<tr data-id="31289"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/pian-camuno-roncaglia-scm2/"><b>Pian Camuno Roncaglia SCM2</b></a><span class="com">BS · 600 m</span></td>
-<td>12,7 km</td>
+<tr data-id="31060"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/dossena-st1/"><b>Dossena ST1</b></a><span class="com">BG · 1000 m</span></td>
+<td>28,5 km</td>
 <td class="mm"><span class="v">…</span></td></tr>
 </tbody></table>
 
@@ -630,7 +630,7 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 in Val Sedornia: <a href="https://precipitazioni.avventuremicologiche.it/funghi/zone/val-sedornia/">guarda tutta la zona</a>,
 con i suoi 3 pluviometri insieme.</p>
 <h2>L'archivio di questo pluviometro</h2>
-<p><b>Da gennaio 2026 a novembre 2026</b>, in 324 giorni di misura, ha contato <b>1.223 mm</b> di pioggia in <b>78 giornate</b> bagnate. Nelle altre 246 non è caduto niente, o così poco da non contare.
+<p><b>Da gennaio 2026 a novembre 2026</b>, in 332 giorni di misura, ha contato <b>1.254 mm</b> di pioggia in <b>81 giornate</b> bagnate. Nelle altre 251 non è caduto niente, o così poco da non contare.
 Il giorno più bagnato è stato il <b>2 giugno 2026</b>, con
 <b>75,2 mm</b>. Il mese più piovoso,
 fra quelli che abbiamo per intero, è <b>giugno 2026</b> con
@@ -821,7 +821,7 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
   function fresco(j){
     if (!j || !j.generato || !j.serie || !j.anagrafe || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   function somma(s, da, a){ var t=0; for (var n=da; n>=a; n--) t += (s[n-1]||0); return uno(t); }
   function conDati(s, da, a){ var c=0; for (var n=da; n>=a; n--) if (s[n-1] != null) c++; return c; }
@@ -1014,9 +1014,10 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
     var tutti = j.anagrafe.map(function(p){
       if (sospesi[p[0]]) return null;
       var ss = j.serie[p[0]];
-      return ss && coperto(ss,25,1) && coperto(ss,20,W0) ? { id:p[0], n:p[1], sig:p[2], q:p[3], slug:p[7], mm:somma(ss,20,W0), d:km(LAT, LON, p[4], p[5]) } : null;
+      return ss && coperto(ss,25,1) && coperto(ss,20,W0) ? { id:p[0], n:p[1], sig:p[2], q:p[3], slug:p[7], np:p[8] === 1, mm:somma(ss,20,W0), d:km(LAT, LON, p[4], p[5]) } : null;
     }).filter(Boolean);
     function pag(x){ return SITO + '/funghi/' + REG + '/' + x.slug + '/'; }
+    function nomeLink(x){ return x.np ? '<b style="display:block">' + esc(x.n) + '</b>' : '<a class="loc" href="' + pag(x) + '"><b>' + esc(x.n) + '</b></a>'; }
     var perId = {};
     for (var iv = 0; iv < tutti.length; iv++) perId[tutti[iv].id] = tutti[iv];
 
@@ -1041,7 +1042,7 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
       + primi.map(function(x){
           var qui = x.id === ID;
           return '<tr' + (qui ? ' class="qui"' : '') + '><td>' + (qui ? '<b>' + esc(x.n) + '</b> <span class="com">(sei qui)</span>'
-              : '<a class="loc" href="' + pag(x) + '"><b>' + esc(x.n) + '</b></a>')
+              : nomeLink(x))
             + '<span class="com">' + esc(x.sig) + ' · ' + x.q + ' m</span></td>'
             + '<td>' + (qui ? '—' : num(x.d) + ' km') + '</td>'
             + '<td class="mm"><span class="barra" style="width:' + Math.round(x.mm / mxp * 100) + '%"></span>'
@@ -1119,7 +1120,7 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
     if (sT && window.freddoFunghi) freddoFunghi(sT, j.oggi, '');
 
     document.getElementById('altri').innerHTML =
-      '<p>' + tutti.slice().sort(function(a,b){ return a.n.localeCompare(b.n,'it'); })
+      '<p>' + tutti.filter(function(x){ return !x.np; }).sort(function(a,b){ return a.n.localeCompare(b.n,'it'); })
         .map(function(x){
           return x.id === ID ? '<span class="io">' + esc(x.n) + '</span>'
             : '<a href="' + pag(x) + '">' + esc(x.n) + '</a>';

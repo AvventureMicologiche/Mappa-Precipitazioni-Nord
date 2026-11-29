@@ -584,9 +584,9 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="TOS03000775"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/alpe-di-poti/"><b>Alpe di Poti</b></a><span class="com">AR · 971 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="TOS03000775"><td><b style="display:block">Alpe di Poti</b><span class="com">AR · 971 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="TOS03000755"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/croce-di-lignano/"><b>Croce di Lignano</b></a><span class="com">AR · 817 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="TOS03000653"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/montecchio/"><b>Montecchio</b></a><span class="com">AR · 585 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="TOS03000653"><td><b style="display:block">Montecchio</b><span class="com">AR · 585 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="TOS19000703"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/toscana/palazzo-del-pero-1/"><b>Palazzo del Pero 1</b></a><span class="com">AR · 410 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="43.34750_12.15917"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/umbria/petrelle/"><b>Petrelle</b></a><span class="com">PG · 320 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
@@ -619,10 +619,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/alpe-di-poti/">dove ha piovuto sull'Alpe di Poti</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da luglio 2026 a novembre 2026, in 126 giorni di misura, i 5 pluviometri
+<p>Da luglio 2026 a novembre 2026, in 134 giorni di misura, i 5 pluviometri
 dell'Alpe di Poti hanno contato
-<b>380 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Montecchio</b> con
-433 mm, il più asciutto Petrelle con 335 mm.
+<b>423 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Montecchio</b> con
+482 mm, il più asciutto Petrelle con 376 mm.
 La giornata più piovosa è stata il <b>26 luglio 2026</b> a Petrelle,
 con <b>58,4 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -931,7 +931,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

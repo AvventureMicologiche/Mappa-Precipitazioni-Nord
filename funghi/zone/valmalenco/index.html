@@ -585,11 +585,11 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="35"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/chiesa-in-valmalenco-san-giuseppe/"><b>Chiesa in Valmalenco San Giuseppe</b></a><span class="com">SO · 1428 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="46"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/lanzada-ganda/"><b>Lanzada Ganda</b></a><span class="com">SO · 988 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="34"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/spriana-ponte-sul-mallero/"><b>Spriana Ponte sul Mallero</b></a><span class="com">SO · 645 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="31562"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/torre-di-santa-maria-val-dagua/"><b>Torre di Santa Maria Val Dagua</b></a><span class="com">SO · 1200 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="38"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/torre-di-santa-maria-val-torreggio-rtu-60/"><b>Torre di Santa Maria Val Torreggio RTU 60</b></a><span class="com">SO · 1275 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="35"><td><b style="display:block">Chiesa in Valmalenco San Giuseppe</b><span class="com">SO · 1428 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="46"><td><b style="display:block">Lanzada Ganda</b><span class="com">SO · 988 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="34"><td><b style="display:block">Spriana Ponte sul Mallero</b><span class="com">SO · 645 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="31562"><td><b style="display:block">Torre di Santa Maria Val Dagua</b><span class="com">SO · 1200 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="38"><td><b style="display:block">Torre di Santa Maria Val Torreggio RTU 60</b><span class="com">SO · 1275 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -620,10 +620,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/valmalenco/">dove ha piovuto in Valmalenco</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da gennaio 2026 a novembre 2026, in 319 giorni di misura, i 5 pluviometri
+<p>Da gennaio 2026 a novembre 2026, in 327 giorni di misura, i 5 pluviometri
 della Valmalenco hanno contato
-<b>835 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Chiesa in Valmalenco San Giuseppe</b> con
-935 mm, il più asciutto Spriana Ponte sul Mallero con 710 mm.
+<b>864 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Chiesa in Valmalenco San Giuseppe</b> con
+955 mm, il più asciutto Spriana Ponte sul Mallero con 740 mm.
 La giornata più piovosa è stata il <b>20 agosto 2026</b> a Torre di Santa Maria Val Dagua,
 con <b>91,8 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -932,7 +932,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

@@ -585,8 +585,8 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
 <tr data-id="AGORR"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/alpe-gorreto/"><b>Alpe Gorreto</b></a><span class="com">GE · 915 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="AVOBB"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/alpe-vobbia/"><b>Alpe Vobbia</b></a><span class="com">GE · 1082 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="BRUGN"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/brugneto-diga/"><b>Brugneto Diga</b></a><span class="com">GE · 777 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="AVOBB"><td><b style="display:block">Alpe Vobbia</b><span class="com">GE · 1082 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="BRUGN"><td><b style="display:block">Brugneto Diga</b><span class="com">GE · 777 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="S4103"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/cabella-ligure/"><b>Cabella Ligure</b></a><span class="com">AL · 480 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="121"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/capanne-di-cosola/"><b>Capanne di Cosola</b></a><span class="com">AL · 1550 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="S2562"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/piani-di-carrega/"><b>Piani di Carrega</b></a><span class="com">AL · 1245 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
@@ -623,10 +623,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/valle-dei-campassi/">dove ha piovuto in Valle dei Campassi</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 155 giorni di misura, i 8 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 163 giorni di misura, i 8 pluviometri
 della Valle dei Campassi che leggiamo dallo stesso giorno hanno contato
-<b>698 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Brugneto Diga</b> con
-959 mm, il più asciutto Cabella Ligure con 416 mm.
+<b>798 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Brugneto Diga</b> con
+1.086 mm, il più asciutto Cabella Ligure con 497 mm.
 La giornata più piovosa è stata il <b>20 agosto 2026</b> a Torriglia,
 con <b>121,5 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -935,7 +935,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

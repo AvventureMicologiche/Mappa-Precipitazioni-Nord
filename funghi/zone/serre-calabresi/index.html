@@ -575,8 +575,8 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="38.44444_16.29167"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/calabria/cassari/"><b>Cassari</b></a><span class="com">VV · 1036 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="38.73361_16.34389"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/calabria/cenadi-serralta/"><b>Cenadi - Serralta</b></a><span class="com">VV · 998 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="38.44444_16.29167"><td><b style="display:block">Cassari</b><span class="com">VV · 1036 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="38.73361_16.34389"><td><b style="display:block">Cenadi - Serralta</b><span class="com">VV · 998 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="38.49167_16.30278"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/calabria/fabrizia/"><b>Fabrizia</b></a><span class="com">VV · 898 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="38.43778_16.14306"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/calabria/giffone/"><b>Giffone</b></a><span class="com">RC · 486 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="38.37139_16.18917"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/calabria/limina/"><b>Limina</b></a><span class="com">RC · 704 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
@@ -613,10 +613,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/serre-calabresi/">dove ha piovuto sulle Serre calabresi</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da luglio 2026 a novembre 2026, in 119 giorni di misura, i 8 pluviometri
+<p>Da luglio 2026 a novembre 2026, in 127 giorni di misura, i 8 pluviometri
 delle Serre calabresi hanno contato
-<b>294 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Cassari</b> con
-349 mm, il più asciutto Giffone con 227 mm.
+<b>331 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Limina</b> con
+381 mm, il più asciutto Giffone con 272 mm.
 La giornata più piovosa è stata il <b>10 ottobre 2026</b> a Fabrizia,
 con <b>81,8 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -923,7 +923,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

@@ -587,8 +587,8 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <tbody id="tabella">
 <tr data-id="S2888"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/bielmonte/"><b>Bielmonte</b></a><span class="com">BI · 1480 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="413"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/borgosesia-sesia/"><b>Borgosesia Sesia</b></a><span class="com">VC · 371 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="344"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/camparient/"><b>Camparient</b></a><span class="com">BI · 1515 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="189"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/valdilana/"><b>Valdilana</b></a><span class="com">BI · 1108 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="344"><td><b style="display:block">Camparient</b><span class="com">BI · 1515 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="189"><td><b style="display:block">Valdilana</b><span class="com">BI · 1108 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -619,10 +619,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/valle-sessera/">dove ha piovuto in Valle Sessera</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 159 giorni di misura, i 4 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 167 giorni di misura, i 4 pluviometri
 della Valle Sessera hanno contato
-<b>622 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Valdilana</b> con
-660 mm, il più asciutto Bielmonte con 545 mm.
+<b>647 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Valdilana</b> con
+691 mm, il più asciutto Bielmonte con 567 mm.
 La giornata più piovosa è stata il <b>21 ottobre 2026</b> a Camparient,
 con <b>125,0 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -931,7 +931,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

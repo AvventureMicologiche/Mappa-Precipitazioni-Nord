@@ -574,7 +574,7 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="T0182"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/montagne-larzana/"><b>Montagne (Larzana)</b></a><span class="com">TN · 955 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="T0182"><td><b style="display:block">Montagne (Larzana)</b><span class="com">TN · 955 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="T0179"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/tione/"><b>Tione</b></a><span class="com">TN · 533 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="T0177"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/val-di-breguzzo-ponte-arno/"><b>Val di Breguzzo (Ponte Arnò)</b></a><span class="com">TN · 1148 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="T0411"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/villa-rendena-rifugio-gork/"><b>Villa Rendena (Rifugio Gork)</b></a><span class="com">TN · 1203 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
@@ -608,10 +608,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/giudicarie/">dove ha piovuto nelle Giudicarie</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 168 giorni di misura, i 3 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 176 giorni di misura, i 3 pluviometri
 delle Giudicarie che leggiamo dallo stesso giorno hanno contato
-<b>639 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Val di Breguzzo (Ponte Arnò)</b> con
-654 mm, il più asciutto Tione con 624 mm.
+<b>689 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Val di Breguzzo (Ponte Arnò)</b> con
+702 mm, il più asciutto Tione con 673 mm.
 La giornata più piovosa è stata il <b>20 agosto 2026</b> a Val di Breguzzo (Ponte Arnò),
 con <b>71,6 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -918,7 +918,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

@@ -578,7 +578,7 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <tr data-id="T0210"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/folgaria/"><b>Folgaria</b></a><span class="com">TN · 1121 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="T0032"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/lavarone-chiesa/"><b>Lavarone (Chiesa)</b></a><span class="com">TN · 1155 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="T0369"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/passo-sommo/"><b>Passo Sommo</b></a><span class="com">TN · 1360 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="T0148"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/terragnolo-piazza/"><b>Terragnolo (Piazza)</b></a><span class="com">TN · 800 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="T0148"><td><b style="display:block">Terragnolo (Piazza)</b><span class="com">TN · 800 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -609,10 +609,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-terragnolo/">dove ha piovuto in Val Terragnolo</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 166 giorni di misura, i 5 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 174 giorni di misura, i 5 pluviometri
 della Val Terragnolo hanno contato
-<b>531 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Lavarone (Chiesa)</b> con
-573 mm, il più asciutto Folgaria con 495 mm.
+<b>564 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Lavarone (Chiesa)</b> con
+615 mm, il più asciutto Folgaria con 528 mm.
 La giornata più piovosa è stata il <b>9 settembre 2026</b> a Terragnolo (Piazza),
 con <b>82,2 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -919,7 +919,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

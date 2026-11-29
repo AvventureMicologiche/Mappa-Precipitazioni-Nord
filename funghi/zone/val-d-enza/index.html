@@ -586,7 +586,7 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <tbody id="tabella">
 <tr data-id="5409"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/emilia/febbio/"><b>Febbio</b></a><span class="com">RE · 1148 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="5400"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/emilia/ligonchio/"><b>Ligonchio</b></a><span class="com">RE · 900 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="5464"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/emilia/ramiseto/"><b>Ramiseto</b></a><span class="com">RE · 798 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="5464"><td><b style="display:block">Ramiseto</b><span class="com">RE · 798 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -617,10 +617,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-d-enza/">dove ha piovuto in Val d'Enza</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 169 giorni di misura, i 3 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 177 giorni di misura, i 3 pluviometri
 della Val d'Enza hanno contato
-<b>670 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Ligonchio</b> con
-770 mm, il più asciutto Ramiseto con 482 mm.
+<b>778 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Ligonchio</b> con
+895 mm, il più asciutto Ramiseto con 565 mm.
 La giornata più piovosa è stata il <b>21 agosto 2026</b> a Ligonchio,
 con <b>104,3 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -929,7 +929,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

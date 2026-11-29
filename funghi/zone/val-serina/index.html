@@ -585,9 +585,9 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="9099"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/cene-ponte/"><b>Cene Ponte</b></a><span class="com">BG · 361 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="9099"><td><b style="display:block">Cene Ponte</b><span class="com">BG · 361 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="31060"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/dossena-st1/"><b>Dossena ST1</b></a><span class="com">BG · 1000 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="14018"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/oltre-il-colle-zambla/"><b>Oltre il Colle Zambla</b></a><span class="com">BG · 1138 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="14018"><td><b style="display:block">Oltre il Colle Zambla</b><span class="com">BG · 1138 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -618,10 +618,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-serina/">dove ha piovuto in Val Serina</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da gennaio 2026 a novembre 2026, in 321 giorni di misura, i 3 pluviometri
+<p>Da gennaio 2026 a novembre 2026, in 329 giorni di misura, i 3 pluviometri
 della Val Serina hanno contato
-<b>1.270 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Oltre il Colle Zambla</b> con
-1.520 mm, il più asciutto Cene Ponte con 1.084 mm.
+<b>1.320 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Oltre il Colle Zambla</b> con
+1.587 mm, il più asciutto Cene Ponte con 1.123 mm.
 La giornata più piovosa è stata il <b>21 ottobre 2026</b> a Oltre il Colle Zambla,
 con <b>103,6 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -930,7 +930,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

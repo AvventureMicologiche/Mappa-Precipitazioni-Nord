@@ -574,9 +574,9 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="cf_vda_3530"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/valledaosta/bard-albard/"><b>Bard - Albard</b></a><span class="com">AO · 662 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="cf_vda_1320"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/valledaosta/issime-capoluogo/"><b>Issime - Capoluogo</b></a><span class="com">AO · 960 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="cf_vda_1370"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/valledaosta/lillianes-granges/"><b>Lillianes - Granges</b></a><span class="com">AO · 1256 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="cf_vda_3530"><td><b style="display:block">Bard - Albard</b><span class="com">AO · 662 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="cf_vda_1320"><td><b style="display:block">Issime - Capoluogo</b><span class="com">AO · 960 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="cf_vda_1370"><td><b style="display:block">Lillianes - Granges</b><span class="com">AO · 1256 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -607,10 +607,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/vallone-di-san-grato/">dove ha piovuto nel Vallone di San Grato</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da luglio 2026 a novembre 2026, in 127 giorni di misura, i 3 pluviometri
+<p>Da luglio 2026 a novembre 2026, in 134 giorni di misura, i 3 pluviometri
 del Vallone di San Grato hanno contato
-<b>363 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Lillianes - Granges</b> con
-438 mm, il più asciutto Issime - Capoluogo con 297 mm.
+<b>377 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Lillianes - Granges</b> con
+451 mm, il più asciutto Issime - Capoluogo con 306 mm.
 La giornata più piovosa è stata il <b>24 agosto 2026</b> a Lillianes - Granges,
 con <b>135,8 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -917,7 +917,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

@@ -576,8 +576,8 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
 <tr data-id="T0368"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/monte-bondone-viote/"><b>Monte Bondone (Viote)</b></a><span class="com">TN · 1490 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="T0414"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/san-lorenzo-in-banale-pergoletti/"><b>San Lorenzo In Banale (Pergoletti)</b></a><span class="com">TN · 685 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="T0189"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/santa-massenza-centrale/"><b>Santa Massenza (Centrale)</b></a><span class="com">TN · 252 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="T0414"><td><b style="display:block">San Lorenzo In Banale (Pergoletti)</b><span class="com">TN · 685 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="T0189"><td><b style="display:block">Santa Massenza (Centrale)</b><span class="com">TN · 252 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -912,7 +912,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

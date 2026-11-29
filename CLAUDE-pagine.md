@@ -1455,3 +1455,13 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
   tetto delle 36 h resta. Prova `claudio\check-146bis\prova-fresco-146bis.js`: 5 min indietro ora riquadro, 20 min e
   file di 37 h guasto come prima.
 - ⚠️ Il codice sta dentro le pagine: escono col rinnovo `rinnova-pagine.yml` del 2-6/12, non rifatte a mano.
+
+## Le pagine paese con zero clic o quasi tolte (29/11/2026, scheda 147)
+
+- Sua soglia del 29/11: al massimo 2 clic da Search Console dal 1/9 al 27/11. Tolte 497 pagine paese su 985, ma non le 55
+  che hanno anche la «Meteo <paese>» e le 77 nate il 1/11. Elenco in `paesi-tolti.json`, letto da `haPagina()` di `lib-paesi-tolti.js`.
+- Il pluviometro resta in mappa, nei dati e nelle classifiche: le liste di link lo saltano (vicini, «Trova un'altra località»,
+  regione funghi), le tabelle tengono il nome senza link. Il segno «senza pagina» di `genera-funghi.js` è il nono campo
+  dell'anagrafe dei giorni e l'ottavo delle righe di `italia.json`; in mappa niente «vai alla scheda».
+- `_redirects`: 301 alla regione funghi. ⚠️ Il rinnovo rifà tutte le pagine: si toglie solo da `paesi-tolti.json`, mai solo
+  la cartella. Pagine paese e zone rifatte per intero il 29/11 (e con loro esce `fresco()` della 146 bis).

@@ -574,9 +574,9 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="14476"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/bagolino-sp669/"><b>Bagolino SP669</b></a><span class="com">BS · 775 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="14586"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/gargnano/"><b>Gargnano</b></a><span class="com">BS · 984 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="22580"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/magasa-malga-corva/"><b>Magasa Malga Corva</b></a><span class="com">BS · 1244 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="14476"><td><b style="display:block">Bagolino SP669</b><span class="com">BS · 775 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="14586"><td><b style="display:block">Gargnano</b><span class="com">BS · 984 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="22580"><td><b style="display:block">Magasa Malga Corva</b><span class="com">BS · 1244 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="T0393"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/storo/"><b>Storo</b></a><span class="com">TN · 385 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
@@ -608,10 +608,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/valle-del-chiese/">dove ha piovuto in Valle del Chiese</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da gennaio 2026 a novembre 2026, in 324 giorni di misura, i 3 pluviometri
+<p>Da gennaio 2026 a novembre 2026, in 332 giorni di misura, i 3 pluviometri
 della Valle del Chiese che leggiamo dallo stesso giorno hanno contato
-<b>1.128 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Bagolino SP669</b> con
-1.315 mm, il più asciutto Magasa Malga Corva con 1.022 mm.
+<b>1.182 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Bagolino SP669</b> con
+1.369 mm, il più asciutto Magasa Malga Corva con 1.075 mm.
 La giornata più piovosa è stata il <b>6 agosto 2026</b> a Bagolino SP669,
 con <b>107,6 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -918,7 +918,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

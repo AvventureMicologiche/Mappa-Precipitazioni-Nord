@@ -585,9 +585,9 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="310"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/borello/"><b>Borello</b></a><span class="com">CN · 970 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="310"><td><b style="display:block">Borello</b><span class="com">CN · 970 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="307"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/chiusa-pesio/"><b>Chiusa Pesio</b></a><span class="com">CN · 935 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="S3099"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/pradeboni/"><b>Pradeboni</b></a><span class="com">CN · 985 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="S3099"><td><b style="display:block">Pradeboni</b><span class="com">CN · 985 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="S3926"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/robilante-vermenagna/"><b>Robilante Vermenagna</b></a><span class="com">CN · 740 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="S3950"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/roccaforte-mondovi/"><b>Roccaforte Mondovì</b></a><span class="com">CN · 595 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
@@ -620,10 +620,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/valle-vermenagna/">dove ha piovuto in Valle Vermenagna</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 152 giorni di misura, i 5 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 160 giorni di misura, i 5 pluviometri
 della Valle Vermenagna hanno contato
-<b>373 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Borello</b> con
-472 mm, il più asciutto Roccaforte Mondovì con 284 mm.
+<b>403 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Borello</b> con
+505 mm, il più asciutto Roccaforte Mondovì con 308 mm.
 La giornata più piovosa è stata il <b>5 novembre 2026</b> a Borello,
 con <b>44,2 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -932,7 +932,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

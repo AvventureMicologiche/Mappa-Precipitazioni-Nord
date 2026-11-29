@@ -575,7 +575,7 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="T0015"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/bieno/"><b>Bieno</b></a><span class="com">TN · 843 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="T0015"><td><b style="display:block">Bieno</b><span class="com">TN · 843 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="T0469"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/castello-tesino-le-parti/"><b>Castello Tesino (Le Parti)</b></a><span class="com">TN · 801 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="T0422"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/trentino/pieve-tesino-malga-sorgazza/"><b>Pieve Tesino (Malga Sorgazza)</b></a><span class="com">TN · 1435 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
@@ -608,10 +608,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/altopiano-del-tesino/">dove ha piovuto sull'Altopiano del Tesino</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 168 giorni di misura, i 3 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 176 giorni di misura, i 3 pluviometri
 dell'Altopiano del Tesino hanno contato
-<b>557 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Pieve Tesino (Malga Sorgazza)</b> con
-722 mm, il più asciutto Bieno con 461 mm.
+<b>589 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Pieve Tesino (Malga Sorgazza)</b> con
+760 mm, il più asciutto Bieno con 484 mm.
 La giornata più piovosa è stata il <b>10 settembre 2026</b> a Pieve Tesino (Malga Sorgazza),
 con <b>61,2 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -918,7 +918,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

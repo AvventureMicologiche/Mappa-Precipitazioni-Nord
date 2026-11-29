@@ -587,7 +587,7 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <tbody id="tabella">
 <tr data-id="40.91778_14.72917"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/campania/mercogliano/"><b>Mercogliano</b></a><span class="com">AV · 724 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="40.88250_14.72167"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/campania/monteforte-irpino/"><b>Monteforte Irpino</b></a><span class="com">AV · 626 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="40.99111_14.72778"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/campania/pietrastornina/"><b>Pietrastornina</b></a><span class="com">AV · 517 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="40.99111_14.72778"><td><b style="display:block">Pietrastornina</b><span class="com">AV · 517 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -618,12 +618,12 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/monti-del-partenio/">dove ha piovuto sui Monti del Partenio</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da luglio 2026 a novembre 2026, in 123 giorni di misura, i 3 pluviometri
+<p>Da luglio 2026 a novembre 2026, in 131 giorni di misura, i 3 pluviometri
 dei Monti del Partenio hanno contato
-<b>466 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Pietrastornina</b> con
-481 mm, il più asciutto Mercogliano con 449 mm.
-La giornata più piovosa è stata il <b>13 novembre 2026</b> a Pietrastornina,
-con <b>65,5 mm</b>.</p>
+<b>605 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Mercogliano</b> con
+615 mm, il più asciutto Pietrastornina con 597 mm.
+La giornata più piovosa è stata il <b>26 novembre 2026</b> a Mercogliano,
+con <b>102,8 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
 valgono regole proprie.</p>
 <p>Dati di MeteoHub via il nostro archivio. Le percentuali di bosco vengono dalle
@@ -930,7 +930,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

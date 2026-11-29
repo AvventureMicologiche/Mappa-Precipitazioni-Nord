@@ -585,9 +585,9 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="14406"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/bione/"><b>Bione</b></a><span class="com">BS · 911 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="8139"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/caino/"><b>Caino</b></a><span class="com">BS · 428 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="2549"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/lombardia/idro-frana/"><b>Idro Frana</b></a><span class="com">BS · 427 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="14406"><td><b style="display:block">Bione</b><span class="com">BS · 911 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="8139"><td><b style="display:block">Caino</b><span class="com">BS · 428 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="2549"><td><b style="display:block">Idro Frana</b><span class="com">BS · 427 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -618,10 +618,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/valle-sabbia/">dove ha piovuto in Valle Sabbia</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da gennaio 2026 a novembre 2026, in 322 giorni di misura, i 3 pluviometri
+<p>Da gennaio 2026 a novembre 2026, in 329 giorni di misura, i 3 pluviometri
 della Valle Sabbia hanno contato
-<b>928 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Idro Frana</b> con
-1.006 mm, il più asciutto Caino con 877 mm.
+<b>981 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Idro Frana</b> con
+1.043 mm, il più asciutto Caino con 938 mm.
 La giornata più piovosa è stata il <b>2 giugno 2026</b> a Idro Frana,
 con <b>80,2 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -930,7 +930,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

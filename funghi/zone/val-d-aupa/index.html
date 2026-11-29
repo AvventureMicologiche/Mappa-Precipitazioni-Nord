@@ -574,9 +574,9 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="46.30922_13.05566"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/friuli/alesso/"><b>Alesso</b></a><span class="com">UD · 200 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="46.40013_13.18510"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/friuli/moggio-udinese/"><b>Moggio Udinese</b></a><span class="com">UD · 288 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="46.33526_13.13480"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/friuli/venzone-tagliamento/"><b>Venzone Tagliamento</b></a><span class="com">UD · 225 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="46.30922_13.05566"><td><b style="display:block">Alesso</b><span class="com">UD · 200 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="46.40013_13.18510"><td><b style="display:block">Moggio Udinese</b><span class="com">UD · 288 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="46.33526_13.13480"><td><b style="display:block">Venzone Tagliamento</b><span class="com">UD · 225 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -607,10 +607,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-d-aupa/">dove ha piovuto in Val d'Aupa</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da luglio 2026 a novembre 2026, in 114 giorni di misura, i 3 pluviometri
+<p>Da luglio 2026 a novembre 2026, in 122 giorni di misura, i 3 pluviometri
 della Val d'Aupa hanno contato
-<b>560 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Moggio Udinese</b> con
-639 mm, il più asciutto Venzone Tagliamento con 498 mm.
+<b>613 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Moggio Udinese</b> con
+690 mm, il più asciutto Venzone Tagliamento con 530 mm.
 La giornata più piovosa è stata il <b>20 agosto 2026</b> a Moggio Udinese,
 con <b>178,8 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -917,7 +917,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

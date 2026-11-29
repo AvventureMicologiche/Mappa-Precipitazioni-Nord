@@ -397,10 +397,12 @@ ${JS_FREDDO}
               '</tr></thead><tbody>';
       righe.forEach(function(r, i){
         var pc = Math.max(3, Math.round(100 * r[4] / max));
+        /* r[7] = 1: il posto non ha piu' la pagina di paese (29/11/2026, scheda 147, lib-paesi-tolti.js), resta il nome */
+        var senza = r[7] === 1;
         h += '<tr><td class="pos">' + (i+1) + '</td>' +
-             '<td><a class="loc" href="' + SITO + '/funghi/' + r[2] + '/' + r[3] + '/">' +
+             '<td>' + (senza ? '<span style="display:block">' : '<a class="loc" href="' + SITO + '/funghi/' + r[2] + '/' + r[3] + '/">') +
              '<b>' + esc(r[0]) + '</b><span class="com">' + esc(r[1]) + '</span>' +
-             (fredda ? frTel(r[6]) : '') + '</a></td>' +
+             (fredda ? frTel(r[6]) : '') + (senza ? '</span>' : '</a>') + '</td>' +
              '<td class="mm"><span class="barra" style="width:' + pc + '%"></span>' +
              '<span class="v">' + vir(r[4].toFixed(1)) + ' mm</span></td>' +
              (fredda ? frCella(r[6]) : '') + '</tr>';

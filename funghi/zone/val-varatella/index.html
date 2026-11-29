@@ -584,10 +584,10 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <h2 style="font-size:18px">I pluviometri della zona, dal più bagnato</h2>
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
-<tr data-id="CARPG"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/carpe-case-garoni/"><b>Carpe - Case Garoni</b></a><span class="com">SV · 445 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="CARPG"><td><b style="display:block">Carpe - Case Garoni</b><span class="com">SV · 445 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="CMELO"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/colle-del-melogno/"><b>Colle del Melogno</b></a><span class="com">SV · 1004 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="MANIE"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/manie/"><b>Manie</b></a><span class="com">SV · 340 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="MSETT"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/monte-settepani/"><b>Monte Settepani</b></a><span class="com">SV · 1375 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="MANIE"><td><b style="display:block">Manie</b><span class="com">SV · 340 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="MSETT"><td><b style="display:block">Monte Settepani</b><span class="com">SV · 1375 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="VERZI"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/verzi-loano/"><b>Verzi Loano</b></a><span class="com">SV · 450 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
@@ -619,10 +619,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-varatella/">dove ha piovuto in Val Varatella</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 155 giorni di misura, i 5 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 163 giorni di misura, i 5 pluviometri
 della Val Varatella hanno contato
-<b>410 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Colle del Melogno</b> con
-549 mm, il più asciutto Verzi Loano con 293 mm.
+<b>459 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Colle del Melogno</b> con
+622 mm, il più asciutto Verzi Loano con 334 mm.
 La giornata più piovosa è stata il <b>20 ottobre 2026</b> a Manie,
 con <b>147,0 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -931,7 +931,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

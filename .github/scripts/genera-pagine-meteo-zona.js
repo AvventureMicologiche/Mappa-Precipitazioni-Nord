@@ -40,6 +40,7 @@ const fs = require('fs');
 const path = require('path');
 const { REGIONI, briciolaJson } = require('./genera-pagine-regione.js');
 const { bello, slug, slugRegione, elenco, diZona, postiDellaZona, diEnte } = require('./lib-nomi.js');
+const { haPagina } = require('./lib-paesi-tolti.js');   // le pagine di paese tolte (29/11/2026, scheda 147)
 const { retiDei, regioneDati } = require('./lib-posti.js');
 const { quotePaesi, chiave } = require('./lib-quota-paesi.js');
 const { ordineCitta } = require('./lib-capoluoghi.js');   // l'ordine delle citta' nell'anteprima «Previsioni»
@@ -1309,8 +1310,9 @@ function pagina(z, QUOTE_DI) {
   for (const p of paesi) quote[p.n] = QUOTE_DI[chiave(p.lat, p.lon)];
   const pluv = ids.map(anag).filter(Boolean).sort((a, b) => bello(a[1]).localeCompare(bello(b[1]), 'it')).map(p => {
     const k = regDi[p[0]];
-    // l'indirizzo della pagina del pluviometro: lo stesso della tabella della zona piogge (slugRegione)
-    return { id: String(p[0]), n: bello(p[1]), url: `${SITO}/funghi/${k}/${SLUG_REG[k][p[0]]}/`, q: p[3], lat: +p[4], lon: +p[5], ente: agenziaDi(regioneDati(k, p)) || '' };
+    // l'indirizzo della pagina del pluviometro: lo stesso della tabella della zona piogge (slugRegione); vuoto se la
+    // pagina e' stata tolta (29/11/2026, scheda 147, lib-paesi-tolti.js): il browser allora scrive il nome senza link
+    return { id: String(p[0]), n: bello(p[1]), url: haPagina(k, SLUG_REG[k][p[0]]) ? `${SITO}/funghi/${k}/${SLUG_REG[k][p[0]]}/` : '', q: p[3], lat: +p[4], lon: +p[5], ente: agenziaDi(regioneDati(k, p)) || '' };
   });
 
   // ⚠️ 31/10/2026 (scheda 104 bis, suo «tutte e sei»): TITOLO E DESCRIZIONE CORTI, «METEO <ZONA>» IN TESTA.

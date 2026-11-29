@@ -586,12 +586,12 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <table class="vic"><thead><tr><th>Località</th><th><span class="solo-stagione">13-20 gg fa</span><span class="solo-inverno">Ultimi 20</span></th><th>Ultimi 7</th><th class="tagl">Ultimi 25</th></tr></thead>
 <tbody id="tabella">
 <tr data-id="260"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/coazze/"><b>Coazze</b></a><span class="com">TO · 1130 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="352"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/massello/"><b>Massello</b></a><span class="com">TO · 1386 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="352"><td><b style="display:block">Massello</b><span class="com">TO · 1386 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="276"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/perrero-germanasca/"><b>Perrero Germanasca</b></a><span class="com">TO · 662 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="264"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/praly/"><b>Praly</b></a><span class="com">TO · 1385 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="417"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/san-martino-chisone/"><b>San Martino Chisone</b></a><span class="com">TO · 410 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 <tr data-id="268"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/talucco/"><b>Talucco</b></a><span class="com">TO · 776 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
-<tr data-id="353"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/piemonte/vaccera/"><b>Vaccera</b></a><span class="com">TO · 1435 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
+<tr data-id="353"><td><b style="display:block">Vaccera</b><span class="com">TO · 1435 m</span></td><td class="mm"><span class="v">…</span></td><td class="mm"><span class="v">…</span></td><td class="mm tagl"><span class="v">…</span></td></tr>
 </tbody></table>
 <p class="nota">Ogni nome porta alla sua pagina, con la pioggia giorno per giorno.</p>
 
@@ -622,10 +622,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/valle-germanasca/">dove ha piovuto in Valle Germanasca</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a novembre 2026, in 157 giorni di misura, i 7 pluviometri
+<p>Da giugno 2026 a novembre 2026, in 165 giorni di misura, i 7 pluviometri
 della Valle Germanasca hanno contato
-<b>424 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Vaccera</b> con
-566 mm, il più asciutto Perrero Germanasca con 317 mm.
+<b>450 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Vaccera</b> con
+592 mm, il più asciutto Perrero Germanasca con 343 mm.
 La giornata più piovosa è stata il <b>9 agosto 2026</b> a Vaccera,
 con <b>53,3 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -934,7 +934,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   function fresco(j){
     if(!j || !j.generato || !j.serie || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   Promise.all(REGIONI.map(function(k){
     return fetch(BASE + "funghi/" + k + "-giorni.json")

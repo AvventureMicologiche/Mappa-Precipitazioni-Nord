@@ -582,20 +582,20 @@ html.funghi-inverno .gg .b i{background:var(--blu)}
 <tr class="qui" data-id="CAMPL"><td><b>Campo Ligure</b> <span class="com">(sei qui)</span><span class="com">GE · 338 m</span></td>
 <td>—</td>
 <td class="mm"><span class="v">…</span></td></tr>
-<tr data-id="PRAIC"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/prai/"><b>Prai</b></a><span class="com">GE · 820 m</span></td>
-<td>3,2 km</td>
-<td class="mm"><span class="v">…</span></td></tr>
 <tr data-id="ROSGL"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/rossiglione/"><b>Rossiglione</b></a><span class="com">GE · 289 m</span></td>
 <td>4,4 km</td>
 <td class="mm"><span class="v">…</span></td></tr>
 <tr data-id="PTURC"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/passo-del-turchino/"><b>Passo del Turchino</b></a><span class="com">GE · 590 m</span></td>
 <td>7,1 km</td>
 <td class="mm"><span class="v">…</span></td></tr>
-<tr data-id="MELEE"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/mele/"><b>Mele</b></a><span class="com">GE · 270 m</span></td>
-<td>8,2 km</td>
-<td class="mm"><span class="v">…</span></td></tr>
 <tr data-id="URVAS"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/urbe-vara-sup/"><b>Urbe - Vara Sup.</b></a><span class="com">SV · 810 m</span></td>
 <td>9,7 km</td>
+<td class="mm"><span class="v">…</span></td></tr>
+<tr data-id="PIAMP"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/piampaludo/"><b>Piampaludo</b></a><span class="com">SV · 882 m</span></td>
+<td>12,7 km</td>
+<td class="mm"><span class="v">…</span></td></tr>
+<tr data-id="SASSL"><td><a class="loc" href="https://precipitazioni.avventuremicologiche.it/funghi/liguria/sassello/"><b>Sassello</b></a><span class="com">SV · 385 m</span></td>
+<td>17,8 km</td>
 <td class="mm"><span class="v">…</span></td></tr>
 </tbody></table>
 
@@ -630,12 +630,12 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 in Val Varenna: <a href="https://precipitazioni.avventuremicologiche.it/funghi/zone/val-varenna/">guarda tutta la zona</a>,
 con i suoi 10 pluviometri insieme.</p>
 <h2>L'archivio di questo pluviometro</h2>
-<p><b>Da giugno 2026 a novembre 2026</b>, in 155 giorni di misura, ha contato <b>519 mm</b> di pioggia in <b>26 giornate</b> bagnate. Nelle altre 129 non è caduto niente, o così poco da non contare.
+<p><b>Da giugno 2026 a novembre 2026</b>, in 163 giorni di misura, ha contato <b>589 mm</b> di pioggia in <b>30 giornate</b> bagnate. Nelle altre 133 non è caduto niente, o così poco da non contare.
 Il giorno più bagnato è stato il <b>20 ottobre 2026</b>, con
 <b>105,6 mm</b>. Il mese più piovoso,
 fra quelli che abbiamo per intero, è <b>ottobre 2026</b> con
 234 mm. Su 92 pluviometri
-da bosco della Liguria con lo stesso periodo alle spalle, questo è il <b>55º</b>
+da bosco della Liguria con lo stesso periodo alle spalle, questo è il <b>56º</b>
 per acqua caduta.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
 valgono regole proprie.</p>
@@ -821,7 +821,7 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
   function fresco(j){
     if (!j || !j.generato || !j.serie || !j.anagrafe || !j.oggi) return false;
     var eta = Date.now() - new Date(j.generato).getTime();
-    return eta >= 0 && eta < 36*3600*1000;
+    return eta >= -15*60*1000 && eta < 36*3600*1000;
   }
   function somma(s, da, a){ var t=0; for (var n=da; n>=a; n--) t += (s[n-1]||0); return uno(t); }
   function conDati(s, da, a){ var c=0; for (var n=da; n>=a; n--) if (s[n-1] != null) c++; return c; }
@@ -1014,9 +1014,10 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
     var tutti = j.anagrafe.map(function(p){
       if (sospesi[p[0]]) return null;
       var ss = j.serie[p[0]];
-      return ss && coperto(ss,25,1) && coperto(ss,20,W0) ? { id:p[0], n:p[1], sig:p[2], q:p[3], slug:p[7], mm:somma(ss,20,W0), d:km(LAT, LON, p[4], p[5]) } : null;
+      return ss && coperto(ss,25,1) && coperto(ss,20,W0) ? { id:p[0], n:p[1], sig:p[2], q:p[3], slug:p[7], np:p[8] === 1, mm:somma(ss,20,W0), d:km(LAT, LON, p[4], p[5]) } : null;
     }).filter(Boolean);
     function pag(x){ return SITO + '/funghi/' + REG + '/' + x.slug + '/'; }
+    function nomeLink(x){ return x.np ? '<b style="display:block">' + esc(x.n) + '</b>' : '<a class="loc" href="' + pag(x) + '"><b>' + esc(x.n) + '</b></a>'; }
     var perId = {};
     for (var iv = 0; iv < tutti.length; iv++) perId[tutti[iv].id] = tutti[iv];
 
@@ -1041,7 +1042,7 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
       + primi.map(function(x){
           var qui = x.id === ID;
           return '<tr' + (qui ? ' class="qui"' : '') + '><td>' + (qui ? '<b>' + esc(x.n) + '</b> <span class="com">(sei qui)</span>'
-              : '<a class="loc" href="' + pag(x) + '"><b>' + esc(x.n) + '</b></a>')
+              : nomeLink(x))
             + '<span class="com">' + esc(x.sig) + ' · ' + x.q + ' m</span></td>'
             + '<td>' + (qui ? '—' : num(x.d) + ' km') + '</td>'
             + '<td class="mm"><span class="barra" style="width:' + Math.round(x.mm / mxp * 100) + '%"></span>'
@@ -1119,7 +1120,7 @@ licenza ODbL. La provincia viene dai confini provinciali ISTAT.</p>
     if (sT && window.freddoFunghi) freddoFunghi(sT, j.oggi, '');
 
     document.getElementById('altri').innerHTML =
-      '<p>' + tutti.slice().sort(function(a,b){ return a.n.localeCompare(b.n,'it'); })
+      '<p>' + tutti.filter(function(x){ return !x.np; }).sort(function(a,b){ return a.n.localeCompare(b.n,'it'); })
         .map(function(x){
           return x.id === ID ? '<span class="io">' + esc(x.n) + '</span>'
             : '<a href="' + pag(x) + '">' + esc(x.n) + '</a>';
