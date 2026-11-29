@@ -5,10 +5,12 @@
  * 1 mese quelle con zero click o click ridicoli le togliamo». La soglia l'ha scelta lui il 29/11 coi numeri davanti:
  * AL MASSIMO 2 CLIC da Search Console dal 1/9 al 27/11/2026, cioe' meno di uno al mese in tutta la stagione. Tenute
  * comunque le 55 con la pagina «Meteo <paese>» e le 77 nate il 1/11 (quasi tutte al Sud, un mese di vita appena).
- * ⚠️ E SOLO LE PAGINE CHE GOOGLE MOSTRAVA GIA' ENTRO IL 15/10, cioe' con la stagione vera alle spalle. Il primo taglio
- * (497) aveva preso anche 155 pagine mai mostrate da Google e 139 mostrate solo dal 16/10: zero clic perche' nessuno
- * le vedeva. Se n'e' accorta la GA4 5, lui le ha fatte rimettere la sera stessa («Rimetti le 294»).
- * 203 pagine su 985, 169 clic su 8.865. L'elenco e' paesi-tolti.json («<regione>/<slug>», come l'indirizzo).
+ * ⚠️ E SOLO LE PAGINE INDICIZZATE DA MESI. Regola sua, stessa sera: «non vanno tolte schede che google non ha
+ * indicizzato, vanno solo tolte quelle che sono indicizzate da mesi e nessuno clicca». Il primo taglio (497) aveva
+ * preso anche pagine mai mostrate da Google o mostrate da poco: rimesse 294 e poi altre 73 indicizzate solo da
+ * ottobre (Controllo URL della GA4 5: quasi tutte chieste a mano da lei fra il 28/9 e il 15/10).
+ * 130 pagine su 985: prima impressione in Search Console dal 6/9 al 30/9. L'elenco e' paesi-tolti.json
+ * («<regione>/<slug>», come l'indirizzo).
  *
  * COSA SPARISCE: SOLO LA PAGINA. Il pluviometro resta in mappa, nei dati, nelle medie di zona e nelle classifiche.
  *   - genera-pagine-localita.js non la scrive (e se trova la cartella la cancella) e non la mette fra i vicini;

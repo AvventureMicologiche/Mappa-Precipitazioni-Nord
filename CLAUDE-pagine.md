@@ -1459,9 +1459,10 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
 ## Le pagine paese indicizzate da mesi e senza clic tolte (29/11/2026, scheda 147)
 
 - Regola sua: «vanno solo tolte quelle che sono indicizzate da mesi e nessuno clicca», mai le pagine che Google non ha
-  indicizzato. Tolte 203 pagine paese su 985: al massimo 2 clic dal 1/9 al 27/11 e mostrate da Google entro il 15/10;
-  mai le 55 con la «Meteo <paese>» né le 77 nate il 1/11. ⚠️ Il primo taglio (497) aveva preso anche 294 pagine mai
-  mostrate o mostrate tardi: rimesse la sera stessa. Elenco in `paesi-tolti.json`, letto da `haPagina()` di `lib-paesi-tolti.js`.
+  indicizzato. Tolte 130 pagine paese su 985: al massimo 2 clic dal 1/9 al 27/11 e indicizzate da settembre (Controllo
+  URL della GA4 5); mai le 55 con la «Meteo <paese>» né le 77 nate il 1/11. ⚠️ Il primo taglio (497) aveva preso anche
+  367 pagine mai indicizzate o indicizzate da ottobre: rimesse la sera stessa. Elenco in `paesi-tolti.json`, letto da
+  `haPagina()` di `lib-paesi-tolti.js`.
 - Il pluviometro resta in mappa, nei dati e nelle classifiche: le liste di link lo saltano (vicini, «Trova un'altra località»,
   regione funghi), le tabelle tengono il nome senza link. Il segno «senza pagina» di `genera-funghi.js` è il nono campo
   dell'anagrafe dei giorni e l'ottavo delle righe di `italia.json`; in mappa niente «vai alla scheda».
