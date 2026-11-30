@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-11-28",
+ "fine": "2026-11-29",
  "zone": [
   {
    "slug": "val-grigna",
@@ -865,12 +865,12 @@
   {
    "mese": "2026-11",
    "dal": "2026-11-01",
-   "al": "2026-11-28",
+   "al": "2026-11-29",
    "intero": false,
-   "giorni": 28,
+   "giorni": 29,
    "stimati": 0,
    "stazioni": 252,
-   "media": 92.4,
+   "media": 92.8,
    "giorniPioggia": 12,
    "giornoPiovoso": {
     "g": "2026-11-12",
@@ -888,46 +888,46 @@
      "mm": 167
     },
     {
-     "n": "Santa Margherita di Staffora Passo del Giovà",
-     "p": "PV",
-     "mm": 160.2
+     "n": "Abbadia Lariana Torrioni di Rialba",
+     "p": "LC",
+     "mm": 161
     },
     {
      "n": "Bertonico v.Moro",
      "p": "LO",
-     "mm": 160
+     "mm": 160.4
     },
     {
-     "n": "Asola v.Industria",
-     "p": "MN",
-     "mm": 159.6
+     "n": "Santa Margherita di Staffora Passo del Giovà",
+     "p": "PV",
+     "mm": 160.2
     }
    ],
    "province": {
-    "Sondrio": 51.9,
-    "Varese": 79.7,
-    "Lecco": 83.7,
-    "Lodi": 146.1,
-    "Brescia": 101.8,
-    "Bergamo": 95.1,
+    "Sondrio": 52.5,
+    "Varese": 79.8,
+    "Lecco": 85.4,
+    "Lodi": 146.3,
+    "Brescia": 102.1,
+    "Bergamo": 95.3,
     "Cremona": 146.2,
-    "Pavia": 134.7,
+    "Pavia": 134.8,
     "Milano": 116.7,
-    "Como": 79.9,
-    "Monza": 109,
-    "Mantova": 155.2
+    "Como": 80,
+    "Monza": 109.1,
+    "Mantova": 155.3
    },
    "zone": {
     "val-grigna": 91,
     "valle-sabbia": 116.3,
-    "val-trompia": 92.5,
-    "val-brembana": 92.9,
-    "val-sedornia": 93.5,
+    "val-trompia": 92.7,
+    "val-brembana": 93,
+    "val-sedornia": 93.6,
     "val-cavargna": 65.9,
     "val-serina": 103.1,
     "valmalenco": 69.5,
     "valsassina": 79.9,
-    "monte-san-giorgio": 78,
+    "monte-san-giorgio": 78.1,
     "valle-dei-ratti": 57.5,
     "val-paisco": 79.7,
     "valle-san-giacomo": 54.5,
@@ -943,5 +943,5 @@
    }
   }
  ],
- "aggiornato": "2026-11-29"
+ "aggiornato": "2026-11-30"
 }
