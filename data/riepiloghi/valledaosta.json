@@ -1,25 +1,25 @@
 {
  "regione": "valledaosta",
- "generato": "2026-11-29T04:15:46.608Z",
+ "generato": "2026-11-30T04:15:49.149Z",
  "periodi": {
   "1": {
    "media": 0.1,
    "giorni": 1,
-   "stazioni": 61,
-   "primo": "2026-11-28",
-   "ultimo": "2026-11-28",
+   "stazioni": 60,
+   "primo": "2026-11-29",
+   "ultimo": "2026-11-29",
    "top": [
     {
-     "n": "Gressoney-Saint-Jean - lago di Seebna",
-     "mm": 3.3
+     "n": "Valtournenche - Lago Goillet",
+     "mm": 7
     },
     {
      "n": "Bionaz - Place Moulin",
-     "mm": 0.8
+     "mm": 0.3
     },
     {
-     "n": "Valtournenche - Lago Goillet",
-     "mm": 0.8
+     "n": "Gressoney-Saint-Jean - lago di Seebna",
+     "mm": 0.2
     },
     {
      "n": "Aosta - Mont-Fleury",
@@ -32,69 +32,69 @@
    ]
   },
   "7": {
-   "media": 26.2,
+   "media": 12,
    "giorni": 7,
    "stazioni": 62,
-   "primo": "2026-11-22",
-   "ultimo": "2026-11-28",
+   "primo": "2026-11-23",
+   "ultimo": "2026-11-29",
    "top": [
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 82.9
+     "mm": 38.1
     },
     {
      "n": "Courmayeur - Ferrachet",
-     "mm": 73.2
+     "mm": 37
     },
     {
      "n": "Pré-Saint-Didier - Plan Praz",
-     "mm": 68.6
+     "mm": 29.2
     },
     {
      "n": "Courmayeur - Mont de la Saxe",
-     "mm": 63.3
+     "mm": 27.9
     },
     {
-     "n": "Saint-Rhémy-en-Bosses - Crévacol",
-     "mm": 62
+     "n": "Morgex - Lavancher",
+     "mm": 23.5
     }
    ]
   },
   "20": {
-   "media": 111.8,
+   "media": 110,
    "giorni": 20,
    "stazioni": 63,
-   "primo": "2026-11-09",
-   "ultimo": "2026-11-28",
+   "primo": "2026-11-10",
+   "ultimo": "2026-11-29",
    "top": [
     {
      "n": "Courmayeur - Ferrachet",
-     "mm": 281.2
-    },
-    {
-     "n": "Courmayeur - Mont de la Saxe",
-     "mm": 274.8
+     "mm": 275
     },
     {
      "n": "Pré-Saint-Didier - Plan Praz",
-     "mm": 272.4
+     "mm": 266.2
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 268.3
+     "mm": 265.5
     },
     {
-     "n": "Courmayeur - Dolonne",
-     "mm": 237
+     "n": "Courmayeur - Mont de la Saxe",
+     "mm": 262
+    },
+    {
+     "n": "Courmayeur - Lex Blanche",
+     "mm": 227.9
     }
    ]
   },
   "30": {
-   "media": 124.1,
+   "media": 124.2,
    "giorni": 30,
    "stazioni": 64,
-   "primo": "2026-10-30",
-   "ultimo": "2026-11-28",
+   "primo": "2026-10-31",
+   "ultimo": "2026-11-29",
    "top": [
     {
      "n": "Courmayeur - Ferrachet",
@@ -120,6 +120,7 @@
   }
  },
  "serie": [
+  0.1,
   0.1,
   0.1,
   0.3,
@@ -148,17 +149,16 @@
   0.2,
   0,
   0.2,
-  0,
   0
  ],
- "serieDa": "2026-11-28",
+ "serieDa": "2026-11-29",
  "zone": [
   {
    "s": "vallone-di-san-grato",
    "n": "Vallone di San Grato",
-   "ultimo": "2026-11-28",
+   "ultimo": "2026-11-29",
    "m1": 0,
-   "m7": 13.9,
+   "m7": 11,
    "m30": 58.2,
    "p1": false,
    "p7": true,
@@ -167,9 +167,9 @@
   {
    "s": "vallone-di-champdepraz",
    "n": "Vallone di Champdepraz",
-   "ultimo": "2026-11-28",
+   "ultimo": "2026-11-29",
    "m1": 0,
-   "m7": 14.9,
+   "m7": 9.3,
    "m30": 67.9,
    "p1": false,
    "p7": true,
@@ -178,9 +178,9 @@
   {
    "s": "valle-del-gran-san-bernardo",
    "n": "Valle del Gran San Bernardo",
-   "ultimo": "2026-11-28",
+   "ultimo": "2026-11-29",
    "m1": 0,
-   "m7": 23.7,
+   "m7": 7.1,
    "m30": 119.1,
    "p1": false,
    "p7": true,
@@ -189,9 +189,9 @@
   {
    "s": "valle-di-champorcher",
    "n": "Valle di Champorcher",
-   "ultimo": "2026-11-28",
+   "ultimo": "2026-11-29",
    "m1": 0,
-   "m7": 17.1,
+   "m7": 15.1,
    "m30": 63.1,
    "p1": false,
    "p7": true,

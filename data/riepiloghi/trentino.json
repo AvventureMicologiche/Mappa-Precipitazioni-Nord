@@ -1,100 +1,100 @@
 {
  "regione": "trentino",
- "generato": "2026-11-29T04:15:46.609Z",
+ "generato": "2026-11-30T04:15:49.150Z",
  "periodi": {
   "1": {
-   "media": 0.4,
+   "media": 0.1,
    "giorni": 1,
-   "stazioni": 101,
-   "primo": "2026-11-28",
-   "ultimo": "2026-11-28",
+   "stazioni": 103,
+   "primo": "2026-11-29",
+   "ultimo": "2026-11-29",
    "top": [
     {
-     "n": "Monte Ruioch (Rifugio Tonini)",
-     "mm": 12.4
-    },
-    {
      "n": "Val Genova (Malga Caret)",
-     "mm": 8.6
+     "mm": 1.8
     },
     {
-     "n": "Pian Palù (Malga Giumella)",
-     "mm": 4
+     "n": "Bresimo (Malga Bordolona)",
+     "mm": 1.6
     },
     {
-     "n": "Val D'Ambiez",
-     "mm": 3.8
+     "n": "Monte Ruioch (Rifugio Tonini)",
+     "mm": 1.6
     },
     {
-     "n": "Cima Cavaion",
-     "mm": 3.4
+     "n": "Pergine Valsugana",
+     "mm": 1.2
+    },
+    {
+     "n": "Ala (Maso Le Pozze)",
+     "mm": 0
     }
    ]
   },
   "7": {
-   "media": 35.4,
+   "media": 27.8,
    "giorni": 7,
    "stazioni": 102,
-   "primo": "2026-11-22",
-   "ultimo": "2026-11-28",
+   "primo": "2026-11-23",
+   "ultimo": "2026-11-29",
    "top": [
-    {
-     "n": "Passo Pian Delle Fugazze",
-     "mm": 68.8
-    },
-    {
-     "n": "Paganella (Malga Terlago)",
-     "mm": 65.2
-    },
     {
      "n": "Val D'Ambiez",
      "mm": 60.2
     },
     {
-     "n": "Molveno",
-     "mm": 58.4
+     "n": "Paganella (Malga Terlago)",
+     "mm": 54
     },
     {
-     "n": "Dos Del Sabion (Monte Grual)",
-     "mm": 52.6
+     "n": "Passo Pian Delle Fugazze",
+     "mm": 52.2
+    },
+    {
+     "n": "Molveno",
+     "mm": 47.8
+    },
+    {
+     "n": "Spormaggiore",
+     "mm": 45.6
     }
    ]
   },
   "20": {
-   "media": 72.8,
+   "media": 72.4,
    "giorni": 20,
    "stazioni": 103,
-   "primo": "2026-11-09",
-   "ultimo": "2026-11-28",
+   "primo": "2026-11-10",
+   "ultimo": "2026-11-29",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
-     "mm": 128.6
+     "mm": 127.2
     },
     {
      "n": "Daone (Malga Bissina)",
-     "mm": 119.6
+     "mm": 118.6
     },
     {
      "n": "Tremalzo",
-     "mm": 118.4
+     "mm": 117.2
     },
     {
      "n": "Vallarsa (Parrocchia)",
-     "mm": 106.2
+     "mm": 105.8
     },
     {
      "n": "Val D'Ambiez",
-     "mm": 105
+     "mm": 104
     }
    ]
   },
   "30": {
-   "media": 75.1,
+   "media": 75.7,
    "giorni": 30,
-   "stazioni": 104,
-   "primo": "2026-10-30",
-   "ultimo": "2026-11-28",
+   "stazioni": 103,
+   "primo": "2026-10-31",
+   "ultimo": "2026-11-29",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
@@ -120,6 +120,7 @@
   }
  },
  "serie": [
+  0.1,
   0.4,
   1,
   20.3,
@@ -148,28 +149,27 @@
   0,
   0,
   0.2,
-  0.1,
-  0
+  0.1
  ],
- "serieDa": "2026-11-28",
+ "serieDa": "2026-11-29",
  "zone": [
   {
    "s": "valle-del-chiese",
    "n": "Valle del Chiese",
-   "ultimo": "2026-11-28",
-   "m1": 0.2,
-   "m7": 51.1,
-   "m30": 116.1,
-   "p1": true,
+   "ultimo": "2026-11-29",
+   "m1": 0,
+   "m7": 35.9,
+   "m30": 116,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "altopiano-del-tesino",
    "n": "Altopiano del Tesino",
-   "ultimo": "2026-11-28",
+   "ultimo": "2026-11-29",
    "m1": 0,
-   "m7": 32.1,
+   "m7": 24.8,
    "m30": 81.7,
    "p1": false,
    "p7": true,
@@ -178,9 +178,9 @@
   {
    "s": "val-terragnolo",
    "n": "Val Terragnolo",
-   "ultimo": "2026-11-28",
+   "ultimo": "2026-11-29",
    "m1": 0,
-   "m7": 33.6,
+   "m7": 25.1,
    "m30": 86.9,
    "p1": false,
    "p7": true,
@@ -189,9 +189,9 @@
   {
    "s": "val-di-non",
    "n": "Val di Non",
-   "ultimo": "2026-11-28",
+   "ultimo": "2026-11-29",
    "m1": 0,
-   "m7": 29.9,
+   "m7": 24.8,
    "m30": 55,
    "p1": false,
    "p7": true,
@@ -200,9 +200,9 @@
   {
    "s": "giudicarie",
    "n": "Giudicarie",
-   "ultimo": "2026-11-28",
+   "ultimo": "2026-11-29",
    "m1": 0,
-   "m7": 42.6,
+   "m7": 34,
    "m30": 76.7,
    "p1": false,
    "p7": true,
@@ -211,9 +211,9 @@
   {
    "s": "valle-dei-laghi",
    "n": "Valle dei Laghi",
-   "ultimo": "2026-11-28",
+   "ultimo": "2026-11-29",
    "m1": 0,
-   "m7": 47.3,
+   "m7": 35.6,
    "m30": 91.3,
    "p1": false,
    "p7": true,

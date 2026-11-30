@@ -1,115 +1,115 @@
 {
  "regione": "emilia",
- "generato": "2026-11-29T04:15:46.608Z",
+ "generato": "2026-11-30T04:15:49.149Z",
  "periodi": {
   "1": {
-   "media": 0.9,
+   "media": 0.1,
    "giorni": 1,
-   "stazioni": 301,
-   "primo": "2026-11-28",
-   "ultimo": "2026-11-28",
+   "stazioni": 303,
+   "primo": "2026-11-29",
+   "ultimo": "2026-11-29",
    "top": [
     {
-     "n": "S. Ruffillo Savena (Bologna)",
-     "nb": "S. Ruffillo Savena",
-     "mm": 8
+     "n": "Passo delle Radici (Lucca)",
+     "nb": "Passo delle Radici",
+     "mm": 2.8
     },
     {
-     "n": "Bologna San Luca (Bologna)",
-     "nb": "Bologna San Luca",
-     "mm": 7.6
+     "n": "Lago Pratignano (Modena)",
+     "nb": "Lago Pratignano",
+     "mm": 1.4
     },
     {
-     "n": "Villa Ghigi (Bologna)",
-     "nb": "Villa Ghigi",
-     "mm": 7.6
+     "n": "Madonna dei Fornelli (Bologna)",
+     "nb": "Madonna dei Fornelli",
+     "mm": 1
     },
     {
-     "n": "Paderno (Bologna)",
-     "nb": "Paderno",
-     "mm": 7
+     "n": "Selva Ferriere (Piacenza)",
+     "nb": "Selva Ferriere",
+     "mm": 1
     },
     {
-     "n": "Farneto (Bologna)",
-     "nb": "Farneto",
-     "mm": 6.6
+     "n": "Marra (Parma)",
+     "nb": "Marra",
+     "mm": 0.7
     }
    ]
   },
   "7": {
-   "media": 59.6,
+   "media": 37.8,
    "giorni": 7,
-   "stazioni": 297,
-   "primo": "2026-11-22",
-   "ultimo": "2026-11-28",
+   "stazioni": 298,
+   "primo": "2026-11-23",
+   "ultimo": "2026-11-29",
    "top": [
-    {
-     "n": "Succiso (Reggio nell'Emilia)",
-     "nb": "Succiso",
-     "mm": 189
-    },
-    {
-     "n": "Lago Ballano (Parma)",
-     "nb": "Lago Ballano",
-     "mm": 180.7
-    },
     {
      "n": "Ospitaletto (Reggio nell'Emilia)",
      "nb": "Ospitaletto",
-     "mm": 166.9
+     "mm": 98.4
     },
     {
      "n": "Lagdei (Parma)",
      "nb": "Lagdei",
-     "mm": 157.2
-    },
-    {
-     "n": "Lago Paduli (Massa-Carrara)",
-     "nb": "Lago Paduli",
-     "mm": 147.4
-    }
-   ]
-  },
-  "20": {
-   "media": 176.4,
-   "giorni": 20,
-   "stazioni": 296,
-   "primo": "2026-11-09",
-   "ultimo": "2026-11-28",
-   "top": [
-    {
-     "n": "Lago Ballano (Parma)",
-     "nb": "Lago Ballano",
-     "mm": 954.1
-    },
-    {
-     "n": "Lago Paduli (Massa-Carrara)",
-     "nb": "Lago Paduli",
-     "mm": 767.4
+     "mm": 89.8
     },
     {
      "n": "Succiso (Reggio nell'Emilia)",
      "nb": "Succiso",
-     "mm": 724.7
+     "mm": 89.1
+    },
+    {
+     "n": "Treppio (Pistoia)",
+     "nb": "Treppio",
+     "mm": 87.9
+    },
+    {
+     "n": "Lago Ballano (Parma)",
+     "nb": "Lago Ballano",
+     "mm": 85.2
+    }
+   ]
+  },
+  "20": {
+   "media": 172,
+   "giorni": 20,
+   "stazioni": 297,
+   "primo": "2026-11-10",
+   "ultimo": "2026-11-29",
+   "top": [
+    {
+     "n": "Lago Ballano (Parma)",
+     "nb": "Lago Ballano",
+     "mm": 874.7
+    },
+    {
+     "n": "Lago Paduli (Massa-Carrara)",
+     "nb": "Lago Paduli",
+     "mm": 719.6
+    },
+    {
+     "n": "Succiso (Reggio nell'Emilia)",
+     "nb": "Succiso",
+     "mm": 693.1
     },
     {
      "n": "Pracchia (Pistoia)",
      "nb": "Pracchia",
-     "mm": 693.8
+     "mm": 674.2
     },
     {
      "n": "Ospitaletto (Reggio nell'Emilia)",
      "nb": "Ospitaletto",
-     "mm": 656.7
+     "mm": 637.4
     }
    ]
   },
   "30": {
-   "media": 195.8,
+   "media": 196.2,
    "giorni": 30,
-   "stazioni": 306,
-   "primo": "2026-10-30",
-   "ultimo": "2026-11-28",
+   "stazioni": 305,
+   "primo": "2026-10-31",
+   "ultimo": "2026-11-29",
    "top": [
     {
      "n": "Lago Ballano (Parma)",
@@ -134,12 +134,13 @@
     {
      "n": "Lago Scaffaiolo (Modena)",
      "nb": "Lago Scaffaiolo",
-     "mm": 700.8
+     "mm": 700.6
     }
    ]
   }
  },
  "serie": [
+  0.1,
   0.9,
   0.7,
   15.3,
@@ -168,29 +169,28 @@
   0,
   1,
   4,
-  0.1,
   0.1
  ],
- "serieDa": "2026-11-28",
+ "serieDa": "2026-11-29",
  "zone": [
   {
    "s": "valle-del-carlone",
    "n": "Valle del Carlone",
-   "ultimo": "2026-11-28",
-   "m1": 0,
-   "m7": 76.2,
-   "m30": 146.7,
-   "p1": false,
+   "ultimo": "2026-11-29",
+   "m1": 0.2,
+   "m7": 49.6,
+   "m30": 146.8,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "alta-val-d-enza",
    "n": "Alta Val d'Enza",
-   "ultimo": "2026-11-28",
-   "m1": 0,
-   "m7": 130.4,
-   "m30": 547.5,
+   "ultimo": "2026-11-29",
+   "m1": 0.1,
+   "m7": 70.2,
+   "m30": 547.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -198,31 +198,31 @@
   {
    "s": "val-trebbia",
    "n": "Val Trebbia",
-   "ultimo": "2026-11-28",
-   "m1": 0,
-   "m7": 88.4,
-   "m30": 241,
-   "p1": false,
+   "ultimo": "2026-11-29",
+   "m1": 0.1,
+   "m7": 53.6,
+   "m30": 241.2,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-nure",
    "n": "Val Nure",
-   "ultimo": "2026-11-28",
-   "m1": 0,
-   "m7": 73.8,
-   "m30": 168.4,
-   "p1": false,
+   "ultimo": "2026-11-29",
+   "m1": 0.1,
+   "m7": 45.2,
+   "m30": 168.5,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-di-taro",
    "n": "Val di Taro",
-   "ultimo": "2026-11-28",
+   "ultimo": "2026-11-29",
    "m1": 0,
-   "m7": 73.8,
+   "m7": 49.2,
    "m30": 172.9,
    "p1": false,
    "p7": true,
@@ -231,22 +231,22 @@
   {
    "s": "romagna-toscana",
    "n": "Romagna toscana",
-   "ultimo": "2026-11-28",
-   "m1": 1.2,
-   "m7": 37.2,
+   "ultimo": "2026-11-29",
+   "m1": 0,
+   "m7": 26.2,
    "m30": 178.9,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-d-enza",
    "n": "Val d'Enza",
-   "ultimo": "2026-11-28",
-   "m1": 0.1,
-   "m7": 107.8,
+   "ultimo": "2026-11-29",
+   "m1": 0,
+   "m7": 62,
    "m30": 369.1,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   }
