@@ -1427,8 +1427,9 @@ due versioni nel banco (`mockup-vista-italia-zoom\`, scatti veri, PC e telefono)
 ## /previsioni/ con un testo e i link alle pagine meteo (30/11/2026, scheda 148)
 
 - `functions/previsioni/index.js` (`Striscia`) mette nella striscia in fondo alla mappa, al posto delle pagine funghi
-  della radice, una frase e il bottone «☀️ 124 pagine meteo» che apre l'elenco sopra la mappa (`<details>`, niente
-  JavaScript); toglie anche il «(v11.0)» dall'H1 e accorcia la descrizione sotto i 155 caratteri.
+  della radice, il bottone «☀️ Schede approfondite di valli e paesi» (scritta e testo dell'elenco scelti da lui) che
+  apre l'elenco sopra la mappa (`<details>`, niente JavaScript); toglie anche il «(v11.0)» dall'H1 e accorcia la
+  descrizione sotto i 155 caratteri.
 - L'elenco è `data/elenco-meteo.json`, da `genera-elenco-meteo.js`, che `scriviSitemap` richiama a ogni giro.
-- ⚠️ Chiusa la striscia resta di 21 px: l'elenco aperto non toglie spazio alla mappa. Sotto i 600 px resta nascosta come
-  nella radice. In locale wrangler va sulla porta 8788: la mappa chiede lì le previsioni (`pa` in index.html).
+- ⚠️ Chiusa la striscia resta di 21 px: l'elenco aperto non toglie spazio alla mappa. Dove la radice la nasconde
+  (telefono, telefono girato, finestra del PC sotto i 900 px) resta nascosta; sui tablet a dito dai 601 px si vede. In locale wrangler va sulla porta 8788: la mappa chiede lì le previsioni (`pa` in index.html).

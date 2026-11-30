@@ -9,10 +9,11 @@
 //
 // ⚠️ 30/11/2026 (scheda 148, suo «Sì, 1 e 2»): per Google /previsioni/ era la mappa della pioggia con un altro titolo
 // (testo uguale alla radice al 96%, nessun link alle 124 pagine /meteo/, H1 col «(v11.0)», descrizione di 190 caratteri:
-// analisi-148\RESOCONTO.md). Ora la striscia in fondo alla mappa, che nella radice porta alle pagine funghi, qui dice cosa
-// fa la pagina e porta alle pagine meteo, regione per regione (data/elenco-meteo.json, da genera-elenco-meteo.js). Chiusa
-// e' una riga sola come prima: l'elenco si apre sopra la mappa dal bottone, senza togliere spazio alla mappa. Sotto i
-// 600 px la striscia resta nascosta come nella radice. Senza il file dell'elenco la striscia resta quella della radice.
+// analisi-148\RESOCONTO.md). Ora la striscia in fondo alla mappa, che nella radice porta alle pagine funghi, qui ha il
+// bottone «Schede approfondite di valli e paesi» con le pagine meteo regione per regione (data/elenco-meteo.json, da
+// genera-elenco-meteo.js). Chiusa e' una riga sola come prima: l'elenco si apre sopra la mappa dal bottone, senza
+// togliere spazio alla mappa. Dove la radice nasconde la striscia (telefono, telefono girato, finestra del PC sotto i
+// 900 px) resta nascosta anche qui. Senza il file dell'elenco la striscia resta quella della radice.
 
 const SITO = 'https://precipitazioni.avventuremicologiche.it';
 const URL_PAGINA = SITO + '/previsioni/';
@@ -71,11 +72,13 @@ function strisciaDa(elenco) {
     if (r.paesi.length) pezzi.push(`<i>paesi:</i> ${link(r.paesi)}`);
     return `<p><b>${esc(r.nome)}</b>: ${pezzi.join(' · ')}</p>`;
   }).join('');
+  // la scritta del bottone e il testo dell'elenco sono suoi (30/11/2026): il bottone dice che dentro c'e' un'analisi
+  // approfondita, non ripete «meteo» su una pagina che e' gia' di previsioni, e niente frase accanto
   return STILE
-    + '<span class="fr-dom">Previsioni dei prossimi 7 giorni, valle per valle e paese per paese:</span>'
-    + `<details class="fr-meteo"><summary>☀️ ${elenco.totale} pagine meteo</summary><div class="fr-meteo-el">`
-    + '<p class="fr-meteo-t">Le previsioni meteo di valli e paesi, ora per ora, accanto alla pioggia già caduta nei '
-    + 'pluviometri della zona. Le valli prima, poi i paesi, regione per regione.</p>'
+    + '<details class="fr-meteo"><summary>☀️ Schede approfondite di valli e paesi</summary><div class="fr-meteo-el">'
+    + '<p class="fr-meteo-t">Una scheda per ogni valle e per ogni paese. Dentro trovi le previsioni dei prossimi 7 giorni '
+    + 'paese per paese, con la quota e il dettaglio ora per ora, e la pioggia misurata dai pluviometri della zona, ieri e '
+    + 'negli ultimi 7 giorni, accanto a quella in arrivo.</p>'
     + righe + '</div></details>';
 }
 
