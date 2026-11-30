@@ -6692,7 +6692,10 @@ var PIEMONTE_ESCLUSE={
   // dal 12 al 23/10 non consegna. Non era neve: la minima quei giorni era sopra lo zero. In
   // estate era in riga (21 giorni bagnati su 24). Dal 24/10 l'ARPA la valida di nuovo: rientra
   // quando l'8-9/10 escono dai periodi lunghi (30 giorni: dopo l'8/11).
-  'COLLE BARANT':true          // 5,6 mm nei 33 giorni consegnati su 45, il 6,0% della mediana dei vicini (93)
+  // RIENTRATA 30/11/2026 (era COLLE BARANT, scheda 148, suo «Sì, procedi»): il rientro promesso per dopo l'8/11 non
+  // l'aveva fatto nessuno. Novembre al 75% della mediana dei cinque vicini, in riga il 6, 10, 12, 17 e 19/11 (9,0
+  // contro 20-25 il 12/11, 8,0 contro 7-15 il 17/11). I suoi zeri (4-5/11, 22/11) cadono nei giorni con la massima
+  // sotto lo zero a 2.294 m: e' neve sul pluviometro, non un guasto.
 };
 
 function loadARPAPiemonteRegion(pastDate,nowDate,labelPeriodo,cb){
@@ -6856,8 +6859,15 @@ var LIGURIA_ESCLUSE={
   // Sotto il 40% della mediana dei cinque vicini E sotto la meta' del vicino
   // piu' prossimo, contando solo i giorni consegnati, e solo dove restano
   // almeno tre pluviometri LIGURI entro 10 km.
-  'SEGIA':1,  // Sella Giassina (Neirone): 17,0 mm in 45 giorni, il 10% di 176. Torriglia, a 3,7 km, ne ha fatti 209 e Barbagelata a 4,8 km ne ha fatti 155. Misura ancora, ma e' sorda: e' il caso che ha fatto nascere il controllo del lunedi' e che quel controllo, con la soglia del 15%, prende per un soffio.
-  'MTPOR':1   // Monte Portofino (Camogli): 63,2 mm, il 31% di Camogli che sta a 2,3 km e ne fa 203. Anche S. Margherita e Rapallo, a 3-4 km, stanno fra 134 e 173. Su un promontorio esposto una parte di sottostima da vento e' normale, ma non due terzi.
+  // RIENTRATA 30/11/2026 (era SEGIA): Sella Giassina (Neirone): 17,0 mm in 45 giorni, il 10% di 176. Torriglia, a 3,7 km, ne ha fatti 209 e Barbagelata a 4,8 km ne ha fatti 155. Misura ancora, ma e' sorda: e' il caso che ha fatto nascere il controllo del lunedi' e che quel controllo, con la soglia del 15%, prende per un soffio.
+  // RIENTRATA 30/11/2026 (era MTPOR): Monte Portofino (Camogli): 63,2 mm, il 31% di Camogli che sta a 2,3 km e ne fa 203. Anche S. Margherita e Rapallo, a 3-4 km, stanno fra 134 e 173. Su un promontorio esposto una parte di sottostima da vento e' normale, ma non due terzi.
+  // ── 30/11/2026 (scheda 148, ricontrollo di tutta la lista dopo il controllo del lunedi', suo «Sì, procedi») ──
+  // RIENTRANO Sella Giassina e Monte Portofino: in riga coi cinque vicini in tutti i giorni di pioggia dal 7/10
+  // (17 su 17 e 15 su 15), ottobre 98% e 110% della mediana, novembre 122% e 125%.
+  // ESCE S. Margherita Ligure, che dal controllo del lunedi' del 30/11 misura poco da due mesi: ottobre 41% della
+  // mediana dei cinque vicini, novembre 18%; il 12/11 3,8 mm contro 79-107, il 22/11 0,2 contro 34-55, il 25/11 3,2
+  // contro 30-70. Restano Rapallo a 2,0 km, Monte Portofino a 3,4 e Camogli a 4,2.
+  'SMARG':1
 };
 
 function loadARPALiguriaRegion(pastDate,nowDate,labelPeriodo,cb){
@@ -6960,13 +6970,13 @@ var EMILIA_ESCLUSE={
   // mm coi vicini quasi asciutti, ma Lastra a 5 km ne ha 47,5: temporale vero.
   // RESTANO FUORI Imola2 e Loiano (in riga, ma 12 giorni consegnati su 45),
   // Corte Centrale e Gualdo (nessun giorno bagnato da giudicare).
-  '14719':1,   // Corte Centrale (FE)
+  // RIENTRATA 30/11/2026 (era 14719): Corte Centrale (FE). In riga coi cinque vicini in tutti gli 11 giorni di pioggia dal 7/10, ottobre 90% e novembre 89% della mediana (scheda 148, suo «Sì, procedi»).
   '14729':1,   // Imola2 (BO): 0,0 mm in 99 giorni di dato, ultima pioggia misurata il 10 maggio, mentre Imola a 6,1 km ne faceva 86 nei soli ultimi 45. Trovata il 22/8/2026 dalla porta «zero assoluto» di check-stazioni-ferme.js, che e' nata proprio per lei: la porta di sopra non la vedeva perche' in pianura la mediana dei vicini non arriva ai 50 mm di MIN_VICINI_MM. Conferma indipendente: ARPAE ha messo a null i suoi valori di agosto.
   // ── 21/8/2026: la regola nata in Toscana passata anche qui ──────────────
   // Sotto il 40% della mediana dei cinque vicini E sotto la meta' del vicino
   // piu' prossimo, contando solo i giorni che la stazione ha consegnato, e
   // solo dove restano almeno tre pluviometri EMILIANI entro 10 km.
-  '53207':1,   // GUALDO (FE): 0,2 mm nei suoi 19 giorni, mentre Sellarino Voghiera a 3,3 km ne faceva 101 negli stessi giorni. In pianura non esiste un gradiente cosi'.
+  // RIENTRATA 30/11/2026 (era 53207): GUALDO (FE): 0,2 mm nei suoi 19 giorni, mentre Sellarino Voghiera a 3,3 km ne faceva 101 negli stessi giorni. In pianura non esiste un gradiente cosi'. Dal 7/10 in riga in tutti i 10 giorni di pioggia consegnati, ottobre 100% e novembre 92% (scheda 148).
   '12875':1,   // Poggio Renatico (FE): 16,2 mm nei suoi 28 giorni, il 23% di 70. Malalbergo, a 4,7 km, ne ha fatti 114.
   '8':1,       // Loiano (BO): 24,0 mm contro i 66 di Loiano Renana, che sta a 1,1 km. Due pluviometri cosi' vicini non vedono due piogge diverse.
   // ── 30/8/2026: DUE PLUVIOMETRI ALLO STESSO IDENTICO PUNTO ──────────────
@@ -7751,7 +7761,10 @@ var MH_ESCLUSE={
   // anche nella temperatura (119,8 mm su 60 giorni tutt'e due). Resta l'altra.
   // Ponte Adunata 42.72426/12.14214: gemella di Orvieto Scalo a 510 m (150,4 mm tutt'e due),
   // senza temperatura; Orvieto Scalo ce l'ha e resta.
-  umbria:{'42.89595_12.02092':true,'42.79042_12.11868':true,'42.60810_12.54280':true,'42.72426_12.14214':true},
+  // Cassa Molino di Bagni RIENTRATA il 30/11/2026 (scheda 148, suo «Sì, procedi»): a ottobre quasi non consegna, a
+  // novembre in riga coi vicini in tutti e sei i giorni di pioggia (15/11 38,0 contro 26-41, 19/11 31,6 contro
+  // 23-46), il 90% della mediana dei cinque vicini.
+  umbria:{'42.89595_12.02092':true,'42.60810_12.54280':true,'42.72426_12.14214':true},
   // Osini - Punta su Scrau (NU), esclusa il 15/9/2026: MAI una goccia. In
   // archivio dal 19/7, mai un giorno sopra 1 mm; in agosto zero in tutti e 7 i
   // giorni di pioggia dei vicini (3/8 Gairo 39,7; 5/8 Lanusei 34 e Jerzu 27,2;
@@ -7799,7 +7812,14 @@ var MH_ESCLUSE={
   // Sarno. ⚠️ Sarno CF (40.83528/14.59528) NON e' un doppione: misura numeri suoi e resta.
   // ── Gragnano RIENTRATA il 17/11/2026 (scheda 137, ricontrollo di tutta la lista, suo «Sì, tutto»): in riga coi
   // vicini in tutti e dieci i giorni di pioggia dal 21/10 (novembre 94% della mediana dei cinque vicini).
-  campania:{'41.11500_14.82500':true,'40.78694_14.91222':true,'40.82944_14.61417':true},
+  // ── 30/11/2026 (scheda 148, ricontrollo di tutta la lista dopo il controllo del lunedi', suo «Sì, procedi») ──
+  // Benevento METEO RIENTRATA: zero fino al 2/11 (2/11 0 contro 25-53), poi in riga in tutti gli otto giorni di
+  // pioggia dal 6/11 (19/11 7,8 contro 3-37, 26/11 25,7 contro 21-58).
+  // Savignano Irpino (AV), 41.22117/15.22550, 556 m, esclusa: SI E' INTASATA. Ottobre 88% della mediana dei cinque
+  // vicini, poi sorda il 15/11 (0,2 contro 5-8), 16/11 (0 contro 3-16), 23/11 (0,2 contro 6-13), 25/11 (0 contro
+  // 10-14) e 26/11 (0,2 contro 17-45). Il 19/11 54,1 mm contro 5-19, con 41,9 in un'ora: l'acqua ferma che scarica.
+  // Minime 3,6-10,9 gradi: non e' neve. Restano Panni (4,3 km), Orsara di Puglia (7,7), Ariano Irpino METEO (8,0).
+  campania:{'40.78694_14.91222':true,'40.82944_14.61417':true,'41.22117_15.22550':true},
   // S.Severo (FG), 41.68583/15.39267, esclusa il 26/10/2026: MUTA. Non fa 1 mm dal 17/8, e in
   // ottobre zero in tutti i 7 giorni di pioggia dei vicini (9/10 Torremaggiore 14,2, Lucera 16;
   // 21/10 Torremaggiore e Bari Ufficio Idrografico 13). Restano Torremaggiore a 8,6 km e Bari
@@ -7828,12 +7848,24 @@ var MH_ESCLUSE={
   // bagnati dal 24/10: 2/11 0 contro 24-110, 13/11 0 contro 2-36, 15/11 0,2 contro 4-27. Massime 11-16
   // gradi: non e' neve. Trovata dal controllo del lunedi' del 16/11 (terza porta). Entro 10 km resta solo
   // Trigno a Pescolanciano (7 km), come Mafalda: uno zero fisso non e' un dato da tenere.
-  molise:{'41.94222_14.70306':true,'41.74222_14.38306':true},
+  // Castelmauro (CB), 41.82917/14.71028, 712 m, e Caprafica (CB), 41.89611/14.63417, 132 m, escluse il 30/11/2026
+  // (scheda 148, controllo del lunedi' del 30/11, suo «Sì, procedi»). Castelmauro misura poco da sempre: ottobre
+  // 37% della mediana dei cinque vicini, novembre 28%, sorda in 8 giorni di pioggia su 9 dall'8/10 (2/11 1,8 contro
+  // 37-66). Caprafica SI E' FERMATA: in riga fino al 3/11 (2/11 40,6 contro 37-72), ultima pioggia 1,6 mm il 12/11,
+  // poi 0 il 15/11 contro 18-27 e 0,2 il 26/11 contro 12-17. ⚠️ Con Mafalda il basso Molise resta con Palata
+  // (12,6 km da Caprafica, 9,2 da Castelmauro), Lucito Biferno e Trivento: un vuoto, ma meno falso della macchia
+  // secca che facevano tre zeri vicini.
+  molise:{'41.94222_14.70306':true,'41.74222_14.38306':true,'41.82917_14.71028':true,'41.89611_14.63417':true},
   // La Storta (Roma), 42.00000/12.37278, esclusa il 17/11/2026 (scheda 137): SI E' FERMATA. In riga coi
   // vicini fino al 21/10 (ottobre 94% della mediana), poi zero nei quattro giorni bagnati dal 6/11: 6/11 0
   // contro 8-15, 15/11 0 contro 12-32. Trovata dal controllo del 16/11. Restano Ottavia (4,7 km), Flaminio
   // (7,0), Osteria Nuova (7,2), Monte Mario e Formello (8,0).
-  lazio:{'42.00000_12.37278':true}
+  lazio:{'42.00000_12.37278':true},
+  // Cupramontana (AN), 43.44538/13.11565, 500 m, esclusa il 30/11/2026 (scheda 148, controllo del lunedi' del 30/11,
+  // suo «Sì, procedi»): SI E' FERMATA. In riga coi vicini in tutti i giorni di pioggia fino al 19/11 (ottobre 64%,
+  // 13/11 28,2 contro 25-49), poi 0 in tutti e cinque: 22/11 contro 4-7, 25/11 contro 14-20, 26/11 contro 8-12,
+  // 27/11 contro 8-17, 28/11 contro 3-10. Restano Moie (5,7 km), San Giovanni (8,7) e Poggio San Vicino (9,0).
+  marche:{'43.44538_13.11565':true}
   // ── RIENTRATA il 10/9/2026: Poggio San Vicino (MC, 43.36842_13.07953) ────
   // Esclusa il 21/8/2026 perche' faceva 0,0 mm in 37 giorni. Ha ripreso a
   // misurare quello stesso giorno: 21,8 mm il 21/8, 36,4 il 25/8, 18,0 il
@@ -8051,10 +8083,11 @@ var TOSCANA_ESCLUSE={
   // ── Sospetti: leggono troppo poco rispetto a chi hanno intorno ────────────
   // RIENTRATA 17/11/2026 (era TOS01004779): Gamberame (PO): 3,4 mm in 45 giorni contro 76,1 dei cinque vicini (4,5%). Segue i vicini fino al 21/8 (29,8 contro 20-64), dal 25/8 cala, a settembre 0,0 con i vicini a 32-84; il 9/10 segna ancora 3,2: e' sordo, non spento. Il grafico a 30 giorni del SIR dice lo stesso. Trovato dal controllo automatico il 12/10/2026. Ne restano 5 entro 10 km (Prato Universita' 4,7, Vaiano acquedotto 4,9).
   'TOS03001802':1, // Cimone - Monte Serra (PI): 21,3 mm, il 42% di 51, ma soprattutto il 42% di Monte Serra, che sta a 1,8 km sulla stessa cima. Due pluviometri cosi' vicini non vedono due piogge diverse. Ne restano 7 entro 10 km.
-  'TOS01001151':1, // Cantagallo (PO), esclusa il 7/10/2026: sorda in 4 giorni bagnati su 5 dal 20/8, il 10% dei vicini. Il 21/8 2,8 mm contro i 99 di Acquerino a 4,3 km e i 52-65 di Vernio, Gavigno e Treppio. Il SIR pubblica proprio quegli zeri. Trovata dal controllo del 5/10. Ne restano 4 entro 7 km.
+  // RIENTRATA 30/11/2026 (era TOS01001151, scheda 148, suo «Sì, procedi»): ottobre all'1% dei vicini, poi dal 9/11 in riga in tutti i 13 giorni di pioggia (12/11 125,2 contro 99-138, 26/11 36,0 contro 25-38), novembre 114%. Cantagallo (PO), esclusa il 7/10/2026: sorda in 4 giorni bagnati su 5 dal 20/8, il 10% dei vicini. Il 21/8 2,8 mm contro i 99 di Acquerino a 4,3 km e i 52-65 di Vernio, Gavigno e Treppio. Il SIR pubblica proprio quegli zeri. Trovata dal controllo del 5/10. Ne restano 4 entro 7 km.
   'TOS03002613':1, // Monastero d'Ombrone (SI), esclusa il 3/11/2026: un imbuto che si intasa piano, come Vercelli e Carlantino. Luglio 89% della mediana dei cinque vicini, agosto 38%, settembre 39%, ottobre 14% (12,8 mm contro 90,8); sorda in 9 giorni bagnati su 15 in 120 giorni (8/10 4,2 contro 12-53, 21/10 1,0 contro 6-28). Trovata dal controllo del lunedi' del 2/11. ⚠️ Entro 10 km nessuno (Castelnuovo Berardenga a 11,7, Madonna a Brolio a 12,4): contro la regola dei tre, fuori lo stesso perche' un 14% e' una macchia secca falsa, e il colore lo danno i vicini a 12-14 km. Ricontrollo di tutta la lista lo stesso giorno: quattro rientrano, qui sotto.
   'TOS11000058':1, // Castiglione d'Orcia (SI), esclusa il 17/11/2026 (scheda 137, suo «Sì, tutte e tre»): SI E' FERMATA. Settembre 87% della mediana dei cinque vicini, ottobre 46%, poi ZERO in tutti e sette i giorni bagnati dal 1/11: 6/11 0 contro 19-38, 12/11 0 contro 15-108, 13/11 0 contro 16-30. Trovata dal controllo del lunedi' del 16/11 (terza porta). E' uno dei sei pluviometri della Val d'Orcia (funghi-zone.json): abbassava la pioggia della zona. Ne restano 5 entro 10 km (Vivo d'Orcia 3,3, Ripa d'Orcia 7,9, Vetta Amiata 1 7,9, Abbadia S. Salvatore 8,5, Laghetto Verde 9,4).
-  'TOS02000075':1, // Pomezzana (LU), 600 m, esclusa il 23/11/2026 (scheda 142, suo «Sì, tutti e tre»): SI E' INTASATA COL NUBIFRAGIO. Fino al 12/11 in riga (10/11 239,3 mm contro la mediana dei cinque vicini 169,9; 11/11 72 contro 76), dal 13/11 quasi muta: 17/11 2,2 contro 109,4, 19/11 1,6 contro 43,7, 22/11 3,2 contro 53,2. Trovata dal controllo del lunedi' del 23/11. Vicini: Vallelunga 2,4 km, Cardoso 2,8, Palagnana 4,0. ⚠️ Da ricontrollare a dicembre con le altre: quando l'ente la pulisce torna buona.
+  'TOS02000075':1, // Pomezzana (LU), 600 m, esclusa il 23/11/2026 (scheda 142, suo «Sì, tutti e tre»): SI E' INTASATA COL NUBIFRAGIO. Fino al 12/11 in riga (10/11 239,3 mm contro la mediana dei cinque vicini 169,9; 11/11 72 contro 76), dal 13/11 quasi muta: 17/11 2,2 contro 109,4, 19/11 1,6 contro 43,7, 22/11 3,2 contro 53,2. Trovata dal controllo del lunedi' del 23/11. Vicini: Vallelunga 2,4 km, Cardoso 2,8, Palagnana 4,0. ⚠️ Da ricontrollare a dicembre con le altre: quando l'ente la pulisce torna buona. Il 30/11 (scheda 148) di nuovo in riga il 25 e 26/11 (32,3 contro 31-51, 30,7 contro 27-49): forse pulita, si aspetta un'altra pioggia.
+  'TOS03002531':1, // Roccastrada (GR), 504 m, esclusa il 30/11/2026 (scheda 148, suo «Sì, procedi»): SI E' FERMATA. Ottobre 151% della mediana dei cinque vicini, novembre in riga fino al 16/11, poi sorda in tutti i giorni di pioggia: 19/11 0,4 contro 7-22, 22/11 0,2 contro 5-20, 25/11 0 contro 6-22, 26/11 0,2 contro 2-17. Il SIR pubblica quei numeri. Trovata dal controllo del lunedi' del 30/11 (terza porta). ⚠️ Entro 10 km solo Roccatederighi (8,4 km), poi Braccagni 11,7 e Paganico 12,9: contro la regola dei tre, fuori lo stesso come Monastero d'Ombrone, perche' uno zero fisso fa una macchia secca falsa.
   // ── Quattro rientrate il 3/11/2026 (ricontrollo della scheda 114 bis, sua scelta) ──────────
   // Sorde il 20-25/8, quando erano state escluse, e da settembre in riga coi cinque vicini in OGNI
   // giorno con la loro mediana >= 5 mm, sugli ultimi 90 giorni:

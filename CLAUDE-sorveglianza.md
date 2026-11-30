@@ -589,3 +589,18 @@ guardata su un iPhone» (`/?r=lombardia,puglia,sicilia&da=2026-10-01&a=2026-10-2
   scrive, 18:00 e chiusura lo tengono, chiusura senza pomeriggio e `DATE_OVERRIDE` non lo scrivono. Il controllo: file
   di prima = mail come prima; col testimone 9 salite su 11, restano 2, niente mail; copia finta di 30 stazioni = mail.
 
+## Sei escluse e otto rientrate dalla mail del 30/11 (30/11/2026, scheda 148)
+
+- **Escluse** (controllo del lunedì del 30/11, terza porta, suo «Sì, procedi»): Cupramontana (`MH_ESCLUSE`, chiave NUOVA
+  `marche`), Savignano Irpino (campania), Castelmauro e Caprafica (molise), S. Margherita Ligure (`SMARG`), Roccastrada
+  (`TOS03002531`). Mussy-Sur-Seine (Francia) lasciata: il 29/11 2 mm coi vicini a 0,2-4,5, si aspetta un'altra pioggia.
+- **Rientrate** (ricontrollo di TUTTE le 56 chiavi, giorno per giorno sugli ultimi 60 giorni, soglia 5 mm): Sella
+  Giassina e Monte Portofino (Liguria), Corte Centrale e Gualdo (Emilia), Cantagallo, Cassa Molino di Bagni, Benevento
+  METEO e COLLE BARANT. ⚠️ Colle Barant doveva rientrare «dopo l'8/11» (nota del 26/10) e nessuno l'aveva fatto: un
+  rientro con una data va messo in un promemoria, nel commento della lista non lo rilegge nessuno.
+- Da riguardare alla prossima pioggia: Pomezzana (in riga il 25-26/11, forse pulita), S.Severo, Carlantino, Osini,
+  Trinità Diga R2 (3-4 giorni buoni), Monastero d'Ombrone (ultimi 3 in riga, novembre 24%), La Storta (2 buoni dopo 5
+  sordi). Imola2 in riga ma consegna 20 giorni su 60: resta fuori come il 4/10.
+- Verifica: le tre letture (mappa, `lib-escluse.js`, le due di `check-stazioni-ferme.js`) danno le stesse 6 uscite e 8
+  entrate; mappa 1-29/11 col file nuovo: Emilia 313→315, Liguria 194→195, Piemonte 281→282, Umbria 72→73, Marche
+  115→114, Molise 24→22, Toscana e Campania pari (una esce e una entra).
