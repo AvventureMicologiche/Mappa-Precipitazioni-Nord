@@ -530,6 +530,8 @@ browser: solo ES5, niente frecce, `let`, `const` o backtick.
   del file (`paesi-zone` e `paesi-localita` davano tutti e due «pa»).
 - **Quiz tartufi**: dal 20/10 anche Lombardia, Piemonte, Liguria ed Emilia (`QUIZ_REGIONI` in
   `lib-pagina-funghi.js`); l'Emilia ha indirizzo (`QUIZ_SLUG`: emilia-romagna) ed etichetta corta sue.
+  Dal 30/11 il Veneto (Quiz tartufi 4): rigenerate regione, funghi e le 7 zone con casa in Veneto, città «adesso»;
+  in mappa forestale e `/veneto/adesso/` solo il bottone innestato (rigenerate si portavano dietro altro). Paesi col rinnovo del 2-6/12.
 - **Le 19 regioni funghi (20/10)**: «Che tempo farà nelle zone dei funghi della X», una riga per zona al CENTRO della
   zona e alla QUOTA MEDIANA dei suoi pluviometri («a 1040 m», campo `sotto`), nell'ordine dell'elenco «Le zone dove
   andare» (`OPZ.ordine = 'zone-dove'`, meteoClient aspetta che la pagina lo riordini). `data/zone-regioni.json` lo

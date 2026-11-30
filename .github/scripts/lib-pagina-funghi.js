@@ -409,7 +409,8 @@ const QUIZ = 'https://avventuremicologiche.it/esame-tartufi/';
 // 20/10/2026: le quattro regioni «di preparazione» del quiz (in prod dal 18/10). ⚠️ L'indirizzo del quiz non e'
 // sempre la chiave del sito: l'Emilia qui e' «emilia», nel quiz «emilia-romagna» (QUIZ_SLUG).
 const QUIZ_REGIONI = { toscana: 'Toscana', lazio: 'Lazio', marche: 'Marche', campania: 'Campania',
-  lombardia: 'Lombardia', piemonte: 'Piemonte', liguria: 'Liguria', emilia: 'Emilia-Romagna' };
+  lombardia: 'Lombardia', piemonte: 'Piemonte', liguria: 'Liguria', emilia: 'Emilia-Romagna',
+  veneto: 'Veneto' };   // 30/11/2026: quiz del Veneto online (138 domande di preparazione, home 746b821)
 const QUIZ_SLUG = { emilia: 'emilia-romagna' };
 // «Quiz esame tartufi Emilia-Romagna» nella colonna da 357 px della pagina regione andava su due righe (80 px contro
 // 53 del bottone YouTube accanto): la forma corta e' quella che usa il titolo del quiz stesso (20/10/2026)
