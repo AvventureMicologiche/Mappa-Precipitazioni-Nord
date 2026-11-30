@@ -15,6 +15,11 @@
  * ⚠️ UNA RICHIESTA PER VALLE al nostro /api/previsioni?zona=<valle>&pr=1 (la stessa della pagina, con la cache del worker
  * davanti a MET): 20 al giorno. Nessuna richiesta agli enti dei pluviometri: la pioggia caduta e' il riepilogo della zona
  * gia' nel repo (data/riepiloghi/zone/<valle>.json). Se una valle non risponde, la sua pagina resta com'e'.
+ * ⚠️ UNA VOLTA AL GIORNO (30/11/2026, scheda 148, suo «Sì, 1 e 2»): pagine-regione.yml gira 6-7 volte al giorno e questo
+ * passo con lui. Senza salto erano 20 richieste PER GIRO, e la cache di un'ora quasi sempre scaduta mandava a MET 8-12
+ * paesi per valle ogni volta (~1.000-1.700 chiamate al giorno invece di ~240). Una valle col punto gia' di oggi
+ * (data-cotto) si salta. Per Google basta: rilegge le pagine ogni qualche giorno, e per chi visita il browser riscrive
+ * il punto coi numeri freschi. FORZA=1 la riscrive lo stesso.
  *
  * Uso: node .github/scripts/cuoci-meteo.js         (GRUPPO=b di default; SOLO=sila-grande per una valle sola)
  * Gira nel giro del mattino (pagine-regione.yml), dopo le pagine meteo e lo storico.
@@ -78,6 +83,8 @@ async function cuoci(slug) {
   const f = path.join(RADICE, 'meteo', slug, 'index.html');
   if (!fs.existsSync(f)) return `${slug}: pagina che non c'e'`;
   let h = fs.readFileSync(f, 'utf8');
+  // una volta al giorno: il punto di oggi c'e' gia', niente richiesta (vedi in cima, 30/11/2026)
+  if (!process.env.FORZA && h.includes(`data-cotto="${OGGI}"`)) return `${slug}: gia' cotta oggi, saltata`;
   const dove = (/"slug":"[^"]+","reg":"[^"]+","dove":"([^"]+)"/.exec(h) || [])[1];
   const nomeValle = (/<h1>Meteo ([^:<]+)/.exec(h) || [])[1];
   if (!dove || !nomeValle) return `${slug}: pagina senza i campi attesi, lasciata com'e'`;

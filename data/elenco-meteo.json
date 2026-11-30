@@ -1,0 +1,627 @@
+{
+ "totale": 124,
+ "regioni": [
+  {
+   "k": "lombardia",
+   "nome": "Lombardia",
+   "valli": [
+    {
+     "u": "/meteo/val-brembana/",
+     "n": "Val Brembana"
+    },
+    {
+     "u": "/meteo/val-trompia/",
+     "n": "Val Trompia"
+    },
+    {
+     "u": "/meteo/val-veddasca/",
+     "n": "Val Veddasca"
+    },
+    {
+     "u": "/meteo/valle-sabbia/",
+     "n": "Valle Sabbia"
+    },
+    {
+     "u": "/meteo/valmalenco/",
+     "n": "Valmalenco"
+    },
+    {
+     "u": "/meteo/valsassina/",
+     "n": "Valsassina"
+    }
+   ],
+   "paesi": [
+    {
+     "u": "/meteo/lombardia/porlezza/",
+     "n": "Porlezza"
+    },
+    {
+     "u": "/meteo/lombardia/santa-margherita-di-staffora/",
+     "n": "Santa Margherita di Staffora"
+    }
+   ]
+  },
+  {
+   "k": "piemonte",
+   "nome": "Piemonte",
+   "valli": [
+    {
+     "u": "/meteo/val-borbera/",
+     "n": "Val Borbera"
+    },
+    {
+     "u": "/meteo/val-d-ala/",
+     "n": "Val d'Ala"
+    },
+    {
+     "u": "/meteo/val-loana/",
+     "n": "Val Loana"
+    },
+    {
+     "u": "/meteo/valle-di-viu/",
+     "n": "Valle di Viù"
+    },
+    {
+     "u": "/meteo/valle-germanasca/",
+     "n": "Valle Germanasca"
+    },
+    {
+     "u": "/meteo/valle-po/",
+     "n": "Valle Po"
+    },
+    {
+     "u": "/meteo/valle-sessera/",
+     "n": "Valle Sessera"
+    },
+    {
+     "u": "/meteo/valle-vermenagna/",
+     "n": "Valle Vermenagna"
+    }
+   ],
+   "paesi": [
+    {
+     "u": "/meteo/piemonte/bobbio-pellice/",
+     "n": "Bobbio Pellice"
+    },
+    {
+     "u": "/meteo/piemonte/cellio-con-breia/",
+     "n": "Cellio con Breia"
+    },
+    {
+     "u": "/meteo/piemonte/chiusa-di-pesio/",
+     "n": "Chiusa di Pesio"
+    },
+    {
+     "u": "/meteo/piemonte/coazze/",
+     "n": "Coazze"
+    },
+    {
+     "u": "/meteo/piemonte/corio/",
+     "n": "Corio"
+    },
+    {
+     "u": "/meteo/piemonte/demonte/",
+     "n": "Demonte"
+    },
+    {
+     "u": "/meteo/piemonte/druogno/",
+     "n": "Druogno"
+    },
+    {
+     "u": "/meteo/piemonte/mottarone/",
+     "n": "Mottarone"
+    },
+    {
+     "u": "/meteo/piemonte/roccaforte-mondovi/",
+     "n": "Roccaforte Mondovì"
+    }
+   ]
+  },
+  {
+   "k": "liguria",
+   "nome": "Liguria",
+   "valli": [
+    {
+     "u": "/meteo/riviera-di-levante/",
+     "n": "Riviera di Levante"
+    },
+    {
+     "u": "/meteo/val-bisagno/",
+     "n": "Val Bisagno"
+    },
+    {
+     "u": "/meteo/val-bormida/",
+     "n": "Val Bormida"
+    },
+    {
+     "u": "/meteo/val-cichero/",
+     "n": "Val Cichero"
+    },
+    {
+     "u": "/meteo/val-d-aveto/",
+     "n": "Val d'Aveto"
+    },
+    {
+     "u": "/meteo/val-di-vara/",
+     "n": "Val di Vara"
+    }
+   ],
+   "paesi": [
+    {
+     "u": "/meteo/liguria/barbagelata/",
+     "n": "Barbagelata"
+    },
+    {
+     "u": "/meteo/liguria/cabanne/",
+     "n": "Cabanne"
+    },
+    {
+     "u": "/meteo/liguria/calizzano/",
+     "n": "Calizzano"
+    },
+    {
+     "u": "/meteo/liguria/santo-stefano-d-aveto/",
+     "n": "Santo Stefano d'Aveto"
+    },
+    {
+     "u": "/meteo/liguria/sassello/",
+     "n": "Sassello"
+    },
+    {
+     "u": "/meteo/liguria/urbe/",
+     "n": "Urbe"
+    }
+   ]
+  },
+  {
+   "k": "emilia",
+   "nome": "Emilia-Romagna",
+   "valli": [
+    {
+     "u": "/meteo/romagna-toscana/",
+     "n": "Romagna toscana"
+    },
+    {
+     "u": "/meteo/val-di-taro/",
+     "n": "Val di Taro"
+    },
+    {
+     "u": "/meteo/val-nure/",
+     "n": "Val Nure"
+    },
+    {
+     "u": "/meteo/val-trebbia/",
+     "n": "Val Trebbia"
+    }
+   ],
+   "paesi": [
+    {
+     "u": "/meteo/emilia/albareto/",
+     "n": "Albareto"
+    },
+    {
+     "u": "/meteo/emilia/lago-ballano/",
+     "n": "Lago Ballano"
+    }
+   ]
+  },
+  {
+   "k": "veneto",
+   "nome": "Veneto",
+   "valli": [
+    {
+     "u": "/meteo/comelico/",
+     "n": "Comelico"
+    },
+    {
+     "u": "/meteo/val-canale/",
+     "n": "Val Canale"
+    },
+    {
+     "u": "/meteo/valbelluna/",
+     "n": "Valbelluna"
+    }
+   ],
+   "paesi": [
+    {
+     "u": "/meteo/veneto/crespano-del-grappa/",
+     "n": "Crespano del Grappa"
+    }
+   ]
+  },
+  {
+   "k": "friuli",
+   "nome": "Friuli",
+   "valli": [
+    {
+     "u": "/meteo/carnia/",
+     "n": "Carnia"
+    },
+    {
+     "u": "/meteo/val-pesarina/",
+     "n": "Val Pesarina"
+    }
+   ],
+   "paesi": [
+    {
+     "u": "/meteo/friuli/paluzza/",
+     "n": "Paluzza"
+    },
+    {
+     "u": "/meteo/friuli/val-ugovizza/",
+     "n": "Val Ugovizza"
+    }
+   ]
+  },
+  {
+   "k": "trentino",
+   "nome": "Trentino",
+   "valli": [
+    {
+     "u": "/meteo/altopiano-del-tesino/",
+     "n": "Altopiano del Tesino"
+    },
+    {
+     "u": "/meteo/val-di-non/",
+     "n": "Val di Non"
+    },
+    {
+     "u": "/meteo/valle-dei-laghi/",
+     "n": "Valle dei Laghi"
+    }
+   ],
+   "paesi": [
+    {
+     "u": "/meteo/trentino/folgaria/",
+     "n": "Folgaria"
+    },
+    {
+     "u": "/meteo/trentino/tremalzo/",
+     "n": "Tremalzo"
+    },
+    {
+     "u": "/meteo/trentino/val-di-breguzzo/",
+     "n": "Val di Breguzzo"
+    }
+   ]
+  },
+  {
+   "k": "altoadige",
+   "nome": "Alto Adige",
+   "valli": [
+    {
+     "u": "/meteo/monte-di-mezzo/",
+     "n": "Monte di Mezzo"
+    }
+   ],
+   "paesi": [
+    {
+     "u": "/meteo/altoadige/selva-dei-molini/",
+     "n": "Selva dei Molini"
+    }
+   ]
+  },
+  {
+   "k": "toscana",
+   "nome": "Toscana",
+   "valli": [
+    {
+     "u": "/meteo/alpi-apuane/",
+     "n": "Alpi Apuane"
+    },
+    {
+     "u": "/meteo/calvana/",
+     "n": "Calvana"
+    },
+    {
+     "u": "/meteo/casentino/",
+     "n": "Casentino"
+    },
+    {
+     "u": "/meteo/colline-livornesi/",
+     "n": "Colline Livornesi"
+    },
+    {
+     "u": "/meteo/colline-metallifere/",
+     "n": "Colline Metallifere"
+    },
+    {
+     "u": "/meteo/colline-metallifere-grossetane/",
+     "n": "Colline Metallifere grossetane"
+    },
+    {
+     "u": "/meteo/garfagnana/",
+     "n": "Garfagnana"
+    },
+    {
+     "u": "/meteo/lunigiana/",
+     "n": "Lunigiana"
+    },
+    {
+     "u": "/meteo/media-valle-del-serchio/",
+     "n": "Media Valle del Serchio"
+    },
+    {
+     "u": "/meteo/monte-pisano/",
+     "n": "Monte Pisano"
+    },
+    {
+     "u": "/meteo/mugello/",
+     "n": "Mugello"
+    },
+    {
+     "u": "/meteo/stretti-di-giaredo/",
+     "n": "Stretti di Giaredo"
+    },
+    {
+     "u": "/meteo/val-d-orcia/",
+     "n": "Val d'Orcia"
+    },
+    {
+     "u": "/meteo/val-di-luce/",
+     "n": "Val di Luce"
+    },
+    {
+     "u": "/meteo/val-di-merse/",
+     "n": "Val di Merse"
+    },
+    {
+     "u": "/meteo/valdarno/",
+     "n": "Valdarno"
+    },
+    {
+     "u": "/meteo/valdelsa/",
+     "n": "Valdelsa"
+    },
+    {
+     "u": "/meteo/valdinievole/",
+     "n": "Valdinievole"
+    }
+   ],
+   "paesi": [
+    {
+     "u": "/meteo/toscana/badia-agnano/",
+     "n": "Badia Agnano"
+    },
+    {
+     "u": "/meteo/toscana/badia-prataglia/",
+     "n": "Badia Prataglia"
+    },
+    {
+     "u": "/meteo/toscana/bagni-di-lucca/",
+     "n": "Bagni di Lucca"
+    },
+    {
+     "u": "/meteo/toscana/capanne-di-sillano/",
+     "n": "Capanne di Sillano"
+    },
+    {
+     "u": "/meteo/toscana/monticiano/",
+     "n": "Monticiano"
+    },
+    {
+     "u": "/meteo/toscana/orecchiella/",
+     "n": "Orecchiella"
+    },
+    {
+     "u": "/meteo/toscana/passo-del-brattello/",
+     "n": "Passo del Brattello"
+    },
+    {
+     "u": "/meteo/toscana/pizzorne/",
+     "n": "Pizzorne"
+    },
+    {
+     "u": "/meteo/toscana/pratomagno/",
+     "n": "Pratomagno"
+    },
+    {
+     "u": "/meteo/toscana/vallombrosa/",
+     "n": "Vallombrosa"
+    }
+   ]
+  },
+  {
+   "k": "umbria",
+   "nome": "Umbria",
+   "valli": [
+    {
+     "u": "/meteo/monti-amerini/",
+     "n": "Monti Amerini"
+    },
+    {
+     "u": "/meteo/valnerina/",
+     "n": "Valnerina"
+    },
+    {
+     "u": "/meteo/valtiberina/",
+     "n": "Valtiberina"
+    }
+   ],
+   "paesi": []
+  },
+  {
+   "k": "marche",
+   "nome": "Marche",
+   "valli": [
+    {
+     "u": "/meteo/monti-sibillini/",
+     "n": "Monti Sibillini"
+    }
+   ],
+   "paesi": [
+    {
+     "u": "/meteo/marche/sefro/",
+     "n": "Sefro"
+    },
+    {
+     "u": "/meteo/marche/serravalle-di-carda/",
+     "n": "Serravalle di Carda"
+    },
+    {
+     "u": "/meteo/marche/ussita/",
+     "n": "Ussita"
+    }
+   ]
+  },
+  {
+   "k": "lazio",
+   "nome": "Lazio",
+   "valli": [
+    {
+     "u": "/meteo/monti-cantari/",
+     "n": "Monti Cantari"
+    },
+    {
+     "u": "/meteo/monti-prenestini/",
+     "n": "Monti Prenestini"
+    },
+    {
+     "u": "/meteo/monti-reatini/",
+     "n": "Monti Reatini"
+    },
+    {
+     "u": "/meteo/monti-sabini/",
+     "n": "Monti Sabini"
+    },
+    {
+     "u": "/meteo/piana-del-cavaliere/",
+     "n": "Piana del Cavaliere"
+    },
+    {
+     "u": "/meteo/sabina/",
+     "n": "Sabina"
+    }
+   ],
+   "paesi": [
+    {
+     "u": "/meteo/lazio/licenza/",
+     "n": "Licenza"
+    },
+    {
+     "u": "/meteo/lazio/rocca-di-papa/",
+     "n": "Rocca di Papa"
+    },
+    {
+     "u": "/meteo/lazio/rocca-sinibalda/",
+     "n": "Rocca Sinibalda"
+    },
+    {
+     "u": "/meteo/lazio/vivaro-romano/",
+     "n": "Vivaro Romano"
+    }
+   ]
+  },
+  {
+   "k": "campania",
+   "nome": "Campania",
+   "valli": [
+    {
+     "u": "/meteo/cilento/",
+     "n": "Cilento"
+    },
+    {
+     "u": "/meteo/monti-del-partenio/",
+     "n": "Monti del Partenio"
+    },
+    {
+     "u": "/meteo/monti-lattari/",
+     "n": "Monti Lattari"
+    },
+    {
+     "u": "/meteo/valle-caudina/",
+     "n": "Valle Caudina"
+    }
+   ],
+   "paesi": [
+    {
+     "u": "/meteo/campania/cervinara/",
+     "n": "Cervinara"
+    },
+    {
+     "u": "/meteo/campania/corleto-monforte/",
+     "n": "Corleto Monforte"
+    },
+    {
+     "u": "/meteo/campania/rofrano/",
+     "n": "Rofrano"
+    },
+    {
+     "u": "/meteo/campania/solofra/",
+     "n": "Solofra"
+    }
+   ]
+  },
+  {
+   "k": "basilicata",
+   "nome": "Basilicata",
+   "valli": [],
+   "paesi": [
+    {
+     "u": "/meteo/basilicata/atella/",
+     "n": "Atella"
+    },
+    {
+     "u": "/meteo/basilicata/lagonegro/",
+     "n": "Lagonegro"
+    }
+   ]
+  },
+  {
+   "k": "calabria",
+   "nome": "Calabria",
+   "valli": [
+    {
+     "u": "/meteo/serre-calabresi/",
+     "n": "Serre calabresi"
+    },
+    {
+     "u": "/meteo/sila-grande/",
+     "n": "Sila Grande"
+    }
+   ],
+   "paesi": [
+    {
+     "u": "/meteo/calabria/canolo-nuova/",
+     "n": "Canolo Nuova"
+    },
+    {
+     "u": "/meteo/calabria/fabrizia/",
+     "n": "Fabrizia"
+    },
+    {
+     "u": "/meteo/calabria/gambarie/",
+     "n": "Gambarie"
+    },
+    {
+     "u": "/meteo/calabria/giffone/",
+     "n": "Giffone"
+    },
+    {
+     "u": "/meteo/calabria/san-sosti/",
+     "n": "San Sosti"
+    }
+   ]
+  },
+  {
+   "k": "sicilia",
+   "nome": "Sicilia",
+   "valli": [
+    {
+     "u": "/meteo/nebrodi/",
+     "n": "Nebrodi"
+    },
+    {
+     "u": "/meteo/valle-del-fitalia/",
+     "n": "Valle del Fitalia"
+    }
+   ],
+   "paesi": [
+    {
+     "u": "/meteo/sicilia/caronia/",
+     "n": "Caronia"
+    }
+   ]
+  }
+ ]
+}

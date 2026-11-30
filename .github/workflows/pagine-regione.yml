@@ -72,6 +72,8 @@ jobs:
       # 23/11/2026 (scheda 142, PROVA sul gruppo B delle valli meteo): la previsione scritta dentro le 20 pagine di
       # sitemap-meteo-b.xml e la descrizione col tempo di oggi. Una richiesta per valle al nostro /api/previsioni (20 in
       # tutto). Se una valle non risponde resta com'era; se fallisce tutto, il resto del giro va avanti.
+      # ⚠️ 30/11/2026 (scheda 148): una volta al giorno. Questo giro parte 6-7 volte al giorno: le valli col punto gia'
+      # di oggi si saltano, se no erano 20 richieste a ogni giro (e a MET 8-12 paesi per valle a cache scaduta).
       - name: Scrivi la previsione nelle valli meteo del gruppo B
         continue-on-error: true
         run: node .github/scripts/cuoci-meteo.js

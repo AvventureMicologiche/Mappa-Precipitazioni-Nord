@@ -312,6 +312,9 @@ function scriviSitemap(SITO, RADICE) {
   // le impronte, una riga per pagina e in ordine, solo se sono cambiate (dataDi qui sopra)
   if (JSON.stringify(IMP) !== imp0)
     fs.writeFileSync(IMPRONTE, '{\n' + Object.keys(IMP).sort().map(k => JSON.stringify(k) + ':' + JSON.stringify(IMP[k])).join(',\n') + '\n}\n', 'utf8');
+  // l'elenco delle pagine meteo che /previsioni/ mostra in fondo alla mappa (30/11/2026, scheda 148): si rifà qui perché
+  // ogni giro che aggiunge o toglie pagine passa da scriviSitemap
+  try { require('./genera-elenco-meteo.js').scriviElencoMeteo(); } catch (e) { console.log('  elenco meteo non scritto: ' + e.message); }
   return totale;
 }
 

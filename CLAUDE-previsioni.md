@@ -1416,3 +1416,19 @@ due versioni nel banco (`mockup-vista-italia-zoom\`, scatti veri, PC e telefono)
 - ⚠️ Le gocce stanno in una casella fissa larga tre gocce, strette al numero (`.r .gcs` e `.r .mm .v` in index.html,
   `.tv .gcs` nelle pagine): centrate insieme al numero, con due gocce il numero andava a destra (suo, 28/11). Si prova
   anche con ore finte da una, due e tre gocce (`fetch` ritoccata nel browser della prova), non solo coi dati del giorno.
+
+## La prova B una volta al giorno (30/11/2026, scheda 148)
+
+- `cuoci-meteo.js` salta le valli col punto già di oggi (`data-cotto`); `FORZA=1` le riscrive lo stesso.
+- ⚠️ `pagine-regione.yml` gira 6-7 volte al giorno e il passo con lui: senza salto erano 20 richieste a ogni giro, e a
+  cache scaduta MET riceveva 8-12 paesi per valle ogni volta (~1.000-1.700 chiamate al giorno invece di ~240). Analisi
+  SEO delle previsioni in `D:\video youtube\claudio\analisi-148\RESOCONTO.md`.
+
+## /previsioni/ con un testo e i link alle pagine meteo (30/11/2026, scheda 148)
+
+- `functions/previsioni/index.js` (`Striscia`) mette nella striscia in fondo alla mappa, al posto delle pagine funghi
+  della radice, una frase e il bottone «☀️ 124 pagine meteo» che apre l'elenco sopra la mappa (`<details>`, niente
+  JavaScript); toglie anche il «(v11.0)» dall'H1 e accorcia la descrizione sotto i 155 caratteri.
+- L'elenco è `data/elenco-meteo.json`, da `genera-elenco-meteo.js`, che `scriviSitemap` richiama a ogni giro.
+- ⚠️ Chiusa la striscia resta di 21 px: l'elenco aperto non toglie spazio alla mappa. Sotto i 600 px resta nascosta come
+  nella radice. In locale wrangler va sulla porta 8788: la mappa chiede lì le previsioni (`pa` in index.html).
