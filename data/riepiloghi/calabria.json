@@ -1,104 +1,104 @@
 {
  "regione": "calabria",
- "generato": "2026-11-30T04:15:49.151Z",
+ "generato": "2026-12-01T04:15:45.564Z",
  "periodi": {
   "1": {
-   "media": 0.7,
+   "media": 0.1,
    "giorni": 1,
    "stazioni": 139,
-   "primo": "2026-11-29",
-   "ultimo": "2026-11-29",
+   "primo": "2026-11-30",
+   "ultimo": "2026-11-30",
    "top": [
     {
-     "n": "Monte Scrisi",
-     "mm": 12.4
-    },
-    {
-     "n": "Scilla - Solano",
-     "mm": 7.2
-    },
-    {
      "n": "Longobucco",
-     "mm": 7
+     "mm": 4.6
     },
     {
-     "n": "Reggio Calabria - Catona",
-     "mm": 5.6
+     "n": "Cecita",
+     "mm": 3.8
     },
     {
-     "n": "Scilla - Tagli",
-     "mm": 5.6
+     "n": "S.Nicola dell'Alto",
+     "mm": 3.4
+    },
+    {
+     "n": "Monte Curcio-Camigl.",
+     "mm": 2
+    },
+    {
+     "n": "Savelli",
+     "mm": 1.2
     }
    ]
   },
   "7": {
-   "media": 36.1,
+   "media": 29.8,
    "giorni": 7,
    "stazioni": 139,
-   "primo": "2026-11-23",
-   "ultimo": "2026-11-29",
+   "primo": "2026-11-24",
+   "ultimo": "2026-11-30",
    "top": [
-    {
-     "n": "Montalto Uffugo",
-     "mm": 113.8
-    },
-    {
-     "n": "San Sosti",
-     "mm": 95.8
-    },
     {
      "n": "Punta Stilo",
      "mm": 91
     },
     {
-     "n": "Mormanno",
-     "mm": 80.8
+     "n": "Montalto Uffugo",
+     "mm": 79.8
     },
     {
-     "n": "Rizziconi",
-     "mm": 78.8
+     "n": "Stignano",
+     "mm": 77.2
+    },
+    {
+     "n": "Roccella Jonica",
+     "mm": 76.6
+    },
+    {
+     "n": "Bagnara Calabra",
+     "mm": 72
     }
    ]
   },
   "20": {
-   "media": 52.9,
+   "media": 52.5,
    "giorni": 20,
    "stazioni": 139,
-   "primo": "2026-11-10",
-   "ultimo": "2026-11-29",
+   "primo": "2026-11-11",
+   "ultimo": "2026-11-30",
    "top": [
     {
      "n": "Mormanno",
-     "mm": 249.4
+     "mm": 240.6
     },
     {
      "n": "Laino Borgo",
-     "mm": 241.2
-    },
-    {
-     "n": "Papasidero",
-     "mm": 196.8
+     "mm": 236.2
     },
     {
      "n": "San Sosti",
-     "mm": 195
+     "mm": 193.6
+    },
+    {
+     "n": "Papasidero",
+     "mm": 189.4
     },
     {
      "n": "Montalto Uffugo",
-     "mm": 184.8
+     "mm": 181.8
     }
    ]
   },
   "30": {
-   "media": 105.4,
+   "media": 104.5,
    "giorni": 30,
    "stazioni": 139,
-   "primo": "2026-10-31",
-   "ultimo": "2026-11-29",
+   "primo": "2026-11-01",
+   "ultimo": "2026-11-30",
    "top": [
     {
      "n": "Mormanno",
-     "mm": 318.6
+     "mm": 319
     },
     {
      "n": "Laino Borgo",
@@ -114,12 +114,13 @@
     },
     {
      "n": "Campo Tenese",
-     "mm": 229.9
+     "mm": 229.5
     }
    ]
   }
  },
  "serie": [
+  0.1,
   0.7,
   8.8,
   3.8,
@@ -148,18 +149,17 @@
   1.7,
   1.4,
   31.6,
-  9,
-  1.1
+  9
  ],
- "serieDa": "2026-11-29",
+ "serieDa": "2026-11-30",
  "zone": [
   {
    "s": "serre-calabresi",
    "n": "Serre calabresi",
-   "ultimo": "2026-11-29",
-   "m1": 0.6,
-   "m7": 37.2,
-   "m30": 104.2,
+   "ultimo": "2026-11-30",
+   "m1": 0.1,
+   "m7": 30.9,
+   "m30": 103.8,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "sila-grande",
    "n": "Sila Grande",
-   "ultimo": "2026-11-29",
-   "m1": 0.5,
-   "m7": 32.9,
-   "m30": 108.5,
+   "ultimo": "2026-11-30",
+   "m1": 0.9,
+   "m7": 15.8,
+   "m30": 108.7,
    "p1": true,
    "p7": true,
    "p30": true
