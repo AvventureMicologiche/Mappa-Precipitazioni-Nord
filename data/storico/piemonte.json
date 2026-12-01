@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-11-29",
+ "fine": "2026-11-30",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -481,12 +481,12 @@
   {
    "mese": "2026-11",
    "dal": "2026-11-01",
-   "al": "2026-11-29",
-   "intero": false,
-   "giorni": 29,
+   "al": "2026-11-30",
+   "intero": true,
+   "giorni": 30,
    "stimati": 0,
    "stazioni": 282,
-   "media": 106.5,
+   "media": 106.7,
    "giorniPioggia": 18,
    "giornoPiovoso": {
     "g": "2026-11-12",
@@ -496,7 +496,7 @@
     {
      "n": "VALDIERI",
      "p": "Cuneo",
-     "mm": 267.9
+     "mm": 268.1
     },
     {
      "n": "FRACONALTO",
@@ -506,7 +506,7 @@
     {
      "n": "PIAGGIA",
      "p": "Cuneo",
-     "mm": 246.5
+     "mm": 247.7
     },
     {
      "n": "PIANI DI CARREGA",
@@ -516,29 +516,29 @@
     {
      "n": "VINADIO S. BERNOLFO",
      "p": "Cuneo",
-     "mm": 222.2
+     "mm": 230.2
     }
    ],
    "province": {
-    "Cuneo": 129.7,
-    "Torino": 102.9,
-    "Vercelli": 74.2,
-    "Verbano-Cusio-Ossola": 58.3,
-    "Alessandria": 145.1,
-    "Asti": 93.8,
+    "Cuneo": 130,
+    "Torino": 103.2,
+    "Vercelli": 74.3,
+    "Verbano-Cusio-Ossola": 58.6,
+    "Alessandria": 145.2,
+    "Asti": 93.9,
     "Novara": 88.2,
-    "Biella": 86.2
+    "Biella": 86.5
    },
    "zone": {
-    "val-d-ala": 103.7,
-    "valle-sessera": 85,
+    "val-d-ala": 103.9,
+    "valle-sessera": 85.8,
     "valle-vermenagna": 152.1,
     "valle-di-viu": 107.1,
     "val-borbera": 176.8,
-    "valle-po": 109.9,
+    "valle-po": 110,
     "val-mastallone": 73.5,
     "val-loana": 59,
-    "valle-germanasca": 129,
+    "valle-germanasca": 129.3,
     "val-clarea": 119.1
    },
    "record": {
@@ -551,5 +551,5 @@
    }
   }
  ],
- "aggiornato": "2026-11-30"
+ "aggiornato": "2026-12-01"
 }

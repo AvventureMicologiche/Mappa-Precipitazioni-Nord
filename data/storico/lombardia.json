@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-11-29",
+ "fine": "2026-11-30",
  "zone": [
   {
    "slug": "val-grigna",
@@ -865,12 +865,12 @@
   {
    "mese": "2026-11",
    "dal": "2026-11-01",
-   "al": "2026-11-29",
-   "intero": false,
-   "giorni": 29,
+   "al": "2026-11-30",
+   "intero": true,
+   "giorni": 30,
    "stimati": 0,
    "stazioni": 252,
-   "media": 92.8,
+   "media": 93.1,
    "giorniPioggia": 12,
    "giornoPiovoso": {
     "g": "2026-11-12",
@@ -883,19 +883,19 @@
      "mm": 175.4
     },
     {
+     "n": "Abbadia Lariana Torrioni di Rialba",
+     "p": "LC",
+     "mm": 171.8
+    },
+    {
      "n": "Mantova S.Agnese",
      "p": "MN",
      "mm": 167
     },
     {
-     "n": "Abbadia Lariana Torrioni di Rialba",
-     "p": "LC",
-     "mm": 161
-    },
-    {
      "n": "Bertonico v.Moro",
      "p": "LO",
-     "mm": 160.4
+     "mm": 160.6
     },
     {
      "n": "Santa Margherita di Staffora Passo del Giovà",
@@ -904,14 +904,14 @@
     }
    ],
    "province": {
-    "Sondrio": 52.5,
+    "Sondrio": 53.3,
     "Varese": 79.8,
-    "Lecco": 85.4,
-    "Lodi": 146.3,
+    "Lecco": 86.6,
+    "Lodi": 146.4,
     "Brescia": 102.1,
-    "Bergamo": 95.3,
-    "Cremona": 146.2,
-    "Pavia": 134.8,
+    "Bergamo": 95.7,
+    "Cremona": 146.3,
+    "Pavia": 134.9,
     "Milano": 116.7,
     "Como": 80,
     "Monza": 109.1,
@@ -927,7 +927,7 @@
     "val-serina": 103.1,
     "valmalenco": 69.5,
     "valsassina": 79.9,
-    "monte-san-giorgio": 78.1,
+    "monte-san-giorgio": 78.2,
     "valle-dei-ratti": 57.5,
     "val-paisco": 79.7,
     "valle-san-giacomo": 54.5,
@@ -943,5 +943,5 @@
    }
   }
  ],
- "aggiornato": "2026-11-30"
+ "aggiornato": "2026-12-01"
 }

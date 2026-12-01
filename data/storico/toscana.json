@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-11-29",
+ "fine": "2026-11-30",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -433,9 +433,9 @@
   {
    "mese": "2026-11",
    "dal": "2026-11-01",
-   "al": "2026-11-29",
-   "intero": false,
-   "giorni": 29,
+   "al": "2026-11-30",
+   "intero": true,
+   "giorni": 30,
    "stimati": 0,
    "stazioni": 372,
    "media": 291,
@@ -448,7 +448,7 @@
     {
      "n": "Fornovolasco",
      "p": "LU",
-     "mm": 1142
+     "mm": 1142.2
     },
     {
      "n": "Orto di Donna",
@@ -463,7 +463,7 @@
     {
      "n": "Vagli di Sotto",
      "p": "LU",
-     "mm": 927.3
+     "mm": 927.5
     },
     {
      "n": "Fabbriche di Vallico",
@@ -477,11 +477,11 @@
     "Arezzo": 220.1,
     "Siena": 150.9,
     "Firenze": 226.3,
-    "Prato": 402.7,
+    "Prato": 402.8,
     "Pistoia": 499.4,
     "Livorno": 105.6,
     "Grosseto": 156.4,
-    "Lucca": 554.4
+    "Lucca": 554.5
    },
    "zone": {
     "val-di-magra": 459.5,
@@ -489,9 +489,9 @@
     "garfagnana": 618.9,
     "stretti-di-giaredo": 378.2,
     "mugello": 354.7,
-    "casentino": 276.3,
+    "casentino": 276.4,
     "calvana": 483.5,
-    "val-di-luce": 597,
+    "val-di-luce": 597.1,
     "val-d-orcia": 220.2,
     "valdinievole": 453.6,
     "alpe-di-poti": 214.1,
@@ -516,5 +516,5 @@
    }
   }
  ],
- "aggiornato": "2026-11-30"
+ "aggiornato": "2026-12-01"
 }

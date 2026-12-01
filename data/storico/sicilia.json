@@ -2,7 +2,7 @@
  "regione": "sicilia",
  "nome": "Sicilia",
  "frontiera": "2026-07-19",
- "fine": "2026-11-29",
+ "fine": "2026-11-30",
  "zone": [
   {
    "slug": "valle-del-fitalia",
@@ -237,12 +237,12 @@
   {
    "mese": "2026-11",
    "dal": "2026-11-01",
-   "al": "2026-11-29",
-   "intero": false,
-   "giorni": 29,
+   "al": "2026-11-30",
+   "intero": true,
+   "giorni": 30,
    "stimati": 2,
-   "stazioni": 421,
-   "media": 70.2,
+   "stazioni": 422,
+   "media": 70.5,
    "giorniPioggia": 11,
    "giornoPiovoso": {
     "g": "2026-11-02",
@@ -252,7 +252,7 @@
     {
      "n": "Castanea delle Furie",
      "p": null,
-     "mm": 325.3
+     "mm": 325.5
     },
     {
      "n": "Salice",
@@ -262,23 +262,23 @@
     {
      "n": "Isnello SP54",
      "p": null,
-     "mm": 229.7
+     "mm": 230.3
     },
     {
      "n": "Santa Domenica Vittoria",
      "p": null,
-     "mm": 217.7
+     "mm": 221.3
     },
     {
-     "n": "Biviere di Cesaro'",
+     "n": "Cesarò Monte Soro SIAS",
      "p": null,
-     "mm": 203.7
+     "mm": 213.2
     }
    ],
    "province": null,
    "zone": {
-    "valle-del-fitalia": 176.6,
-    "nebrodi": 160.9
+    "valle-del-fitalia": 182.2,
+    "nebrodi": 165.4
    },
    "record": {
     "n": "Santa Domenica Vittoria",
@@ -290,5 +290,5 @@
    }
   }
  ],
- "aggiornato": "2026-11-30"
+ "aggiornato": "2026-12-01"
 }
