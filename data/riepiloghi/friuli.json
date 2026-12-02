@@ -1,100 +1,100 @@
 {
  "regione": "friuli",
- "generato": "2026-12-02T03:33:43.190Z",
+ "generato": "2026-12-02T04:15:59.019Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 0,
    "giorni": 1,
    "stazioni": 137,
-   "primo": "2026-11-30",
-   "ultimo": "2026-11-30",
+   "primo": "2026-12-01",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Malga Valine",
-     "mm": 2.4
+     "mm": 2.8
     },
     {
-     "n": "Claut Tre Pini",
-     "mm": 1.6
+     "n": "Prescudin",
+     "mm": 0.2
     },
     {
-     "n": "Rifugio Pussa",
-     "mm": 1.4
+     "n": "Villa Santina T.Degano",
+     "mm": 0.2
     },
     {
-     "n": "Forni di Sotto",
-     "mm": 0.6
+     "n": "Adegliacco",
+     "mm": 0
     },
     {
-     "n": "Uccea",
-     "mm": 0.6
+     "n": "Alesso",
+     "mm": 0
     }
    ]
   },
   "7": {
-   "media": 48.3,
+   "media": 47.7,
    "giorni": 7,
    "stazioni": 133,
-   "primo": "2026-11-24",
-   "ultimo": "2026-11-30",
+   "primo": "2026-11-25",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Fossalon",
-     "mm": 101.8
+     "mm": 97.2
     },
     {
      "n": "Capriva del Friuli",
-     "mm": 87.6
+     "mm": 86.6
     },
     {
-     "n": "San Pelagio",
-     "mm": 86.8
+     "n": "Montemaggiore",
+     "mm": 85.7
     },
     {
      "n": "San Lorenzo",
-     "mm": 86.7
+     "mm": 84.1
     },
     {
      "n": "Monfalcone pluvio",
-     "mm": 86.1
+     "mm": 83.5
     }
    ]
   },
   "20": {
-   "media": 158.1,
+   "media": 154,
    "giorni": 20,
-   "stazioni": 137,
-   "primo": "2026-11-11",
-   "ultimo": "2026-11-30",
+   "stazioni": 135,
+   "primo": "2026-11-12",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Montemaggiore",
-     "mm": 287.1
-    },
-    {
-     "n": "Prosecco",
-     "mm": 286.9
-    },
-    {
-     "n": "Sgonico-Zgonik",
-     "mm": 286.1
+     "mm": 278.9
     },
     {
      "n": "San Volfango",
-     "mm": 282.9
+     "mm": 270.7
     },
     {
-     "n": "San Pelagio",
-     "mm": 273.4
+     "n": "Prosecco",
+     "mm": 264.3
+    },
+    {
+     "n": "Sgonico-Zgonik",
+     "mm": 263.7
+    },
+    {
+     "n": "Fossalon",
+     "mm": 259.3
     }
    ]
   },
   "30": {
-   "media": 172.9,
+   "media": 173,
    "giorni": 30,
-   "stazioni": 137,
-   "primo": "2026-11-01",
-   "ultimo": "2026-11-30",
+   "stazioni": 136,
+   "primo": "2026-11-02",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Prosecco",
@@ -120,6 +120,7 @@
   }
  },
  "serie": [
+  0,
   0.1,
   0.1,
   0.1,
@@ -148,15 +149,14 @@
   0,
   0.1,
   0,
-  0,
-  0.2
+  0
  ],
- "serieDa": "2026-11-30",
+ "serieDa": "2026-12-01",
  "zone": [
   {
    "s": "val-d-aupa",
    "n": "Val d'Aupa",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
    "m7": 42.1,
    "m30": 148,
@@ -167,10 +167,10 @@
   {
    "s": "val-settimana",
    "n": "Val Settimana",
-   "ultimo": "2026-11-30",
-   "m1": 0.5,
-   "m7": 52.1,
-   "m30": 142.8,
+   "ultimo": "2026-12-01",
+   "m1": 0.4,
+   "m7": 52.3,
+   "m30": 143.2,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "val-chiarso",
    "n": "Val Chiarsò",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
    "m7": 13.1,
-   "m30": 85.1,
+   "m30": 84.6,
    "p1": false,
    "p7": true,
    "p30": true
@@ -189,10 +189,10 @@
   {
    "s": "carnia",
    "n": "Carnia",
-   "ultimo": "2026-11-30",
-   "m1": 0.1,
-   "m7": 32.6,
-   "m30": 92.5,
+   "ultimo": "2026-12-01",
+   "m1": 0,
+   "m7": 32.4,
+   "m30": 92.4,
    "p1": true,
    "p7": true,
    "p30": true
@@ -200,10 +200,10 @@
   {
    "s": "val-rio-del-lago",
    "n": "Val Rio del Lago",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
-   "m7": 18.4,
-   "m30": 125.3,
+   "m7": 18.3,
+   "m30": 124.3,
    "p1": false,
    "p7": true,
    "p30": true
@@ -211,10 +211,10 @@
   {
    "s": "val-raccolana",
    "n": "Val Raccolana",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
    "m7": 13.4,
-   "m30": 113.5,
+   "m30": 100.6,
    "p1": false,
    "p7": true,
    "p30": true
@@ -222,10 +222,10 @@
   {
    "s": "val-resia",
    "n": "Val Resia",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
    "m7": 25.7,
-   "m30": 105.9,
+   "m30": 105.8,
    "p1": false,
    "p7": true,
    "p30": true
@@ -233,10 +233,10 @@
   {
    "s": "val-pesarina",
    "n": "Val Pesarina",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
    "m7": 19.7,
-   "m30": 66.3,
+   "m30": 65.9,
    "p1": false,
    "p7": true,
    "p30": true
@@ -244,21 +244,21 @@
   {
    "s": "gran-monte",
    "n": "Gran Monte",
-   "ultimo": "2026-11-30",
-   "m1": 0.2,
-   "m7": 49.1,
+   "ultimo": "2026-12-01",
+   "m1": 0,
+   "m7": 48.9,
    "m30": 219.6,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "valle-del-but",
    "n": "Valle del But",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
    "m7": 24.6,
-   "m30": 96.4,
+   "m30": 96.2,
    "p1": false,
    "p7": true,
    "p30": true

@@ -1,130 +1,130 @@
 {
  "regione": "piemonte",
- "generato": "2026-12-01T21:41:27.436Z",
+ "generato": "2026-12-02T04:15:59.017Z",
  "periodi": {
   "1": {
-   "media": 0.2,
+   "media": 0.1,
    "giorni": 1,
-   "stazioni": 278,
-   "primo": "2026-11-30",
-   "ultimo": "2026-11-30",
+   "stazioni": 279,
+   "primo": "2026-12-01",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Vinadio S. Bernolfo (Cuneo)",
      "nb": "Vinadio S. Bernolfo",
-     "mm": 8
+     "mm": 4.6
     },
     {
-     "n": "Colle Bercia (Torino)",
-     "nb": "Colle Bercia",
-     "mm": 5.8
+     "n": "Colle Lombarda (Cuneo)",
+     "nb": "Colle Lombarda",
+     "mm": 3
+    },
+    {
+     "n": "Formazza (Verbano-Cusio-Ossola)",
+     "nb": "Formazza",
+     "mm": 3
+    },
+    {
+     "n": "Bielmonte (Biella)",
+     "nb": "Bielmonte",
+     "mm": 2.6
     },
     {
      "n": "Colle Dell'Agnello (Cuneo)",
      "nb": "Colle Dell'Agnello",
-     "mm": 4.6
-    },
-    {
-     "n": "Alpe Veglia (Verbano-Cusio-Ossola)",
-     "nb": "Alpe Veglia",
-     "mm": 4.2
-    },
-    {
-     "n": "Prà Catinat (Torino)",
-     "nb": "Prà Catinat",
-     "mm": 4
+     "mm": 2.6
     }
    ]
   },
   "7": {
-   "media": 22.5,
+   "media": 20,
    "giorni": 7,
    "stazioni": 278,
-   "primo": "2026-11-24",
-   "ultimo": "2026-11-30",
+   "primo": "2026-11-25",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Fraconalto (Alessandria)",
      "nb": "Fraconalto",
-     "mm": 73.4
+     "mm": 68.4
+    },
+    {
+     "n": "Piani di Carrega (Alessandria)",
+     "nb": "Piani di Carrega",
+     "mm": 65.6
     },
     {
      "n": "Bric Castellaro (Alessandria)",
      "nb": "Bric Castellaro",
-     "mm": 67.2
-    },
-    {
-     "n": "Piani di Carrega (Alessandria)",
-     "nb": "Piani di Carrega",
-     "mm": 66.4
-    },
-    {
-     "n": "Capanne Marcarolo (Alessandria)",
-     "nb": "Capanne Marcarolo",
-     "mm": 64.2
+     "mm": 64
     },
     {
      "n": "Sardigliano (Alessandria)",
      "nb": "Sardigliano",
-     "mm": 63
+     "mm": 61.2
+    },
+    {
+     "n": "Arquata Scrivia (Alessandria)",
+     "nb": "Arquata Scrivia",
+     "mm": 60.8
     }
    ]
   },
   "20": {
-   "media": 73.2,
+   "media": 72.7,
    "giorni": 20,
    "stazioni": 283,
-   "primo": "2026-11-11",
-   "ultimo": "2026-11-30",
+   "primo": "2026-11-12",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Fraconalto (Alessandria)",
      "nb": "Fraconalto",
-     "mm": 192.6
+     "mm": 188.2
     },
     {
      "n": "Piani di Carrega (Alessandria)",
      "nb": "Piani di Carrega",
-     "mm": 188.7
+     "mm": 186.9
     },
     {
      "n": "Valdieri (Cuneo)",
      "nb": "Valdieri",
-     "mm": 175.2
+     "mm": 166.4
     },
     {
      "n": "Roccaforte Ligure (Alessandria)",
      "nb": "Roccaforte Ligure",
-     "mm": 164.8
+     "mm": 161
     },
     {
      "n": "Caldirola (Alessandria)",
      "nb": "Caldirola",
-     "mm": 163.8
+     "mm": 160.2
     }
    ]
   },
   "30": {
-   "media": 106.7,
+   "media": 105.8,
    "giorni": 30,
    "stazioni": 282,
-   "primo": "2026-11-01",
-   "ultimo": "2026-11-30",
+   "primo": "2026-11-02",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Valdieri (Cuneo)",
      "nb": "Valdieri",
-     "mm": 268.1
+     "mm": 264.1
     },
     {
      "n": "Fraconalto (Alessandria)",
      "nb": "Fraconalto",
-     "mm": 251
+     "mm": 251.2
     },
     {
      "n": "Piaggia (Cuneo)",
      "nb": "Piaggia",
-     "mm": 247.7
+     "mm": 247.5
     },
     {
      "n": "Piani di Carrega (Alessandria)",
@@ -134,12 +134,13 @@
     {
      "n": "Vinadio S. Bernolfo (Cuneo)",
      "nb": "Vinadio S. Bernolfo",
-     "mm": 230.2
+     "mm": 234.6
     }
    ]
   }
  },
  "serie": [
+  0.1,
   0.2,
   0.2,
   0.3,
@@ -168,18 +169,17 @@
   10.1,
   6.9,
   0.1,
-  0.1,
-  1.1
+  0.1
  ],
- "serieDa": "2026-11-30",
+ "serieDa": "2026-12-01",
  "zone": [
   {
    "s": "val-d-ala",
    "n": "Val d'Ala",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0.3,
-   "m7": 21.2,
-   "m30": 103.9,
+   "m7": 18.4,
+   "m30": 101.5,
    "p1": true,
    "p7": true,
    "p30": true
@@ -187,10 +187,10 @@
   {
    "s": "valle-sessera",
    "n": "Valle Sessera",
-   "ultimo": "2026-11-30",
-   "m1": 0.8,
+   "ultimo": "2026-12-01",
+   "m1": 0.7,
    "m7": 21.7,
-   "m30": 85.8,
+   "m30": 86.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -198,21 +198,21 @@
   {
    "s": "valle-vermenagna",
    "n": "Valle Vermenagna",
-   "ultimo": "2026-11-30",
-   "m1": 0,
-   "m7": 22.4,
-   "m30": 152.1,
-   "p1": false,
+   "ultimo": "2026-12-01",
+   "m1": 0.1,
+   "m7": 19.4,
+   "m30": 142.5,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "valle-di-viu",
    "n": "Valle di Viù",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
-   "m7": 21.4,
-   "m30": 107.1,
+   "m7": 17.6,
+   "m30": 105.7,
    "p1": false,
    "p7": true,
    "p30": true
@@ -220,9 +220,9 @@
   {
    "s": "val-borbera",
    "n": "Val Borbera",
-   "ultimo": "2026-11-30",
-   "m1": 0,
-   "m7": 59.9,
+   "ultimo": "2026-12-01",
+   "m1": 0.1,
+   "m7": 57.1,
    "m30": 176.8,
    "p1": true,
    "p7": true,
@@ -231,10 +231,10 @@
   {
    "s": "valle-po",
    "n": "Valle Po",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0.1,
-   "m7": 16.9,
-   "m30": 110,
+   "m7": 14.5,
+   "m30": 104.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -242,10 +242,10 @@
   {
    "s": "val-mastallone",
    "n": "Val Mastallone",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
-   "m7": 23.6,
-   "m30": 73.5,
+   "m7": 22.2,
+   "m30": 73.4,
    "p1": false,
    "p7": true,
    "p30": true
@@ -253,21 +253,21 @@
   {
    "s": "val-loana",
    "n": "Val Loana",
-   "ultimo": "2026-11-30",
-   "m1": 0,
-   "m7": 20.7,
+   "ultimo": "2026-12-01",
+   "m1": 0.1,
+   "m7": 20,
    "m30": 59,
-   "p1": false,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "valle-germanasca",
    "n": "Valle Germanasca",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0.3,
-   "m7": 20.2,
-   "m30": 129.3,
+   "m7": 17.8,
+   "m30": 125.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -275,11 +275,11 @@
   {
    "s": "val-clarea",
    "n": "Val Clarea",
-   "ultimo": "2026-11-30",
-   "m1": 0.1,
-   "m7": 18.9,
-   "m30": 119.1,
-   "p1": true,
+   "ultimo": "2026-12-01",
+   "m1": 0,
+   "m7": 15.4,
+   "m30": 117.5,
+   "p1": false,
    "p7": true,
    "p30": true
   }

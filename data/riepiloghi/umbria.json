@@ -1,24 +1,24 @@
 {
  "regione": "umbria",
- "generato": "2026-12-02T03:33:43.191Z",
+ "generato": "2026-12-02T04:15:59.020Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
-   "stazioni": 72,
-   "primo": "2026-11-30",
-   "ultimo": "2026-11-30",
+   "stazioni": 73,
+   "primo": "2026-12-01",
+   "ultimo": "2026-12-01",
    "top": [
     {
-     "n": "Forca Canapine",
-     "mm": 0.4
-    },
-    {
-     "n": "Moiano",
+     "n": "Carestello Meteo",
      "mm": 0.2
     },
     {
-     "n": "Norcia",
+     "n": "Cascia",
+     "mm": 0.2
+    },
+    {
+     "n": "Trestina",
      "mm": 0.2
     },
     {
@@ -32,15 +32,15 @@
    ]
   },
   "7": {
-   "media": 37.6,
+   "media": 37.3,
    "giorni": 7,
    "stazioni": 73,
-   "primo": "2026-11-24",
-   "ultimo": "2026-11-30",
+   "primo": "2026-11-25",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Monte Cucco",
-     "mm": 83.4
+     "mm": 83.2
     },
     {
      "n": "Torre dell'Olmo",
@@ -48,24 +48,24 @@
     },
     {
      "n": "Armenzano",
-     "mm": 74.2
+     "mm": 73.8
     },
     {
      "n": "Gualdo Tadino",
-     "mm": 73.4
+     "mm": 73
     },
     {
      "n": "Branca",
-     "mm": 70.8
+     "mm": 70.6
     }
    ]
   },
   "20": {
-   "media": 157.4,
+   "media": 157.1,
    "giorni": 20,
    "stazioni": 73,
-   "primo": "2026-11-11",
-   "ultimo": "2026-11-30",
+   "primo": "2026-11-12",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Monteleone di Spoleto",
@@ -73,15 +73,15 @@
     },
     {
      "n": "Castagnacupa",
-     "mm": 244.3
+     "mm": 243.9
     },
     {
      "n": "Ancaiano",
-     "mm": 242.7
+     "mm": 242.5
     },
     {
      "n": "Armenzano",
-     "mm": 241.6
+     "mm": 241.4
     },
     {
      "n": "Nocera Umbra",
@@ -90,36 +90,37 @@
    ]
   },
   "30": {
-   "media": 193.6,
+   "media": 187.5,
    "giorni": 30,
    "stazioni": 73,
-   "primo": "2026-11-01",
-   "ultimo": "2026-11-30",
+   "primo": "2026-11-02",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Monte Cucco",
-     "mm": 349.1
+     "mm": 341.5
     },
     {
      "n": "Scheggia",
-     "mm": 336.2
-    },
-    {
-     "n": "Torre dell'Olmo",
-     "mm": 295.9
+     "mm": 297.8
     },
     {
      "n": "Monteleone di Spoleto",
      "mm": 288.6
     },
     {
+     "n": "Armenzano",
+     "mm": 283.2
+    },
+    {
      "n": "Nocera Umbra",
-     "mm": 285.4
+     "mm": 279
     }
    ]
   }
  },
  "serie": [
+  0,
   0,
   0,
   1.8,
@@ -148,18 +149,17 @@
   0,
   0,
   0,
-  2.7,
-  6.2
+  2.7
  ],
- "serieDa": "2026-11-30",
+ "serieDa": "2026-12-01",
  "zone": [
   {
    "s": "valtiberina",
    "n": "Valtiberina",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
    "m7": 40,
-   "m30": 248.4,
+   "m30": 213.1,
    "p1": false,
    "p7": true,
    "p30": true
@@ -167,21 +167,21 @@
   {
    "s": "valnerina",
    "n": "Valnerina",
-   "ultimo": "2026-11-30",
-   "m1": 0,
-   "m7": 25.6,
-   "m30": 217.8,
-   "p1": false,
+   "ultimo": "2026-12-01",
+   "m1": 0.1,
+   "m7": 25.4,
+   "m30": 217.9,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "monti-amerini",
    "n": "Monti Amerini",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
-   "m7": 37.6,
-   "m30": 209.6,
+   "m7": 37.4,
+   "m30": 209.4,
    "p1": false,
    "p7": true,
    "p30": true

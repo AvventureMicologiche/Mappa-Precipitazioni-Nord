@@ -1,75 +1,75 @@
 {
  "regione": "calabria",
- "generato": "2026-12-02T03:33:43.192Z",
+ "generato": "2026-12-02T04:15:59.024Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 1.3,
    "giorni": 1,
-   "stazioni": 139,
-   "primo": "2026-11-30",
-   "ultimo": "2026-11-30",
+   "stazioni": 138,
+   "primo": "2026-12-01",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Longobucco",
-     "mm": 4.6
+     "mm": 33.4
+    },
+    {
+     "n": "Cropalati",
+     "mm": 27
+    },
+    {
+     "n": "Acri",
+     "mm": 20.2
+    },
+    {
+     "n": "Pietrastorta",
+     "mm": 10.8
     },
     {
      "n": "Cecita",
-     "mm": 3.8
-    },
-    {
-     "n": "S.Nicola dell'Alto",
-     "mm": 3.4
-    },
-    {
-     "n": "Monte Curcio-Camigl.",
-     "mm": 2
-    },
-    {
-     "n": "Savelli",
-     "mm": 1.2
+     "mm": 10.4
     }
    ]
   },
   "7": {
-   "media": 29.8,
+   "media": 30,
    "giorni": 7,
    "stazioni": 139,
-   "primo": "2026-11-24",
-   "ultimo": "2026-11-30",
+   "primo": "2026-11-25",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Punta Stilo",
-     "mm": 91
+     "mm": 86.4
     },
     {
      "n": "Montalto Uffugo",
-     "mm": 79.8
-    },
-    {
-     "n": "Stignano",
-     "mm": 77.2
+     "mm": 78.2
     },
     {
      "n": "Roccella Jonica",
-     "mm": 76.6
+     "mm": 76.4
     },
     {
      "n": "Bagnara Calabra",
-     "mm": 72
+     "mm": 72.8
+    },
+    {
+     "n": "Monte Scrisi",
+     "mm": 72.6
     }
    ]
   },
   "20": {
-   "media": 52.5,
+   "media": 53.8,
    "giorni": 20,
    "stazioni": 139,
-   "primo": "2026-11-11",
-   "ultimo": "2026-11-30",
+   "primo": "2026-11-12",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Mormanno",
-     "mm": 240.6
+     "mm": 241
     },
     {
      "n": "Laino Borgo",
@@ -90,36 +90,37 @@
    ]
   },
   "30": {
-   "media": 104.5,
+   "media": 96.9,
    "giorni": 30,
    "stazioni": 139,
-   "primo": "2026-11-01",
-   "ultimo": "2026-11-30",
+   "primo": "2026-11-02",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Mormanno",
-     "mm": 319
+     "mm": 295
     },
     {
      "n": "Laino Borgo",
-     "mm": 280.3
-    },
-    {
-     "n": "Papasidero",
-     "mm": 254.1
+     "mm": 263.1
     },
     {
      "n": "San Sosti",
-     "mm": 246.5
+     "mm": 232.7
+    },
+    {
+     "n": "Papasidero",
+     "mm": 228.3
     },
     {
      "n": "Campo Tenese",
-     "mm": 229.5
+     "mm": 217.1
     }
    ]
   }
  },
  "serie": [
+  1.3,
   0.1,
   0.7,
   8.8,
@@ -148,29 +149,28 @@
   0.1,
   1.7,
   1.4,
-  31.6,
-  9
+  31.6
  ],
- "serieDa": "2026-11-30",
+ "serieDa": "2026-12-01",
  "zone": [
   {
    "s": "serre-calabresi",
    "n": "Serre calabresi",
-   "ultimo": "2026-11-30",
-   "m1": 0.1,
-   "m7": 30.9,
-   "m30": 103.8,
-   "p1": true,
+   "ultimo": "2026-12-01",
+   "m1": 0,
+   "m7": 26.1,
+   "m30": 94.4,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "sila-grande",
    "n": "Sila Grande",
-   "ultimo": "2026-11-30",
-   "m1": 0.9,
-   "m7": 15.8,
-   "m30": 108.7,
+   "ultimo": "2026-12-01",
+   "m1": 2.3,
+   "m7": 18,
+   "m30": 104.3,
    "p1": true,
    "p7": true,
    "p30": true

@@ -1,115 +1,115 @@
 {
  "regione": "veneto",
- "generato": "2026-12-02T03:33:43.190Z",
+ "generato": "2026-12-02T04:15:59.019Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
    "stazioni": 164,
-   "primo": "2026-11-30",
-   "ultimo": "2026-11-30",
+   "primo": "2026-12-01",
+   "ultimo": "2026-12-01",
    "top": [
     {
-     "n": "Adria - Bellombra (RO)",
-     "nb": "Adria - Bellombra",
-     "mm": 0
-    },
-    {
-     "n": "Agna (PD)",
-     "nb": "Agna",
-     "mm": 0
-    },
-    {
-     "n": "Agordo (BL)",
-     "nb": "Agordo",
-     "mm": 0
-    },
-    {
-     "n": "Arcole (VR)",
-     "nb": "Arcole",
-     "mm": 0
+     "n": "Lonigo (VI)",
+     "nb": "Lonigo",
+     "mm": 0.6
     },
     {
      "n": "Auronzo (BL)",
      "nb": "Auronzo",
-     "mm": 0
+     "mm": 0.4
+    },
+    {
+     "n": "Buttapietra (VR)",
+     "nb": "Buttapietra",
+     "mm": 0.2
+    },
+    {
+     "n": "Castelnuovo del Garda (VR)",
+     "nb": "Castelnuovo del Garda",
+     "mm": 0.2
+    },
+    {
+     "n": "La Guarda (Cesiomaggiore) (BL)",
+     "nb": "La Guarda (Cesiomaggiore)",
+     "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 36.6,
+   "media": 36.1,
    "giorni": 7,
    "stazioni": 164,
-   "primo": "2026-11-24",
-   "ultimo": "2026-11-30",
+   "primo": "2026-11-25",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Passo Santa Caterina (Valdagno) (VI)",
      "nb": "Passo Santa Caterina (Valdagno)",
-     "mm": 84.1
+     "mm": 83.7
     },
     {
      "n": "Bibione (VE)",
      "nb": "Bibione",
-     "mm": 72.4
+     "mm": 69.8
     },
     {
      "n": "Rifugio la Guardia (Recoaro Terme) (VI)",
      "nb": "Rifugio la Guardia (Recoaro Terme)",
-     "mm": 70.4
+     "mm": 69.6
     },
     {
      "n": "Valdagno (VI)",
      "nb": "Valdagno",
-     "mm": 66.4
+     "mm": 66.2
     },
     {
      "n": "Turcati (Recoaro Terme) (VI)",
      "nb": "Turcati (Recoaro Terme)",
-     "mm": 64.8
+     "mm": 64.2
     }
    ]
   },
   "20": {
-   "media": 119.2,
+   "media": 113.2,
    "giorni": 20,
    "stazioni": 164,
-   "primo": "2026-11-11",
-   "ultimo": "2026-11-30",
+   "primo": "2026-11-12",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Bibione (VE)",
      "nb": "Bibione",
-     "mm": 208.8
+     "mm": 196.8
     },
     {
      "n": "Eraclea - Torre di Fine (VE)",
      "nb": "Eraclea - Torre di Fine",
-     "mm": 204.8
+     "mm": 192.4
     },
     {
      "n": "Lugugnana (Portogruaro) (VE)",
      "nb": "Lugugnana (Portogruaro)",
-     "mm": 193.2
+     "mm": 182
     },
     {
      "n": "Faedo (Cinto Euganeo) (PD)",
      "nb": "Faedo (Cinto Euganeo)",
-     "mm": 181
+     "mm": 166.4
     },
     {
-     "n": "Teolo (PD)",
-     "nb": "Teolo",
-     "mm": 179.8
+     "n": "Passo Santa Caterina (Valdagno) (VI)",
+     "nb": "Passo Santa Caterina (Valdagno)",
+     "mm": 162.5
     }
    ]
   },
   "30": {
-   "media": 133.9,
+   "media": 133.3,
    "giorni": 30,
    "stazioni": 164,
-   "primo": "2026-11-01",
-   "ultimo": "2026-11-30",
+   "primo": "2026-11-02",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Bibione (VE)",
@@ -143,6 +143,7 @@
   0,
   0,
   0,
+  0,
   0.3,
   26.9,
   9.2,
@@ -168,18 +169,17 @@
   0,
   0,
   0,
-  0,
-  0.6
+  0
  ],
- "serieDa": "2026-11-30",
+ "serieDa": "2026-12-01",
  "zone": [
   {
    "s": "val-d-astico",
    "n": "Val d'Astico",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
-   "m7": 45.4,
-   "m30": 107.8,
+   "m7": 45.2,
+   "m30": 107.7,
    "p1": false,
    "p7": true,
    "p30": true
@@ -187,10 +187,10 @@
   {
    "s": "val-gallina",
    "n": "Val Gallina",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
-   "m7": 36,
-   "m30": 123.4,
+   "m7": 35.9,
+   "m30": 121.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -198,7 +198,7 @@
   {
    "s": "comelico",
    "n": "Comelico",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
    "m7": 23.5,
    "m30": 69.1,
@@ -209,18 +209,18 @@
   {
    "s": "val-canale",
    "n": "Val Canale",
-   "ultimo": "2026-11-30",
-   "m1": 0,
-   "m7": 56.7,
-   "m30": 140.9,
-   "p1": false,
+   "ultimo": "2026-12-01",
+   "m1": 0.1,
+   "m7": 56.3,
+   "m30": 140.3,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "colli-asolani",
    "n": "Colli Asolani",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
    "m7": 46.3,
    "m30": 115.2,
@@ -231,10 +231,10 @@
   {
    "s": "valbelluna",
    "n": "Valbelluna",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
    "m7": 44.4,
-   "m30": 118.8,
+   "m30": 118.2,
    "p1": false,
    "p7": true,
    "p30": true
@@ -242,7 +242,7 @@
   {
    "s": "valle-del-boite",
    "n": "Valle del Boite",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
    "m7": 20.6,
    "m30": 65.7,

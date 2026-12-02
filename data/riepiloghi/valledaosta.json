@@ -1,17 +1,25 @@
 {
  "regione": "valledaosta",
- "generato": "2026-12-01T21:41:27.436Z",
+ "generato": "2026-12-02T04:15:59.018Z",
  "periodi": {
   "1": {
-   "media": 0,
+   "media": 0.1,
    "giorni": 1,
-   "stazioni": 60,
-   "primo": "2026-11-30",
-   "ultimo": "2026-11-30",
+   "stazioni": 61,
+   "primo": "2026-12-01",
+   "ultimo": "2026-12-01",
    "top": [
     {
+     "n": "Valtournenche - Lago Goillet",
+     "mm": 2.8
+    },
+    {
+     "n": "Gressoney-Saint-Jean - lago di Seebna",
+     "mm": 0.9
+    },
+    {
      "n": "Aosta - Mont-Fleury",
-     "mm": 0
+     "mm": 0.2
     },
     {
      "n": "Arvier - Chamençon",
@@ -20,81 +28,73 @@
     {
      "n": "Arvier - Cooperativa Enfer",
      "mm": 0
-    },
-    {
-     "n": "Ayas - Alpe Aventine",
-     "mm": 0
-    },
-    {
-     "n": "Ayas - Champoluc",
-     "mm": 0
     }
    ]
   },
   "7": {
-   "media": 10.3,
+   "media": 7.8,
    "giorni": 7,
    "stazioni": 61,
-   "primo": "2026-11-24",
-   "ultimo": "2026-11-30",
+   "primo": "2026-11-25",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Courmayeur - Mont de la Saxe",
-     "mm": 23.6
-    },
-    {
-     "n": "Pré-Saint-Didier - Plan Praz",
-     "mm": 22.8
+     "mm": 19.2
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 22
+     "mm": 17.4
     },
     {
      "n": "Champorcher - Rifugio Dondena",
-     "mm": 21.8
+     "mm": 17.2
     },
     {
-     "n": "Courmayeur - Dolonne",
-     "mm": 20
+     "n": "Pré-Saint-Didier - Plan Praz",
+     "mm": 16.8
+    },
+    {
+     "n": "Courmayeur - Ferrachet",
+     "mm": 16.2
     }
    ]
   },
   "20": {
-   "media": 105.4,
+   "media": 102.5,
    "giorni": 20,
-   "stazioni": 63,
-   "primo": "2026-11-11",
-   "ultimo": "2026-11-30",
+   "stazioni": 62,
+   "primo": "2026-11-12",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Courmayeur - Ferrachet",
-     "mm": 262.3
+     "mm": 253.9
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 253.8
-    },
-    {
-     "n": "Pré-Saint-Didier - Plan Praz",
-     "mm": 249.9
+     "mm": 251.2
     },
     {
      "n": "Courmayeur - Mont de la Saxe",
-     "mm": 249.7
+     "mm": 245.5
+    },
+    {
+     "n": "Pré-Saint-Didier - Plan Praz",
+     "mm": 244.3
     },
     {
      "n": "Courmayeur - Dolonne",
-     "mm": 213.2
+     "mm": 208.8
     }
    ]
   },
   "30": {
-   "media": 123.6,
+   "media": 124.4,
    "giorni": 30,
-   "stazioni": 64,
-   "primo": "2026-11-01",
-   "ultimo": "2026-11-30",
+   "stazioni": 63,
+   "primo": "2026-11-02",
+   "ultimo": "2026-12-01",
    "top": [
     {
      "n": "Courmayeur - Ferrachet",
@@ -106,11 +106,11 @@
     },
     {
      "n": "Pré-Saint-Didier - Plan Praz",
-     "mm": 290.4
+     "mm": 290.1
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 280.3
+     "mm": 279.4
     },
     {
      "n": "Courmayeur - Dolonne",
@@ -120,6 +120,7 @@
   }
  },
  "serie": [
+  0.1,
   0,
   0,
   0,
@@ -148,17 +149,16 @@
   6.9,
   1,
   0.2,
-  0,
-  0.2
+  0
  ],
- "serieDa": "2026-11-30",
+ "serieDa": "2026-12-01",
  "zone": [
   {
    "s": "vallone-di-san-grato",
    "n": "Vallone di San Grato",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
-   "m7": 10.6,
+   "m7": 7.9,
    "m30": 58.2,
    "p1": false,
    "p7": true,
@@ -167,10 +167,10 @@
   {
    "s": "vallone-di-champdepraz",
    "n": "Vallone di Champdepraz",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
-   "m7": 9.2,
-   "m30": 67.7,
+   "m7": 6.1,
+   "m30": 67.6,
    "p1": false,
    "p7": true,
    "p30": true
@@ -178,9 +178,9 @@
   {
    "s": "valle-del-gran-san-bernardo",
    "n": "Valle del Gran San Bernardo",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
-   "m7": 6.9,
+   "m7": 4.8,
    "m30": 119.1,
    "p1": false,
    "p7": true,
@@ -189,9 +189,9 @@
   {
    "s": "valle-di-champorcher",
    "n": "Valle di Champorcher",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "m1": 0,
-   "m7": 15.1,
+   "m7": 11.3,
    "m30": 63.1,
    "p1": false,
    "p7": true,
