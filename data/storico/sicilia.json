@@ -2,7 +2,7 @@
  "regione": "sicilia",
  "nome": "Sicilia",
  "frontiera": "2026-07-19",
- "fine": "2026-11-30",
+ "fine": "2026-12-01",
  "zone": [
   {
    "slug": "valle-del-fitalia",
@@ -288,7 +288,62 @@
     "lat": 37.9186,
     "lon": 14.9578
    }
+  },
+  {
+   "mese": "2026-12",
+   "dal": "2026-12-01",
+   "al": "2026-12-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 411,
+   "media": 3.8,
+   "giorniPioggia": 1,
+   "giornoPiovoso": {
+    "g": "2026-12-01",
+    "mm": 3.8
+   },
+   "top": [
+    {
+     "n": "Solarino",
+     "p": null,
+     "mm": 75.5
+    },
+    {
+     "n": "Siracusa SIAS",
+     "p": null,
+     "mm": 53.6
+    },
+    {
+     "n": "Carlentini Nord",
+     "p": null,
+     "mm": 51.9
+    },
+    {
+     "n": "Lentini Diga R2",
+     "p": null,
+     "mm": 45.7
+    },
+    {
+     "n": "Cozzo su Cola",
+     "p": null,
+     "mm": 41.1
+    }
+   ],
+   "province": null,
+   "zone": {
+    "valle-del-fitalia": 6.1,
+    "nebrodi": 4.9
+   },
+   "record": {
+    "n": "Solarino",
+    "p": null,
+    "g": "2026-12-01",
+    "mm": 75.5,
+    "lat": 37.0911,
+    "lon": 15.1325
+   }
   }
  ],
- "aggiornato": "2026-12-01"
+ "aggiornato": "2026-12-02"
 }

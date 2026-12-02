@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-11-30",
+ "fine": "2026-12-01",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -549,7 +549,79 @@
     "lat": 44.5919,
     "lon": 8.8797
    }
+  },
+  {
+   "mese": "2026-12",
+   "dal": "2026-12-01",
+   "al": "2026-12-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 279,
+   "media": 0.1,
+   "giorniPioggia": 0,
+   "giornoPiovoso": {
+    "g": "2026-12-01",
+    "mm": 0.1
+   },
+   "top": [
+    {
+     "n": "VINADIO S. BERNOLFO",
+     "p": "Cuneo",
+     "mm": 4.6
+    },
+    {
+     "n": "COLLE LOMBARDA",
+     "p": "Cuneo",
+     "mm": 3
+    },
+    {
+     "n": "FORMAZZA",
+     "p": "Verbano-Cusio-Ossola",
+     "mm": 3
+    },
+    {
+     "n": "BIELMONTE",
+     "p": "Biella",
+     "mm": 2.6
+    },
+    {
+     "n": "COLLE DELL'AGNELLO",
+     "p": "Cuneo",
+     "mm": 2.6
+    }
+   ],
+   "province": {
+    "Cuneo": 0.2,
+    "Torino": 0.1,
+    "Vercelli": 0,
+    "Verbano-Cusio-Ossola": 0.2,
+    "Alessandria": 0,
+    "Asti": 0,
+    "Novara": 0.1,
+    "Biella": 0.3
+   },
+   "zone": {
+    "val-d-ala": 0.3,
+    "valle-sessera": 0.7,
+    "valle-vermenagna": 0.1,
+    "valle-di-viu": 0,
+    "val-borbera": 0.1,
+    "valle-po": 0.1,
+    "val-mastallone": 0,
+    "val-loana": 0.1,
+    "valle-germanasca": 0.3,
+    "val-clarea": 0
+   },
+   "record": {
+    "n": "VINADIO S. BERNOLFO",
+    "p": "Cuneo",
+    "g": "2026-12-01",
+    "mm": 4.6,
+    "lat": 44.2617,
+    "lon": 7.0439
+   }
   }
  ],
- "aggiornato": "2026-12-01"
+ "aggiornato": "2026-12-02"
 }

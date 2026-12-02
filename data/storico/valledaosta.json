@@ -2,7 +2,7 @@
  "regione": "valledaosta",
  "nome": "Valle d'Aosta",
  "frontiera": "2026-07-16",
- "fine": "2026-11-30",
+ "fine": "2026-12-01",
  "zone": [
   {
    "slug": "vallone-di-san-grato",
@@ -306,7 +306,64 @@
     "lat": 45.7664,
     "lon": 6.8383
    }
+  },
+  {
+   "mese": "2026-12",
+   "dal": "2026-12-01",
+   "al": "2026-12-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 61,
+   "media": 0.1,
+   "giorniPioggia": 0,
+   "giornoPiovoso": {
+    "g": "2026-12-01",
+    "mm": 0.1
+   },
+   "top": [
+    {
+     "n": "Valtournenche - Lago Goillet",
+     "p": null,
+     "mm": 2.8
+    },
+    {
+     "n": "Gressoney-Saint-Jean - lago di Seebna",
+     "p": null,
+     "mm": 0.9
+    },
+    {
+     "n": "Aosta - Mont-Fleury",
+     "p": null,
+     "mm": 0.2
+    },
+    {
+     "n": "Arvier - Chamençon",
+     "p": null,
+     "mm": 0
+    },
+    {
+     "n": "Arvier - Cooperativa Enfer",
+     "p": null,
+     "mm": 0
+    }
+   ],
+   "province": null,
+   "zone": {
+    "vallone-di-san-grato": 0,
+    "vallone-di-champdepraz": 0,
+    "valle-del-gran-san-bernardo": 0,
+    "valle-di-champorcher": 0
+   },
+   "record": {
+    "n": "Valtournenche - Lago Goillet",
+    "p": null,
+    "g": "2026-12-01",
+    "mm": 2.8,
+    "lat": 45.9313,
+    "lon": 7.6627
+   }
   }
  ],
- "aggiornato": "2026-12-01"
+ "aggiornato": "2026-12-02"
 }

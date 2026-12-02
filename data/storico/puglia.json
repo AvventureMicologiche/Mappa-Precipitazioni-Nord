@@ -2,7 +2,7 @@
  "regione": "puglia",
  "nome": "Puglia",
  "frontiera": "2026-07-19",
- "fine": "2026-11-30",
+ "fine": "2026-12-01",
  "zone": [],
  "mesi": [
   {
@@ -264,7 +264,59 @@
     "lat": 41.3098,
     "lon": 15.191
    }
+  },
+  {
+   "mese": "2026-12",
+   "dal": "2026-12-01",
+   "al": "2026-12-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 126,
+   "media": 2.5,
+   "giorniPioggia": 1,
+   "giornoPiovoso": {
+    "g": "2026-12-01",
+    "mm": 2.5
+   },
+   "top": [
+    {
+     "n": "Otranto",
+     "p": null,
+     "mm": 20.8
+    },
+    {
+     "n": "Minervino di Lecce",
+     "p": null,
+     "mm": 17.8
+    },
+    {
+     "n": "Carpino",
+     "p": null,
+     "mm": 15.8
+    },
+    {
+     "n": "Sannicandro Garganico",
+     "p": null,
+     "mm": 14.6
+    },
+    {
+     "n": "Cagnano Varano",
+     "p": null,
+     "mm": 14.4
+    }
+   ],
+   "province": null,
+   "zone": {},
+   "record": {
+    "n": "Otranto",
+    "p": null,
+    "g": "2026-12-01",
+    "mm": 20.8,
+    "lat": 40.1198,
+    "lon": 18.4762
+   }
   }
  ],
- "aggiornato": "2026-12-01"
+ "aggiornato": "2026-12-02"
 }

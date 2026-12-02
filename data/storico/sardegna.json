@@ -2,7 +2,7 @@
  "regione": "sardegna",
  "nome": "Sardegna",
  "frontiera": "2026-07-19",
- "fine": "2026-11-30",
+ "fine": "2026-12-01",
  "zone": [],
  "mesi": [
   {
@@ -264,7 +264,59 @@
     "lat": 40.9936,
     "lon": 9.6319
    }
+  },
+  {
+   "mese": "2026-12",
+   "dal": "2026-12-01",
+   "al": "2026-12-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 92,
+   "media": 0.2,
+   "giorniPioggia": 0,
+   "giornoPiovoso": {
+    "g": "2026-12-01",
+    "mm": 0.2
+   },
+   "top": [
+    {
+     "n": "Siniscola",
+     "p": null,
+     "mm": 11
+    },
+    {
+     "n": "Monte Petrosu",
+     "p": null,
+     "mm": 1
+    },
+    {
+     "n": "Lula",
+     "p": null,
+     "mm": 0.6
+    },
+    {
+     "n": "Mamone",
+     "p": null,
+     "mm": 0.6
+    },
+    {
+     "n": "San Priamo",
+     "p": null,
+     "mm": 0.6
+    }
+   ],
+   "province": null,
+   "zone": {},
+   "record": {
+    "n": "Siniscola",
+    "p": null,
+    "g": "2026-12-01",
+    "mm": 11,
+    "lat": 40.5694,
+    "lon": 9.6975
+   }
   }
  ],
- "aggiornato": "2026-12-01"
+ "aggiornato": "2026-12-02"
 }

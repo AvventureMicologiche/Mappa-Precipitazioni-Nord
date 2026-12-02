@@ -2,7 +2,7 @@
  "regione": "marche",
  "nome": "Marche",
  "frontiera": "2026-07-13",
- "fine": "2026-11-30",
+ "fine": "2026-12-01",
  "zone": [
   {
    "slug": "montefeltro",
@@ -297,7 +297,63 @@
     "lat": 42.7778,
     "lon": 13.2955
    }
+  },
+  {
+   "mese": "2026-12",
+   "dal": "2026-12-01",
+   "al": "2026-12-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 105,
+   "media": 0,
+   "giorniPioggia": 0,
+   "giornoPiovoso": {
+    "g": "2026-12-01",
+    "mm": 0
+   },
+   "top": [
+    {
+     "n": "Acqualagna",
+     "p": null,
+     "mm": 0
+    },
+    {
+     "n": "Agugliano",
+     "p": null,
+     "mm": 0
+    },
+    {
+     "n": "Amandola",
+     "p": null,
+     "mm": 0
+    },
+    {
+     "n": "Ancona Torrette",
+     "p": null,
+     "mm": 0
+    },
+    {
+     "n": "Appignano",
+     "p": null,
+     "mm": 0
+    }
+   ],
+   "province": null,
+   "zone": {
+    "montefeltro": 0,
+    "val-di-bove": 0,
+    "monti-sibillini": 0
+   },
+   "record": {
+    "n": "Umito",
+    "p": null,
+    "g": "2026-12-01",
+    "mm": 0,
+    "lat": 42.7374,
+    "lon": 13.4066
+   }
   }
  ],
- "aggiornato": "2026-12-01"
+ "aggiornato": "2026-12-02"
 }

@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-11-30",
+ "fine": "2026-12-01",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -514,7 +514,92 @@
     "lat": 44.135,
     "lon": 10.197
    }
+  },
+  {
+   "mese": "2026-12",
+   "dal": "2026-12-01",
+   "al": "2026-12-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 373,
+   "media": 0,
+   "giorniPioggia": 0,
+   "giornoPiovoso": {
+    "g": "2026-12-01",
+    "mm": 0
+   },
+   "top": [
+    {
+     "n": "Passo Radici",
+     "p": "LU",
+     "mm": 2.2
+    },
+    {
+     "n": "Lido di Camaiore",
+     "p": "LU",
+     "mm": 0.4
+    },
+    {
+     "n": "Abbadia S. Salvatore",
+     "p": "SI",
+     "mm": 0.2
+    },
+    {
+     "n": "Alpe di Poti",
+     "p": "AR",
+     "mm": 0.2
+    },
+    {
+     "n": "Badia Agnano",
+     "p": "AR",
+     "mm": 0.2
+    }
+   ],
+   "province": {
+    "Carrara-Massa": 0,
+    "Pisa": 0,
+    "Arezzo": 0.1,
+    "Siena": 0,
+    "Firenze": 0,
+    "Prato": 0,
+    "Pistoia": 0,
+    "Livorno": 0,
+    "Grosseto": 0,
+    "Lucca": 0.1
+   },
+   "zone": {
+    "val-di-magra": 0,
+    "lunigiana": 0,
+    "garfagnana": 0.2,
+    "stretti-di-giaredo": 0.1,
+    "mugello": 0,
+    "casentino": 0,
+    "calvana": 0,
+    "val-di-luce": 0,
+    "val-d-orcia": 0,
+    "valdinievole": 0,
+    "alpe-di-poti": 0,
+    "colline-metallifere": 0,
+    "alpi-apuane": 0,
+    "valdarno": 0,
+    "media-valle-del-serchio": 0,
+    "valdelsa": 0,
+    "candalla": 0,
+    "colline-metallifere-grossetane": 0,
+    "monte-pisano": 0,
+    "colline-livornesi": 0,
+    "val-di-merse": 0
+   },
+   "record": {
+    "n": "Passo Radici",
+    "p": "LU",
+    "g": "2026-12-01",
+    "mm": 2.2,
+    "lat": 44.21,
+    "lon": 10.489
+   }
   }
  ],
- "aggiornato": "2026-12-01"
+ "aggiornato": "2026-12-02"
 }

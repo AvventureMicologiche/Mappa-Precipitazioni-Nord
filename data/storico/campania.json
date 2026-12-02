@@ -2,7 +2,7 @@
  "regione": "campania",
  "nome": "Campania",
  "frontiera": "2026-07-19",
- "fine": "2026-11-30",
+ "fine": "2026-12-01",
  "zone": [
   {
    "slug": "monti-lattari",
@@ -306,7 +306,64 @@
     "lat": 40.6964,
     "lon": 14.6456
    }
+  },
+  {
+   "mese": "2026-12",
+   "dal": "2026-12-01",
+   "al": "2026-12-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 173,
+   "media": 0.5,
+   "giorniPioggia": 0,
+   "giornoPiovoso": {
+    "g": "2026-12-01",
+    "mm": 0.5
+   },
+   "top": [
+    {
+     "n": "Bagnoli Irpino",
+     "p": null,
+     "mm": 12.4
+    },
+    {
+     "n": "S.Bartolomeo METEO",
+     "p": null,
+     "mm": 5.4
+    },
+    {
+     "n": "Ofanto a Monticchio",
+     "p": null,
+     "mm": 5
+    },
+    {
+     "n": "Montella METEO",
+     "p": null,
+     "mm": 4.8
+    },
+    {
+     "n": "Bisaccia",
+     "p": null,
+     "mm": 4.6
+    }
+   ],
+   "province": null,
+   "zone": {
+    "monti-lattari": 0,
+    "cilento": 0,
+    "valle-caudina": 1,
+    "monti-del-partenio": 1.1
+   },
+   "record": {
+    "n": "Bagnoli Irpino",
+    "p": null,
+    "g": "2026-12-01",
+    "mm": 12.4,
+    "lat": 40.8306,
+    "lon": 15.0722
+   }
   }
  ],
- "aggiornato": "2026-12-01"
+ "aggiornato": "2026-12-02"
 }

@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-11-30",
+ "fine": "2026-12-01",
  "zone": [
   {
    "slug": "val-grigna",
@@ -941,7 +941,87 @@
     "lat": 45.51829,
     "lon": 10.50612
    }
+  },
+  {
+   "mese": "2026-12",
+   "dal": "2026-12-01",
+   "al": "2026-12-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 250,
+   "media": 0.2,
+   "giorniPioggia": 0,
+   "giornoPiovoso": {
+    "g": "2026-12-01",
+    "mm": 0.2
+   },
+   "top": [
+    {
+     "n": "Valdisotto Val Pola RTU 004/5",
+     "p": "SO",
+     "mm": 4.4
+    },
+    {
+     "n": "Carona Lago Fregabolgia",
+     "p": "BG",
+     "mm": 3.8
+    },
+    {
+     "n": "Val Masino Merdarola",
+     "p": "SO",
+     "mm": 3.8
+    },
+    {
+     "n": "Lanzada Campo Franscia RTU 120",
+     "p": "SO",
+     "mm": 3.6
+    },
+    {
+     "n": "Lanzada Palù",
+     "p": "SO",
+     "mm": 3.2
+    }
+   ],
+   "province": {
+    "Sondrio": 0.4,
+    "Varese": 0.1,
+    "Lecco": 0.1,
+    "Lodi": 0,
+    "Brescia": 0,
+    "Bergamo": 0.2,
+    "Cremona": 0,
+    "Pavia": 0.1,
+    "Milano": 0,
+    "Como": 0,
+    "Monza": 0.1,
+    "Mantova": 0.1
+   },
+   "zone": {
+    "val-grigna": 0,
+    "valle-sabbia": 0.1,
+    "val-trompia": 0.1,
+    "val-brembana": 0.1,
+    "val-sedornia": 0,
+    "val-cavargna": 0,
+    "val-serina": 0,
+    "valmalenco": 0,
+    "valsassina": 0,
+    "monte-san-giorgio": 0.1,
+    "valle-dei-ratti": 0.1,
+    "val-paisco": 0,
+    "valle-san-giacomo": 0,
+    "val-veddasca": 0
+   },
+   "record": {
+    "n": "Valdisotto Val Pola RTU 004/5",
+    "p": "SO",
+    "g": "2026-12-01",
+    "mm": 4.4,
+    "lat": 46.38355,
+    "lon": 10.3303
+   }
   }
  ],
- "aggiornato": "2026-12-01"
+ "aggiornato": "2026-12-02"
 }

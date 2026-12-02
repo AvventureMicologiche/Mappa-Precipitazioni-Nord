@@ -2,7 +2,7 @@
  "regione": "altoadige",
  "nome": "Alto Adige",
  "frontiera": "2026-05-22",
- "fine": "2026-11-30",
+ "fine": "2026-12-01",
  "zone": [
   {
    "slug": "monte-di-mezzo",
@@ -398,7 +398,62 @@
     "lat": 46.796512,
     "lon": 11.088276
    }
+  },
+  {
+   "mese": "2026-12",
+   "dal": "2026-12-01",
+   "al": "2026-12-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 58,
+   "media": 0,
+   "giorniPioggia": 0,
+   "giornoPiovoso": {
+    "g": "2026-12-01",
+    "mm": 0
+   },
+   "top": [
+    {
+     "n": "Bronzolo",
+     "p": null,
+     "mm": 0.1
+    },
+    {
+     "n": "Ora",
+     "p": null,
+     "mm": 0.1
+    },
+    {
+     "n": "Alta Val Martello",
+     "p": null,
+     "mm": 0
+    },
+    {
+     "n": "Anterselva di Sopra",
+     "p": null,
+     "mm": 0
+    },
+    {
+     "n": "Barbiano Colma",
+     "p": null,
+     "mm": 0
+    }
+   ],
+   "province": null,
+   "zone": {
+    "monte-di-mezzo": 0,
+    "val-di-tires": 0
+   },
+   "record": {
+    "n": "Bronzolo",
+    "p": null,
+    "g": "2026-12-01",
+    "mm": 0.1,
+    "lat": 46.406479,
+    "lon": 11.311066
+   }
   }
  ],
- "aggiornato": "2026-12-01"
+ "aggiornato": "2026-12-02"
 }

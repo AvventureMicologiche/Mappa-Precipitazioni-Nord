@@ -2,7 +2,7 @@
  "regione": "liguria",
  "nome": "Liguria",
  "frontiera": "2026-05-15",
- "fine": "2026-11-30",
+ "fine": "2026-12-01",
  "zone": [
   {
    "slug": "valle-dei-campassi",
@@ -508,7 +508,72 @@
     "lat": 44.1075,
     "lon": 10.0108
    }
+  },
+  {
+   "mese": "2026-12",
+   "dal": "2026-12-01",
+   "al": "2026-12-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 194,
+   "media": 0,
+   "giorniPioggia": 0,
+   "giornoPiovoso": {
+    "g": "2026-12-01",
+    "mm": 0
+   },
+   "top": [
+    {
+     "n": "Brugnato",
+     "p": null,
+     "mm": 1.2
+    },
+    {
+     "n": "Monte Settepani",
+     "p": null,
+     "mm": 0.6
+    },
+    {
+     "n": "Pratomollo",
+     "p": null,
+     "mm": 0.4
+    },
+    {
+     "n": "Borgomaro",
+     "p": null,
+     "mm": 0.2
+    },
+    {
+     "n": "Borgonuovo",
+     "p": null,
+     "mm": 0.2
+    }
+   ],
+   "province": null,
+   "zone": {
+    "valle-dei-campassi": 0,
+    "val-bormida": 0.1,
+    "val-varenna": 0.1,
+    "val-neva": 0,
+    "terra-brigasca": 0,
+    "riviera-di-levante": 0,
+    "val-bisagno": 0,
+    "val-cichero": 0,
+    "val-di-vara": 0,
+    "val-d-aveto": 0.1,
+    "val-varatella": 0.1,
+    "val-roia": 0.2
+   },
+   "record": {
+    "n": "Brugnato",
+    "p": null,
+    "g": "2026-12-01",
+    "mm": 1.2,
+    "lat": 44.2313,
+    "lon": 9.7155
+   }
   }
  ],
- "aggiornato": "2026-12-01"
+ "aggiornato": "2026-12-02"
 }

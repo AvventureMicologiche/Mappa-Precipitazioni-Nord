@@ -2,7 +2,7 @@
  "regione": "lazio",
  "nome": "Lazio",
  "frontiera": "2026-07-06",
- "fine": "2026-11-30",
+ "fine": "2026-12-01",
  "zone": [
   {
    "slug": "piana-del-cavaliere",
@@ -333,7 +333,67 @@
     "lat": 41.4067,
     "lon": 13.4406
    }
+  },
+  {
+   "mese": "2026-12",
+   "dal": "2026-12-01",
+   "al": "2026-12-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 207,
+   "media": 0.1,
+   "giorniPioggia": 0,
+   "giornoPiovoso": {
+    "g": "2026-12-01",
+    "mm": 0.1
+   },
+   "top": [
+    {
+     "n": "Amatrice",
+     "p": null,
+     "mm": 5.9
+    },
+    {
+     "n": "Sasso Furbara",
+     "p": null,
+     "mm": 2.6
+    },
+    {
+     "n": "Santa Severa",
+     "p": null,
+     "mm": 1.6
+    },
+    {
+     "n": "Allumiere",
+     "p": null,
+     "mm": 1.4
+    },
+    {
+     "n": "Isola Sacra",
+     "p": null,
+     "mm": 1.2
+    }
+   ],
+   "province": null,
+   "zone": {
+    "piana-del-cavaliere": 0,
+    "monti-prenestini": 0,
+    "sabina": 0,
+    "vallonina": 0,
+    "monti-cantari": 0,
+    "monti-reatini": 0.1,
+    "monti-sabini": 0
+   },
+   "record": {
+    "n": "Amatrice",
+    "p": null,
+    "g": "2026-12-01",
+    "mm": 5.9,
+    "lat": 42.6296,
+    "lon": 13.2946
+   }
   }
  ],
- "aggiornato": "2026-12-01"
+ "aggiornato": "2026-12-02"
 }

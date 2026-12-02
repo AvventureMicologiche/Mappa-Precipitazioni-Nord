@@ -2,7 +2,7 @@
  "regione": "friuli",
  "nome": "Friuli Venezia Giulia",
  "frontiera": "2026-06-26",
- "fine": "2026-11-30",
+ "fine": "2026-12-01",
  "zone": [
   {
    "slug": "val-d-aupa",
@@ -413,7 +413,70 @@
     "lat": 46.3127,
     "lon": 13.2747
    }
+  },
+  {
+   "mese": "2026-12",
+   "dal": "2026-12-01",
+   "al": "2026-12-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 137,
+   "media": 0,
+   "giorniPioggia": 0,
+   "giornoPiovoso": {
+    "g": "2026-12-01",
+    "mm": 0
+   },
+   "top": [
+    {
+     "n": "Malga Valine",
+     "p": null,
+     "mm": 2.8
+    },
+    {
+     "n": "Prescudin",
+     "p": null,
+     "mm": 0.2
+    },
+    {
+     "n": "Villa Santina T.Degano",
+     "p": null,
+     "mm": 0.2
+    },
+    {
+     "n": "Adegliacco",
+     "p": null,
+     "mm": 0
+    },
+    {
+     "n": "Alesso",
+     "p": null,
+     "mm": 0
+    }
+   ],
+   "province": null,
+   "zone": {
+    "val-d-aupa": 0,
+    "val-settimana": 0.4,
+    "val-chiarso": 0,
+    "carnia": 0,
+    "val-rio-del-lago": 0,
+    "val-raccolana": 0,
+    "val-resia": 0,
+    "val-pesarina": 0,
+    "gran-monte": 0,
+    "valle-del-but": 0
+   },
+   "record": {
+    "n": "Malga Valine",
+    "p": null,
+    "g": "2026-12-01",
+    "mm": 2.8,
+    "lat": 46.2359,
+    "lon": 12.6761
+   }
   }
  ],
- "aggiornato": "2026-12-01"
+ "aggiornato": "2026-12-02"
 }
