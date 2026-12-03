@@ -1,6 +1,14 @@
 name: Rinnovo stagionale delle pagine di paese e di zona
 on:
   workflow_dispatch:
+    # ⚠️ DAL 3/12/2026 (scheda 148) lo lancia anche l'OROLOGIO Cloudflare (sveglia-guardiano), dal 2 al 6 alle 12:20
+    # italiane, con solo_se_manca=1: il cron qui sotto e' saltato del tutto il 2/11 e il 2/12. Il lancio a mano, senza
+    # l'input, gira sempre come prima. L'input va tenuto: se sparisce, GitHub rifiuta il lancio dell'orologio (422).
+    inputs:
+      solo_se_manca:
+        description: "1 = salta se questo mese c'e' gia' un giro riuscito (lo passa l'orologio Cloudflare)"
+        required: false
+        default: ''
   schedule:
     # OGNI MESE, il 2 (dal 1/11/2026, scheda 105 bis; prima quattro volte l'anno, il primo di marzo, giugno,
     # settembre e dicembre). Il trimestre veniva dai crediti di Netlify, che col sito su Cloudflare Pages non ci
@@ -40,8 +48,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           EVENTO: ${{ github.event_name }}
+          SOLO_SE_MANCA: ${{ github.event.inputs.solo_se_manca }}
         run: |
-          if [ "$EVENTO" != "schedule" ]; then echo "salta=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          # il cron e il lancio dell'orologio (solo_se_manca=1) guardano il mese; il lancio a mano gira sempre
+          if [ "$EVENTO" != "schedule" ] && [ "$SOLO_SE_MANCA" != "1" ]; then echo "salta=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           gh api "repos/${{ github.repository }}/actions/workflows/rinnova-pagine.yml/runs?per_page=20" > runs.json
           node -e '
             const mese = d => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Rome" }).format(new Date(d)).slice(0, 7);

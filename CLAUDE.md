@@ -193,6 +193,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - Il fungo di gennaio, bianchetto e nero pregiato (28/11, 144 ter): le specie le sceglie lui
 - L'orologio del telefono indietro e il guasto delle pagine funghi (29/11, 146 bis): 15 minuti di tolleranza
 - Le pagine paese indicizzate da mesi e senza clic tolte (29/11, 147): mai quelle non indicizzate
+- Il rinnovo mensile lo lancia l'orologio Cloudflare (3/12, 148): dal 2 al 6 alle 12:20, solo se manca
 
 ### `CLAUDE-previsioni.md`: le previsioni meteo
 

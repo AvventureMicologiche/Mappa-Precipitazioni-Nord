@@ -1470,3 +1470,21 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
   dell'anagrafe dei giorni e l'ottavo delle righe di `italia.json`; in mappa niente «vai alla scheda».
 - `_redirects`: 301 alla regione funghi. ⚠️ Il rinnovo rifà tutte le pagine: si toglie solo da `paesi-tolti.json`, mai solo
   la cartella. Pagine paese e zone rifatte per intero il 29/11 (e con loro esce `fresco()` della 146 bis).
+
+## Il rinnovo mensile lo lancia l'orologio Cloudflare (3/12/2026, scheda 148)
+
+- Il cron `20 11 2-6 * *` di `rinnova-pagine.yml` e' SALTATO del tutto il 2/11 e il 2/12 (nessun giro creato). Il 2/12
+  GitHub ha fatto partire 41 giri programmati su 50 in tutto il repo, con 5-12 ore di ritardo (piemonte del 23:15 UTC
+  partito alle 11:34 del giorno dopo): i collector non se ne sono accorti perche' li lancia l'orologio dal 5/10, il
+  rinnovo invece aveva solo il suo cron, uno al giorno. Dal 3 al 6/11 era partito ogni giorno, ~7 ore tardi.
+- Ora l'orologio (`.github/cloudflare/sveglia-guardiano.js`, copia identica in `claudio\cloudflare-sveglia\worker.js`)
+  ha la riga `12:20 rinnova-pagine.yml`, solo i giorni 2-6 del mese (opzione `giorni`, giorno in ora italiana), e lo
+  lancia con `inputs: { solo_se_manca: '1' }`. Il job `gia-fatto` ora guarda il mese anche per quel lancio: dal secondo
+  giorno in poi il giro dell'orologio finisce in pochi secondi. Il lancio a mano (senza input) gira sempre; il cron resta
+  come riserva.
+- ⚠️ L'input `solo_se_manca` DEVE restare dichiarato nel workflow: se sparisce, GitHub risponde 422 al lancio
+  dell'orologio e il rinnovo torna a dipendere dal solo cron. Per lo stesso motivo il workflow va su main PRIMA di
+  pubblicare l'orologio.
+- Prove (scratchpad b9311287): `prova-orologio-rinnovo.mjs`, orologio nuovo contro quello di prima su 9.792 scatti da
+  5 minuti (fine/inizio anno, cambio d'ora di marzo, luglio): l'unica differenza e' il rinnovo dal 2 al 6 alle 12:20,
+  d'inverno e d'estate; `prova-gia-fatto.py`, il job vero con un `gh` finto: 6 casi su 6.

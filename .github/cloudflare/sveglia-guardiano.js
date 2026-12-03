@@ -35,7 +35,9 @@ const MATTINO = ['meteohub.yml', 'svizzera.yml', 'lombardia.yml', 'piemonte.yml'
   'veneto.yml', 'trentino.yml', 'austria.yml', 'francia.yml', 'valledaosta-cf.yml',
   'friuli-osmer.yml', 'ticino.yml', 'emilia.yml', 'toscana.yml', 'altoadige.yml'];
 
-// [ora italiana, workflow, minuti per «GitHub l'ha gia' fatto» (0 = parte sempre)]
+// [ora italiana, workflow, minuti per «GitHub l'ha gia' fatto» (0 = parte sempre), opzioni]
+// opzioni (dal 3/12/2026, facoltative): giorni = solo in quei giorni del mese (italiani); inputs = passati al
+// workflow_dispatch, e il workflow DEVE dichiararli (se no GitHub risponde 422 e il lancio non parte).
 const TABELLA = [
   // ── chiusure serali: SEMPRE, piu' tentativi, l'ultimo il piu' vicino a mezzanotte
   ['22:40', ['toscana.yml'], 0],
@@ -73,6 +75,11 @@ const TABELLA = [
   // 11:45 e non prima: ARPAE completa la giornata entro le 11, e i controlli guardano ieri. Il workflow salta da
   // se' il giro del cron se oggi uno e' gia' riuscito; qui si salta se GitHub l'ha fatto nelle ultime 10 ore.
   ['11:45', ['alert-fonti.yml'], 600],
+  // ── il rinnovo mensile delle pagine di paese e di zona (3/12/2026, scheda 148). Il suo cron di GitHub (11:20 UTC,
+  // dal 2 al 6) e' SALTATO il 2/11 e il 2/12: il 2/12 GitHub ha fatto partire 41 giri programmati su 50, con 5-12 ore
+  // di ritardo, e il rinnovo ne ha uno solo al giorno. Qui dal 2 al 6 alle 12:20; `solo_se_manca` fa saltare il giro
+  // al job `gia-fatto` del workflow se questo mese ce n'e' gia' uno riuscito (il lancio a mano, senza, gira sempre).
+  ['12:20', ['rinnova-pagine.yml'], 60, { giorni: [2, 3, 4, 5, 6], inputs: { solo_se_manca: '1' } }],
 ];
 
 const H = (env) => ({
@@ -88,11 +95,15 @@ export function oraItaliana(d) {
     minute: '2-digit', hourCycle: 'h23' }).format(d);
 }
 
-// Gli orari della tabella che cadono in questo giro da 5 minuti.
+export function giornoItaliano(d) {
+  return Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Rome', day: 'numeric' }).format(d));
+}
+
+// Gli orari della tabella che cadono in questo giro da 5 minuti (e, se la riga li dice, in questo giorno del mese).
 export function daFare(quando) {
   const t = new Date(Math.floor(quando.getTime() / 300000) * 300000);   // arrotonda ai 5'
-  const hhmm = oraItaliana(t);
-  return TABELLA.filter(r => r[0] === hhmm);
+  const hhmm = oraItaliana(t), gg = giornoItaliano(t);
+  return TABELLA.filter(r => r[0] === hhmm && (!r[3] || !r[3].giorni || r[3].giorni.includes(gg)));
 }
 
 // GitHub l'ha gia' fatto? (in coda, in corso, o partito da meno di `min` minuti)
@@ -108,10 +119,10 @@ async function giaFatto(env, wf, min, adesso, fetchFn) {
   return null;
 }
 
-async function lancia(env, wf, fetchFn) {
+async function lancia(env, wf, fetchFn, inputs) {
   for (let tentativo = 1; tentativo <= 3; tentativo++) {
     const r = await fetchFn(`https://api.github.com/repos/${REPO}/actions/workflows/${wf}/dispatches`, {
-      method: 'POST', headers: H(env), body: JSON.stringify({ ref: 'main' }),
+      method: 'POST', headers: H(env), body: JSON.stringify(inputs ? { ref: 'main', inputs } : { ref: 'main' }),
     });
     if (r.status === 204) return 'lanciato';
     const testo = await r.text();
@@ -124,11 +135,11 @@ async function lancia(env, wf, fetchFn) {
 export async function giro(env, quando, fetchFn = fetch) {
   const righe = daFare(quando);
   const esito = [];
-  for (const [hhmm, wfs, saltaSe] of righe) {
+  for (const [hhmm, wfs, saltaSe, opz] of righe) {
     for (const wf of wfs) {
       let perche = null;
       if (saltaSe > 0) { try { perche = await giaFatto(env, wf, saltaSe, quando, fetchFn); } catch (e) { perche = null; } }
-      const r = perche ? `saltato: ${perche}` : await lancia(env, wf, fetchFn);
+      const r = perche ? `saltato: ${perche}` : await lancia(env, wf, fetchFn, opz && opz.inputs);
       esito.push(`${hhmm} ${wf}: ${r}`);
       console.log(`${hhmm} ${wf}: ${r}`);
     }
@@ -142,7 +153,8 @@ export default {
   },
   // aprire l'indirizzo del worker NON lancia niente: dice solo che c'e' e cosa farebbe
   async fetch() {
-    const righe = TABELLA.map(r => `${r[0]}  ${r[1].join(', ')}${r[2] ? `  (salta se GitHub l'ha fatto negli ultimi ${r[2]}')` : '  (sempre)'}`);
+    const righe = TABELLA.map(r => `${r[0]}  ${r[1].join(', ')}${r[2] ? `  (salta se GitHub l'ha fatto negli ultimi ${r[2]}')` : '  (sempre)'}` +
+      (r[3] && r[3].giorni ? `  solo i giorni ${r[3].giorni.join(', ')} del mese` : ''));
     return new Response('orologio dei collector attivo (ora italiana)\n\n' + righe.join('\n') + '\n');
   },
 };
