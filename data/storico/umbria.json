@@ -2,7 +2,7 @@
  "regione": "umbria",
  "nome": "Umbria",
  "frontiera": "2026-07-13",
- "fine": "2026-12-01",
+ "fine": "2026-12-02",
  "zone": [
   {
    "slug": "valtiberina",
@@ -301,20 +301,30 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-01",
+   "al": "2026-12-02",
    "intero": false,
-   "giorni": 1,
+   "giorni": 2,
    "stimati": 0,
-   "stazioni": 73,
-   "media": 0,
+   "stazioni": 72,
+   "media": 0.1,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-01",
+    "g": "2026-12-02",
     "mm": 0
    },
    "top": [
     {
      "n": "Carestello Meteo",
+     "p": null,
+     "mm": 0.4
+    },
+    {
+     "n": "Trestina",
+     "p": null,
+     "mm": 0.4
+    },
+    {
+     "n": "Bevagna",
      "p": null,
      "mm": 0.2
     },
@@ -324,36 +334,26 @@
      "mm": 0.2
     },
     {
-     "n": "Trestina",
+     "n": "Compignano",
      "p": null,
      "mm": 0.2
-    },
-    {
-     "n": "Allerona",
-     "p": null,
-     "mm": 0
-    },
-    {
-     "n": "Amelia",
-     "p": null,
-     "mm": 0
     }
    ],
    "province": null,
    "zone": {
     "valtiberina": 0,
-    "valnerina": 0.1,
+    "valnerina": 0.2,
     "monti-amerini": 0
    },
    "record": {
-    "n": "Cascia",
+    "n": "Monteleone di Spoleto",
     "p": null,
-    "g": "2026-12-01",
+    "g": "2026-12-02",
     "mm": 0.2,
-    "lat": 42.7164,
-    "lon": 13.0311
+    "lat": 42.6467,
+    "lon": 12.9489
    }
   }
  ],
- "aggiornato": "2026-12-02"
+ "aggiornato": "2026-12-03"
 }

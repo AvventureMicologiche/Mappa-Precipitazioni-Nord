@@ -2,7 +2,7 @@
  "regione": "emilia",
  "nome": "Emilia-Romagna",
  "frontiera": "2026-05-03",
- "fine": "2026-12-01",
+ "fine": "2026-12-02",
  "zone": [
   {
    "slug": "valle-del-carlone",
@@ -457,61 +457,61 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-01",
+   "al": "2026-12-02",
    "intero": false,
-   "giorni": 1,
+   "giorni": 2,
    "stimati": 0,
-   "stazioni": 309,
-   "media": 0,
+   "stazioni": 301,
+   "media": 0.1,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-01",
-    "mm": 0
+    "g": "2026-12-02",
+    "mm": 0.1
    },
    "top": [
     {
      "n": "Passo delle Radici",
      "p": null,
-     "mm": 2.2
+     "mm": 3.6
+    },
+    {
+     "n": "Lago Scaffaiolo",
+     "p": null,
+     "mm": 3.4
     },
     {
      "n": "Marra",
      "p": null,
-     "mm": 0.4
+     "mm": 1
     },
     {
-     "n": "Porretta Terme",
+     "n": "Selva Ferriere",
      "p": null,
-     "mm": 0.3
-    },
-    {
-     "n": "Albareto Parma",
-     "p": null,
-     "mm": 0.2
+     "mm": 0.6
     },
     {
      "n": "Cafragna",
      "p": null,
-     "mm": 0.2
+     "mm": 0.4
     }
    ],
    "province": null,
    "zone": {
     "valle-del-carlone": 0,
-    "alta-val-d-enza": 0,
-    "val-trebbia": 0,
-    "val-nure": 0,
+    "alta-val-d-enza": 0.1,
+    "val-trebbia": 0.1,
+    "val-nure": 0.1,
     "val-di-taro": 0,
     "romagna-toscana": 0,
     "val-d-enza": 0.1
    },
    "record": {
-    "n": "Passo delle Radici",
+    "n": "Lago Scaffaiolo",
     "p": null,
-    "g": "2026-12-01",
-    "mm": 2.2,
-    "lat": 44.2098,
-    "lon": 10.4886
+    "g": "2026-12-02",
+    "mm": 3.4,
+    "lat": 44.1192,
+    "lon": 10.809
    }
   }
  ],

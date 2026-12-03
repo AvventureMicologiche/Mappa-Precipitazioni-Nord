@@ -2,7 +2,7 @@
  "regione": "sardegna",
  "nome": "Sardegna",
  "frontiera": "2026-07-19",
- "fine": "2026-12-01",
+ "fine": "2026-12-02",
  "zone": [],
  "mesi": [
   {
@@ -268,42 +268,42 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-01",
+   "al": "2026-12-02",
    "intero": false,
-   "giorni": 1,
+   "giorni": 2,
    "stimati": 0,
    "stazioni": 92,
-   "media": 0.2,
+   "media": 0.6,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-01",
-    "mm": 0.2
+    "g": "2026-12-02",
+    "mm": 0.4
    },
    "top": [
     {
      "n": "Siniscola",
      "p": null,
-     "mm": 11
-    },
-    {
-     "n": "Monte Petrosu",
-     "p": null,
-     "mm": 1
-    },
-    {
-     "n": "Lula",
-     "p": null,
-     "mm": 0.6
-    },
-    {
-     "n": "Mamone",
-     "p": null,
-     "mm": 0.6
+     "mm": 12
     },
     {
      "n": "San Priamo",
      "p": null,
-     "mm": 0.6
+     "mm": 5.4
+    },
+    {
+     "n": "Orosei",
+     "p": null,
+     "mm": 5.2
+    },
+    {
+     "n": "Baunei",
+     "p": null,
+     "mm": 4.4
+    },
+    {
+     "n": "Flumini Uri a S.Vito",
+     "p": null,
+     "mm": 3.4
     }
    ],
    "province": null,
@@ -318,5 +318,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-02"
+ "aggiornato": "2026-12-03"
 }

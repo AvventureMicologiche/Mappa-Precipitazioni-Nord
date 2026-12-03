@@ -2,7 +2,7 @@
  "regione": "marche",
  "nome": "Marche",
  "frontiera": "2026-07-13",
- "fine": "2026-12-01",
+ "fine": "2026-12-02",
  "zone": [
   {
    "slug": "montefeltro",
@@ -301,40 +301,40 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-01",
+   "al": "2026-12-02",
    "intero": false,
-   "giorni": 1,
+   "giorni": 2,
    "stimati": 0,
-   "stazioni": 105,
+   "stazioni": 104,
    "media": 0,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-01",
+    "g": "2026-12-02",
     "mm": 0
    },
    "top": [
     {
+     "n": "Pintura di Bolognola",
+     "p": null,
+     "mm": 1
+    },
+    {
+     "n": "Monte Carpegna",
+     "p": null,
+     "mm": 0.8
+    },
+    {
+     "n": "Cantiano",
+     "p": null,
+     "mm": 0.2
+    },
+    {
+     "n": "Serravalle di Chienti",
+     "p": null,
+     "mm": 0.1
+    },
+    {
      "n": "Acqualagna",
-     "p": null,
-     "mm": 0
-    },
-    {
-     "n": "Agugliano",
-     "p": null,
-     "mm": 0
-    },
-    {
-     "n": "Amandola",
-     "p": null,
-     "mm": 0
-    },
-    {
-     "n": "Ancona Torrette",
-     "p": null,
-     "mm": 0
-    },
-    {
-     "n": "Appignano",
      "p": null,
      "mm": 0
     }
@@ -342,18 +342,18 @@
    "province": null,
    "zone": {
     "montefeltro": 0,
-    "val-di-bove": 0,
+    "val-di-bove": 0.1,
     "monti-sibillini": 0
    },
    "record": {
-    "n": "Umito",
+    "n": "Pintura di Bolognola",
     "p": null,
-    "g": "2026-12-01",
-    "mm": 0,
-    "lat": 42.7374,
-    "lon": 13.4066
+    "g": "2026-12-02",
+    "mm": 1,
+    "lat": 42.9911,
+    "lon": 13.2392
    }
   }
  ],
- "aggiornato": "2026-12-02"
+ "aggiornato": "2026-12-03"
 }

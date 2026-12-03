@@ -2,7 +2,7 @@
  "regione": "calabria",
  "nome": "Calabria",
  "frontiera": "2026-07-19",
- "fine": "2026-12-01",
+ "fine": "2026-12-02",
  "zone": [
   {
    "slug": "serre-calabresi",
@@ -292,12 +292,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-01",
+   "al": "2026-12-02",
    "intero": false,
-   "giorni": 1,
+   "giorni": 2,
    "stimati": 0,
    "stazioni": 138,
-   "media": 1.3,
+   "media": 1.5,
    "giorniPioggia": 1,
    "giornoPiovoso": {
     "g": "2026-12-01",
@@ -317,23 +317,23 @@
     {
      "n": "Acri",
      "p": null,
-     "mm": 20.2
+     "mm": 20.4
     },
     {
      "n": "Pietrastorta",
      "p": null,
-     "mm": 10.8
+     "mm": 11.8
     },
     {
      "n": "Cecita",
      "p": null,
-     "mm": 10.4
+     "mm": 10.6
     }
    ],
    "province": null,
    "zone": {
     "serre-calabresi": 0,
-    "sila-grande": 2.3
+    "sila-grande": 2.5
    },
    "record": {
     "n": "Longobucco",
@@ -345,5 +345,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-02"
+ "aggiornato": "2026-12-03"
 }

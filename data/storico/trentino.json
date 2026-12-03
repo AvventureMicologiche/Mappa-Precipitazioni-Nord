@@ -2,7 +2,7 @@
  "regione": "trentino",
  "nome": "Trentino",
  "frontiera": "2026-05-16",
- "fine": "2026-12-01",
+ "fine": "2026-12-02",
  "zone": [
   {
    "slug": "valle-del-chiese",
@@ -446,40 +446,40 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-01",
+   "al": "2026-12-02",
    "intero": false,
-   "giorni": 1,
+   "giorni": 2,
    "stimati": 0,
    "stazioni": 103,
    "media": 0,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-01",
+    "g": "2026-12-02",
     "mm": 0
    },
    "top": [
+    {
+     "n": "Passo Brocon",
+     "p": null,
+     "mm": 1.4
+    },
+    {
+     "n": "Pergine Valsugana",
+     "p": null,
+     "mm": 1.4
+    },
     {
      "n": "Passo Pian Delle Fugazze",
      "p": null,
      "mm": 0.4
     },
     {
-     "n": "Pergine Valsugana",
-     "p": null,
-     "mm": 0.2
-    },
-    {
      "n": "Val Genova (Malga Caret)",
      "p": null,
-     "mm": 0.2
+     "mm": 0.4
     },
     {
      "n": "Ala (Maso Le Pozze)",
-     "p": null,
-     "mm": 0
-    },
-    {
-     "n": "Ala (Ronchi)",
      "p": null,
      "mm": 0
     }
@@ -494,14 +494,14 @@
     "valle-dei-laghi": 0
    },
    "record": {
-    "n": "Passo Pian Delle Fugazze",
+    "n": "Passo Brocon",
     "p": null,
-    "g": "2026-12-01",
-    "mm": 0.4,
-    "lat": 45.758997,
-    "lon": 11.174829
+    "g": "2026-12-02",
+    "mm": 1.4,
+    "lat": 46.116677,
+    "lon": 11.663267
    }
   }
  ],
- "aggiornato": "2026-12-02"
+ "aggiornato": "2026-12-03"
 }

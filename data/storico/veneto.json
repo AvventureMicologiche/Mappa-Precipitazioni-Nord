@@ -2,7 +2,7 @@
  "regione": "veneto",
  "nome": "Veneto",
  "frontiera": "2026-05-05",
- "fine": "2026-12-01",
+ "fine": "2026-12-02",
  "zone": [
   {
    "slug": "val-d-astico",
@@ -513,56 +513,56 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-01",
+   "al": "2026-12-02",
    "intero": false,
-   "giorni": 1,
+   "giorni": 2,
    "stimati": 0,
-   "stazioni": 164,
-   "media": 0,
+   "stazioni": 163,
+   "media": 0.1,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-01",
-    "mm": 0
+    "g": "2026-12-02",
+    "mm": 0.1
    },
    "top": [
     {
-     "n": "Auronzo",
-     "p": "BL",
-     "mm": 0.4
-    },
-    {
-     "n": "Buttapietra",
+     "n": "Caprino Veronese - Platano",
      "p": "VR",
-     "mm": 0.2
+     "mm": 1.2
     },
     {
-     "n": "Castelnuovo del Garda",
+     "n": "Salizzole",
      "p": "VR",
-     "mm": 0.2
+     "mm": 1.2
     },
     {
-     "n": "La Guarda (Cesiomaggiore)",
-     "p": "BL",
-     "mm": 0.2
+     "n": "Peschiera - Dolci",
+     "p": "VR",
+     "mm": 1
     },
     {
-     "n": "Perarolo",
-     "p": "BL",
-     "mm": 0.2
+     "n": "San Bellino",
+     "p": "RO",
+     "mm": 1
+    },
+    {
+     "n": "Treviso",
+     "p": "TV",
+     "mm": 1
     }
    ],
    "province": {
-    "Treviso": 0,
-    "Rovigo": 0,
-    "Verona": 0,
+    "Treviso": 0.1,
+    "Rovigo": 0.1,
+    "Verona": 0.2,
     "Vicenza": 0,
-    "Padova": 0,
+    "Padova": 0.1,
     "Belluno": 0,
     "Venezia": 0
    },
    "zone": {
     "val-d-astico": 0,
-    "val-gallina": 0,
+    "val-gallina": 0.1,
     "comelico": 0,
     "val-canale": 0.1,
     "colli-asolani": 0,
@@ -570,12 +570,12 @@
     "valle-del-boite": 0
    },
    "record": {
-    "n": "Auronzo",
-    "p": "BL",
-    "g": "2026-12-01",
-    "mm": 0.4,
-    "lat": 46.5563,
-    "lon": 12.4259
+    "n": "Salizzole",
+    "p": "VR",
+    "g": "2026-12-02",
+    "mm": 1.2,
+    "lat": 45.2297,
+    "lon": 11.1093
    }
   }
  ],

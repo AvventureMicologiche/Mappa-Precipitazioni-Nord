@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-01",
+ "fine": "2026-12-02",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -553,75 +553,75 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-01",
+   "al": "2026-12-02",
    "intero": false,
-   "giorni": 1,
+   "giorni": 2,
    "stimati": 0,
    "stazioni": 279,
-   "media": 0.1,
+   "media": 0.3,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-01",
-    "mm": 0.1
+    "g": "2026-12-02",
+    "mm": 0.2
    },
    "top": [
     {
      "n": "VINADIO S. BERNOLFO",
      "p": "Cuneo",
-     "mm": 4.6
+     "mm": 11.8
     },
     {
-     "n": "COLLE LOMBARDA",
-     "p": "Cuneo",
-     "mm": 3
+     "n": "COLLE BERCIA",
+     "p": "Torino",
+     "mm": 9
     },
     {
      "n": "FORMAZZA",
      "p": "Verbano-Cusio-Ossola",
-     "mm": 3
+     "mm": 8.4
     },
     {
      "n": "BIELMONTE",
      "p": "Biella",
-     "mm": 2.6
+     "mm": 5.4
     },
     {
-     "n": "COLLE DELL'AGNELLO",
+     "n": "COLLE LOMBARDA",
      "p": "Cuneo",
-     "mm": 2.6
+     "mm": 3.4
     }
    ],
    "province": {
-    "Cuneo": 0.2,
-    "Torino": 0.1,
-    "Vercelli": 0,
-    "Verbano-Cusio-Ossola": 0.2,
-    "Alessandria": 0,
-    "Asti": 0,
+    "Cuneo": 0.4,
+    "Torino": 0.4,
+    "Vercelli": 0.2,
+    "Verbano-Cusio-Ossola": 0.6,
+    "Alessandria": 0.1,
+    "Asti": 0.1,
     "Novara": 0.1,
-    "Biella": 0.3
+    "Biella": 0.6
    },
    "zone": {
-    "val-d-ala": 0.3,
-    "valle-sessera": 0.7,
-    "valle-vermenagna": 0.1,
+    "val-d-ala": 0.7,
+    "valle-sessera": 1.5,
+    "valle-vermenagna": 0.2,
     "valle-di-viu": 0,
     "val-borbera": 0.1,
     "valle-po": 0.1,
     "val-mastallone": 0,
     "val-loana": 0.1,
-    "valle-germanasca": 0.3,
+    "valle-germanasca": 0.7,
     "val-clarea": 0
    },
    "record": {
-    "n": "VINADIO S. BERNOLFO",
-    "p": "Cuneo",
-    "g": "2026-12-01",
-    "mm": 4.6,
-    "lat": 44.2617,
-    "lon": 7.0439
+    "n": "COLLE BERCIA",
+    "p": "Torino",
+    "g": "2026-12-02",
+    "mm": 7.4,
+    "lat": 44.9211,
+    "lon": 6.7831
    }
   }
  ],
- "aggiornato": "2026-12-02"
+ "aggiornato": "2026-12-03"
 }

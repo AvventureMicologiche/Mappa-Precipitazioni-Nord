@@ -2,7 +2,7 @@
  "regione": "lazio",
  "nome": "Lazio",
  "frontiera": "2026-07-06",
- "fine": "2026-12-01",
+ "fine": "2026-12-02",
  "zone": [
   {
    "slug": "piana-del-cavaliere",
@@ -337,9 +337,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-01",
+   "al": "2026-12-02",
    "intero": false,
-   "giorni": 1,
+   "giorni": 2,
    "stimati": 0,
    "stazioni": 207,
    "media": 0.1,
@@ -352,7 +352,7 @@
     {
      "n": "Amatrice",
      "p": null,
-     "mm": 5.9
+     "mm": 6.7
     },
     {
      "n": "Sasso Furbara",
@@ -377,13 +377,13 @@
    ],
    "province": null,
    "zone": {
-    "piana-del-cavaliere": 0,
+    "piana-del-cavaliere": 0.1,
     "monti-prenestini": 0,
     "sabina": 0,
-    "vallonina": 0,
-    "monti-cantari": 0,
+    "vallonina": 0.1,
+    "monti-cantari": 0.1,
     "monti-reatini": 0.1,
-    "monti-sabini": 0
+    "monti-sabini": 0.1
    },
    "record": {
     "n": "Amatrice",
@@ -395,5 +395,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-02"
+ "aggiornato": "2026-12-03"
 }

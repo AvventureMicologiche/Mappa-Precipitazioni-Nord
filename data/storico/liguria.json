@@ -2,7 +2,7 @@
  "regione": "liguria",
  "nome": "Liguria",
  "frontiera": "2026-05-15",
- "fine": "2026-12-01",
+ "fine": "2026-12-02",
  "zone": [
   {
    "slug": "valle-dei-campassi",
@@ -512,42 +512,42 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-01",
+   "al": "2026-12-02",
    "intero": false,
-   "giorni": 1,
+   "giorni": 2,
    "stimati": 0,
    "stazioni": 194,
-   "media": 0,
+   "media": 0.1,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-01",
+    "g": "2026-12-02",
     "mm": 0
    },
    "top": [
+    {
+     "n": "Monte Settepani",
+     "p": null,
+     "mm": 2
+    },
     {
      "n": "Brugnato",
      "p": null,
      "mm": 1.2
     },
     {
-     "n": "Monte Settepani",
+     "n": "Borgomaro",
      "p": null,
      "mm": 0.6
     },
     {
-     "n": "Pratomollo",
+     "n": "S. Margherita Vara",
      "p": null,
-     "mm": 0.4
-    },
-    {
-     "n": "Borgomaro",
-     "p": null,
-     "mm": 0.2
+     "mm": 0.6
     },
     {
      "n": "Borgonuovo",
      "p": null,
-     "mm": 0.2
+     "mm": 0.4
     }
    ],
    "province": null,
@@ -555,25 +555,25 @@
     "valle-dei-campassi": 0,
     "val-bormida": 0.1,
     "val-varenna": 0.1,
-    "val-neva": 0,
+    "val-neva": 0.1,
     "terra-brigasca": 0,
     "riviera-di-levante": 0,
     "val-bisagno": 0,
     "val-cichero": 0,
     "val-di-vara": 0,
     "val-d-aveto": 0.1,
-    "val-varatella": 0.1,
+    "val-varatella": 0.4,
     "val-roia": 0.2
    },
    "record": {
-    "n": "Brugnato",
+    "n": "Monte Settepani",
     "p": null,
-    "g": "2026-12-01",
-    "mm": 1.2,
-    "lat": 44.2313,
-    "lon": 9.7155
+    "g": "2026-12-02",
+    "mm": 1.4,
+    "lat": 44.244,
+    "lon": 8.1958
    }
   }
  ],
- "aggiornato": "2026-12-02"
+ "aggiornato": "2026-12-03"
 }
