@@ -1,125 +1,126 @@
 {
  "regione": "campania",
- "generato": "2026-12-03T02:48:09.694Z",
+ "generato": "2026-12-03T04:15:42.671Z",
  "periodi": {
   "1": {
-   "media": 0.5,
+   "media": 0.1,
    "giorni": 1,
-   "stazioni": 173,
-   "primo": "2026-12-01",
-   "ultimo": "2026-12-01",
+   "stazioni": 170,
+   "primo": "2026-12-02",
+   "ultimo": "2026-12-02",
    "top": [
     {
-     "n": "Bagnoli Irpino",
-     "mm": 12.4
+     "n": "Castelfranco in Miscano",
+     "mm": 2.6
+    },
+    {
+     "n": "Diga Osento",
+     "mm": 1.2
     },
     {
      "n": "S.Bartolomeo METEO",
-     "mm": 5.4
+     "mm": 1
     },
     {
-     "n": "Ofanto a Monticchio",
-     "mm": 5
+     "n": "Andretta",
+     "mm": 0.6
     },
     {
-     "n": "Montella METEO",
-     "mm": 4.8
-    },
-    {
-     "n": "Bisaccia",
-     "mm": 4.6
+     "n": "Ariano Irpino METEO",
+     "mm": 0.6
     }
    ]
   },
   "7": {
-   "media": 75.6,
+   "media": 41,
    "giorni": 7,
-   "stazioni": 173,
-   "primo": "2026-11-25",
-   "ultimo": "2026-12-01",
+   "stazioni": 171,
+   "primo": "2026-11-26",
+   "ultimo": "2026-12-02",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 205.2
-    },
-    {
-     "n": "Ponte Camerelle",
-     "mm": 169.5
-    },
-    {
-     "n": "Cusano Mutri",
-     "mm": 163.3
-    },
-    {
-     "n": "Solofra",
-     "mm": 161.9
+     "mm": 171.7
     },
     {
      "n": "Mercogliano",
-     "mm": 156.1
+     "mm": 109.4
+    },
+    {
+     "n": "Pizzolano",
+     "mm": 97.3
+    },
+    {
+     "n": "Monteforte Irpino",
+     "mm": 93.2
+    },
+    {
+     "n": "Solofra",
+     "mm": 91.9
     }
    ]
   },
   "20": {
-   "media": 173.2,
+   "media": 167.3,
    "giorni": 20,
    "stazioni": 175,
-   "primo": "2026-11-12",
-   "ultimo": "2026-12-01",
+   "primo": "2026-11-13",
+   "ultimo": "2026-12-02",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 530.3
+     "mm": 521.5
     },
     {
      "n": "Tramonti",
-     "mm": 433.6
-    },
-    {
-     "n": "Cusano Mutri",
-     "mm": 422.7
+     "mm": 428
     },
     {
      "n": "Cava Casa Riceri",
-     "mm": 390.5
+     "mm": 384.1
+    },
+    {
+     "n": "Cusano Mutri",
+     "mm": 382.8
     },
     {
      "n": "Bagnoli Irpino",
-     "mm": 381.1
+     "mm": 372.1
     }
    ]
   },
   "30": {
-   "media": 217.4,
+   "media": 186.6,
    "giorni": 30,
    "stazioni": 175,
-   "primo": "2026-11-02",
-   "ultimo": "2026-12-01",
+   "primo": "2026-11-03",
+   "ultimo": "2026-12-02",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 607.8
-    },
-    {
-     "n": "Cusano Mutri",
-     "mm": 491.4
+     "mm": 538.2
     },
     {
      "n": "Tramonti",
-     "mm": 475.1
+     "mm": 443.5
     },
     {
-     "n": "Giffoni Valle Piana",
-     "mm": 434.4
+     "n": "Cusano Mutri",
+     "mm": 436.6
     },
     {
      "n": "Cava Casa Riceri",
-     "mm": 434.2
+     "mm": 409
+    },
+    {
+     "n": "Castiglione del Genovesi",
+     "mm": 391.6
     }
    ]
   }
  },
  "serie": [
+  0.1,
   0.5,
   0.1,
   0.4,
@@ -148,18 +149,17 @@
   5.6,
   0,
   0,
-  1.8,
-  31.1
+  1.8
  ],
- "serieDa": "2026-12-01",
+ "serieDa": "2026-12-02",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-01",
+   "ultimo": "2026-12-02",
    "m1": 0,
-   "m7": 117,
-   "m30": 230.7,
+   "m7": 48.8,
+   "m30": 208.8,
    "p1": false,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-01",
+   "ultimo": "2026-12-02",
    "m1": 0,
-   "m7": 74,
-   "m30": 256.8,
+   "m7": 65.1,
+   "m30": 211.2,
    "p1": false,
    "p7": true,
    "p30": true
@@ -178,21 +178,21 @@
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-01",
-   "m1": 1,
-   "m7": 71.2,
-   "m30": 250.7,
-   "p1": true,
+   "ultimo": "2026-12-02",
+   "m1": 0,
+   "m7": 47,
+   "m30": 188.7,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-01",
-   "m1": 1.1,
-   "m7": 125.6,
-   "m30": 349.2,
+   "ultimo": "2026-12-02",
+   "m1": 0.1,
+   "m7": 89,
+   "m30": 312.4,
    "p1": true,
    "p7": true,
    "p30": true
