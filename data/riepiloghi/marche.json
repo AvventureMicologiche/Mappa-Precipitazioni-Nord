@@ -1,116 +1,116 @@
 {
  "regione": "marche",
- "generato": "2026-12-03T04:15:42.671Z",
+ "generato": "2026-12-04T04:15:44.854Z",
  "periodi": {
   "1": {
-   "media": 0,
+   "media": 0.1,
    "giorni": 1,
-   "stazioni": 102,
-   "primo": "2026-12-02",
-   "ultimo": "2026-12-02",
+   "stazioni": 112,
+   "primo": "2026-12-03",
+   "ultimo": "2026-12-03",
    "top": [
     {
-     "n": "Pintura di Bolognola",
-     "mm": 1
+     "n": "Biscubio",
+     "mm": 0.4
     },
     {
-     "n": "Monte Carpegna",
-     "mm": 0.8
+     "n": "Cesano",
+     "mm": 0.4
     },
     {
-     "n": "Cantiano",
-     "mm": 0.2
+     "n": "Metauro",
+     "mm": 0.4
     },
     {
-     "n": "Serravalle di Chienti",
-     "mm": 0.1
+     "n": "Sant Angelo in Vado",
+     "mm": 0.4
     },
     {
      "n": "Acqualagna",
-     "mm": 0
+     "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 22.5,
+   "media": 10.3,
    "giorni": 7,
    "stazioni": 103,
-   "primo": "2026-11-26",
-   "ultimo": "2026-12-02",
+   "primo": "2026-11-27",
+   "ultimo": "2026-12-03",
    "top": [
     {
      "n": "Campodiegoli",
-     "mm": 59.9
-    },
-    {
-     "n": "Fonte Avellana",
-     "mm": 53
-    },
-    {
-     "n": "Fabriano Centro",
-     "mm": 48.2
-    },
-    {
-     "n": "Esanatoglia2",
-     "mm": 47.2
+     "mm": 39.7
     },
     {
      "n": "Colleponi",
-     "mm": 46.2
+     "mm": 37.8
+    },
+    {
+     "n": "Esanatoglia2",
+     "mm": 32.8
+    },
+    {
+     "n": "Fabriano Centro",
+     "mm": 32.2
+    },
+    {
+     "n": "Sassoferrato",
+     "mm": 30.4
     }
    ]
   },
   "20": {
-   "media": 109.9,
+   "media": 75.7,
    "giorni": 20,
    "stazioni": 111,
-   "primo": "2026-11-13",
-   "ultimo": "2026-12-02",
+   "primo": "2026-11-14",
+   "ultimo": "2026-12-03",
    "top": [
     {
-     "n": "Fonte Avellana",
-     "mm": 270.2
+     "n": "Montecavallo",
+     "mm": 198.8
     },
     {
-     "n": "Montecavallo",
-     "mm": 265.4
+     "n": "Esanatoglia2",
+     "mm": 168.4
+    },
+    {
+     "n": "Campodiegoli",
+     "mm": 166
     },
     {
      "n": "Spindoli",
-     "mm": 257.9
+     "mm": 165.1
     },
     {
-     "n": "Sorti",
-     "mm": 238.9
-    },
-    {
-     "n": "Serravalle di Chienti",
-     "mm": 226.2
+     "n": "Endesa",
+     "mm": 161.3
     }
    ]
   },
   "30": {
-   "media": 150.6,
+   "media": 150.2,
    "giorni": 30,
    "stazioni": 112,
-   "primo": "2026-11-03",
-   "ultimo": "2026-12-02",
+   "primo": "2026-11-04",
+   "ultimo": "2026-12-03",
    "top": [
     {
      "n": "Fonte Avellana",
-     "mm": 389.5
+     "mm": 389.1
     },
     {
      "n": "Monte Petrano",
-     "mm": 334
+     "mm": 332.8
     },
     {
      "n": "Montecavallo",
-     "mm": 307.9
+     "mm": 306.9
     },
     {
      "n": "Spindoli",
-     "mm": 298.1
+     "mm": 297.7
     },
     {
      "n": "Sorti",
@@ -120,6 +120,7 @@
   }
  },
  "serie": [
+  0.1,
   0,
   0,
   0,
@@ -148,29 +149,28 @@
   3.7,
   8.8,
   0.3,
-  0.1,
-  0.5
+  0.1
  ],
- "serieDa": "2026-12-02",
+ "serieDa": "2026-12-03",
  "zone": [
   {
    "s": "montefeltro",
    "n": "Montefeltro",
-   "ultimo": "2026-12-02",
-   "m1": 0,
-   "m7": 21.9,
+   "ultimo": "2026-12-03",
+   "m1": 0.1,
+   "m7": 2.2,
    "m30": 155.6,
-   "p1": false,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-di-bove",
    "n": "Val di Bove",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "m1": 0.1,
-   "m7": 15.6,
-   "m30": 222.6,
+   "m7": 6.1,
+   "m30": 221.4,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "monti-sibillini",
    "n": "Monti Sibillini",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "m1": 0,
-   "m7": 14,
-   "m30": 128.3,
+   "m7": 4.1,
+   "m30": 124.6,
    "p1": false,
    "p7": true,
    "p30": true

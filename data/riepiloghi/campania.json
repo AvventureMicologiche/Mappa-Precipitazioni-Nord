@@ -1,112 +1,112 @@
 {
  "regione": "campania",
- "generato": "2026-12-03T04:15:42.671Z",
+ "generato": "2026-12-04T04:15:44.855Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 0,
    "giorni": 1,
-   "stazioni": 170,
-   "primo": "2026-12-02",
-   "ultimo": "2026-12-02",
+   "stazioni": 174,
+   "primo": "2026-12-03",
+   "ultimo": "2026-12-03",
    "top": [
     {
-     "n": "Castelfranco in Miscano",
-     "mm": 2.6
+     "n": "Benevento",
+     "mm": 0.2
     },
     {
-     "n": "Diga Osento",
-     "mm": 1.2
+     "n": "Benevento METEO",
+     "mm": 0.2
     },
     {
-     "n": "S.Bartolomeo METEO",
-     "mm": 1
+     "n": "Casaletto Spartano-Melette Sorge",
+     "mm": 0.2
     },
     {
-     "n": "Andretta",
-     "mm": 0.6
+     "n": "Ceraso-Isca Vivaio Forestale",
+     "mm": 0.2
     },
     {
-     "n": "Ariano Irpino METEO",
-     "mm": 0.6
+     "n": "Montesano Marcellana METEO",
+     "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 41,
+   "media": 7.4,
    "giorni": 7,
    "stazioni": 171,
-   "primo": "2026-11-26",
-   "ultimo": "2026-12-02",
+   "primo": "2026-11-27",
+   "ultimo": "2026-12-03",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 171.7
+     "mm": 76.5
     },
     {
-     "n": "Mercogliano",
-     "mm": 109.4
+     "n": "Gioi Cilento",
+     "mm": 45.5
     },
     {
-     "n": "Pizzolano",
-     "mm": 97.3
+     "n": "Laurino-Villa Littorio",
+     "mm": 39.9
     },
     {
-     "n": "Monteforte Irpino",
-     "mm": 93.2
+     "n": "Ceraso-Isca Vivaio Forestale",
+     "mm": 35.4
     },
     {
-     "n": "Solofra",
-     "mm": 91.9
+     "n": "Omignano Scalo",
+     "mm": 34
     }
    ]
   },
   "20": {
-   "media": 167.3,
+   "media": 148.6,
    "giorni": 20,
    "stazioni": 175,
-   "primo": "2026-11-13",
-   "ultimo": "2026-12-02",
+   "primo": "2026-11-14",
+   "ultimo": "2026-12-03",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 521.5
+     "mm": 493.7
     },
     {
      "n": "Tramonti",
-     "mm": 428
+     "mm": 391.4
     },
     {
      "n": "Cava Casa Riceri",
-     "mm": 384.1
+     "mm": 332.1
     },
     {
      "n": "Cusano Mutri",
-     "mm": 382.8
+     "mm": 322.2
     },
     {
-     "n": "Bagnoli Irpino",
-     "mm": 372.1
+     "n": "Cologna",
+     "mm": 301.5
     }
    ]
   },
   "30": {
-   "media": 186.6,
+   "media": 184.8,
    "giorni": 30,
    "stazioni": 175,
-   "primo": "2026-11-03",
-   "ultimo": "2026-12-02",
+   "primo": "2026-11-04",
+   "ultimo": "2026-12-03",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 538.2
+     "mm": 537.4
     },
     {
      "n": "Tramonti",
-     "mm": 443.5
+     "mm": 443.1
     },
     {
      "n": "Cusano Mutri",
-     "mm": 436.6
+     "mm": 430.2
     },
     {
      "n": "Cava Casa Riceri",
@@ -114,12 +114,13 @@
     },
     {
      "n": "Castiglione del Genovesi",
-     "mm": 391.6
+     "mm": 391.4
     }
    ]
   }
  },
  "serie": [
+  0,
   0.1,
   0.5,
   0.1,
@@ -148,17 +149,16 @@
   1.7,
   5.6,
   0,
-  0,
-  1.8
+  0
  ],
- "serieDa": "2026-12-02",
+ "serieDa": "2026-12-03",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "m1": 0,
-   "m7": 48.8,
+   "m7": 4.7,
    "m30": 208.8,
    "p1": false,
    "p7": true,
@@ -167,21 +167,21 @@
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "m1": 0,
-   "m7": 65.1,
+   "m7": 27.1,
    "m30": 211.2,
-   "p1": false,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "m1": 0,
-   "m7": 47,
-   "m30": 188.7,
+   "m7": 3.2,
+   "m30": 182.6,
    "p1": false,
    "p7": true,
    "p30": true
@@ -189,11 +189,11 @@
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-02",
-   "m1": 0.1,
-   "m7": 89,
-   "m30": 312.4,
-   "p1": true,
+   "ultimo": "2026-12-03",
+   "m1": 0,
+   "m7": 6.6,
+   "m30": 308.9,
+   "p1": false,
    "p7": true,
    "p30": true
   }

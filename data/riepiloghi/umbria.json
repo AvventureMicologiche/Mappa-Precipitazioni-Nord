@@ -1,16 +1,24 @@
 {
  "regione": "umbria",
- "generato": "2026-12-03T04:15:42.671Z",
+ "generato": "2026-12-04T04:15:44.854Z",
  "periodi": {
   "1": {
-   "media": 0,
+   "media": 0.1,
    "giorni": 1,
    "stazioni": 73,
-   "primo": "2026-12-02",
-   "ultimo": "2026-12-02",
+   "primo": "2026-12-03",
+   "ultimo": "2026-12-03",
    "top": [
     {
-     "n": "Bevagna",
+     "n": "Allerona",
+     "mm": 0.2
+    },
+    {
+     "n": "Azzano",
+     "mm": 0.2
+    },
+    {
+     "n": "Branca",
      "mm": 0.2
     },
     {
@@ -18,74 +26,66 @@
      "mm": 0.2
     },
     {
-     "n": "Compignano",
-     "mm": 0.2
-    },
-    {
-     "n": "Compresso",
-     "mm": 0.2
-    },
-    {
-     "n": "Forsivo",
+     "n": "Casanuova",
      "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 17.5,
+   "media": 9.1,
    "giorni": 7,
    "stazioni": 73,
-   "primo": "2026-11-26",
-   "ultimo": "2026-12-02",
+   "primo": "2026-11-27",
+   "ultimo": "2026-12-03",
    "top": [
     {
      "n": "Monte Cucco",
-     "mm": 57.4
+     "mm": 43.2
     },
     {
      "n": "Torre dell'Olmo",
-     "mm": 47
+     "mm": 35
     },
     {
      "n": "Gualdo Tadino",
-     "mm": 43
+     "mm": 27.6
     },
     {
-     "n": "Scheggia",
-     "mm": 40.4
+     "n": "Branca",
+     "mm": 26.2
     },
     {
-     "n": "Carestello Meteo",
-     "mm": 39.4
+     "n": "La Bolsella",
+     "mm": 25.6
     }
    ]
   },
   "20": {
-   "media": 131.8,
+   "media": 104.5,
    "giorni": 20,
    "stazioni": 73,
-   "primo": "2026-11-13",
-   "ultimo": "2026-12-02",
+   "primo": "2026-11-14",
+   "ultimo": "2026-12-03",
    "top": [
     {
-     "n": "Monteleone di Spoleto",
-     "mm": 235.8
+     "n": "Armenzano",
+     "mm": 185.7
     },
     {
      "n": "Ancaiano",
-     "mm": 220
+     "mm": 175.2
     },
     {
-     "n": "Armenzano",
-     "mm": 219.5
-    },
-    {
-     "n": "Scheggia",
-     "mm": 208.3
+     "n": "Monteleone di Spoleto",
+     "mm": 174.8
     },
     {
      "n": "Nocera Umbra",
-     "mm": 205.1
+     "mm": 164.3
+    },
+    {
+     "n": "Melezzole",
+     "mm": 160.6
     }
    ]
   },
@@ -93,12 +93,12 @@
    "media": 184.8,
    "giorni": 30,
    "stazioni": 73,
-   "primo": "2026-11-03",
-   "ultimo": "2026-12-02",
+   "primo": "2026-11-04",
+   "ultimo": "2026-12-03",
    "top": [
     {
      "n": "Monte Cucco",
-     "mm": 291.1
+     "mm": 289.9
     },
     {
      "n": "Monteleone di Spoleto",
@@ -106,7 +106,7 @@
     },
     {
      "n": "Armenzano",
-     "mm": 277.8
+     "mm": 277.6
     },
     {
      "n": "Scheggia",
@@ -120,6 +120,7 @@
   }
  },
  "serie": [
+  0.1,
   0,
   0,
   0,
@@ -148,17 +149,16 @@
   0.5,
   17.7,
   0,
-  0,
   0
  ],
- "serieDa": "2026-12-02",
+ "serieDa": "2026-12-03",
  "zone": [
   {
    "s": "valtiberina",
    "n": "Valtiberina",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "m1": 0,
-   "m7": 30.3,
+   "m7": 2.6,
    "m30": 206.4,
    "p1": false,
    "p7": true,
@@ -167,20 +167,20 @@
   {
    "s": "valnerina",
    "n": "Valnerina",
-   "ultimo": "2026-12-02",
-   "m1": 0.1,
-   "m7": 15.4,
+   "ultimo": "2026-12-03",
+   "m1": 0,
+   "m7": 3.2,
    "m30": 214.3,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "monti-amerini",
    "n": "Monti Amerini",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "m1": 0,
-   "m7": 17.7,
+   "m7": 10,
    "m30": 209.4,
    "p1": false,
    "p7": true,

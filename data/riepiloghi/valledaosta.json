@@ -1,17 +1,17 @@
 {
  "regione": "valledaosta",
- "generato": "2026-12-03T04:15:42.669Z",
+ "generato": "2026-12-04T04:15:44.853Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 0,
    "giorni": 1,
-   "stazioni": 61,
-   "primo": "2026-12-02",
-   "ultimo": "2026-12-02",
+   "stazioni": 62,
+   "primo": "2026-12-03",
+   "ultimo": "2026-12-03",
    "top": [
     {
-     "n": "Valtournenche - Lago Goillet",
-     "mm": 5
+     "n": "Gressoney-Saint-Jean - lago di Seebna",
+     "mm": 0.1
     },
     {
      "n": "Aosta - Mont-Fleury",
@@ -35,16 +35,12 @@
    "media": 0.2,
    "giorni": 7,
    "stazioni": 60,
-   "primo": "2026-11-26",
-   "ultimo": "2026-12-02",
+   "primo": "2026-11-27",
+   "ultimo": "2026-12-03",
    "top": [
     {
      "n": "Valtournenche - Lago Goillet",
      "mm": 7.8
-    },
-    {
-     "n": "Courmayeur - Ferrachet",
-     "mm": 2.4
     },
     {
      "n": "Gressoney-Saint-Jean - lago di Seebna",
@@ -55,29 +51,33 @@
      "mm": 0.2
     },
     {
-     "n": "Courmayeur - Mont de la Saxe",
-     "mm": 0.2
+     "n": "Arvier - Chamençon",
+     "mm": 0
+    },
+    {
+     "n": "Arvier - Cooperativa Enfer",
+     "mm": 0
     }
    ]
   },
   "20": {
-   "media": 82.8,
+   "media": 82.5,
    "giorni": 20,
    "stazioni": 62,
-   "primo": "2026-11-13",
-   "ultimo": "2026-12-02",
+   "primo": "2026-11-14",
+   "ultimo": "2026-12-03",
    "top": [
     {
      "n": "Courmayeur - Ferrachet",
-     "mm": 236.9
+     "mm": 235.8
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 220.2
+     "mm": 217.5
     },
     {
      "n": "Courmayeur - Mont de la Saxe",
-     "mm": 215
+     "mm": 214.9
     },
     {
      "n": "Pré-Saint-Didier - Plan Praz",
@@ -85,20 +85,20 @@
     },
     {
      "n": "Valgrisenche - Menthieu",
-     "mm": 181.8
+     "mm": 181.6
     }
    ]
   },
   "30": {
-   "media": 124.5,
+   "media": 124.3,
    "giorni": 30,
    "stazioni": 63,
-   "primo": "2026-11-03",
-   "ultimo": "2026-12-02",
+   "primo": "2026-11-04",
+   "ultimo": "2026-12-03",
    "top": [
     {
      "n": "Courmayeur - Ferrachet",
-     "mm": 300.3
+     "mm": 300.2
     },
     {
      "n": "Courmayeur - Mont de la Saxe",
@@ -106,11 +106,11 @@
     },
     {
      "n": "Pré-Saint-Didier - Plan Praz",
-     "mm": 290.1
+     "mm": 290
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 279.4
+     "mm": 279.3
     },
     {
      "n": "Courmayeur - Dolonne",
@@ -120,6 +120,7 @@
   }
  },
  "serie": [
+  0,
   0.1,
   0.1,
   0,
@@ -148,15 +149,14 @@
   0,
   4.9,
   6.9,
-  1,
-  0.2
+  1
  ],
- "serieDa": "2026-12-02",
+ "serieDa": "2026-12-03",
  "zone": [
   {
    "s": "vallone-di-san-grato",
    "n": "Vallone di San Grato",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "m1": 0,
    "m7": 0,
    "m30": 58.2,
@@ -167,7 +167,7 @@
   {
    "s": "vallone-di-champdepraz",
    "n": "Vallone di Champdepraz",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "m1": 0,
    "m7": 0,
    "m30": 67.6,
@@ -178,7 +178,7 @@
   {
    "s": "valle-del-gran-san-bernardo",
    "n": "Valle del Gran San Bernardo",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "m1": 0,
    "m7": 0,
    "m30": 119.1,
@@ -189,10 +189,10 @@
   {
    "s": "valle-di-champorcher",
    "n": "Valle di Champorcher",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "m1": 0,
    "m7": 0,
-   "m30": 63.1,
+   "m30": 62.9,
    "p1": false,
    "p7": false,
    "p30": true

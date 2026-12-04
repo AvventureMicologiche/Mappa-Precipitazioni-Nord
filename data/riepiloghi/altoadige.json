@@ -1,14 +1,18 @@
 {
  "regione": "altoadige",
- "generato": "2026-12-03T04:15:42.671Z",
+ "generato": "2026-12-04T04:15:44.854Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
    "stazioni": 58,
-   "primo": "2026-12-02",
-   "ultimo": "2026-12-02",
+   "primo": "2026-12-03",
+   "ultimo": "2026-12-03",
    "top": [
+    {
+     "n": "Fleres",
+     "mm": 0.1
+    },
     {
      "n": "Alta Val Martello",
      "mm": 0
@@ -24,68 +28,64 @@
     {
      "n": "Bolzano",
      "mm": 0
-    },
-    {
-     "n": "Bressanone",
-     "mm": 0
     }
    ]
   },
   "7": {
-   "media": 13.3,
+   "media": 0,
    "giorni": 7,
    "stazioni": 58,
-   "primo": "2026-11-26",
-   "ultimo": "2026-12-02",
+   "primo": "2026-11-27",
+   "ultimo": "2026-12-03",
    "top": [
     {
-     "n": "Plan",
-     "mm": 31.9
+     "n": "Bronzolo",
+     "mm": 0.1
     },
     {
-     "n": "Ultimo Fontana Bianca",
-     "mm": 29.6
+     "n": "Fleres",
+     "mm": 0.1
     },
     {
-     "n": "Santa Valburga",
-     "mm": 29.3
+     "n": "Ora",
+     "mm": 0.1
     },
     {
-     "n": "Naturno",
-     "mm": 26.6
+     "n": "Sesto",
+     "mm": 0.1
     },
     {
-     "n": "Solda",
-     "mm": 25.8
+     "n": "Alta Val Martello",
+     "mm": 0
     }
    ]
   },
   "20": {
-   "media": 28.4,
+   "media": 27.6,
    "giorni": 20,
    "stazioni": 57,
-   "primo": "2026-11-13",
-   "ultimo": "2026-12-02",
+   "primo": "2026-11-14",
+   "ultimo": "2026-12-03",
    "top": [
     {
      "n": "Plan",
-     "mm": 50.8
-    },
-    {
-     "n": "Solda",
-     "mm": 42.2
+     "mm": 50.6
     },
     {
      "n": "Ultimo Fontana Bianca",
-     "mm": 41.5
+     "mm": 41.4
     },
     {
      "n": "Ora",
-     "mm": 41.3
+     "mm": 41.2
     },
     {
      "n": "Salorno",
      "mm": 40.6
+    },
+    {
+     "n": "Santa Valburga",
+     "mm": 39.4
     }
    ]
   },
@@ -93,8 +93,8 @@
    "media": 49.3,
    "giorni": 30,
    "stazioni": 57,
-   "primo": "2026-11-03",
-   "ultimo": "2026-12-02",
+   "primo": "2026-11-04",
+   "ultimo": "2026-12-03",
    "top": [
     {
      "n": "Plan",
@@ -126,6 +126,7 @@
   0,
   0,
   0,
+  0,
   13.3,
   1.8,
   0,
@@ -148,17 +149,16 @@
   1.8,
   0,
   0,
-  0,
   0
  ],
- "serieDa": "2026-12-02",
+ "serieDa": "2026-12-03",
  "zone": [
   {
    "s": "monte-di-mezzo",
    "n": "Monte di Mezzo",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "m1": 0,
-   "m7": 15.9,
+   "m7": 0,
    "m30": 49.4,
    "p1": false,
    "p7": true,
@@ -167,12 +167,12 @@
   {
    "s": "val-di-tires",
    "n": "Val di Tires",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "m1": 0,
-   "m7": 8.8,
+   "m7": 0,
    "m30": 51,
    "p1": false,
-   "p7": true,
+   "p7": false,
    "p30": true
   }
  ]
