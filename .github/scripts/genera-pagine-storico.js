@@ -14,7 +14,9 @@
  *
  * LE REGOLE DEI NUMERI sono quelle della mappa e dei riepiloghi (genera-riepiloghi.js): un pluviometro conta nel mese
  * se c'e' almeno il 60% dei giorni in cui la regione ha il file (80% in Friuli), gli esclusi della mappa fuori, le
- * gemelle di un'altra cartella fuori; un giorno di pioggia e' un giorno in cui la media della regione arriva a 1 mm.
+ * gemelle di un'altra cartella fuori, i pluviometri fuori dal confine fuori (lib-confine.js, dal 4/12/2026: prima
+ * mancava, e in cima alla Liguria c'erano Passo del Cerreto e Bagnone, toscani); un giorno di pioggia e' un giorno in
+ * cui la media della regione arriva a 1 mm.
  * I giorni coperti da una stima (rete ferma, file *-gapfill) contano, come nei periodi lunghi della mappa, e la scheda
  * del mese li dice. ⚠️ LA FRONTIERA DEL DATO REALE: i mesi prima del primo file della rete vera (backfill da modello)
  * NON entrano: la pagina dice da quando parte lo storico misurato.
@@ -39,6 +41,7 @@ const { TESTATA_CSS, testata } = require('./lib-testata.js');
 const { senzaCommenti } = require('./lib-senza-commenti.js');
 const { leggi, oggiItalia, giorniIndietro } = require('./lib-giorni.js');
 const { escluse, escluso } = require('./lib-escluse.js');
+const { fuoriConfine } = require('./lib-confine.js');
 const { slug, diEnte, postiDellaZona } = require('./lib-nomi.js');
 const { capoluogo } = require('./lib-capoluoghi.js');
 const { scriviSitemap } = require('./genera-sitemap.js');
@@ -118,6 +121,11 @@ function calcola(r, fine) {
   const perMese = {};
   for (const g of tutti) (perMese[g.slice(0, 7)] = perMese[g.slice(0, 7)] || []).push(g);
   const mesi = [], somme = {};
+  // ⚠️ FUORI DAL CONFINE (4/12/2026, scheda 148 quinquies): la stessa regola delle pagine regione, una volta per tutti
+  // i mesi, con la posizione piu' recente di ogni pluviometro (i giorni dal piu' nuovo). Chi e' fuori non conta nei
+  // numeri della regione (media, giorni di pioggia, primi cinque, province, record), ma la sua somma resta in `somme`:
+  // le zone (mediaZona) prendono apposta anche i pluviometri di un'altra regione, e non devono cambiare.
+  const fuoriC = fuoriConfine(r, tutti.slice().reverse(), new Set());
   for (const [m, gg] of Object.entries(perMese)) {
     const fuori = gemelle(r.dirs, gg);
     const somma = {}, conta = {}, nome = {}, prov = {}, pos = {}, max = {};
@@ -137,7 +145,7 @@ function calcola(r, fine) {
           somma[id] = (somma[id] || 0) + s.mm; conta[id] = (conta[id] || 0) + 1; nome[id] = s.n; pos[id] = [s.lat, s.lon];
           if (s.p) prov[id] = s.p;
           if (!max[id] || s.mm > max[id][1]) max[id] = [g, s.mm];
-          t += s.mm; n++;
+          if (!fuoriC.has(id)) { t += s.mm; n++; }
         }
       }
       if (!qualcosa) continue;
@@ -145,11 +153,15 @@ function calcola(r, fine) {
       if (n) medie.push([g, t / n]);
     }
     if (!presenti) continue;
-    const ids = Object.keys(somma).filter(id => conta[id] >= presenti * (COPERTURA[r.k] || 0.6)).sort();
+    const tuttiIds = Object.keys(somma).filter(id => conta[id] >= presenti * (COPERTURA[r.k] || 0.6)).sort();
+    if (!tuttiIds.length) continue;
+    somme[m] = Object.fromEntries(tuttiIds.map(id => [id.split(':').slice(1).join(':'), somma[id]]));   // per le zone, per id
+    const ids = tuttiIds.filter(id => !fuoriC.has(id));   // da qui in giu' solo i pluviometri della regione
     if (!ids.length) continue;
-    somme[m] = Object.fromEntries(ids.map(id => [id.split(':').slice(1).join(':'), somma[id]]));   // per le zone, per id
     const media = ids.reduce((a, id) => a + somma[id], 0) / ids.length;
-    const provinceSi = (() => { const v = new Set(ids.map(id => prov[id]).filter(Boolean)); return v.size >= 3 && v.size <= 15; })();
+    // se la rete scrive le province si decide su TUTTI i suoi pluviometri, come prima del confine (4/12/2026): contati
+    // solo quelli dentro, l'Emilia scendeva da 17 a 11 valori e la tabella spuntava con le righe «Lucca» e «—»
+    const provinceSi = (() => { const v = new Set(tuttiIds.map(id => prov[id]).filter(Boolean)); return v.size >= 3 && v.size <= 15; })();
     const etichetta = id => provinceSi && prov[id] ? (/^[A-Z]{2}$/.test(prov[id]) ? prov[id] : nomeProvincia(prov[id])) : null;
     const top = ids.slice().sort((a, b) => somma[b] - somma[a] || String(nome[a]).localeCompare(String(nome[b]), 'it')).slice(0, 5)
       .map(id => ({ n: nome[id], p: etichetta(id), mm: +somma[id].toFixed(1) }));

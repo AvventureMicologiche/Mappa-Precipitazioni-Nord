@@ -331,56 +331,13 @@ function esclusiDallaMappa(r, fuori) {
    i pluviometri che stanno in Liguria. La rete ligure pubblica anche 20 pluviometri della Lunigiana toscana
    (Villafranca, Minucciano...) e finivano fra i «piu' bagnati della Liguria», con la media a 52 invece di 49;
    l'Emilia ne ha 8 fra Firenze e la Lombardia. LA MAPPA NON CAMBIA: li' ogni regione carica la sua rete (21/8).
-   Si esclude solo chi sta fuori di oltre FUORI_KM dal confine: i pluviometri sui moli e sulle dighe foranee
-   (Trieste, Grado, Livorno) stanno appena fuori dal poligono e sono della regione. */
-const FUORI_KM = 2;
-const RADICE = path.join(__dirname, '..', '..');
-const CONFINI = (() => {
-  const leggiG = f => { try { return JSON.parse(fs.readFileSync(path.join(RADICE, f), 'utf8')).features; } catch (e) { return null; } };
-  const ita = leggiG('italia-regioni-confine.geojson') || [], prov = leggiG('italia-province-tn-bz-confine.geojson') || [];
-  const perNome = n => ita.filter(f => String(f.properties.reg_name || '').indexOf(n) === 0);
-  const perProv = a => prov.filter(f => f.properties.prov_acr === a);
-  const NOMI = { lombardia: 'Lombardia', piemonte: 'Piemonte', valledaosta: 'Valle', liguria: 'Liguria', emilia: 'Emilia',
-    veneto: 'Veneto', friuli: 'Friuli', toscana: 'Toscana', umbria: 'Umbria', marche: 'Marche', lazio: 'Lazio', molise: 'Molise',
-    campania: 'Campania', puglia: 'Puglia', basilicata: 'Basilicata', calabria: 'Calabria', sicilia: 'Sicilia', sardegna: 'Sardegna' };
-  const out = {};
-  for (const [k, n] of Object.entries(NOMI)) out[k] = perNome(n);
-  out.trentino = perProv('TN'); out.altoadige = perProv('BZ');
-  for (const k of ['svizzera', 'austria', 'slovenia']) out[k] = leggiG(k + '-confine.geojson') || [];
-  // gli anelli, come liste di [lon, lat]
-  for (const k of Object.keys(out)) out[k] = out[k].flatMap(f => f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates).flat();
-  return out;
-})();
-function dentro(anelli, lon, lat) {
-  let d = false;
-  for (const a of anelli) for (let i = 0, j = a.length - 1; i < a.length; j = i++) {
-    const [xi, yi] = a[i], [xj, yj] = a[j];
-    if ((yi > lat) !== (yj > lat) && lon < (xj - xi) * (lat - yi) / (yj - yi) + xi) d = !d;
-  }
-  return d;
-}
-function kmDalBordo(anelli, lon, lat) {
-  const kx = 111.32 * Math.cos(lat * Math.PI / 180), ky = 110.57; let m = Infinity;
-  for (const a of anelli) for (let i = 1; i < a.length; i++) {
-    const ax = (a[i - 1][0] - lon) * kx, ay = (a[i - 1][1] - lat) * ky, bx = (a[i][0] - lon) * kx, by = (a[i][1] - lat) * ky;
-    const dx = bx - ax, dy = by - ay, l2 = dx * dx + dy * dy;
-    const t = l2 ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / l2)) : 0;
-    m = Math.min(m, Math.hypot(ax + t * dx, ay + t * dy));
-  }
-  return m;
-}
+   I moli e le dighe foranee (Trieste, Grado, Livorno) stanno appena fuori dal poligono e sono della regione.
+   ⚠️ Dal 4/12/2026 (scheda 148 quinquies, sua scelta «la 2») la regola sta in lib-confine.js, comune allo storico, e
+   toglie anche chi sta dentro UN'ALTRA regione a piu' di 300 m dal confine (Novegigola in Liguria, Lago Paduli in
+   Emilia: con i soli 2 km restavano). I giorni vanno dal piu' nuovo: conta la posizione piu' recente. */
+const { CONFINI, dentro, fuoriConfine: fuoriConfineLib } = require('./lib-confine.js');
 const fuoriConfineConta = {};
-function fuoriConfine(r, fuori) {
-  const anelli = CONFINI[r.k]; if (!anelli || !anelli.length) return fuori;
-  const visti = new Set();
-  for (const dir of r.dirs) for (const g of giorni) for (const s of leggi(dir, g) || []) {
-    const id = dir + ':' + s.id; if (visti.has(id) || typeof s.lat !== 'number') continue; visti.add(id);
-    if (!dentro(anelli, s.lon, s.lat) && kmDalBordo(anelli, s.lon, s.lat) > FUORI_KM) {
-      fuori.add(id); (fuoriConfineConta[r.k] = fuoriConfineConta[r.k] || []).push(s.n);
-    }
-  }
-  return fuori;
-}
+const fuoriConfine = (r, fuori) => fuoriConfineLib(r, giorni, fuori, fuoriConfineConta);
 /* ── LA MODALITA' EVENTO (13/11/2026, scheda 132, sua idea dopo i nubifragi della tempesta del 9-12/11) ──────────
    Niente pagine nuove per i nubifragi: quando in una regione piove forte su piu' pluviometri, la sua pagina cambia da
    sola per qualche giorno (titolo, scritta grande, riquadro in cima, tabella giorno per giorno, foto della mappa sui

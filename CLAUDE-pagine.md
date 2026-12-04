@@ -1488,3 +1488,13 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
 - Prove (scratchpad b9311287): `prova-orologio-rinnovo.mjs`, orologio nuovo contro quello di prima su 9.792 scatti da
   5 minuti (fine/inizio anno, cambio d'ora di marzo, luglio): l'unica differenza e' il rinnovo dal 2 al 6 alle 12:20,
   d'inverno e d'estate; `prova-gia-fatto.py`, il job vero con un `gh` finto: 6 casi su 6.
+
+## Il confine dello storico e delle pagine regione (4/12/2026, scheda 148 quinquies)
+
+- Lo storico non aveva la regola «fuori dal confine» delle pagine regione: in cima alla Liguria di novembre c'erano
+  Passo del Cerreto, Novegigola e Minucciano, ad agosto Bagnone (Lunigiana, Toscana). Ora la regola sta in
+  `lib-confine.js` (`eFuori`, `fuoriConfine`), usata da `genera-riepiloghi.js` e da `calcola` dello storico.
+- Regola nuova, sua scelta: fuori anche chi sta dentro un'ALTRA regione a più di 300 m (`DENTRO_ALTRA_KM`). Escono 4
+  liguri, 9 emiliani (Lago Paduli, Pracchia...) e Conca 2 nelle Marche; i moli e i pluviometri sulla linea restano.
+- ⚠️ Nello storico i fuori restano in `somme` (le zone prendono apposta altre regioni) e nel conto delle province
+  (`provinceSi` su `tuttiIds`, se no all'Emilia spunta la tabella con «Lucca» e «—»).
