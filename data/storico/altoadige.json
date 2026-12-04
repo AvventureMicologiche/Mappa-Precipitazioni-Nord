@@ -2,7 +2,7 @@
  "regione": "altoadige",
  "nome": "Alto Adige",
  "frontiera": "2026-05-22",
- "fine": "2026-12-02",
+ "fine": "2026-12-03",
  "zone": [
   {
    "slug": "monte-di-mezzo",
@@ -402,9 +402,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-02",
+   "al": "2026-12-03",
    "intero": false,
-   "giorni": 2,
+   "giorni": 3,
    "stimati": 0,
    "stazioni": 58,
    "media": 0,
@@ -416,6 +416,11 @@
    "top": [
     {
      "n": "Bronzolo",
+     "p": null,
+     "mm": 0.1
+    },
+    {
+     "n": "Fleres",
      "p": null,
      "mm": 0.1
     },
@@ -433,11 +438,6 @@
      "n": "Anterselva di Sopra",
      "p": null,
      "mm": 0
-    },
-    {
-     "n": "Barbiano Colma",
-     "p": null,
-     "mm": 0
     }
    ],
    "province": null,
@@ -446,14 +446,14 @@
     "val-di-tires": 0
    },
    "record": {
-    "n": "Bronzolo",
+    "n": "Fleres",
     "p": null,
-    "g": "2026-12-01",
+    "g": "2026-12-03",
     "mm": 0.1,
-    "lat": 46.406479,
-    "lon": 11.311066
+    "lat": 46.955726,
+    "lon": 11.379306
    }
   }
  ],
- "aggiornato": "2026-12-03"
+ "aggiornato": "2026-12-04"
 }

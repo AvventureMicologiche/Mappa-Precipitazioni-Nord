@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-02",
+ "fine": "2026-12-03",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -518,15 +518,15 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-02",
+   "al": "2026-12-03",
    "intero": false,
-   "giorni": 2,
+   "giorni": 3,
    "stimati": 0,
-   "stazioni": 373,
+   "stazioni": 374,
    "media": 0.1,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-02",
+    "g": "2026-12-03",
     "mm": 0
    },
    "top": [
@@ -538,49 +538,49 @@
     {
      "n": "Ferrone",
      "p": "FI",
+     "mm": 1
+    },
+    {
+     "n": "Ponte di Lucchio",
+     "p": "LU",
      "mm": 0.8
     },
     {
      "n": "Barga",
      "p": "LU",
-     "mm": 0.4
+     "mm": 0.6
     },
     {
-     "n": "Bibbiena",
-     "p": "AR",
-     "mm": 0.4
-    },
-    {
-     "n": "Borgo a Mozzano",
+     "n": "Camporgiano",
      "p": "LU",
-     "mm": 0.4
+     "mm": 0.6
     }
    ],
    "province": {
     "Carrara-Massa": 0.1,
-    "Pisa": 0,
-    "Arezzo": 0.1,
-    "Siena": 0,
+    "Pisa": 0.1,
+    "Arezzo": 0.2,
+    "Siena": 0.1,
     "Firenze": 0.1,
     "Prato": 0,
     "Pistoia": 0,
     "Livorno": 0,
-    "Grosseto": 0,
+    "Grosseto": 0.1,
     "Lucca": 0.2
    },
    "zone": {
     "val-di-magra": 0,
     "lunigiana": 0,
-    "garfagnana": 0.3,
-    "stretti-di-giaredo": 0.1,
+    "garfagnana": 0.4,
+    "stretti-di-giaredo": 0.2,
     "mugello": 0,
     "casentino": 0.1,
     "calvana": 0,
-    "val-di-luce": 0,
+    "val-di-luce": 0.1,
     "val-d-orcia": 0,
     "valdinievole": 0,
     "alpe-di-poti": 0.1,
-    "colline-metallifere": 0,
+    "colline-metallifere": 0.1,
     "alpi-apuane": 0,
     "valdarno": 0.1,
     "media-valle-del-serchio": 0,
@@ -601,5 +601,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-03"
+ "aggiornato": "2026-12-04"
 }

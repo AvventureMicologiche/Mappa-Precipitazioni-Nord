@@ -2,7 +2,7 @@
  "regione": "marche",
  "nome": "Marche",
  "frontiera": "2026-07-13",
- "fine": "2026-12-02",
+ "fine": "2026-12-03",
  "zone": [
   {
    "slug": "montefeltro",
@@ -301,16 +301,16 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-02",
+   "al": "2026-12-03",
    "intero": false,
-   "giorni": 2,
+   "giorni": 3,
    "stimati": 0,
-   "stazioni": 104,
-   "media": 0,
+   "stazioni": 105,
+   "media": 0.1,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-02",
-    "mm": 0
+    "g": "2026-12-03",
+    "mm": 0.1
    },
    "top": [
     {
@@ -324,25 +324,25 @@
      "mm": 0.8
     },
     {
+     "n": "Biscubio",
+     "p": null,
+     "mm": 0.4
+    },
+    {
      "n": "Cantiano",
      "p": null,
-     "mm": 0.2
+     "mm": 0.4
     },
     {
-     "n": "Serravalle di Chienti",
+     "n": "Cesano",
      "p": null,
-     "mm": 0.1
-    },
-    {
-     "n": "Acqualagna",
-     "p": null,
-     "mm": 0
+     "mm": 0.4
     }
    ],
    "province": null,
    "zone": {
-    "montefeltro": 0,
-    "val-di-bove": 0.1,
+    "montefeltro": 0.1,
+    "val-di-bove": 0.2,
     "monti-sibillini": 0
    },
    "record": {
@@ -355,5 +355,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-03"
+ "aggiornato": "2026-12-04"
 }

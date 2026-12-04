@@ -2,7 +2,7 @@
  "regione": "friuli",
  "nome": "Friuli Venezia Giulia",
  "frontiera": "2026-06-26",
- "fine": "2026-12-02",
+ "fine": "2026-12-03",
  "zone": [
   {
    "slug": "val-d-aupa",
@@ -417,12 +417,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-02",
+   "al": "2026-12-03",
    "intero": false,
-   "giorni": 2,
+   "giorni": 3,
    "stimati": 0,
-   "stazioni": 134,
-   "media": 0.1,
+   "stazioni": 125,
+   "media": 0.2,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-02",
@@ -432,12 +432,7 @@
     {
      "n": "Malga Valine",
      "p": null,
-     "mm": 8.4
-    },
-    {
-     "n": "Passo Pramollo",
-     "p": null,
-     "mm": 6.6
+     "mm": 12
     },
     {
      "n": "Malga Acomizza",
@@ -450,7 +445,12 @@
      "mm": 0.8
     },
     {
-     "n": "Piancavallo",
+     "n": "Barcis",
+     "p": null,
+     "mm": 0.4
+    },
+    {
+     "n": "Comeglians",
      "p": null,
      "mm": 0.4
     }
@@ -458,25 +458,25 @@
    "province": null,
    "zone": {
     "val-d-aupa": 0,
-    "val-settimana": 1.2,
-    "val-chiarso": 2.2,
+    "val-settimana": 1.7,
+    "val-chiarso": 0,
     "carnia": 0.1,
     "val-rio-del-lago": 0.1,
-    "val-raccolana": 0,
+    "val-raccolana": 0.1,
     "val-resia": 0,
     "val-pesarina": 0,
-    "gran-monte": 0,
+    "gran-monte": 0.1,
     "valle-del-but": 0
    },
    "record": {
-    "n": "Passo Pramollo",
+    "n": "Malga Valine",
     "p": null,
     "g": "2026-12-02",
-    "mm": 6.6,
-    "lat": 46.5597,
-    "lon": 13.2752
+    "mm": 4.6,
+    "lat": 46.2359,
+    "lon": 12.6761
    }
   }
  ],
- "aggiornato": "2026-12-03"
+ "aggiornato": "2026-12-04"
 }

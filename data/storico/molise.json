@@ -2,7 +2,7 @@
  "regione": "molise",
  "nome": "Molise",
  "frontiera": "2026-07-19",
- "fine": "2026-12-02",
+ "fine": "2026-12-03",
  "zone": [],
  "mesi": [
   {
@@ -268,18 +268,28 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-02",
+   "al": "2026-12-03",
    "intero": false,
-   "giorni": 2,
+   "giorni": 3,
    "stimati": 0,
    "stazioni": 21,
-   "media": 1.7,
+   "media": 2.4,
    "giorniPioggia": 1,
    "giornoPiovoso": {
     "g": "2026-12-01",
     "mm": 1.5
    },
    "top": [
+    {
+     "n": "Capracotta",
+     "p": null,
+     "mm": 16.2
+    },
+    {
+     "n": "Roccamandolfi",
+     "p": null,
+     "mm": 4.6
+    },
     {
      "n": "Bonefro",
      "p": null,
@@ -291,32 +301,22 @@
      "mm": 4.6
     },
     {
-     "n": "Roccamandolfi",
-     "p": null,
-     "mm": 4.4
-    },
-    {
      "n": "Lucito Biferno",
      "p": null,
      "mm": 3.8
-    },
-    {
-     "n": "Gambatesa",
-     "p": null,
-     "mm": 3
     }
    ],
    "province": null,
    "zone": {},
    "record": {
-    "n": "Termoli",
+    "n": "Capracotta",
     "p": null,
-    "g": "2026-12-01",
-    "mm": 4.6,
-    "lat": 41.9719,
-    "lon": 14.9947
+    "g": "2026-12-03",
+    "mm": 14.3,
+    "lat": 41.8458,
+    "lon": 14.2672
    }
   }
  ],
- "aggiornato": "2026-12-03"
+ "aggiornato": "2026-12-04"
 }

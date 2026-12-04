@@ -2,7 +2,7 @@
  "regione": "campania",
  "nome": "Campania",
  "frontiera": "2026-07-19",
- "fine": "2026-12-02",
+ "fine": "2026-12-03",
  "zone": [
   {
    "slug": "monti-lattari",
@@ -310,11 +310,11 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-02",
+   "al": "2026-12-03",
    "intero": false,
-   "giorni": 2,
+   "giorni": 3,
    "stimati": 0,
-   "stazioni": 169,
+   "stazioni": 172,
    "media": 0.6,
    "giorniPioggia": 0,
    "giornoPiovoso": {
@@ -351,7 +351,7 @@
    "province": null,
    "zone": {
     "monti-lattari": 0,
-    "cilento": 0,
+    "cilento": 0.1,
     "valle-caudina": 1,
     "monti-del-partenio": 1.2
    },
@@ -365,5 +365,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-03"
+ "aggiornato": "2026-12-04"
 }

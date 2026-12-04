@@ -2,7 +2,7 @@
  "regione": "veneto",
  "nome": "Veneto",
  "frontiera": "2026-05-05",
- "fine": "2026-12-02",
+ "fine": "2026-12-03",
  "zone": [
   {
    "slug": "val-d-astico",
@@ -513,71 +513,71 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-02",
+   "al": "2026-12-03",
    "intero": false,
-   "giorni": 2,
+   "giorni": 3,
    "stimati": 0,
-   "stazioni": 163,
+   "stazioni": 164,
    "media": 0.1,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-02",
+    "g": "2026-12-03",
     "mm": 0.1
    },
    "top": [
     {
-     "n": "Caprino Veronese - Platano",
-     "p": "VR",
+     "n": "Codevigo - Ca' di Mezzo",
+     "p": "PD",
+     "mm": 1.4
+    },
+    {
+     "n": "Codevigo",
+     "p": "PD",
      "mm": 1.2
     },
     {
-     "n": "Salizzole",
-     "p": "VR",
+     "n": "Valstagna",
+     "p": "VI",
      "mm": 1.2
     },
     {
-     "n": "Peschiera - Dolci",
-     "p": "VR",
-     "mm": 1
-    },
-    {
-     "n": "San Bellino",
-     "p": "RO",
-     "mm": 1
-    },
-    {
-     "n": "Treviso",
+     "n": "Crespano del Grappa",
      "p": "TV",
      "mm": 1
+    },
+    {
+     "n": "Auronzo",
+     "p": "BL",
+     "mm": 0.8
     }
    ],
    "province": {
     "Treviso": 0.1,
-    "Rovigo": 0.1,
+    "Rovigo": 0.3,
     "Verona": 0.2,
-    "Vicenza": 0,
-    "Padova": 0.1,
+    "Vicenza": 0.1,
+    "Padova": 0.4,
     "Belluno": 0,
-    "Venezia": 0
+    "Venezia": 0.1
    },
    "zone": {
     "val-d-astico": 0,
     "val-gallina": 0.1,
     "comelico": 0,
     "val-canale": 0.1,
-    "colli-asolani": 0,
+    "colli-asolani": 0.3,
     "valbelluna": 0,
     "valle-del-boite": 0
    },
    "record": {
-    "n": "Salizzole",
-    "p": "VR",
-    "g": "2026-12-02",
+    "n": "Codevigo",
+    "p": "PD",
+    "g": "2026-12-03",
     "mm": 1.2,
-    "lat": 45.2297,
-    "lon": 11.1093
+    "lat": 45.2437,
+    "lon": 12.0997
    }
   }
  ],
- "aggiornato": "2026-12-03"
+ "aggiornato": "2026-12-04"
 }

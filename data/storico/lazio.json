@@ -2,7 +2,7 @@
  "regione": "lazio",
  "nome": "Lazio",
  "frontiera": "2026-07-06",
- "fine": "2026-12-02",
+ "fine": "2026-12-03",
  "zone": [
   {
    "slug": "piana-del-cavaliere",
@@ -337,12 +337,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-02",
+   "al": "2026-12-03",
    "intero": false,
-   "giorni": 2,
+   "giorni": 3,
    "stimati": 0,
    "stazioni": 207,
-   "media": 0.1,
+   "media": 0.2,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-01",
@@ -352,7 +352,7 @@
     {
      "n": "Amatrice",
      "p": null,
-     "mm": 6.7
+     "mm": 8.7
     },
     {
      "n": "Sasso Furbara",
@@ -370,17 +370,17 @@
      "mm": 1.4
     },
     {
-     "n": "Isola Sacra",
+     "n": "Tevere a Stimigliano",
      "p": null,
      "mm": 1.2
     }
    ],
    "province": null,
    "zone": {
-    "piana-del-cavaliere": 0.1,
+    "piana-del-cavaliere": 0.2,
     "monti-prenestini": 0,
-    "sabina": 0,
-    "vallonina": 0.1,
+    "sabina": 0.1,
+    "vallonina": 0.2,
     "monti-cantari": 0.1,
     "monti-reatini": 0.1,
     "monti-sabini": 0.1
@@ -395,5 +395,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-03"
+ "aggiornato": "2026-12-04"
 }
