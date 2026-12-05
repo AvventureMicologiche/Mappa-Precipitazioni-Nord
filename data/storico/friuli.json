@@ -2,7 +2,7 @@
  "regione": "friuli",
  "nome": "Friuli Venezia Giulia",
  "frontiera": "2026-06-26",
- "fine": "2026-12-03",
+ "fine": "2026-12-04",
  "zone": [
   {
    "slug": "val-d-aupa",
@@ -417,16 +417,16 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-03",
+   "al": "2026-12-04",
    "intero": false,
-   "giorni": 3,
+   "giorni": 4,
    "stimati": 0,
    "stazioni": 125,
    "media": 0.2,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-02",
-    "mm": 0.1
+    "mm": 0.2
    },
    "top": [
     {
@@ -437,20 +437,20 @@
     {
      "n": "Malga Acomizza",
      "p": null,
-     "mm": 1
+     "mm": 6.6
     },
     {
      "n": "Val Ugovizza",
      "p": null,
-     "mm": 0.8
+     "mm": 1.8
     },
     {
      "n": "Barcis",
      "p": null,
-     "mm": 0.4
+     "mm": 0.6
     },
     {
-     "n": "Comeglians",
+     "n": "Campone",
      "p": null,
      "mm": 0.4
     }
@@ -461,22 +461,22 @@
     "val-settimana": 1.7,
     "val-chiarso": 0,
     "carnia": 0.1,
-    "val-rio-del-lago": 0.1,
+    "val-rio-del-lago": 0.3,
     "val-raccolana": 0.1,
     "val-resia": 0,
     "val-pesarina": 0,
-    "gran-monte": 0.1,
+    "gran-monte": 0.2,
     "valle-del-but": 0
    },
    "record": {
-    "n": "Malga Valine",
+    "n": "Malga Acomizza",
     "p": null,
     "g": "2026-12-02",
-    "mm": 4.6,
-    "lat": 46.2359,
-    "lon": 12.6761
+    "mm": 6.6,
+    "lat": 46.5482,
+    "lon": 13.5154
    }
   }
  ],
- "aggiornato": "2026-12-04"
+ "aggiornato": "2026-12-05"
 }

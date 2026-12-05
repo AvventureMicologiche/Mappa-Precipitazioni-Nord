@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-03",
+ "fine": "2026-12-04",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -553,12 +553,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-03",
+   "al": "2026-12-04",
    "intero": false,
-   "giorni": 3,
+   "giorni": 4,
    "stimati": 0,
-   "stazioni": 280,
-   "media": 0.5,
+   "stazioni": 279,
+   "media": 0.6,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-02",
@@ -568,6 +568,11 @@
     {
      "n": "COLLE BERCIA",
      "p": "Torino",
+     "mm": 24
+    },
+    {
+     "n": "FORMAZZA",
+     "p": "Verbano-Cusio-Ossola",
      "mm": 19.2
     },
     {
@@ -576,33 +581,28 @@
      "mm": 16.2
     },
     {
-     "n": "FORMAZZA",
-     "p": "Verbano-Cusio-Ossola",
-     "mm": 13.4
+     "n": "NERAISSA",
+     "p": "Cuneo",
+     "mm": 7
     },
     {
      "n": "BIELMONTE",
      "p": "Biella",
      "mm": 6.2
-    },
-    {
-     "n": "COLLE DELL'AGNELLO",
-     "p": "Cuneo",
-     "mm": 4.6
     }
    ],
    "province": {
-    "Cuneo": 0.6,
-    "Torino": 0.7,
-    "Vercelli": 0.3,
-    "Verbano-Cusio-Ossola": 0.8,
+    "Cuneo": 0.7,
+    "Torino": 0.8,
+    "Vercelli": 0.4,
+    "Verbano-Cusio-Ossola": 1.1,
     "Alessandria": 0.2,
     "Asti": 0.1,
-    "Novara": 0.2,
+    "Novara": 0.3,
     "Biella": 0.7
    },
    "zone": {
-    "val-d-ala": 1.1,
+    "val-d-ala": 1.2,
     "valle-sessera": 1.7,
     "valle-vermenagna": 0.2,
     "valle-di-viu": 0.3,
@@ -610,7 +610,7 @@
     "valle-po": 0.1,
     "val-mastallone": 0,
     "val-loana": 0.1,
-    "valle-germanasca": 0.9,
+    "valle-germanasca": 1,
     "val-clarea": 0
    },
    "record": {
@@ -623,5 +623,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-04"
+ "aggiornato": "2026-12-05"
 }

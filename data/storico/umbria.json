@@ -2,7 +2,7 @@
  "regione": "umbria",
  "nome": "Umbria",
  "frontiera": "2026-07-13",
- "fine": "2026-12-03",
+ "fine": "2026-12-04",
  "zone": [
   {
    "slug": "valtiberina",
@@ -301,15 +301,15 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-03",
+   "al": "2026-12-04",
    "intero": false,
-   "giorni": 3,
+   "giorni": 4,
    "stimati": 0,
-   "stazioni": 73,
-   "media": 0.1,
+   "stazioni": 72,
+   "media": 0.2,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-03",
+    "g": "2026-12-04",
     "mm": 0.1
    },
    "top": [
@@ -319,22 +319,22 @@
      "mm": 0.6
     },
     {
+     "n": "Moiano",
+     "p": null,
+     "mm": 0.6
+    },
+    {
+     "n": "S.Silvestro",
+     "p": null,
+     "mm": 0.6
+    },
+    {
      "n": "Trestina",
      "p": null,
      "mm": 0.6
     },
     {
-     "n": "La Bruna",
-     "p": null,
-     "mm": 0.4
-    },
-    {
-     "n": "Moiano",
-     "p": null,
-     "mm": 0.4
-    },
-    {
-     "n": "Pistrino",
+     "n": "Bevagna",
      "p": null,
      "mm": 0.4
     }
@@ -346,14 +346,14 @@
     "monti-amerini": 0
    },
    "record": {
-    "n": "Monteleone di Spoleto",
+    "n": "Narni Scalo",
     "p": null,
-    "g": "2026-12-02",
+    "g": "2026-12-04",
     "mm": 0.2,
-    "lat": 42.6467,
-    "lon": 12.9489
+    "lat": 42.5511,
+    "lon": 12.5428
    }
   }
  ],
- "aggiornato": "2026-12-04"
+ "aggiornato": "2026-12-05"
 }

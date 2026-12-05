@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-12-03",
+ "fine": "2026-12-04",
  "zone": [
   {
    "slug": "val-grigna",
@@ -945,27 +945,22 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-03",
+   "al": "2026-12-04",
    "intero": false,
-   "giorni": 3,
+   "giorni": 4,
    "stimati": 0,
    "stazioni": 250,
    "media": 0.5,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-02",
+    "g": "2026-12-01",
     "mm": 0.2
    },
    "top": [
     {
      "n": "Valdisotto Val Pola RTU 004/5",
      "p": "SO",
-     "mm": 14
-    },
-    {
-     "n": "Crema v.XI febbraio",
-     "p": "CR",
-     "mm": 10.8
+     "mm": 15
     },
     {
      "n": "Val Masino Merdarola",
@@ -973,37 +968,42 @@
      "mm": 10.2
     },
     {
+     "n": "Gerola Alta Pescegallo",
+     "p": "SO",
+     "mm": 10
+    },
+    {
      "n": "Lanzada Campo Franscia RTU 120",
      "p": "SO",
      "mm": 9
     },
     {
-     "n": "Gerola Alta Pescegallo",
+     "n": "Valfurva Confinale",
      "p": "SO",
-     "mm": 8.6
+     "mm": 7.8
     }
    ],
    "province": {
-    "Sondrio": 1,
-    "Varese": 0.2,
-    "Lecco": 0.2,
-    "Lodi": 0.3,
-    "Brescia": 0.1,
-    "Bergamo": 0.3,
-    "Cremona": 1.3,
-    "Pavia": 0.4,
-    "Milano": 0.1,
+    "Sondrio": 1.1,
+    "Varese": 0.3,
+    "Lecco": 0.3,
+    "Lodi": 0.6,
+    "Brescia": 0.2,
+    "Bergamo": 0.4,
+    "Cremona": 0.9,
+    "Pavia": 0.5,
+    "Milano": 0.2,
     "Como": 0.2,
-    "Monza": 0.4,
-    "Mantova": 0.4
+    "Monza": 0.5,
+    "Mantova": 0.6
    },
    "zone": {
     "val-grigna": 0,
-    "valle-sabbia": 0.1,
-    "val-trompia": 0.3,
+    "valle-sabbia": 0.2,
+    "val-trompia": 0.4,
     "val-brembana": 0.3,
     "val-sedornia": 0,
-    "val-cavargna": 0.1,
+    "val-cavargna": 0.2,
     "val-serina": 0,
     "valmalenco": 0,
     "valsassina": 0,
@@ -1014,14 +1014,14 @@
     "val-veddasca": 0
    },
    "record": {
-    "n": "Crema v.XI febbraio",
-    "p": "CR",
+    "n": "Valdisotto Val Pola RTU 004/5",
+    "p": "SO",
     "g": "2026-12-02",
-    "mm": 10.8,
-    "lat": 45.36631,
-    "lon": 9.70395
+    "mm": 5.4,
+    "lat": 46.38355,
+    "lon": 10.3303
    }
   }
  ],
- "aggiornato": "2026-12-04"
+ "aggiornato": "2026-12-05"
 }
