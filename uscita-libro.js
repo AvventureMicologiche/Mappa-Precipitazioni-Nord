@@ -4,8 +4,10 @@
    COSA FA
    - Una scheda sopra la mappa (al telefono in basso a tutta larghezza, al computer in basso a destra): PRIMA la foto di
      Archie che abbraccia il libro, dopo 2,6 s arriva nell'angolo della foto il libro che gira (come la vetrina del PC).
-   - Testi SCELTI DA LUI, tali e quali: «Questo sito è gratis e senza pubblicità.» / «Regala il nostro libro a un amico:
-     un piccolo gesto che ci aiuta ad andare avanti.» / tasto «Il nostro libro su Amazon».
+   - TESTO DAL 5/12/2026 (scheda Promo libro 2, sua scelta «A, recensione»): la prima recensione Amazon, tale e quale.
+     Il testo di prima («Questo sito è gratis e senza pubblicità.» / «Regala il nostro libro a un amico…») il 4/12 era
+     stato visto da 41 persone: 0 clic, 29 chiusure. ⚠️ È UNA recensione: mai «5 stelle» come media, mai il nome di
+     chi l'ha scritta. Se ne arrivano altre, si sceglie insieme a lui quale mostrare.
    - QUANDO: 10 s (con la pagina in vista) dopo la prima analisi, anche partita da un link; senza analisi a 60 s solo al
      telefono (al computer nella vista Italia c'è la vetrina del libro: mai tutte e due, suo 29/11). Non
      mentre la pioggia carica (tetto 30 s), non sopra le Novità o la cassetta dei video, non mentre si scrive.
@@ -49,9 +51,10 @@
   if (vistaDaPoco && !forza) return;
 
   var COP = '/data/vetrine/libro-copertina.webp', DORSO = '/data/vetrine/libro-dorso.webp', FOTO = '/data/vetrine/libro-archie-muso.jpg';
-  var TIT = 'Questo sito è gratis e senza pubblicità.';
-  var TXT = 'Regala il nostro libro a un amico: un piccolo gesto che ci aiuta ad andare avanti.';
-  var BTN = 'IL NOSTRO LIBRO SU AMAZON';
+  var OCC = 'A funghi con delitto', TIT = 'Ottima lettura';
+  var REC = '«Libro bellissimo. Punto di vista particolare e narrativa molto coinvolgente. Complimenti!!!»';
+  var VER = 'Recensione su Amazon · acquisto verificato';
+  var BTN = 'SCOPRILO SU AMAZON';
   function conta(n) { try { if (typeof gtag === 'function') gtag('event', n); } catch (e) {} }
   function storico() { var b = document.body.classList; return !b.contains('modo-boschi') && !b.contains('modo-radar') && !b.contains('modo-prev') && !b.contains('sat-on'); }
 
@@ -79,15 +82,19 @@
     '#ul-sch .ul-lf::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.28) 0,rgba(255,255,255,.18) 2%,rgba(255,255,255,0) 8%,rgba(0,0,0,.12) 100%)}' +
     '#ul-sch .ul-ld{left:0;background:#b98f12 url(' + DORSO + ') center/100% 100% no-repeat;filter:brightness(.7)}' +
     '#ul-sch .ul-lr{left:0;width:100%;background:#b98f12;box-shadow:3px 5px 9px rgba(0,0,0,.45)}' +
-    '#ul-sch .ul-dx{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center}' +
-    '#ul-sch .ul-tit{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:30px;line-height:.98;letter-spacing:.04em;color:#fff;text-transform:uppercase;text-wrap:balance;' +
-      'text-shadow:1px 1px 0 #0e2747,2px 2px 0 #0e2747,3px 3px 0 #0e2747,4px 4px 0 #091b33,6px 6px 8px rgba(0,0,0,.5)}' +
-    '#ul-sch .ul-txt{margin:9px 0 12px;font-size:14.5px;line-height:1.38;color:#e9eef6;text-wrap:balance}' +
+    '#ul-sch .ul-dx{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;text-align:left}' +
+    '#ul-sch .ul-occ{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#9fc0e6;margin-bottom:6px}' +
+    '#ul-sch .ul-rt{display:flex;align-items:center;gap:8px;margin-bottom:5px}' +
+    '#ul-sch .ul-st{color:#F7C93A;letter-spacing:2px;font-size:17px;line-height:1;text-shadow:0 1px 0 #0e2747}' +
+    '#ul-sch .ul-tit{font:400 24px/1 "Bebas Neue",Impact,sans-serif;letter-spacing:.04em;color:#fff;text-transform:uppercase}' +
+    '#ul-sch .ul-q{font-size:15px;line-height:1.36;color:#fff;font-style:italic;text-wrap:pretty}' +
+    '#ul-sch .ul-v{font-size:11.5px;color:#9fc0e6;margin:6px 0 11px}#ul-sch .ul-v::before{content:"✓ ";color:#7fd08a;font-weight:700}' +
     '#ul-sch .ul-btn{display:block;box-sizing:border-box;width:100%;padding:9px 8px 10px;color:#1a1a1a;font-size:15px;font-weight:800;letter-spacing:.02em;white-space:nowrap;' +
       'text-decoration:none;border-radius:8px;border:1px solid #C99A0C;background:linear-gradient(#F7C93A,#E3A812);box-shadow:0 3px 0 #A87A06}' +
     '#ul-sch .ul-btn:active{transform:translateY(2px);box-shadow:0 1px 0 #A87A06}' +
     '@media (max-width:600px){#ul-sch{gap:16px;padding:11px 12px 12px 10px}#ul-sch .ul-vis{width:88px;height:128px}#ul-sch .ul-lb{height:68px;right:-10px;bottom:-8px}' +
-      '#ul-sch .ul-tit{font-size:22px}#ul-sch .ul-txt{font-size:12.5px;line-height:1.33;margin:6px 0 9px}#ul-sch .ul-btn{font-size:13px;padding:7px 6px 8px}}' +
+      '#ul-sch .ul-occ{font-size:10px;margin-bottom:4px}#ul-sch .ul-tit{font-size:19px}#ul-sch .ul-st{font-size:14px}' +
+      '#ul-sch .ul-q{font-size:13px;line-height:1.3}#ul-sch .ul-v{font-size:10.5px;margin:4px 0 8px}#ul-sch .ul-btn{font-size:13px;padding:7px 6px 8px}}' +
     // il promemoria del telefono
     'body.ul-prom-on #legend-panel .inv-prev,body.ul-prom-on #channel-pill{display:none !important}' +
     '#ul-prom{display:flex;align-items:center;gap:10px;margin:10px 10px 0;padding:8px 12px 8px 8px;border-radius:12px;text-decoration:none;' +
@@ -110,7 +117,9 @@
     o.setAttribute('role', 'complementary'); o.setAttribute('aria-label', 'Il nostro libro');
     o.innerHTML = '<button class="ul-x" aria-label="Chiudi">×</button>' +
       '<a class="ul-vis" href="' + AMAZON + '" target="_blank" rel="noopener"><img class="ul-foto" src="' + FOTO + '" alt="Archie abbraccia il libro">' + libro() + '</a>' +
-      '<div class="ul-dx"><div class="ul-tit">' + TIT + '</div><div class="ul-txt">' + TXT + '</div>' +
+      '<div class="ul-dx"><div class="ul-occ">' + OCC + '</div>' +
+        '<div class="ul-rt"><span class="ul-st" aria-label="5 stelle su 5">★★★★★</span><div class="ul-tit">' + TIT + '</div></div>' +
+        '<div class="ul-q">' + REC + '</div><div class="ul-v">' + VER + '</div>' +
         '<a class="ul-btn" href="' + AMAZON + '" target="_blank" rel="noopener">' + BTN + '</a></div>';
     o.querySelector('.ul-x').onclick = function (e) { e.stopPropagation(); chiudi(); };
     o.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { conta('libro_amazon_anteprima'); }); });
