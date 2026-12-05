@@ -1,91 +1,91 @@
 {
  "regione": "lazio",
- "generato": "2026-12-04T04:15:44.854Z",
+ "generato": "2026-12-05T04:15:41.435Z",
  "periodi": {
   "1": {
-   "media": 0,
+   "media": 0.1,
    "giorni": 1,
-   "stazioni": 207,
-   "primo": "2026-12-03",
-   "ultimo": "2026-12-03",
+   "stazioni": 205,
+   "primo": "2026-12-04",
+   "ultimo": "2026-12-04",
    "top": [
     {
      "n": "Amatrice",
-     "mm": 2
+     "mm": 3
     },
     {
      "n": "Tevere a Stimigliano",
-     "mm": 0.4
+     "mm": 0.7
     },
     {
      "n": "Torrita Tiberina",
+     "mm": 0.7
+    },
+    {
+     "n": "Aniene a Ponte Salario",
      "mm": 0.4
     },
     {
-     "n": "Aniene a Marano Equo",
-     "mm": 0.2
-    },
-    {
-     "n": "Aniene a Subiaco",
+     "n": "Aniene a Lunghezza",
      "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 3.4,
+   "media": 1.2,
    "giorni": 7,
    "stazioni": 207,
-   "primo": "2026-11-27",
-   "ultimo": "2026-12-03",
+   "primo": "2026-11-28",
+   "ultimo": "2026-12-04",
    "top": [
     {
-     "n": "Montefiascone",
-     "mm": 27.2
-    },
-    {
      "n": "Poggio Mirteto",
-     "mm": 21.2
+     "mm": 16.9
     },
     {
-     "n": "Micigliano",
-     "mm": 19.4
+     "n": "Montasola",
+     "mm": 13.5
+    },
+    {
+     "n": "Amatrice",
+     "mm": 12.1
+    },
+    {
+     "n": "Fianello",
+     "mm": 12
     },
     {
      "n": "Salisano",
-     "mm": 19.1
-    },
-    {
-     "n": "Marta",
-     "mm": 19
+     "mm": 9.9
     }
    ]
   },
   "20": {
-   "media": 112.1,
+   "media": 111.2,
    "giorni": 20,
    "stazioni": 208,
-   "primo": "2026-11-14",
-   "ultimo": "2026-12-03",
+   "primo": "2026-11-15",
+   "ultimo": "2026-12-04",
    "top": [
     {
      "n": "Monte Terminillo",
-     "mm": 331.2
+     "mm": 321.9
     },
     {
      "n": "Vallecorsa",
      "mm": 311.2
     },
     {
-     "n": "Micigliano",
-     "mm": 293.3
-    },
-    {
      "n": "San Biagio Saracinisco",
-     "mm": 293.2
+     "mm": 293
     },
     {
      "n": "Supino",
-     "mm": 288.6
+     "mm": 288
+    },
+    {
+     "n": "Micigliano",
+     "mm": 286.9
     }
    ]
   },
@@ -93,12 +93,12 @@
    "media": 151.5,
    "giorni": 30,
    "stazioni": 208,
-   "primo": "2026-11-04",
-   "ultimo": "2026-12-03",
+   "primo": "2026-11-05",
+   "ultimo": "2026-12-04",
    "top": [
     {
      "n": "Monte Terminillo",
-     "mm": 516.9
+     "mm": 516.7
     },
     {
      "n": "Micigliano",
@@ -106,7 +106,7 @@
     },
     {
      "n": "Posta",
-     "mm": 438.4
+     "mm": 438.6
     },
     {
      "n": "Supino",
@@ -120,6 +120,7 @@
   }
  },
  "serie": [
+  0.1,
   0,
   0,
   0.1,
@@ -148,17 +149,16 @@
   0.1,
   0.8,
   9.3,
-  0,
   0
  ],
- "serieDa": "2026-12-03",
+ "serieDa": "2026-12-04",
  "zone": [
   {
    "s": "piana-del-cavaliere",
    "n": "Piana del Cavaliere",
-   "ultimo": "2026-12-03",
+   "ultimo": "2026-12-04",
    "m1": 0,
-   "m7": 4.1,
+   "m7": 0.4,
    "m30": 216.7,
    "p1": true,
    "p7": true,
@@ -167,10 +167,10 @@
   {
    "s": "monti-prenestini",
    "n": "Monti Prenestini",
-   "ultimo": "2026-12-03",
-   "m1": 0,
-   "m7": 2.1,
-   "m30": 141.2,
+   "ultimo": "2026-12-04",
+   "m1": 0.1,
+   "m7": 0.2,
+   "m30": 141.3,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,21 +178,21 @@
   {
    "s": "sabina",
    "n": "Sabina",
-   "ultimo": "2026-12-03",
-   "m1": 0.1,
-   "m7": 14.2,
+   "ultimo": "2026-12-04",
+   "m1": 0,
+   "m7": 7.4,
    "m30": 273.2,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "vallonina",
    "n": "Vallonina",
-   "ultimo": "2026-12-03",
+   "ultimo": "2026-12-04",
    "m1": 0.1,
-   "m7": 7.6,
-   "m30": 304.7,
+   "m7": 3.7,
+   "m30": 304.8,
    "p1": true,
    "p7": true,
    "p30": true
@@ -200,9 +200,9 @@
   {
    "s": "monti-cantari",
    "n": "Monti Cantari",
-   "ultimo": "2026-12-03",
+   "ultimo": "2026-12-04",
    "m1": 0,
-   "m7": 1.4,
+   "m7": 0.2,
    "m30": 249,
    "p1": false,
    "p7": true,
@@ -211,10 +211,10 @@
   {
    "s": "monti-reatini",
    "n": "Monti Reatini",
-   "ultimo": "2026-12-03",
+   "ultimo": "2026-12-04",
    "m1": 0,
-   "m7": 13.4,
-   "m30": 401.2,
+   "m7": 5.8,
+   "m30": 401.1,
    "p1": false,
    "p7": true,
    "p30": true
@@ -222,9 +222,9 @@
   {
    "s": "monti-sabini",
    "n": "Monti Sabini",
-   "ultimo": "2026-12-03",
+   "ultimo": "2026-12-04",
    "m1": 0.1,
-   "m7": 5.2,
+   "m7": 0.3,
    "m30": 176.2,
    "p1": true,
    "p7": true,

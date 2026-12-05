@@ -1,100 +1,100 @@
 {
  "regione": "umbria",
- "generato": "2026-12-04T04:15:44.854Z",
+ "generato": "2026-12-05T04:15:41.434Z",
  "periodi": {
   "1": {
    "media": 0.1,
    "giorni": 1,
-   "stazioni": 73,
-   "primo": "2026-12-03",
-   "ultimo": "2026-12-03",
+   "stazioni": 72,
+   "primo": "2026-12-04",
+   "ultimo": "2026-12-04",
    "top": [
     {
-     "n": "Allerona",
+     "n": "Amelia",
      "mm": 0.2
     },
     {
-     "n": "Azzano",
+     "n": "Bevagna",
      "mm": 0.2
     },
     {
-     "n": "Branca",
+     "n": "Casigliano",
      "mm": 0.2
     },
     {
-     "n": "Carestello Meteo",
+     "n": "Cassa Molino di Bagni",
      "mm": 0.2
     },
     {
-     "n": "Casanuova",
+     "n": "Cerbara",
      "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 9.1,
+   "media": 1.9,
    "giorni": 7,
-   "stazioni": 73,
-   "primo": "2026-11-27",
-   "ultimo": "2026-12-03",
+   "stazioni": 72,
+   "primo": "2026-11-28",
+   "ultimo": "2026-12-04",
    "top": [
     {
      "n": "Monte Cucco",
-     "mm": 43.2
-    },
-    {
-     "n": "Torre dell'Olmo",
-     "mm": 35
+     "mm": 16.4
     },
     {
      "n": "Gualdo Tadino",
-     "mm": 27.6
+     "mm": 10
     },
     {
      "n": "Branca",
-     "mm": 26.2
+     "mm": 9
     },
     {
-     "n": "La Bolsella",
-     "mm": 25.6
+     "n": "Torre dell'Olmo",
+     "mm": 9
+    },
+    {
+     "n": "Gubbio",
+     "mm": 7.4
     }
    ]
   },
   "20": {
-   "media": 104.5,
+   "media": 104.3,
    "giorni": 20,
    "stazioni": 73,
-   "primo": "2026-11-14",
-   "ultimo": "2026-12-03",
+   "primo": "2026-11-15",
+   "ultimo": "2026-12-04",
    "top": [
     {
      "n": "Armenzano",
-     "mm": 185.7
+     "mm": 185.5
     },
     {
      "n": "Ancaiano",
-     "mm": 175.2
-    },
-    {
-     "n": "Monteleone di Spoleto",
      "mm": 174.8
     },
     {
+     "n": "Monteleone di Spoleto",
+     "mm": 172.2
+    },
+    {
      "n": "Nocera Umbra",
-     "mm": 164.3
+     "mm": 164.1
     },
     {
      "n": "Melezzole",
-     "mm": 160.6
+     "mm": 160.4
     }
    ]
   },
   "30": {
-   "media": 184.8,
+   "media": 184.9,
    "giorni": 30,
    "stazioni": 73,
-   "primo": "2026-11-04",
-   "ultimo": "2026-12-03",
+   "primo": "2026-11-05",
+   "ultimo": "2026-12-04",
    "top": [
     {
      "n": "Monte Cucco",
@@ -120,6 +120,7 @@
   }
  },
  "serie": [
+  0.1,
   0.1,
   0,
   0,
@@ -148,17 +149,16 @@
   0.1,
   0.5,
   17.7,
-  0,
   0
  ],
- "serieDa": "2026-12-03",
+ "serieDa": "2026-12-04",
  "zone": [
   {
    "s": "valtiberina",
    "n": "Valtiberina",
-   "ultimo": "2026-12-03",
+   "ultimo": "2026-12-04",
    "m1": 0,
-   "m7": 2.6,
+   "m7": 0.5,
    "m30": 206.4,
    "p1": false,
    "p7": true,
@@ -167,20 +167,20 @@
   {
    "s": "valnerina",
    "n": "Valnerina",
-   "ultimo": "2026-12-03",
-   "m1": 0,
-   "m7": 3.2,
+   "ultimo": "2026-12-04",
+   "m1": 0.1,
+   "m7": 1.5,
    "m30": 214.3,
-   "p1": false,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "monti-amerini",
    "n": "Monti Amerini",
-   "ultimo": "2026-12-03",
+   "ultimo": "2026-12-04",
    "m1": 0,
-   "m7": 10,
+   "m7": 0.3,
    "m30": 209.4,
    "p1": false,
    "p7": true,
