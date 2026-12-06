@@ -1502,15 +1502,18 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
 
 ## Lo storico d'Italia col video del mese, /italia/storico/ (6/12/2026, scheda 151)
 
-- Pagina della famiglia storico, sue scelte: in cima il video della pioggia del mese (al telefono lo Short verticale,
-  al PC il video largo 16:9; youtube-nocookie solo al tocco), poi i numeri d'Italia, le 20 regioni a barre con la
-  miniatura (ognuna apre la mappa del mese: la mappa non mostra tutta Italia), i mesi precedenti col loro video.
+- Pagina della famiglia storico, sue scelte: in cima il video della pioggia del mese (al telefono il verticale, al PC
+  il largo 16:9; parte al tocco sul ▶), poi i numeri d'Italia, le 20 regioni a barre con la miniatura (ognuna apre la
+  mappa del mese: la mappa non mostra tutta Italia), i mesi precedenti col loro video.
   Generatore `genera-storico-italia.js`, nel giro del mattino PRIMA dello storico (rimandi e sitemap la trovano).
-- I numeri d'Italia e le copertine NON si calcolano qui: li scrive il PC a mese finito
+- Numeri d'Italia, copertine e video NON si calcolano qui: li spinge il PC a mese finito
   (`claudio\pioggia-del-mese\giro-mensile.js`, attivita' di Windows «Pioggia del mese», dal 2 del mese, registro
-  `giro.log`) in `data/storico/italia.json` e `italia/storico/copertine/`. I due video vanno in «12 gg», li carica lui.
-- I link li trova il giro del mattino nel feed del canale (`/api/canale`): titolo con «<mese> <anno>» e «pioggia» o
-  «piovuto», lo Short dal campo `short`; trovati restano in `italia.json`. Se lui cambia il titolo, l'id va a mano lì.
-- ⚠️ Niente mp4 nel repo: Pages accetta file fino a 25 MB e il sito e' vicino ai 20.000 file.
+  `giro.log`) in `data/storico/italia.json`, `italia/storico/copertine/` e `italia/storico/video/`. I video grandi
+  restano in «12 gg».
+- ⚠️ I VIDEO STANNO SUL SITO, NON SU YOUTUBE: la prima versione li aspettava da YouTube ed e' andata online senza
+  video; lui non li carica («io non carico», e non c'entrano col canale dei funghi). Il PC li fa piccoli
+  (`video-per-sito.js`: 720p, ~7 MB, Pages accetta fino a 25 MB); il repo cresce di ~14 MB al mese, 2 file al mese.
+  In cima un `<video preload="none">` vero (Google lo trova, `VideoObject` con `contentUrl`), nei mesi precedenti
+  nasce al tocco. Senza mp4 di un mese: copertina ferma e niente riga «Guarda».
 - Rimandi «▶ Guarda come è piovuto a <mese> in Italia» nel riquadro blu delle 20 storico e sotto le regioni di «Ieri
   in Italia» (`ultimoMeseItalia()`; senza `italia.json` spariscono).

@@ -62,8 +62,8 @@ jobs:
       # data/storico/<regione>.json: il mese in corso cresce di un giorno, i mesi chiusi si ricalcolano finche' i loro file
       # ci sono. Dai file gia' qui, nessuna rete. Se fallisce, il resto del giro va avanti.
       # 6/12/2026 (scheda 151): la pagina «Storico precipitazioni Italia» (/italia/storico/), il video della pioggia del
-      # mese. I numeri li scrive il PC a mese finito (data/storico/italia.json); qui una sola richiesta al nostro
-      # /api/canale per trovare i link dei video appena caricati. PRIMA dello storico: le 20 pagine storico mettono il
+      # mese. Numeri, copertine e video piccoli li spinge il PC a mese finito (data/storico/italia.json,
+      # italia/storico/copertine/ e video/); qui nessuna rete. PRIMA dello storico: le 20 pagine storico mettono il
       # rimando al mese di italia.json e la sitemap (scritta dallo storico) prende anche questa pagina.
       - name: Rigenera la pagina Italia dello storico
         continue-on-error: true

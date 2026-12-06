@@ -20,14 +20,15 @@
  *   (italia/storico/copertine/<AAAA-MM>.webp e -largo.webp, l'ultimo fotogramma).
  * - le regioni: data/storico/<regione>.json, gli stessi numeri delle 20 pagine storico (genera-pagine-storico.js gira
  *   prima di questo); le miniature sono quelle dello storico sul ramo `anteprime`.
- * - i video: li carica LUI su YouTube (Short e video normale, titoli pronti in «12 gg»). Qui si cercano nel feed del
- *   canale (/api/canale, lo stesso della cassetta dei video): titolo con «<mese> <anno>» e «pioggia»/«piovuto»; lo Short
- *   e il largo si distinguono dal campo `short`. Trovati, si scrivono in italia.json e restano (il feed ha solo gli
- *   ultimi 10). Finche' un mese non ha il video, la pagina mostra la copertina ferma.
- * ⚠️ NIENTE MP4 NEL REPO: Cloudflare Pages accetta file fino a 25 MB (un video ne pesa ~44) e il sito e' vicino al tetto
- *   dei 20.000 file. Il video si vede da YouTube (youtube-nocookie), e si carica solo al tocco: la pagina resta leggera.
+ * - ⚠️ I VIDEO STANNO SUL SITO, NON SU YOUTUBE (6/12/2026, suo: «io non carico un cazzo» e «cosa metto sul canale dei
+ *   funghi questi video?»; il primo giro della pagina li aspettava da YouTube ed e' andato online SENZA video). Il PC li
+ *   spinge in piccolo (720p, ~7 MB: Pages accetta file fino a 25 MB) in italia/storico/video/<AAAA-MM>.mp4 (verticale,
+ *   telefono) e <AAAA-MM>-largo.mp4 (16:9, PC), con claudio\pioggia-del-mese\video-per-sito.js. Il repo cresce di ~14 MB
+ *   al mese. Se un mese non ha il suo mp4, la pagina mostra la copertina ferma e niente riga «Guarda».
+ * - Il video in cima e' un <video preload="none"> vero nell'HTML (Google lo trova, coi dati VideoObject): non scarica
+ *   niente finche' non si tocca ▶. Quelli dei mesi precedenti nascono al tocco (copertina lazy fino ad allora).
  *
- * Uso: node .github/scripts/genera-storico-italia.js    (CANALE_URL=<url o file> per le prove col feed finto)
+ * Uso: node .github/scripts/genera-storico-italia.js
  */
 const fs = require('fs');
 const path = require('path');
@@ -42,7 +43,6 @@ const RADICE = path.join(__dirname, '..', '..');
 const STORICO = path.join(RADICE, 'data', 'storico');
 const FILE_IT = path.join(STORICO, 'italia.json');
 const ANTEPRIME = 'https://raw.githubusercontent.com/AvventureMicologiche/Mappa-Precipitazioni-Nord/anteprime';
-const CANALE_URL = process.env.CANALE_URL || SITO + '/api/canale';
 const LISTA = REGIONI.filter(r => !ESTERE.includes(r.k));
 const MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
 
@@ -58,33 +58,11 @@ const leggi = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catc
 const durata = giorni => Math.round(1 + giorni * 0.6 + 0.6 + 4.2 + 3.4 + 0.8);
 const copertina = (m, largo) => `/italia/storico/copertine/${m}${largo ? '-largo' : ''}.webp`;
 
-/* ── I LINK DEI VIDEO, DAL FEED DEL CANALE ─────────────────────────────────────────────────────────────────────── */
-async function trovaVideo(I) {
-  const manca = I.mesi.filter(m => !m.youtube || !m.youtube.short || !m.youtube.largo);
-  if (!manca.length) return false;
-  let lista = null;
-  try {
-    if (/^https?:/.test(CANALE_URL)) {
-      const r = await fetch(CANALE_URL, { headers: { 'User-Agent': 'genera-storico-italia (giro del mattino)' }, signal: AbortSignal.timeout(10000) });
-      if (r.ok) lista = (await r.json()).video;
-    } else lista = JSON.parse(fs.readFileSync(CANALE_URL, 'utf8')).video;
-  } catch (e) { lista = null; }
-  if (!Array.isArray(lista) || !lista.length) { console.log('  feed del canale non raggiungibile: i video mancanti si cercano al prossimo giro'); return false; }
-  let nuovi = 0;
-  for (const m of manca) {
-    const chiave = nomeMese(m.mese);
-    m.youtube = m.youtube || {};
-    for (const v of lista) {
-      const t = String(v.titolo || '').toLowerCase();
-      if (!t.includes(chiave) || !/piov|piogg/.test(t) || !/^[\w-]{11}$/.test(v.id || '')) continue;
-      const tipo = v.short ? 'short' : 'largo';
-      if (m.youtube[tipo]) continue;
-      m.youtube[tipo] = v.id; m.youtube['uscita_' + tipo] = v.uscita; nuovi++;
-      console.log(`  ${chiave}: trovato il video ${tipo} ${v.id} («${v.titolo}»)`);
-    }
-  }
-  return nuovi > 0;
-}
+// il video del mese sul sito, se il PC l'ha spinto: '/italia/storico/video/2026-11-largo.mp4' oppure null
+const mp4 = (m, largo) => {
+  const p = `/italia/storico/video/${m}${largo ? '-largo' : ''}.mp4`;
+  return fs.existsSync(path.join(RADICE, p)) ? p : null;
+};
 
 /* ── LA PAGINA ──────────────────────────────────────────────────────────────────────────────────────────────────── */
 const CSS = `
@@ -93,7 +71,8 @@ const CSS = `
 .vm{margin:8px 0 6px}.vm .verdetto{margin:16px 0 0}
 .vid{position:relative;width:100%;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#0c1a2b;box-shadow:0 4px 18px rgba(15,61,110,.18);border:0;padding:0;display:block}
 button.vid{cursor:pointer}
-.vid img,.vid iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.vid img,.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;background:#0c1a2b}
+.vid .via{position:absolute;inset:0;border:0;padding:0;background:none;cursor:pointer;font:inherit}
 .vid .play{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);width:76px;height:54px;border-radius:14px;background:rgba(220,0,0,.92);display:grid;place-items:center;box-shadow:0 3px 12px rgba(0,0,0,.35)}
 .vid .play:after{content:"";border-style:solid;border-width:12px 0 12px 21px;border-color:transparent transparent transparent #fff;margin-left:5px}
 .vid .eti{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 11px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff;font-weight:700;font-size:15px;text-align:center}
@@ -119,23 +98,23 @@ button.vid{cursor:pointer}
 .vm-reg a{grid-template-columns:76px 1fr 60px 12px;gap:10px}.vm-reg img{width:76px;height:43px}
 .vm-arch{gap:8px}.vm-arch .c{padding:5px}.vm-arch h3{font-size:15px}.vm-arch p{font-size:13px}.vm-arch h3 span,.vm-arch p span{display:block}.vm-arch h3 span{font-weight:600;font-size:13px;color:#5a7192}}
 `;
-/* ⚠️ IL VIDEO SI CARICA SOLO AL TOCCO (6/12/2026, sua scelta «incorporato leggero»): fino ad allora c'e' la copertina
-   nostra (pochi KB); il lettore di YouTube pesa ~1 MB e lo paga solo chi guarda. youtube-nocookie: niente cookie
-   finche' non si guarda. Lo stesso bottone vale per il riquadro grande e per i mesi precedenti. */
+/* ⚠️ IL VIDEO SI SCARICA SOLO AL TOCCO (6/12/2026): ~7 MB, li paga solo chi guarda. In cima il <video preload="none">
+   c'e' gia' (col ▶ sopra); nei mesi precedenti al tocco la copertina diventa il <video>. Muto: i video non hanno audio,
+   e cosi' il play parte anche sui telefoni che lo bloccano. */
 const SCRIPT = `<script>
 (function(){
-  function apri(b){
-    if(b.dataset.fatto) return; b.dataset.fatto=1;
-    var f=document.createElement('iframe');
-    f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&playsinline=1&rel=0';
-    f.title=b.getAttribute('aria-label'); f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true;
-    b.innerHTML=''; b.appendChild(f);
-    try{gtag('event','video_storico',{mese:b.dataset.mese,formato:b.classList.contains('largo')?'largo':'short'})}catch(e){}
+  function apri(box){
+    if(box.dataset.fatto) return; box.dataset.fatto=1;
+    var v=box.querySelector('video');
+    if(!v){ v=document.createElement('video'); v.src=box.dataset.mp4; v.poster=box.querySelector('img').src; v.preload='auto'; box.insertBefore(v,box.firstChild); }
+    var b=box.querySelector('.via'); if(b) b.remove(); var im=box.querySelector('img'); if(im) im.remove();
+    v.muted=true; v.playsInline=true; v.controls=true; v.play();
+    try{gtag('event','video_storico',{mese:box.dataset.mese,formato:box.classList.contains('largo')?'largo':'short'})}catch(e){}
   }
-  document.querySelectorAll('button.vid[data-yt]').forEach(function(b){ b.addEventListener('click',function(){ apri(b); }); });
+  document.querySelectorAll('.vid[data-mp4] .via').forEach(function(b){ b.addEventListener('click',function(){ apri(b.parentNode); }); });
   var g=document.querySelector('.vm-guarda');
   if(g) g.addEventListener('click',function(){
-    var v=[].filter.call(document.querySelectorAll('.vm button.vid[data-yt]'),function(x){return x.offsetParent})[0];
+    var v=[].filter.call(document.querySelectorAll('.vm .vid[data-mp4]'),function(x){return x.offsetParent})[0];
     if(v){ v.scrollIntoView({block:'center',behavior:'smooth'}); apri(v); }
   });
 })();
@@ -148,17 +127,20 @@ function pagina(I) {
     return m ? { k: r.k, nome: r.nomeTitolo || r.nome, media: m.media } : null;
   }).filter(Boolean).sort((a, b) => b.media - a.media);
   const maxR = regioni.length ? regioni[0].media : 1, asciutta = regioni[regioni.length - 1];
-  const yt = m => m.youtube || {};
-  const idDi = (m, largo) => largo ? (yt(m).largo || yt(m).short) : (yt(m).short || yt(m).largo);
   const ga = da => `onclick="try{gtag('event','apri_mappa',{da:'storico-italia-${da}'})}catch(e){}"`;
+  // un riquadro video: in cima il <video> vero (poster = copertina), nei mesi precedenti la copertina che al tocco
+  // diventa il video; senza mp4 la copertina ferma
   const video = (m, grande, largo) => {
-    const id = idDi(m, largo), w = largo ? 'width="960" height="540"' : 'width="540" height="960"';
-    const img = `<img src="${copertina(m.mese, largo)}" alt="La pioggia di ${nomeMese(m.mese)} in Italia: la mappa del mese intero" ${w}${grande ? '' : ' loading="lazy"'}>`;
-    if (!id) return `<div class="vid ${largo ? 'largo' : 'alto'}">${img}</div>`;
-    return `<button class="vid ${largo ? 'largo' : 'alto'}" type="button" data-yt="${id}" data-mese="${m.mese}" aria-label="Guarda il video della pioggia di ${nomeMese(m.mese)} in Italia">`
-      + `${img}<span class="play"></span>${grande ? `<span class="eti">${maiusc(cm)} giorno per giorno · ${durata(m.giorni || 30)} s</span>` : ''}</button>`;
+    const src = mp4(m.mese, largo), cl = `vid ${largo ? 'largo' : 'alto'}`, w = largo ? 'width="1280" height="720"' : 'width="720" height="1280"';
+    const alt = `La pioggia di ${nomeMese(m.mese)} in Italia: la mappa del mese intero`;
+    const img = `<img src="${copertina(m.mese, largo)}" alt="${alt}" ${w}${grande ? '' : ' loading="lazy"'}>`;
+    if (!src) return `<div class="${cl}">${img}</div>`;
+    const via = `<button class="via" type="button" aria-label="Guarda il video della pioggia di ${nomeMese(m.mese)} in Italia"><span class="play"></span>`
+      + `${grande ? `<span class="eti">${maiusc(corto(m.mese))} giorno per giorno · ${durata(m.giorni || 30)} s</span>` : ''}</button>`;
+    if (!grande) return `<div class="${cl}" data-mp4="${src}" data-mese="${m.mese}">${img}${via}</div>`;
+    return `<div class="${cl}" data-mp4="${src}" data-mese="${m.mese}"><video src="${src}" poster="${copertina(m.mese, largo)}" preload="none" muted playsinline ${w} title="${alt}"></video>${via}</div>`;
   };
-  const conVideo = !!(yt(M).short || yt(M).largo);
+  const conVideo = !!(mp4(mese, true) || mp4(mese, false));
   const il = n => ([1, 8, 11].includes(+n) ? "l'" : 'il ') + (+n);
   const st = (M.stime || []).map(il);
   const stime = st.length ? ` (${aMese(cm)}: ${st.length === 1 ? st[0] : st.slice(0, -1).join(', ') + ' e ' + st[st.length - 1]})` : '';
@@ -182,23 +164,22 @@ function pagina(I) {
 <p class="nota">Ogni mese il suo video: la pioggia giorno per giorno, poi il mese intero.</p>
 <div class="vm-arch">${prima.map(m => `<div class="c">${video(m, false, false)}${video(m, false, true)}<h3>${corto(m.mese)} <span>${m.mese.slice(0, 4)}</span></h3><p><b>${num(m.media)} mm</b> <span>di media</span></p></div>`).join('')}</div>`;
 
-  // i dati strutturati del video in cima (VideoObject): il largo se c'e', se no lo Short
-  const idTop = idDi(M, true), largoTop = !!yt(M).largo;
-  const usc = (largoTop ? yt(M).uscita_largo : yt(M).uscita_short) || '';
-  const videoLd = !idTop ? '' : `<script type="application/ld+json">${JSON.stringify({
+  // i dati strutturati del video in cima (VideoObject): il largo se c'e', se no il verticale
+  const srcTop = mp4(mese, true) || mp4(mese, false);
+  const videoLd = !srcTop ? '' : `<script type="application/ld+json">${JSON.stringify({
     '@context': 'https://schema.org', '@type': 'VideoObject',
     name: `La pioggia di ${nomeMese(mese)} in Italia, giorno per giorno`,
     description: `La pioggia caduta in Italia ${aMese(nomeMese(mese))}, giorno per giorno, da circa ${num(M.stazioni)} pluviometri delle reti regionali: ${num(M.media)} mm di media, il più bagnato ${M.piuBagnato.n} (${M.piuBagnato.r}) con ${num(M.piuBagnato.mm)} mm.`,
     thumbnailUrl: [SITO + copertina(mese, true), SITO + copertina(mese, false)],
-    uploadDate: usc || ultimoDelMese(mese), duration: `PT${durata(M.giorni || 30)}S`,
-    embedUrl: `https://www.youtube.com/embed/${idTop}`, url: `https://www.youtube.com/watch?v=${idTop}`
+    uploadDate: `${M.fatto || ultimoDelMese(mese)}T12:00:00+01:00`, duration: `PT${durata(M.giorni || 30)}S`,
+    contentUrl: SITO + srcTop
   })}</script>`;
 
   const BRICIOLA = [['Mappa pluviometrica', SITO + '/'], ['Storico Italia', null]];
   const titolo = 'Storico precipitazioni Italia: la pioggia mese per mese';
   const descr = `Quanta pioggia è caduta in Italia mese per mese: il video giorno per giorno, la media d'Italia, le regioni e i pluviometri più bagnati, la mappa di ogni regione.`;
-  // la data della sitemap: quando la pagina e' cambiata davvero (il mese nuovo dal PC, poi i video trovati)
-  const fine = [ultimoDelMese(mese), M.fatto || '', (yt(M).uscita_largo || '').slice(0, 10), (yt(M).uscita_short || '').slice(0, 10)].sort().pop();
+  // la data della sitemap: quando la pagina e' cambiata davvero (il mese nuovo dal PC)
+  const fine = [ultimoDelMese(mese), M.fatto || ''].sort().pop();
   return `<!DOCTYPE html>
 <html lang="it">
 <head>
@@ -256,7 +237,7 @@ ${navAltre('piogge')}
   <a href="https://avventuremicologiche.it">Avventure Micologiche</a><br>
   La mappa copre Italia, Svizzera, Austria, Francia e Slovenia — 5000+ stazioni.
 </footer>
-${conVideo || prima.some(m => yt(m).short || yt(m).largo) ? SCRIPT : ''}
+${conVideo || prima.some(m => mp4(m.mese, true) || mp4(m.mese, false)) ? SCRIPT : ''}
 </body>
 </html>
 `;
@@ -273,11 +254,10 @@ if (require.main === module) {
     const I = leggi(FILE_IT);
     if (!I || !I.mesi || !I.mesi.length) { console.log('Storico Italia: nessun mese in data/storico/italia.json, pagina non scritta.'); return; }
     I.mesi.sort((a, b) => a.mese.localeCompare(b.mese));
-    if (await trovaVideo(I)) fs.writeFileSync(FILE_IT, JSON.stringify(I, null, 1) + '\n');
     scrivi(path.join(RADICE, 'italia', 'storico', 'index.html'), senzaCommenti(pagina(I)), true);
     const M = I.mesi[I.mesi.length - 1];
-    console.log(`Storico Italia: ${I.mesi.length} mesi, in cima ${M.mese} (${num(M.media)} mm), video ${M.youtube && (M.youtube.short || M.youtube.largo) ? 'sì' : 'non ancora'}.`);
+    console.log(`Storico Italia: ${I.mesi.length} mesi, in cima ${M.mese} (${num(M.media)} mm), video ${mp4(M.mese, true) ? 'sì' : 'NO (manca italia/storico/video/' + M.mese + '-largo.mp4)'}.`);
   })().catch(e => { console.error(e); process.exit(1); });
 }
 
-module.exports = { pagina, ultimoMeseItalia, trovaVideo, aMese };
+module.exports = { pagina, ultimoMeseItalia, aMese };
