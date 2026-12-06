@@ -121,7 +121,11 @@ const CSS = `
 @media(max-width:600px){.ii-tre{grid-template-columns:1fr;gap:8px}.ii-tre .v{font-size:26px}
 .ii-reg a{grid-template-columns:104px 1fr 62px;gap:8px}.ii-reg span{font-size:15px}
 .ii-mm{grid-template-columns:1fr 1fr;gap:8px}.ii-mm .t{padding:6px 8px}.ii-mm .t a.n{font-size:14.5px}.ii-mm .t span a{font-size:16px;margin-left:5px}}
+.ii-rimando{display:inline-block;margin:6px 0 0;font-weight:700;color:var(--blu);text-decoration:none}.ii-rimando:hover{text-decoration:underline}
 `;
+/* IL RIMANDO ALLA PAGINA ITALIA (6/12/2026, scheda 151): sotto le regioni, «▶ Guarda come è piovuto a <mese> in Italia»
+   porta a /italia/storico/ (il video del mese). Il mese e' l'ultimo di data/storico/italia.json; senza il file, niente. */
+const { ultimoMeseItalia, aMese } = require('./genera-storico-italia.js'), ITALIA = ultimoMeseItalia();
 /* ⚠️ LE MAPPE SONO LE FOTO DI IERI DELLE PAGINE REGIONE (21/11/2026, suo «mettiamoci una mappa, è la nostra cosa bella e
    colorata», poi «tutte e due»): <regione>-ieri.webp del ramo `anteprime`, che il giro delle anteprime rifà ogni mattina.
    In alto la mappa grande della regione dove e' piovuto di piu' in media, in fondo una mini mappa per regione. Nessuna
@@ -210,7 +214,7 @@ ${lista(C.calde, s => `${num(s.t[1])}°`, 'cald', 'caldo')}
 <h2>La pioggia di ieri regione per regione</h2>
 <div class="ii-reg">${C.regioni.map(r => `<a href="${SITO}/?r=${r.k}&amp;da=${G}&amp;a=${G}&amp;s=p" ${ga('regione')}><span>${r.nome}</span><span class="b"><i style="width:${Math.max(2, Math.round(r.media / maxR * 100))}%"></i></span><span>${num(r.media)} mm</span></a>`).join('')}</div>
 <p class="nota">Media dei pluviometri di ogni regione. Ogni riga apre la mappa di ieri di quella regione.</p>
-<h2>Regione per regione</h2>
+${ITALIA ? `<p><a class="ii-rimando" href="${SITO}/italia/storico/" ${ga('video-italia')}>▶ Guarda come è piovuto ${aMese(MESI[+ITALIA.slice(5, 7) - 1])} in Italia</a></p>\n` : ''}<h2>Regione per regione</h2>
 <p>Per ogni regione: la pioggia di ieri e degli ultimi 30 giorni zona per zona, il radar e lo storico mese per mese.</p>
 <div class="ii-mm">${LISTA.slice().sort((a, b) => a.nome.localeCompare(b.nome, 'it')).map(r => `<div class="c"><a class="f" href="${SITO}/?r=${r.k}&amp;da=${G}&amp;a=${G}&amp;s=p" ${ga('mini-mappa')}><img src="${ANTEPRIME}/${r.k}-ieri.webp" ${nascondi} loading="lazy" alt="La pioggia di ieri ${attr(prepNome(r.k))}" width="1600" height="1330"></a>`
   + `<div class="t"><a class="n" href="${SITO}/${r.k}/">${r.nome}</a><div class="r"><small>${media[r.k] != null ? num(media[r.k]) + ' mm' : ''}</small><span><a href="${SITO}/${r.k}/adesso/" title="Radar ${attr(r.nome)}">📡</a><a href="${SITO}/${r.k}/storico/" title="Storico ${attr(r.nome)}">📅</a></span></div></div></div>`).join('')}</div>

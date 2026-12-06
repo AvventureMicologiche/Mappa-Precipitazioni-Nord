@@ -189,7 +189,12 @@ function mediaZona(z, m, CALC) {
 }
 
 /* ── LA PAGINA ──────────────────────────────────────────────────────────────────────────────────────────────────── */
+/* ⚠️ IL RIMANDO ALLA PAGINA ITALIA (6/12/2026, scheda 151, sua scelta): nel riquadro blu, sotto i numeri del mese,
+   «▶ Guarda come è piovuto a <mese> in Italia» porta a /italia/storico/, la pagina col video del mese. Il mese e'
+   l'ultimo di data/storico/italia.json (lo scrive il PC a mese finito); finche' il file non c'e', niente rimando. */
+const { ultimoMeseItalia, aMese } = require('./genera-storico-italia.js'), ITALIA = ultimoMeseItalia();
 const ST_CSS = `
+.verdetto .rimando{display:inline-block;margin:10px 0 0;font-weight:700;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.5)}
 .st-grande{display:block;width:100%;height:auto;border-radius:12px;border:1px solid #c9d6e6;box-shadow:0 2px 10px rgba(15,61,110,.10)}
 .st-mini{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #c9d6e6;margin:8px 0 6px}
 .st-barre{display:grid;gap:8px;margin:10px 0 4px}
@@ -234,7 +239,8 @@ function pagina(r, S) {
   const verdetto = `<div class="verdetto"><div class="si">${maiusc(nomeMese(primo.mese))}</div><div class="gr">${num(primo.media, 0)} mm<small>di media</small></div>`
     + `<div class="top">Dove ha piovuto di più: ${top3(primo)}.</div>`
     + `<div class="dett">${primo === inCorso ? `${maiusc(dalN(primo.dal.slice(8)))} al ${giorno(primo.al)}, fino a ieri${piuDiTutti ? ': già più di qualunque mese intero dello storico' : ''}. ` : ''}`
-    + `${primo.giorniPioggia} giorni di pioggia${primo.giornoPiovoso ? `; il più piovoso ${primo === inCorso ? 'finora ' : ''}${ilGiorno(primo.giornoPiovoso.g)}, con ${num(primo.giornoPiovoso.mm)} mm di media` : ''}. Media di ${primo.stazioni} pluviometri.${stime(primo)}</div>`
+    + `${primo.giorniPioggia} giorni di pioggia${primo.giornoPiovoso ? `; il più piovoso ${primo === inCorso ? 'finora ' : ''}${ilGiorno(primo.giornoPiovoso.g)}, con ${num(primo.giornoPiovoso.mm)} mm di media` : ''}. Media di ${primo.stazioni} pluviometri.${stime(primo)}`
+    + `${ITALIA ? `<br><a class="rimando" href="${SITO}/italia/storico/" ${ga('video-italia')}>▶ Guarda come è piovuto ${aMese(MESI[+ITALIA.slice(5, 7) - 1])} in Italia</a>` : ''}</div>`
     + `<div class="capo-btns"><a class="ieri-btn" href="${mappa(primo)}" ${ga('riquadro')}><b>Apri la mappa di ${corto(primo)}</b><i>→</i><small>la pioggia del mese in tutte le località</small></a></div>`
     + `<div class="mk-porte"><a href="${SITO}/previsioni/?r=${k}" ${ga('porta-previsioni')}><span>☀️</span>Previsioni</a><a href="${SITO}/${k}/adesso/" ${ga('porta-radar')}><span>📡</span>Radar piogge</a>`
     + `<a href="${SITO}/?r=${k}&amp;boschi=1" ${ga('porta-boschi')}><span>🌲</span>Mappa boschi</a><a href="${SITO}/?r=${k}&amp;boschi=1&amp;sat=1" ${ga('porta-satellite')}><span>🛰️</span>Boschi + satellite</a></div></div>`;

@@ -1499,3 +1499,18 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
   liguri, 9 emiliani (Lago Paduli, Pracchia...) e Conca 2 nelle Marche; i moli e i pluviometri sulla linea restano.
 - ⚠️ Nello storico i fuori restano in `somme` (le zone prendono apposta altre regioni) e nel conto delle province
   (`provinceSi` su `tuttiIds`, se no all'Emilia spunta la tabella con «Lucca» e «—»).
+
+## Lo storico d'Italia col video del mese, /italia/storico/ (6/12/2026, scheda 151)
+
+- Pagina della famiglia storico, sue scelte: in cima il video della pioggia del mese (al telefono lo Short verticale,
+  al PC il video largo 16:9; youtube-nocookie solo al tocco), poi i numeri d'Italia, le 20 regioni a barre con la
+  miniatura (ognuna apre la mappa del mese: la mappa non mostra tutta Italia), i mesi precedenti col loro video.
+  Generatore `genera-storico-italia.js`, nel giro del mattino PRIMA dello storico (rimandi e sitemap la trovano).
+- I numeri d'Italia e le copertine NON si calcolano qui: li scrive il PC a mese finito
+  (`claudio\pioggia-del-mese\giro-mensile.js`, attivita' di Windows «Pioggia del mese», dal 2 del mese, registro
+  `giro.log`) in `data/storico/italia.json` e `italia/storico/copertine/`. I due video vanno in «12 gg», li carica lui.
+- I link li trova il giro del mattino nel feed del canale (`/api/canale`): titolo con «<mese> <anno>» e «pioggia» o
+  «piovuto», lo Short dal campo `short`; trovati restano in `italia.json`. Se lui cambia il titolo, l'id va a mano lì.
+- ⚠️ Niente mp4 nel repo: Pages accetta file fino a 25 MB e il sito e' vicino ai 20.000 file.
+- Rimandi «▶ Guarda come è piovuto a <mese> in Italia» nel riquadro blu delle 20 storico e sotto le regioni di «Ieri
+  in Italia» (`ultimoMeseItalia()`; senza `italia.json` spariscono).

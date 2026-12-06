@@ -195,6 +195,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - Le pagine paese indicizzate da mesi e senza clic tolte (29/11, 147): mai quelle non indicizzate
 - Il rinnovo mensile lo lancia l'orologio Cloudflare (3/12, 148): dal 2 al 6 alle 12:20, solo se manca
 - Il confine dello storico e delle pagine regione (4/12, 148 quinquies): libreria comune, regola dei 300 m
+- Lo storico d'Italia col video del mese, /italia/storico/ (6/12, 151): numeri e copertine li fa il PC
 
 ### `CLAUDE-previsioni.md`: le previsioni meteo
 
