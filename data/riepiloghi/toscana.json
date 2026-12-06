@@ -1,23 +1,28 @@
 {
  "regione": "toscana",
- "generato": "2026-12-05T17:56:18.288Z",
+ "generato": "2026-12-06T04:15:50.289Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
    "stazioni": 374,
-   "primo": "2026-12-04",
-   "ultimo": "2026-12-04",
+   "primo": "2026-12-05",
+   "ultimo": "2026-12-05",
    "top": [
     {
-     "n": "Monte Perone (LI)",
-     "nb": "Monte Perone",
+     "n": "Mutigliano (LU)",
+     "nb": "Mutigliano",
      "mm": 0.4
     },
     {
-     "n": "Ponte Guido (LU)",
-     "nb": "Ponte Guido",
+     "n": "Santomato (PT)",
+     "nb": "Santomato",
      "mm": 0.4
+    },
+    {
+     "n": "Anghiari (AR)",
+     "nb": "Anghiari",
+     "mm": 0.2
     },
     {
      "n": "Artimino (PO)",
@@ -25,82 +30,77 @@
      "mm": 0.2
     },
     {
-     "n": "Bettolle (SI)",
-     "nb": "Bettolle",
-     "mm": 0.2
-    },
-    {
-     "n": "Bibbiena (AR)",
-     "nb": "Bibbiena",
+     "n": "Bagnone (MS)",
+     "nb": "Bagnone",
      "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 0.3,
+   "media": 0.2,
    "giorni": 7,
    "stazioni": 373,
-   "primo": "2026-11-28",
-   "ultimo": "2026-12-04",
+   "primo": "2026-11-29",
+   "ultimo": "2026-12-05",
    "top": [
     {
      "n": "Passo Radici (LU)",
      "nb": "Passo Radici",
-     "mm": 7.2
+     "mm": 6.4
     },
     {
-     "n": "Monte Faggiola (FI)",
-     "nb": "Monte Faggiola",
-     "mm": 6.2
+     "n": "Ferrone (FI)",
+     "nb": "Ferrone",
+     "mm": 1.4
     },
     {
-     "n": "Treppio (PT)",
-     "nb": "Treppio",
-     "mm": 5.8
+     "n": "Ponte di Lucchio (LU)",
+     "nb": "Ponte di Lucchio",
+     "mm": 1.4
     },
     {
-     "n": "Bibbiana (FI)",
-     "nb": "Bibbiana",
-     "mm": 3.6
+     "n": "Pontetetto (LU)",
+     "nb": "Pontetetto",
+     "mm": 1.4
     },
     {
-     "n": "Piancaldoli (FI)",
-     "nb": "Piancaldoli",
-     "mm": 3.6
+     "n": "Camporgiano (LU)",
+     "nb": "Camporgiano",
+     "mm": 1.2
     }
    ]
   },
   "20": {
-   "media": 122.9,
+   "media": 117.5,
    "giorni": 20,
    "stazioni": 373,
-   "primo": "2026-11-15",
-   "ultimo": "2026-12-04",
+   "primo": "2026-11-16",
+   "ultimo": "2026-12-05",
    "top": [
     {
      "n": "Fornovolasco (LU)",
      "nb": "Fornovolasco",
-     "mm": 458.1
+     "mm": 450.7
     },
     {
      "n": "Orto di Donna (LU)",
      "nb": "Orto di Donna",
-     "mm": 445.2
+     "mm": 437.2
     },
     {
      "n": "Palagnana (LU)",
      "nb": "Palagnana",
-     "mm": 420.7
+     "mm": 416.1
     },
     {
      "n": "Terrinca (LU)",
      "nb": "Terrinca",
-     "mm": 379.1
+     "mm": 375.5
     },
     {
      "n": "Vagli di Sotto (LU)",
      "nb": "Vagli di Sotto",
-     "mm": 367.6
+     "mm": 359.4
     }
    ]
   },
@@ -108,8 +108,8 @@
    "media": 286.7,
    "giorni": 30,
    "stazioni": 372,
-   "primo": "2026-11-05",
-   "ultimo": "2026-12-04",
+   "primo": "2026-11-06",
+   "ultimo": "2026-12-05",
    "top": [
     {
      "n": "Fornovolasco (LU)",
@@ -146,6 +146,7 @@
   0,
   0,
   0,
+  0,
   0.1,
   1.2,
   21.4,
@@ -168,15 +169,14 @@
   6.5,
   0.1,
   0.9,
-  9.5,
-  0
+  9.5
  ],
- "serieDa": "2026-12-04",
+ "serieDa": "2026-12-05",
  "zone": [
   {
    "s": "val-di-magra",
    "n": "Val di Magra",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0,
    "m30": 456.5,
@@ -187,64 +187,64 @@
   {
    "s": "lunigiana",
    "n": "Lunigiana",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0.1,
    "m30": 531.6,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "garfagnana",
    "n": "Garfagnana",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
-   "m7": 0.8,
+   "m7": 0.7,
    "m30": 616.7,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "stretti-di-giaredo",
    "n": "Stretti di Giaredo",
-   "ultimo": "2026-12-04",
-   "m1": 0,
+   "ultimo": "2026-12-05",
+   "m1": 0.1,
    "m7": 0.3,
    "m30": 376.6,
-   "p1": false,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "mugello",
    "n": "Mugello",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
-   "m7": 1.4,
+   "m7": 0.1,
    "m30": 338,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "casentino",
    "n": "Casentino",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
-   "m7": 0.5,
+   "m7": 0.2,
    "m30": 251.5,
-   "p1": false,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "calvana",
    "n": "Calvana",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
-   "m7": 1,
+   "m7": 0,
    "m30": 480,
    "p1": false,
    "p7": true,
@@ -253,10 +253,10 @@
   {
    "s": "val-di-luce",
    "n": "Val di Luce",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
-   "m7": 0.3,
-   "m30": 593,
+   "m7": 0.2,
+   "m30": 592.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -264,10 +264,10 @@
   {
    "s": "val-d-orcia",
    "n": "Val d'Orcia",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0,
-   "m30": 213.1,
+   "m30": 213,
    "p1": false,
    "p7": true,
    "p30": true
@@ -275,7 +275,7 @@
   {
    "s": "valdinievole",
    "n": "Valdinievole",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0,
    "m30": 452.6,
@@ -286,9 +286,9 @@
   {
    "s": "alpe-di-poti",
    "n": "Alpe di Poti",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
-   "m7": 0.3,
+   "m7": 0.1,
    "m30": 198.8,
    "p1": false,
    "p7": true,
@@ -297,18 +297,18 @@
   {
    "s": "colline-metallifere",
    "n": "Colline Metallifere",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
-   "m7": 0.2,
+   "m7": 0.1,
    "m30": 132.6,
-   "p1": false,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "alpi-apuane",
    "n": "Alpi Apuane",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0,
    "m30": 669.4,
@@ -319,7 +319,7 @@
   {
    "s": "valdarno",
    "n": "Valdarno",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0.2,
    "m30": 155.4,
@@ -330,9 +330,9 @@
   {
    "s": "media-valle-del-serchio",
    "n": "Media Valle del Serchio",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
-   "m7": 0.1,
+   "m7": 0,
    "m30": 554.6,
    "p1": false,
    "p7": true,
@@ -341,18 +341,18 @@
   {
    "s": "valdelsa",
    "n": "Valdelsa",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0,
    "m30": 108.8,
    "p1": false,
-   "p7": true,
+   "p7": false,
    "p30": true
   },
   {
    "s": "candalla",
    "n": "Candalla",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0.2,
    "m30": 789.4,
@@ -363,18 +363,18 @@
   {
    "s": "colline-metallifere-grossetane",
    "n": "Colline Metallifere grossetane",
-   "ultimo": "2026-12-04",
-   "m1": 0.1,
-   "m7": 0.2,
+   "ultimo": "2026-12-05",
+   "m1": 0,
+   "m7": 0.1,
    "m30": 212.9,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "monte-pisano",
    "n": "Monte Pisano",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0,
    "m30": 265.9,
@@ -385,23 +385,23 @@
   {
    "s": "colline-livornesi",
    "n": "Colline Livornesi",
-   "ultimo": "2026-12-04",
-   "m1": 0,
-   "m7": 0,
-   "m30": 150.5,
-   "p1": false,
-   "p7": false,
+   "ultimo": "2026-12-05",
+   "m1": 0.1,
+   "m7": 0.1,
+   "m30": 150.6,
+   "p1": true,
+   "p7": true,
    "p30": true
   },
   {
    "s": "val-di-merse",
    "n": "Val di Merse",
-   "ultimo": "2026-12-04",
-   "m1": 0,
-   "m7": 0,
-   "m30": 149,
-   "p1": false,
-   "p7": false,
+   "ultimo": "2026-12-05",
+   "m1": 0.1,
+   "m7": 0.1,
+   "m30": 149.1,
+   "p1": true,
+   "p7": true,
    "p30": true
   }
  ]

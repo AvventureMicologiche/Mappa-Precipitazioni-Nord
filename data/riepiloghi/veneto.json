@@ -1,47 +1,47 @@
 {
  "regione": "veneto",
- "generato": "2026-12-05T04:15:41.433Z",
+ "generato": "2026-12-06T04:15:50.288Z",
  "periodi": {
   "1": {
-   "media": 0.2,
+   "media": 0,
    "giorni": 1,
    "stazioni": 168,
-   "primo": "2026-12-04",
-   "ultimo": "2026-12-04",
+   "primo": "2026-12-05",
+   "ultimo": "2026-12-05",
    "top": [
     {
-     "n": "Passo Santa Caterina (Valdagno) (VI)",
-     "nb": "Passo Santa Caterina (Valdagno)",
-     "mm": 10.1
+     "n": "Bagnolo di Po - Pellizzare (RO)",
+     "nb": "Bagnolo di Po - Pellizzare",
+     "mm": 0.4
     },
     {
-     "n": "Valli del Pasubio (VI)",
-     "nb": "Valli del Pasubio",
-     "mm": 10.1
+     "n": "Castelnovo Bariano (RO)",
+     "nb": "Castelnovo Bariano",
+     "mm": 0.4
     },
     {
-     "n": "Bassano del Grappa (VI)",
-     "nb": "Bassano del Grappa",
-     "mm": 1.4
+     "n": "Frassinelle Polesine (RO)",
+     "nb": "Frassinelle Polesine",
+     "mm": 0.4
     },
     {
-     "n": "Codevigo (PD)",
-     "nb": "Codevigo",
-     "mm": 0.6
+     "n": "Masi (PD)",
+     "nb": "Masi",
+     "mm": 0.4
     },
     {
-     "n": "Pila - Porto Peschereccio (Porto Tolle) (RO)",
-     "nb": "Pila - Porto Peschereccio (Porto Tolle)",
-     "mm": 0.6
+     "n": "Sant'Elena (PD)",
+     "nb": "Sant'Elena",
+     "mm": 0.4
     }
    ]
   },
   "7": {
    "media": 0.4,
    "giorni": 7,
-   "stazioni": 164,
-   "primo": "2026-11-28",
-   "ultimo": "2026-12-04",
+   "stazioni": 163,
+   "primo": "2026-11-29",
+   "ultimo": "2026-12-05",
    "top": [
     {
      "n": "Passo Santa Caterina (Valdagno) (VI)",
@@ -52,11 +52,6 @@
      "n": "Valli del Pasubio (VI)",
      "nb": "Valli del Pasubio",
      "mm": 10.1
-    },
-    {
-     "n": "Pila - Porto Peschereccio (Porto Tolle) (RO)",
-     "nb": "Pila - Porto Peschereccio (Porto Tolle)",
-     "mm": 1.8
     },
     {
      "n": "Bassano del Grappa (VI)",
@@ -66,7 +61,12 @@
     {
      "n": "Buttapietra (VR)",
      "nb": "Buttapietra",
-     "mm": 1.2
+     "mm": 1.4
+    },
+    {
+     "n": "Castelnovo Bariano (RO)",
+     "nb": "Castelnovo Bariano",
+     "mm": 1.4
     }
    ]
   },
@@ -74,8 +74,8 @@
    "media": 73.3,
    "giorni": 20,
    "stazioni": 164,
-   "primo": "2026-11-15",
-   "ultimo": "2026-12-04",
+   "primo": "2026-11-16",
+   "ultimo": "2026-12-05",
    "top": [
     {
      "n": "Passo Santa Caterina (Valdagno) (VI)",
@@ -108,8 +108,8 @@
    "media": 133.6,
    "giorni": 30,
    "stazioni": 164,
-   "primo": "2026-11-05",
-   "ultimo": "2026-12-04",
+   "primo": "2026-11-06",
+   "ultimo": "2026-12-05",
    "top": [
     {
      "n": "Bibione (VE)",
@@ -140,6 +140,7 @@
   }
  },
  "serie": [
+  0,
   0.2,
   0.1,
   0,
@@ -168,15 +169,14 @@
   3,
   0.1,
   4.2,
-  1.5,
-  0
+  1.5
  ],
- "serieDa": "2026-12-04",
+ "serieDa": "2026-12-05",
  "zone": [
   {
    "s": "val-d-astico",
    "n": "Val d'Astico",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0,
    "m30": 107.7,
@@ -187,9 +187,9 @@
   {
    "s": "val-gallina",
    "n": "Val Gallina",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
-   "m7": 0.4,
+   "m7": 0.2,
    "m30": 121.1,
    "p1": false,
    "p7": true,
@@ -198,7 +198,7 @@
   {
    "s": "comelico",
    "n": "Comelico",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0,
    "m30": 69.1,
@@ -209,18 +209,18 @@
   {
    "s": "val-canale",
    "n": "Val Canale",
-   "ultimo": "2026-12-04",
-   "m1": 2,
+   "ultimo": "2026-12-05",
+   "m1": 0,
    "m7": 2.1,
    "m30": 142.3,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "colli-asolani",
    "n": "Colli Asolani",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0,
    "m30": 115.2,
@@ -231,7 +231,7 @@
   {
    "s": "valbelluna",
    "n": "Valbelluna",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0,
    "m30": 118.2,
@@ -242,7 +242,7 @@
   {
    "s": "valle-del-boite",
    "n": "Valle del Boite",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0,
    "m30": 65.7,

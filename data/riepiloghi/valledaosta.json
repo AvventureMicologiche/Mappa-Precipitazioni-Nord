@@ -1,32 +1,32 @@
 {
  "regione": "valledaosta",
- "generato": "2026-12-05T04:15:41.432Z",
+ "generato": "2026-12-06T04:15:50.288Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
    "stazioni": 62,
-   "primo": "2026-12-04",
-   "ultimo": "2026-12-04",
+   "primo": "2026-12-05",
+   "ultimo": "2026-12-05",
    "top": [
-    {
-     "n": "Gressoney-Saint-Jean - lago di Seebna",
-     "mm": 0.8
-    },
     {
      "n": "Aosta - Mont-Fleury",
      "mm": 0.2
     },
     {
+     "n": "Gressoney-Saint-Jean - lago di Seebna",
+     "mm": 0.2
+    },
+    {
+     "n": "Saint-Vincent - Terme",
+     "mm": 0.2
+    },
+    {
+     "n": "Bionaz - Place Moulin",
+     "mm": 0.1
+    },
+    {
      "n": "Arvier - Chamençon",
-     "mm": 0
-    },
-    {
-     "n": "Arvier - Cooperativa Enfer",
-     "mm": 0
-    },
-    {
-     "n": "Ayas - Alpe Aventine",
      "mm": 0
     }
    ]
@@ -34,9 +34,9 @@
   "7": {
    "media": 0.2,
    "giorni": 7,
-   "stazioni": 60,
-   "primo": "2026-11-28",
-   "ultimo": "2026-12-04",
+   "stazioni": 61,
+   "primo": "2026-11-29",
+   "ultimo": "2026-12-05",
    "top": [
     {
      "n": "Valtournenche - Lago Goillet",
@@ -44,82 +44,83 @@
     },
     {
      "n": "Gressoney-Saint-Jean - lago di Seebna",
-     "mm": 1.8
+     "mm": 2
     },
     {
      "n": "Aosta - Mont-Fleury",
-     "mm": 0.4
+     "mm": 0.6
     },
     {
-     "n": "Arvier - Chamençon",
-     "mm": 0
+     "n": "Saint-Vincent - Terme",
+     "mm": 0.2
     },
     {
-     "n": "Arvier - Cooperativa Enfer",
-     "mm": 0
+     "n": "Bionaz - Place Moulin",
+     "mm": 0.1
     }
    ]
   },
   "20": {
-   "media": 81.2,
+   "media": 76.9,
    "giorni": 20,
    "stazioni": 62,
-   "primo": "2026-11-15",
-   "ultimo": "2026-12-04",
+   "primo": "2026-11-16",
+   "ultimo": "2026-12-05",
    "top": [
     {
      "n": "Courmayeur - Ferrachet",
-     "mm": 233.6
+     "mm": 223.9
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 215.3
+     "mm": 202.6
     },
     {
      "n": "Courmayeur - Mont de la Saxe",
-     "mm": 210.7
+     "mm": 187.8
     },
     {
      "n": "Pré-Saint-Didier - Plan Praz",
-     "mm": 200.1
+     "mm": 184.6
     },
     {
      "n": "Valgrisenche - Menthieu",
-     "mm": 179.4
+     "mm": 169.4
     }
    ]
   },
   "30": {
-   "media": 123.3,
+   "media": 114.5,
    "giorni": 30,
-   "stazioni": 63,
-   "primo": "2026-11-05",
-   "ultimo": "2026-12-04",
+   "stazioni": 62,
+   "primo": "2026-11-06",
+   "ultimo": "2026-12-05",
    "top": [
     {
      "n": "Courmayeur - Ferrachet",
-     "mm": 297.9
+     "mm": 288.8
     },
     {
      "n": "Courmayeur - Mont de la Saxe",
-     "mm": 295.6
+     "mm": 284.7
     },
     {
      "n": "Pré-Saint-Didier - Plan Praz",
-     "mm": 288.5
+     "mm": 280.2
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 278.6
+     "mm": 269.4
     },
     {
      "n": "Courmayeur - Dolonne",
-     "mm": 255
+     "mm": 246
     }
    ]
   }
  },
  "serie": [
+  0,
   0,
   0,
   0.1,
@@ -148,18 +149,17 @@
   1.9,
   0.1,
   0,
-  4.9,
-  6.9
+  4.9
  ],
- "serieDa": "2026-12-04",
+ "serieDa": "2026-12-05",
  "zone": [
   {
    "s": "vallone-di-san-grato",
    "n": "Vallone di San Grato",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0,
-   "m30": 58.1,
+   "m30": 55.3,
    "p1": false,
    "p7": false,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "vallone-di-champdepraz",
    "n": "Vallone di Champdepraz",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0,
-   "m30": 67.5,
+   "m30": 58.3,
    "p1": false,
    "p7": false,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "valle-del-gran-san-bernardo",
    "n": "Valle del Gran San Bernardo",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0,
-   "m30": 119.1,
+   "m30": 113.8,
    "p1": false,
    "p7": false,
    "p30": true
@@ -189,10 +189,10 @@
   {
    "s": "valle-di-champorcher",
    "n": "Valle di Champorcher",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-05",
    "m1": 0,
    "m7": 0,
-   "m30": 62.5,
+   "m30": 54.4,
    "p1": false,
    "p7": false,
    "p30": true
