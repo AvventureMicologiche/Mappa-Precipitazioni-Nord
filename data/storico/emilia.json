@@ -2,7 +2,7 @@
  "regione": "emilia",
  "nome": "Emilia-Romagna",
  "frontiera": "2026-05-03",
- "fine": "2026-12-04",
+ "fine": "2026-12-05",
  "zone": [
   {
    "slug": "valle-del-carlone",
@@ -457,12 +457,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-04",
+   "al": "2026-12-05",
    "intero": false,
-   "giorni": 4,
+   "giorni": 5,
    "stimati": 0,
-   "stazioni": 288,
-   "media": 0.1,
+   "stazioni": 296,
+   "media": 0.2,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-02",
@@ -485,21 +485,21 @@
      "mm": 1.2
     },
     {
-     "n": "Cafragna",
-     "p": null,
-     "mm": 0.6
-    },
-    {
      "n": "Corte Centrale",
      "p": null,
-     "mm": 0.6
+     "mm": 1
+    },
+    {
+     "n": "Salsominore",
+     "p": null,
+     "mm": 1
     }
    ],
    "province": null,
    "zone": {
     "valle-del-carlone": 0.1,
     "alta-val-d-enza": 0.1,
-    "val-trebbia": 0.2,
+    "val-trebbia": 0.3,
     "val-nure": 0.1,
     "val-di-taro": 0,
     "romagna-toscana": 0.1,
@@ -515,5 +515,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-05"
+ "aggiornato": "2026-12-06"
 }

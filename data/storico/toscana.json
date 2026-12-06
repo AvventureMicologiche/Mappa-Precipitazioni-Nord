@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-04",
+ "fine": "2026-12-05",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -518,12 +518,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-04",
+   "al": "2026-12-05",
    "intero": false,
-   "giorni": 4,
+   "giorni": 5,
    "stimati": 0,
    "stazioni": 374,
-   "media": 0.1,
+   "media": 0.2,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-04",
@@ -538,30 +538,30 @@
     {
      "n": "Ferrone",
      "p": "FI",
-     "mm": 1.2
+     "mm": 1.4
     },
     {
      "n": "Ponte di Lucchio",
      "p": "LU",
+     "mm": 1.2
+    },
+    {
+     "n": "Chifenti",
+     "p": "LU",
      "mm": 1
     },
     {
-     "n": "Camporgiano",
+     "n": "Lido di Camaiore",
      "p": "LU",
-     "mm": 0.8
-    },
-    {
-     "n": "Canevara",
-     "p": "MS",
-     "mm": 0.8
+     "mm": 1
     }
    ],
    "province": {
     "Carrara-Massa": 0.1,
-    "Pisa": 0.1,
+    "Pisa": 0.2,
     "Arezzo": 0.2,
-    "Siena": 0.1,
-    "Firenze": 0.1,
+    "Siena": 0.2,
+    "Firenze": 0.2,
     "Prato": 0,
     "Pistoia": 0.1,
     "Livorno": 0.1,
@@ -574,9 +574,9 @@
     "garfagnana": 0.4,
     "stretti-di-giaredo": 0.2,
     "mugello": 0.1,
-    "casentino": 0.1,
+    "casentino": 0.2,
     "calvana": 0,
-    "val-di-luce": 0.1,
+    "val-di-luce": 0.2,
     "val-d-orcia": 0,
     "valdinievole": 0,
     "alpe-di-poti": 0.1,
@@ -588,8 +588,8 @@
     "candalla": 0.1,
     "colline-metallifere-grossetane": 0.1,
     "monte-pisano": 0,
-    "colline-livornesi": 0,
-    "val-di-merse": 0
+    "colline-livornesi": 0.1,
+    "val-di-merse": 0.1
    },
    "record": {
     "n": "Passo Radici",
@@ -601,5 +601,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-05"
+ "aggiornato": "2026-12-06"
 }

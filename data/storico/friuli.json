@@ -2,7 +2,7 @@
  "regione": "friuli",
  "nome": "Friuli Venezia Giulia",
  "frontiera": "2026-06-26",
- "fine": "2026-12-04",
+ "fine": "2026-12-05",
  "zone": [
   {
    "slug": "val-d-aupa",
@@ -417,12 +417,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-04",
+   "al": "2026-12-05",
    "intero": false,
-   "giorni": 4,
+   "giorni": 5,
    "stimati": 0,
-   "stazioni": 125,
-   "media": 0.2,
+   "stazioni": 132,
+   "media": 0.3,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-02",
@@ -435,6 +435,11 @@
      "mm": 12
     },
     {
+     "n": "Passo Pramollo",
+     "p": null,
+     "mm": 7.8
+    },
+    {
      "n": "Malga Acomizza",
      "p": null,
      "mm": 6.6
@@ -442,26 +447,21 @@
     {
      "n": "Val Ugovizza",
      "p": null,
-     "mm": 1.8
+     "mm": 3.6
     },
     {
      "n": "Barcis",
      "p": null,
-     "mm": 0.6
-    },
-    {
-     "n": "Campone",
-     "p": null,
-     "mm": 0.4
+     "mm": 0.8
     }
    ],
    "province": null,
    "zone": {
     "val-d-aupa": 0,
     "val-settimana": 1.7,
-    "val-chiarso": 0,
+    "val-chiarso": 2.6,
     "carnia": 0.1,
-    "val-rio-del-lago": 0.3,
+    "val-rio-del-lago": 0.5,
     "val-raccolana": 0.1,
     "val-resia": 0,
     "val-pesarina": 0,
@@ -478,5 +478,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-05"
+ "aggiornato": "2026-12-06"
 }
