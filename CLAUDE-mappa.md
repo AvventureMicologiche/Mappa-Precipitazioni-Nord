@@ -2379,6 +2379,10 @@ Fino al 16/11/2026 stava nella scheda del progetto in testa al `CLAUDE.md`.
   giorni del mese, le date a cavallo di due mesi («28 nov–4 dic») allargano la riga dei periodi oltre il riquadro.
 - Dal 21/11/2026 (scheda 141) il tasto sparisce il 10 dicembre, con le pagine funghi del Sud; la guida dice «da marzo al
   9 dicembre» (`CLAUDE-pagine.md`, «La pausa d'inverno al Sud dal 10 dicembre»).
+- Dal 6/12/2026 (scheda 150, suo «togliamo già oggi piogge per funghi, mettilo in programma automatico per la prox
+  stagione») il tasto torna a sparire il 1 dicembre per tutti (`m===12||m<=2` nello script di `funghi-fermo`) e
+  ricompare il 1 marzo; la guida dice «da marzo a novembre». ⚠️ Le pagine funghi del Sud e `/funghi/` restano in
+  stagione fino al 9 (`INIZIO_SUD` in `lib-stagione.js`): il tasto non le segue più.
 
 ## L'anteprima del libro e il velo nero (27/11/2026, Promo libro e scheda 143)
 

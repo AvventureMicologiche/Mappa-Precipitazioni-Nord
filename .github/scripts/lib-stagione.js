@@ -51,7 +51,8 @@ const FREDDO_FINO = 9;
    Per guardarla in un altro mese: ?inverno=1 (e ?inverno=0 per la pagina di stagione).
    ⚠️ IL SUD DAL 10 DICEMBRE (21/11/2026, scheda 141, suo «spostiamo 1 il nord e al 10 il sud»): le regioni di SUD e
    le pagine senza regione (parlano anche del Sud) entrano in pausa il 10 dicembre, le altre il 1. Fine per tutti il
-   1 marzo. Il tasto della mappa, uno solo per tutta Italia, sparisce il 10 (index.html, funghi-fermo). */
+   1 marzo. Il tasto della mappa, uno solo per tutta Italia, sparisce il 1 dicembre per tutti (dal 6/12/2026, scheda
+   150; prima il 10, col Sud): index.html, funghi-fermo. */
 const INIZIO_SUD = 10;
 const INVERNO_SI = g => 'var q=/[?&]inverno=([01])/.exec(location.search),d=new Date(),m=d.getMonth()+1;'
   + 'if(q?q[1]==="1":((m===12&&d.getDate()>=' + g + ')||m<=2))document.documentElement.classList.add("funghi-inverno");';

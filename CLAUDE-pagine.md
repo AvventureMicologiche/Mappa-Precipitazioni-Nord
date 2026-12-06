@@ -1391,7 +1391,8 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
 - Suo «spostiamo 1 il nord e al 10 il sud»: le pagine funghi delle regioni `SUD` (Campania, Puglia, Basilicata, Calabria,
   Sicilia, Sardegna) e quelle senza regione (`/funghi/`) vanno in pausa il 10 dicembre, le altre il 1. Fine per tutti il 1/3.
 - Codice: `INVERNO_SI(g)` e `INIZIO_SUD` in `lib-stagione.js`; `FREDDO_FINO` = 9, così al Sud il freddo resta fino al 9
-  (al Nord no: `freddoAttivo` dice no con la classe `funghi-inverno`). Il tasto della mappa sparisce il 10 (`funghi-fermo`).
+  (al Nord no: `freddoAttivo` dice no con la classe `funghi-inverno`). Il tasto della mappa sparisce il 10 (`funghi-fermo`);
+  dal 6/12/2026 (scheda 150) il 1 per tutti, le pagine invece restano così (`CLAUDE-mappa.md`).
 - ⚠️ La data è scritta dentro ogni pagina: cambiarla vuol dire rifare le 1.120 pagine funghi. Prova
   `scratchpad\prova-inverno-141.js` (orologio finto, 8 pagine × 6 date: 48 su 48).
 
