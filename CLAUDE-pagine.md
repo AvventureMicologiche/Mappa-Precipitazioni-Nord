@@ -1515,5 +1515,7 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
   (`video-per-sito.js`: 720p, ~7 MB, Pages accetta fino a 25 MB); il repo cresce di ~14 MB al mese, 2 file al mese.
   In cima un `<video preload="none">` vero (Google lo trova, `VideoObject` con `contentUrl`), nei mesi precedenti
   nasce al tocco. Senza mp4 di un mese: copertina ferma e niente riga «Guarda».
+- ⚠️ I file statici di Pages ignorano «Range» (200 e tutto il file): Safari su iPhone non fa partire il video. Li
+  serve a pezzi (206) la funzione `functions/italia/storico/video/[file].js`, provata il 6/12 sull'anteprima `prova`.
 - Rimandi «▶ Guarda come è piovuto a <mese> in Italia» nel riquadro blu delle 20 storico e sotto le regioni di «Ieri
   in Italia» (`ultimoMeseItalia()`; senza `italia.json` spariscono).
