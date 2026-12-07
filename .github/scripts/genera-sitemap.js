@@ -156,6 +156,15 @@ function scriviSitemap(SITO, RADICE) {
     const m = /data-fine="(\d{4}-\d\d-\d\d)"/.exec(fs.readFileSync(path.join(RADICE, rel), 'utf8'));
     fam.storico.push({ loc: `${SITO}/${d}/storico/`, lastmod: m ? m[1] : '2026-11-21', freq: 'daily', pri: '0.7' });
   }
+  // 7/12/2026 (scheda 152, genera-storico-italia.js): le pagine dei mesi passati, /italia/storico/<AAAA-MM>/. Non
+  // cambiano piu': la data e' quella del mese (data-fine).
+  const cartIt = path.join(RADICE, 'italia', 'storico');
+  if (fs.existsSync(cartIt)) for (const s of fs.readdirSync(cartIt).sort()) {
+    const rel = path.join('italia', 'storico', s, 'index.html');
+    if (!/^\d{4}-\d\d$/.test(s) || !c_e(rel)) continue;
+    const m = /data-fine="(\d{4}-\d\d-\d\d)"/.exec(fs.readFileSync(path.join(RADICE, rel), 'utf8'));
+    fam.storico.push({ loc: `${SITO}/italia/storico/${s}/`, lastmod: m ? m[1] : '2026-12-07', freq: 'monthly', pri: '0.6' });
+  }
   // «Ieri in Italia» (21/11/2026, scheda 142, genera-ieri-italia.js): una pagina sola, riscritta ogni mattina; nella sua
   // sitemap per misurarla da sola. La data e' il giorno della classifica (data-fine).
   if (c_e(path.join('ieri-in-italia', 'index.html'))) {

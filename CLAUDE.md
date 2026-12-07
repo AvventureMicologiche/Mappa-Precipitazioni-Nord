@@ -196,6 +196,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - Il rinnovo mensile lo lancia l'orologio Cloudflare (3/12, 148): dal 2 al 6 alle 12:20, solo se manca
 - Il confine dello storico e delle pagine regione (4/12, 148 quinquies): libreria comune, regola dei 300 m
 - Lo storico d'Italia col video del mese, /italia/storico/ (6/12, 151): numeri e copertine li fa il PC
+- Una pagina per mese dello storico d'Italia (7/12, 152): 12 in vista, poi l'anno
 
 ### `CLAUDE-previsioni.md`: le previsioni meteo
 

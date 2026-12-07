@@ -1521,3 +1521,12 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
   serve a pezzi (206) la funzione `functions/italia/storico/video/[file].js`, provata il 6/12 sull'anteprima `prova`.
 - Rimandi «▶ Guarda come è piovuto a <mese> in Italia» nel riquadro blu delle 20 storico e sotto le regioni di «Ieri
   in Italia» (`ultimoMeseItalia()`; senza `italia.json` spariscono).
+
+## Una pagina per mese dello storico d'Italia, /italia/storico/<AAAA-MM>/ (7/12/2026, scheda 152)
+
+- Sue scelte: /italia/storico/ resta la porta con l'ultimo mese; il mese prima va nella sua pagina, uguale a com'era in
+  cima (cambiano indirizzo, titolo, descrizione, briciole). «I mesi precedenti» diventano schede-link, niente video
+  piccolo: gli ultimi 12, poi «L'archivio» con una tendina per anno finito, come le 20 storico. Le pagine non si cancellano.
+- Dove: `pagina(I, idx)`, `PRIMA_PAGINA`, `RECENTI` in `genera-storico-italia.js`; la sitemap le prende in `genera-sitemap.js`.
+- ⚠️ Novembre 2026 resta com'era (suo): sotto ha agosto-ottobre coi video piccoli, che una pagina loro NON ce l'hanno.
+  La prima pagina di mese nasce col giro del 2/1/2027. Provato su copie simulate (dicembre 2026, gennaio 2028).
