@@ -1266,6 +1266,26 @@ body.in-scatto #hint-cerca-slot,body.in-scatto #map-hint-panel .mh-o{display:non
 /* min(24px,5vw) dal 28/11/2026 (scheda 144): «Questo progetto è gratuito» a 24 px non entra in una riga al telefono */
 #channel-pill.cp-libro .cp-tg{display:block;white-space:nowrap;font-size:min(24px,5vw);line-height:1.08;letter-spacing:-.01em;}
 #channel-pill.cp-libro .cp-t small{font-size:15px;margin-top:1px;}
+/* ⚠️ NATALE (7/12/2026, Promo libro 2, mockup approvato il 1/12 in promo-libro/natale/): rosso, neve, campanelli, alberello.
+   Si accende SOLO se data/vetrina.json ha "natale" dentro la vetrina del libro e la data e' prima di natale.fino (20/12):
+   poi torna da sola la vetrina blu di sempre, senza pubblicare niente. Classi v-natale (PC) e cp-natale (telefono). */
+:root{
+ --n-rosso:linear-gradient(160deg,#d42a35 0%,#b3121f 55%,#8a0c18 100%);
+ --n-neve:radial-gradient(circle at 12% 30%,rgba(255,255,255,.55) 0 1.3px,transparent 2px) 0 0/46px 34px,
+          radial-gradient(circle at 62% 70%,rgba(255,255,255,.4) 0 1px,transparent 1.8px) 0 0/38px 28px,
+          radial-gradient(circle at 40% 10%,rgba(255,255,255,.3) 0 .9px,transparent 1.6px) 0 0/27px 23px;
+ --n-campanelli:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 60'%3E%3Cg stroke='%238a5a00' stroke-width='1.6' fill='%23f7c93a'%3E%3Cpath transform='rotate(-18 24 34)' d='M12 44c0-13 5-23 12-23s12 10 12 23l4 4H8z'/%3E%3Cpath transform='rotate(18 40 34)' d='M28 44c0-13 5-23 12-23s12 10 12 23l4 4H24z'/%3E%3C/g%3E%3Ccircle cx='19' cy='53' r='3.2' fill='%238a5a00'/%3E%3Ccircle cx='45' cy='53' r='3.2' fill='%238a5a00'/%3E%3Cpath d='M32 15c-7-9-17-6-14 1 2 4 9 4 14-1zm0 0c7-9 17-6 14 1-2 4-9 4-14-1z' fill='%23d61f2c' stroke='%23fff' stroke-width='1.2'/%3E%3Cpath d='M30 17l-6 12M34 17l6 12' stroke='%23d61f2c' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='15.5' r='3.4' fill='%23d61f2c' stroke='%23fff' stroke-width='1.2'/%3E%3C/svg%3E");
+ --n-albero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 56'%3E%3Cpolygon points='20,7 33,24 26,24 37,40 3,40 14,24 7,24' fill='%2321863f' stroke='%23fff' stroke-width='1.4' stroke-linejoin='round'/%3E%3Crect x='16.5' y='40' width='7' height='8' rx='1' fill='%237a4a1c' stroke='%23fff' stroke-width='1.2'/%3E%3Cpolygon points='20,0 22.2,5 27.5,5 23.3,8.4 25,13.5 20,10.4 15,13.5 16.7,8.4 12.5,5 17.8,5' fill='%23f7c93a'/%3E%3Ccircle cx='14' cy='34' r='2.2' fill='%23f7c93a'/%3E%3Ccircle cx='26' cy='31' r='2.2' fill='%23fff'/%3E%3Ccircle cx='21' cy='21' r='2' fill='%23f7c93a'/%3E%3Ccircle cx='30' cy='37' r='2' fill='%23ff6b6b'/%3E%3C/svg%3E");
+}
+#channel-logo.v-libro.v-natale{background:var(--n-neve),var(--n-rosso)!important;box-shadow:0 0 0 2px #f7c93a inset,0 6px 18px rgba(0,0,0,.35)!important}
+#channel-logo.v-libro.v-natale .v-occhio{color:#ffe08a!important}
+#channel-logo.v-libro.v-natale .v-alto{position:relative}
+#channel-logo.v-libro.v-natale .v-alto::after{content:'';position:absolute;right:-8px;top:-14px;width:58px;height:54px;background:var(--n-campanelli) center/contain no-repeat;transform:rotate(12deg);filter:drop-shadow(0 2px 2px rgba(0,0,0,.35))}
+#channel-logo.v-libro.v-natale .v-dx{position:relative}
+#channel-logo.v-libro.v-natale .v-dx::before{content:'';position:absolute;right:-2px;bottom:-6px;width:32px;height:45px;background:var(--n-albero) center/contain no-repeat;filter:drop-shadow(0 2px 2px rgba(0,0,0,.35))}
+#channel-pill.cp-libro.cp-natale{background:var(--n-neve),var(--n-rosso)!important;box-shadow:0 0 0 1.5px #f7c93a inset,0 4px 12px rgba(0,0,0,.3)!important;position:relative}
+#channel-pill.cp-libro.cp-natale small{color:#ffe08a!important}
+#channel-pill.cp-libro.cp-natale::after{content:'';position:absolute;right:30px;top:-12px;width:32px;height:30px;background:var(--n-campanelli) center/contain no-repeat;transform:rotate(10deg);filter:drop-shadow(0 2px 2px rgba(0,0,0,.35))}
 
 /* ── Frecce tutorial ── */
 .spinner{width:36px;height:36px;border:3px solid #eee;
@@ -13131,6 +13151,10 @@ function loadDefaultMarkers(){
     // ⚠️ "tipo":"libro" (20/11/2026): il libro 3D che gira al posto della copertina, vedi «LA VETRINA DEL LIBRO» nel CSS.
     // Le facce vengono da `copertina` e `dorso` del file (data/vetrine/, gratis come le copertine dei video).
     var libro=V.tipo==='libro';
+    // ⚠️ NATALE (7/12/2026): "natale" dentro la vetrina del libro in data/vetrina.json sostituisce i testi fino a natale.fino
+    // e accende le classi v-natale / cp-natale (CSS «NATALE»). Dopo quella data torna da sola la vetrina di sempre.
+    var natale=libro && V.natale && Date.now() < Date.parse(V.natale.fino||'2026-12-20T23:59:59+01:00');
+    if(natale) for(var kn in V.natale) if(kn!=='fino') V[kn]=V.natale[kn];
     function libro3d(h){ var T=Math.max(3,Math.round(h*0.625*0.088));
       return '<div class="lb" style="height:'+h+'px"><div class="l3">'
         +'<div class="lr" style="transform:translateZ('+(-T/2)+'px)"></div>'
@@ -13160,8 +13184,9 @@ function loadDefaultMarkers(){
     var box=document.getElementById('channel-logo');
     if(box){
       box.classList.add('vetrina');
-      box.classList.remove('v-fb','v-ig','v-libro'); if(SOC[social]) box.classList.add('v-'+social);   // i colori del social (CSS)
+      box.classList.remove('v-fb','v-ig','v-libro','v-natale'); if(SOC[social]) box.classList.add('v-'+social);   // i colori del social (CSS)
       if(libro) box.classList.add('v-libro');
+      box.classList.toggle('v-natale', !!natale);
       box.href=V.link;
       box.title= gioco ? 'Gioca' : SOC[social] ? 'Seguici su '+SOC[social].nome : (social==='yt' ? 'Iscriviti al canale' : 'Guarda il video nuovo');
       box.setAttribute('onclick',tracc('vetrina-desktop'));
@@ -13208,6 +13233,7 @@ function loadDefaultMarkers(){
         if(im && V.copertina){ im.src=urlCopertina(V.copertina); im.className='cp-cop'; im.alt=''; }
         if(libro){   // la pillola del libro: il libro che gira, titolo grande, sotto «A dicembre su Amazon», una freccia
           pill.classList.add('cp-libro');
+          pill.classList.toggle('cp-natale', !!natale);
           t.innerHTML='<span class="cp-tg">'+(V.gancioP||V.gancio)+'</span><small>'+V.occhielloP+'</small>';
           if(im){ var lbs=document.createElement('span'); lbs.className='cp-lb'; lbs.innerHTML=libro3d(54); im.replaceWith(lbs); }
           if(ic) ic.innerHTML='<svg width="14" height="22" viewBox="0 0 10 16" aria-hidden="true"><path d="M2 2l6 6-6 6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -13325,7 +13351,7 @@ function loadDefaultMarkers(){
     if(_boxOrig.href) b.setAttribute('href',_boxOrig.href);
     if(_boxOrig.onclick) b.setAttribute('onclick',_boxOrig.onclick);
     b.removeAttribute('title');
-    b.classList.remove('vetrina','v-fb','v-ig','v-libro');
+    b.classList.remove('vetrina','v-fb','v-ig','v-libro','v-natale');
   }
   /* ⚠️ IL GIRO DELLA PILLOLA AL TELEFONO (4/11/2026, scheda 119, suo). Sotto i numeri, al telefono, c'e' il tasto giallo
      delle previsioni (vedi «LE PREVISIONI SEMPRE» nell'invito); alle analisi pari (la seconda, la quarta…; la prima
