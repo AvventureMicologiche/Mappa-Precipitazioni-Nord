@@ -1,42 +1,42 @@
 {
  "regione": "umbria",
- "generato": "2026-12-06T04:15:50.289Z",
+ "generato": "2026-12-07T04:15:42.461Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 0,
    "giorni": 1,
    "stazioni": 72,
-   "primo": "2026-12-05",
-   "ultimo": "2026-12-05",
+   "primo": "2026-12-06",
+   "ultimo": "2026-12-06",
    "top": [
     {
-     "n": "Passignano Alta",
-     "mm": 0.4
-    },
-    {
-     "n": "Bastia Umbra",
+     "n": "Azzano",
      "mm": 0.2
     },
     {
-     "n": "Bevagna",
+     "n": "Cascia",
      "mm": 0.2
     },
     {
-     "n": "Branca",
+     "n": "Collepepe",
      "mm": 0.2
     },
     {
-     "n": "Casigliano",
+     "n": "Massa Martana",
+     "mm": 0.2
+    },
+    {
+     "n": "Narni Scalo",
      "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 0.2,
+   "media": 0.3,
    "giorni": 7,
    "stazioni": 72,
-   "primo": "2026-11-29",
-   "ultimo": "2026-12-05",
+   "primo": "2026-11-30",
+   "ultimo": "2026-12-06",
    "top": [
     {
      "n": "Moiano",
@@ -61,65 +61,66 @@
    ]
   },
   "20": {
-   "media": 89,
+   "media": 80.5,
    "giorni": 20,
    "stazioni": 73,
-   "primo": "2026-11-16",
-   "ultimo": "2026-12-05",
+   "primo": "2026-11-17",
+   "ultimo": "2026-12-06",
    "top": [
     {
-     "n": "Monteleone di Spoleto",
-     "mm": 160.8
+     "n": "Armenzano",
+     "mm": 140.3
     },
     {
      "n": "Ancaiano",
-     "mm": 155.6
+     "mm": 137.4
     },
     {
-     "n": "Armenzano",
-     "mm": 153.1
+     "n": "Monte Cucco",
+     "mm": 130.2
+    },
+    {
+     "n": "Castagnacupa",
+     "mm": 129.5
     },
     {
      "n": "Torre dell'Olmo",
-     "mm": 145.5
-    },
-    {
-     "n": "Nocera Umbra",
-     "mm": 143.7
+     "mm": 129.1
     }
    ]
   },
   "30": {
-   "media": 184.9,
+   "media": 167.6,
    "giorni": 30,
    "stazioni": 73,
-   "primo": "2026-11-06",
-   "ultimo": "2026-12-05",
+   "primo": "2026-11-07",
+   "ultimo": "2026-12-06",
    "top": [
-    {
-     "n": "Monte Cucco",
-     "mm": 289.9
-    },
-    {
-     "n": "Monteleone di Spoleto",
-     "mm": 284.8
-    },
-    {
-     "n": "Armenzano",
-     "mm": 277.6
-    },
     {
      "n": "Scheggia",
      "mm": 277.6
     },
     {
+     "n": "Monteleone di Spoleto",
+     "mm": 275.6
+    },
+    {
+     "n": "Monte Cucco",
+     "mm": 269.3
+    },
+    {
      "n": "Ancaiano",
-     "mm": 275.2
+     "mm": 258.6
+    },
+    {
+     "n": "Armenzano",
+     "mm": 256.2
     }
    ]
   }
  },
  "serie": [
+  0,
   0.1,
   0.1,
   0.1,
@@ -148,18 +149,17 @@
   9.1,
   0.5,
   0.1,
-  0.5,
-  17.7
+  0.5
  ],
- "serieDa": "2026-12-05",
+ "serieDa": "2026-12-06",
  "zone": [
   {
    "s": "valtiberina",
    "n": "Valtiberina",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "m1": 0,
    "m7": 0,
-   "m30": 206.4,
+   "m30": 192.5,
    "p1": false,
    "p7": false,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "valnerina",
    "n": "Valnerina",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "m1": 0.1,
    "m7": 0.3,
-   "m30": 214.4,
+   "m30": 207,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "monti-amerini",
    "n": "Monti Amerini",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "m1": 0,
    "m7": 0,
-   "m30": 209.4,
+   "m30": 184.1,
    "p1": false,
    "p7": false,
    "p30": true

@@ -1,13 +1,13 @@
 {
  "regione": "trentino",
- "generato": "2026-12-06T04:15:50.289Z",
+ "generato": "2026-12-07T04:15:42.461Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
-   "stazioni": 106,
-   "primo": "2026-12-05",
-   "ultimo": "2026-12-05",
+   "stazioni": 105,
+   "primo": "2026-12-06",
+   "ultimo": "2026-12-06",
    "top": [
     {
      "n": "Ala (Maso Le Pozze)",
@@ -32,31 +32,31 @@
    ]
   },
   "7": {
-   "media": 0.4,
+   "media": 0.3,
    "giorni": 7,
-   "stazioni": 103,
-   "primo": "2026-11-29",
-   "ultimo": "2026-12-05",
+   "stazioni": 106,
+   "primo": "2026-11-30",
+   "ultimo": "2026-12-06",
    "top": [
     {
      "n": "Zuclo (Malga Casinot)",
      "mm": 25.8
     },
     {
-     "n": "Pergine Valsugana",
-     "mm": 3.2
-    },
-    {
      "n": "Campitello (Malga Do Col D'Aura)",
      "mm": 2.6
     },
     {
-     "n": "Val Genova (Malga Caret)",
-     "mm": 2.6
+     "n": "Pergine Valsugana",
+     "mm": 2
     },
     {
-     "n": "Bresimo (Malga Bordolona)",
-     "mm": 1.6
+     "n": "Passo Brocon",
+     "mm": 1.4
+    },
+    {
+     "n": "Vermiglio (Capanna Presena)",
+     "mm": 1
     }
    ]
   },
@@ -64,8 +64,8 @@
    "media": 49.3,
    "giorni": 20,
    "stazioni": 103,
-   "primo": "2026-11-16",
-   "ultimo": "2026-12-05",
+   "primo": "2026-11-17",
+   "ultimo": "2026-12-06",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
@@ -73,7 +73,7 @@
     },
     {
      "n": "Daone (Malga Bissina)",
-     "mm": 77.4
+     "mm": 77.2
     },
     {
      "n": "Paganella (Malga Terlago)",
@@ -90,19 +90,19 @@
    ]
   },
   "30": {
-   "media": 75.8,
+   "media": 75.4,
    "giorni": 30,
    "stazioni": 103,
-   "primo": "2026-11-06",
-   "ultimo": "2026-12-05",
+   "primo": "2026-11-07",
+   "ultimo": "2026-12-06",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
-     "mm": 133
+     "mm": 131
     },
     {
      "n": "Tremalzo",
-     "mm": 122.2
+     "mm": 121.4
     },
     {
      "n": "Daone (Malga Bissina)",
@@ -110,16 +110,17 @@
     },
     {
      "n": "Val D'Ambiez",
-     "mm": 109.2
+     "mm": 108.2
     },
     {
      "n": "Vallarsa (Parrocchia)",
-     "mm": 108.6
+     "mm": 107
     }
    ]
   }
  },
  "serie": [
+  0,
   0,
   0,
   0,
@@ -148,18 +149,17 @@
   1.5,
   0.4,
   0.3,
-  2,
-  0.4
+  2
  ],
- "serieDa": "2026-12-05",
+ "serieDa": "2026-12-06",
  "zone": [
   {
    "s": "valle-del-chiese",
    "n": "Valle del Chiese",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "m1": 0,
    "m7": 0.1,
-   "m30": 115.3,
+   "m30": 115.2,
    "p1": false,
    "p7": true,
    "p30": true
@@ -167,7 +167,7 @@
   {
    "s": "altopiano-del-tesino",
    "n": "Altopiano del Tesino",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "m1": 0,
    "m7": 0,
    "m30": 81.7,
@@ -178,10 +178,10 @@
   {
    "s": "val-terragnolo",
    "n": "Val Terragnolo",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "m1": 0,
    "m7": 0,
-   "m30": 86.9,
+   "m30": 85.4,
    "p1": false,
    "p7": false,
    "p30": true
@@ -189,7 +189,7 @@
   {
    "s": "val-di-non",
    "n": "Val di Non",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "m1": 0,
    "m7": 0,
    "m30": 55,
@@ -200,10 +200,10 @@
   {
    "s": "giudicarie",
    "n": "Giudicarie",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "m1": 0,
    "m7": 0.2,
-   "m30": 75.6,
+   "m30": 75.5,
    "p1": false,
    "p7": true,
    "p30": true
@@ -211,10 +211,10 @@
   {
    "s": "valle-dei-laghi",
    "n": "Valle dei Laghi",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "m1": 0,
    "m7": 0,
-   "m30": 91.3,
+   "m30": 90.7,
    "p1": false,
    "p7": false,
    "p30": true

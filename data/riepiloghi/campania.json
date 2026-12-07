@@ -1,125 +1,126 @@
 {
  "regione": "campania",
- "generato": "2026-12-06T04:15:50.290Z",
+ "generato": "2026-12-07T04:15:42.462Z",
  "periodi": {
   "1": {
-   "media": 0,
+   "media": 0.1,
    "giorni": 1,
    "stazioni": 175,
-   "primo": "2026-12-05",
-   "ultimo": "2026-12-05",
+   "primo": "2026-12-06",
+   "ultimo": "2026-12-06",
    "top": [
     {
-     "n": "Auletta",
-     "mm": 0.2
+     "n": "Castelfranco in Miscano",
+     "mm": 3
     },
     {
-     "n": "Benevento",
-     "mm": 0.2
+     "n": "S.Bartolomeo METEO",
+     "mm": 1.8
     },
     {
-     "n": "Cassano Irpino",
-     "mm": 0.2
+     "n": "Ariano Irpino METEO",
+     "mm": 1.4
     },
     {
-     "n": "Ceraso-Isca Vivaio Forestale",
-     "mm": 0.2
+     "n": "Andretta",
+     "mm": 1
     },
     {
-     "n": "Cusano Mutri",
-     "mm": 0.2
+     "n": "Bisaccia",
+     "mm": 1
     }
    ]
   },
   "7": {
-   "media": 1.1,
+   "media": 0.9,
    "giorni": 7,
-   "stazioni": 171,
-   "primo": "2026-11-29",
-   "ultimo": "2026-12-05",
+   "stazioni": 173,
+   "primo": "2026-11-30",
+   "ultimo": "2026-12-06",
    "top": [
     {
      "n": "Bagnoli Irpino",
-     "mm": 18
+     "mm": 14.4
     },
     {
      "n": "Castelfranco in Miscano",
-     "mm": 16.8
+     "mm": 13.2
     },
     {
      "n": "S.Bartolomeo METEO",
-     "mm": 12.6
+     "mm": 10
+    },
+    {
+     "n": "Bisaccia",
+     "mm": 6.4
     },
     {
      "n": "Montella METEO",
-     "mm": 8.4
-    },
-    {
-     "n": "Montella",
-     "mm": 7.2
+     "mm": 5.8
     }
    ]
   },
   "20": {
-   "media": 117.9,
+   "media": 101.6,
    "giorni": 20,
-   "stazioni": 175,
-   "primo": "2026-11-16",
-   "ultimo": "2026-12-05",
+   "stazioni": 174,
+   "primo": "2026-11-17",
+   "ultimo": "2026-12-06",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 426.4
+     "mm": 361.6
     },
     {
      "n": "Cusano Mutri",
-     "mm": 284.7
-    },
-    {
-     "n": "Cava Casa Riceri",
-     "mm": 253.6
-    },
-    {
-     "n": "Mercogliano",
-     "mm": 240.9
+     "mm": 254
     },
     {
      "n": "Morcone",
-     "mm": 240
+     "mm": 218.2
+    },
+    {
+     "n": "Ponte Camerelle",
+     "mm": 214.6
+    },
+    {
+     "n": "Mercogliano",
+     "mm": 207.9
     }
    ]
   },
   "30": {
-   "media": 184.9,
+   "media": 179.4,
    "giorni": 30,
    "stazioni": 175,
-   "primo": "2026-11-06",
-   "ultimo": "2026-12-05",
+   "primo": "2026-11-07",
+   "ultimo": "2026-12-06",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 537.4
+     "mm": 532.6
     },
     {
      "n": "Tramonti",
-     "mm": 443.1
+     "mm": 436.3
     },
     {
      "n": "Cusano Mutri",
-     "mm": 430.6
+     "mm": 426.2
     },
     {
      "n": "Cava Casa Riceri",
-     "mm": 409
+     "mm": 398.8
     },
     {
-     "n": "Castiglione del Genovesi",
-     "mm": 391.4
+     "n": "Bagnoli Irpino",
+     "mm": 383.7
     }
    ]
   }
  },
  "serie": [
+  0.1,
   0,
   0,
   0,
@@ -148,29 +149,28 @@
   1.8,
   0,
   0.1,
-  1.7,
-  5.6
+  1.7
  ],
- "serieDa": "2026-12-05",
+ "serieDa": "2026-12-06",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "m1": 0,
    "m7": 0.1,
-   "m30": 208.9,
-   "p1": true,
+   "m30": 199,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "m1": 0,
-   "m7": 0.1,
-   "m30": 211.2,
+   "m7": 0.2,
+   "m30": 205.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "m1": 0,
-   "m7": 1.8,
-   "m30": 182.6,
+   "m7": 1.6,
+   "m30": 171.2,
    "p1": false,
    "p7": true,
    "p30": true
@@ -189,11 +189,11 @@
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-05",
-   "m1": 0.1,
-   "m7": 2.4,
-   "m30": 309,
-   "p1": true,
+   "ultimo": "2026-12-06",
+   "m1": 0,
+   "m7": 1.9,
+   "m30": 302,
+   "p1": false,
    "p7": true,
    "p30": true
   }
