@@ -197,6 +197,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - Il confine dello storico e delle pagine regione (4/12, 148 quinquies): libreria comune, regola dei 300 m
 - Lo storico d'Italia col video del mese, /italia/storico/ (6/12, 151): numeri e copertine li fa il PC
 - Una pagina per mese dello storico d'Italia (7/12, 152): 12 in vista, poi l'anno
+- La pagina del video di ogni mese, /italia/storico/<mese>/video/ (7/12, 152): Google indicizza solo lì il video
 
 ### `CLAUDE-previsioni.md`: le previsioni meteo
 

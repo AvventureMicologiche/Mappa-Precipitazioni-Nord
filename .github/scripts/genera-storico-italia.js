@@ -25,8 +25,10 @@
  *   spinge in piccolo (720p, ~7 MB: Pages accetta file fino a 25 MB) in italia/storico/video/<AAAA-MM>.mp4 (verticale,
  *   telefono) e <AAAA-MM>-largo.mp4 (16:9, PC), con claudio\pioggia-del-mese\video-per-sito.js. Il repo cresce di ~14 MB
  *   al mese. Se un mese non ha il suo mp4, la pagina mostra la copertina ferma e niente riga «Guarda».
- * - Il video in cima e' un <video preload="none"> vero nell'HTML (Google lo trova, coi dati VideoObject): non scarica
- *   niente finche' non si tocca ▶. Quelli dei mesi precedenti nascono al tocco (copertina lazy fino ad allora).
+ * - Il video in cima e' un <video preload="none"> vero nell'HTML: non scarica niente finche' non si tocca ▶. Quelli
+ *   dei mesi precedenti nascono al tocco (copertina lazy fino ad allora). I dati VideoObject NON sono qui ma nella
+ *   pagina del video di ogni mese, /italia/storico/<AAAA-MM>/video/ (paginaVideo, 7/12/2026: Google scartava il video
+ *   dello storico come «contenuto supplementare»).
  *
  * Uso: node .github/scripts/genera-storico-italia.js
  */
@@ -99,7 +101,17 @@ button.vid{cursor:pointer}
 .vm-arch a.c:hover h3{text-decoration:underline}.vm-arch .fr{color:#9fb3cc;font-weight:700}
 .vm-anno{margin:0;border-bottom:1px solid var(--bordo)}.vm-anno summary{cursor:pointer;font-weight:700;color:var(--blu);font-size:20px;padding:10px 0}.vm-anno[open]{padding-bottom:14px}
 .sotto .vm-ultimo{color:var(--blu);font-weight:700}
-@media(max-width:759px){.vm-guarda small{display:block;margin-top:2px}.vm-guarda .pt{display:none}.vm .vidbox{width:min(300px,82vw);margin:0 auto}
+.vm-vp{margin:8px 0 0;text-align:right;font-size:15px}.vm-vp a{color:var(--blu);font-weight:600}
+.vp{position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#0c1a2b;box-shadow:0 4px 18px rgba(15,61,110,.18);margin:4px 0 12px}
+.vp video{display:block;width:100%;height:100%;object-fit:contain;background:#0c1a2b}
+.vp-info{color:#5a7192;font-size:15px;margin:0 0 6px}
+.vp-num{display:block;margin:14px 0 6px;padding:12px 16px;border:1px solid var(--bordo);border-radius:12px;background:#fff;color:var(--blu);font-weight:700;text-decoration:none;box-shadow:0 1px 4px rgba(15,61,110,.06)}
+.vp-num:hover,.vp-num:focus-visible{border-color:#2f74e8;background:#e6f0fc}
+.vp-altri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0 4px}
+.vp-altri a{display:block;text-decoration:none;color:var(--blu);font-weight:700;font-size:15px}
+.vp-altri img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:9px;border:1px solid #c9d6e6;background:#e9f0f7;margin-bottom:4px}
+.vp-altri a:hover span{text-decoration:underline}.vp-altri a:hover img{border-color:#2f74e8}
+@media(max-width:759px){.vm-vp{text-align:center}.vp{border-radius:10px}.vp-altri{grid-template-columns:repeat(2,1fr);gap:10px}.vm-guarda small{display:block;margin-top:2px}.vm-guarda .pt{display:none}.vm .vidbox{width:min(300px,82vw);margin:0 auto}
 .vm-reg a{grid-template-columns:76px 1fr 60px 12px;gap:10px}.vm-reg img{width:76px;height:43px}
 .vm-arch{gap:8px}.vm-arch .c{padding:5px}.vm-arch h3{font-size:15px}.vm-arch p{font-size:13px}.vm-arch h3 span,.vm-arch p span{display:block}.vm-arch h3 span{font-weight:600;font-size:13px;color:#5a7192}.vm-arch p .fr{display:none}}
 `;
@@ -197,16 +209,9 @@ function pagina(I, idx = I.mesi.length - 1) {
 ${anni.map(a => `<details class="vm-anno"><summary>${a}</summary><div class="vm-arch">${conPagina.filter(m => m.mese.startsWith(a)).reverse().map(schedaPag).join('')}</div></details>`).join('\n')}`);
   }
 
-  // i dati strutturati del video in cima (VideoObject): il largo se c'e', se no il verticale
-  const srcTop = mp4(mese, true) || mp4(mese, false);
-  const videoLd = !srcTop ? '' : `<script type="application/ld+json">${JSON.stringify({
-    '@context': 'https://schema.org', '@type': 'VideoObject',
-    name: `La pioggia di ${nomeMese(mese)} in Italia, giorno per giorno`,
-    description: `La pioggia caduta in Italia ${aMese(nomeMese(mese))}, giorno per giorno, da circa ${num(M.stazioni)} pluviometri delle reti regionali: ${num(M.media)} mm di media, il più bagnato ${M.piuBagnato.n} (${M.piuBagnato.r}) con ${num(M.piuBagnato.mm)} mm.`,
-    thumbnailUrl: [SITO + copertina(mese, true), SITO + copertina(mese, false)],
-    uploadDate: `${M.fatto || ultimoDelMese(mese)}T12:00:00+01:00`, duration: `PT${durata(M.giorni || 30)}S`,
-    contentUrl: SITO + srcTop
-  })}</script>`;
+  // ⚠️ NIENTE VideoObject qui (7/12/2026): i dati strutturati del video stanno nella sua pagina, paginaVideo() sotto.
+  // Qui Google lo scartava («contenuto supplementare»); sotto il video c'e' il link a quella pagina.
+  const vp = mp4(mese, true) ? `<p class="vm-vp"><a href="${indVideo(mese)}" onclick="try{gtag('event','video_pagina',{mese:'${mese}'})}catch(e){}">Apri il video nella sua pagina ›</a></p>` : '';
 
   const BRICIOLA = porta ? [['Mappa pluviometrica', SITO + '/'], ['Storico Italia', null]]
     : [['Mappa pluviometrica', SITO + '/'], ['Storico Italia', indirizzo(null, true)], [maiusc(nomeMese(mese)), null]];
@@ -230,7 +235,6 @@ ${anni.map(a => `<details class="vm-anno"><summary>${a}</summary><div class="vm-
 <meta name="description" content="${attr(descr)}">
 <link rel="canonical" href="${URL}">
 ${briciolaJson(BRICIOLA)}
-${videoLd}
 <meta property="og:title" content="${attr(titolo)}">
 <meta property="og:description" content="${attr(descr)}">
 <meta property="og:image" content="${SITO}${copertina(mese, true)}">
@@ -260,7 +264,7 @@ ${briciolaHtml(BRICIOLA)}
 <h1>${attr(titolo)}</h1>
 <p class="sotto">${sotto}</p>
 <h2>Quanto è piovuto ${aMese(cm)}</h2>
-${conVideo ? `<button class="vm-guarda" type="button">▶ Guarda il video riepilogativo di ${cm} <small><span class="pt">· </span>la pioggia giorno per giorno, in ${durata(M.giorni || 30)} secondi</small></button>\n` : ''}<div class="vm"><div class="vidbox">${video(M, true, false)}${video(M, true, true)}</div>
+${conVideo ? `<button class="vm-guarda" type="button">▶ Guarda il video riepilogativo di ${cm} <small><span class="pt">· </span>la pioggia giorno per giorno, in ${durata(M.giorni || 30)} secondi</small></button>\n` : ''}<div class="vm"><div class="vidbox">${video(M, true, false)}${video(M, true, true)}</div>${vp}
 ${verdetto}</div>
 ${barre}
 ${storici}
@@ -279,6 +283,107 @@ ${navAltre('piogge')}
   La mappa copre Italia, Svizzera, Austria, Francia e Slovenia — 5000+ stazioni.
 </footer>
 ${conVideo || (vecchio && prima.some(m => mp4(m.mese, true) || mp4(m.mese, false))) ? SCRIPT : ''}
+</body>
+</html>
+`;
+}
+
+/* ⚠️ LA PAGINA DEL VIDEO, /italia/storico/<AAAA-MM>/video/ (7/12/2026, scheda 152, suo «procediamo a sistemare»).
+   Search Console (scheda GA4 6, 6/12): /italia/storico/ indicizzata, il video NO: «il video non si trova su una pagina
+   di visualizzazione», «e' un contenuto supplementare della pagina». Google mette nei risultati video solo i video che
+   sono IL contenuto principale della loro pagina, e lo storico e' una pagina di numeri. In piu' vedeva due file diversi:
+   il largo nei dati strutturati, il verticale nel <video> che mostra il telefono. Qui: UN solo <video>, il largo 16:9
+   anche al telefono, in cima sotto il titolo, e i dati VideoObject con lo STESSO file. Le pagine dello storico tengono
+   il loro video per chi guarda, senza VideoObject, e sotto il video portano qui. Una pagina per ogni mese col largo.
+   ⚠️ NON sotto /italia/storico/video/: li' ogni indirizzo lo prende la funzione che serve gli mp4 a pezzi
+   (functions/italia/storico/video/[file].js). Per agosto-ottobre 2026 /italia/storico/<mese>/ non esiste: va bene. */
+const indVideo = m => `${SITO}/italia/storico/${m}/video/`;
+const nomeVideo = m => `La pioggia di ${nomeMese(m)} in Italia, giorno per giorno`;
+const SCRIPT_VIDEO = `<script>
+(function(){ var v=document.querySelector('.vp video'), m=v&&v.dataset.mese, ok;
+  if(v) v.addEventListener('play',function(){ if(ok) return; ok=1; try{gtag('event','video_storico',{mese:m,formato:'pagina'})}catch(e){} });
+})();
+</script>`;
+
+function paginaVideo(I, idx) {
+  const M = I.mesi[idx], mese = M.mese, cm = corto(mese), URL = indVideo(mese), src = mp4(mese, true);
+  const ultimo = idx === I.mesi.length - 1, conPagina = ultimo || mese >= PRIMA_PAGINA;
+  const sec = durata(M.giorni || 30);
+  const titolo = `Video: la pioggia di ${nomeMese(mese)} in Italia, giorno per giorno`;
+  const descr = [`Il video della pioggia di ${nomeMese(mese)} in Italia, giorno per giorno, in ${sec} secondi: ${num(M.media)} mm di media da circa ${num(M.stazioni)} pluviometri delle reti regionali.`,
+    `Il video della pioggia di ${nomeMese(mese)} in Italia, giorno per giorno, in ${sec} secondi: ${num(M.media)} mm di media.`].find(t => t.length <= 160);
+  const testo = `La pioggia caduta in Italia ${aMese(nomeMese(mese))}, giorno per giorno, da circa ${num(M.stazioni)} pluviometri delle reti regionali: ${num(M.media)} mm di media, il più bagnato ${M.piuBagnato.n} (${M.piuBagnato.r}) con ${num(M.piuBagnato.mm)} mm.`;
+  const ld = `<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'VideoObject',
+    name: nomeVideo(mese), description: testo,
+    thumbnailUrl: [SITO + copertina(mese, true), SITO + copertina(mese, false)],
+    uploadDate: `${M.fatto || ultimoDelMese(mese)}T12:00:00+01:00`, duration: `PT${sec}S`,
+    contentUrl: SITO + src
+  }).replace(/</g, '\\u003c')}</script>`;
+  const BRICIOLA = [['Mappa pluviometrica', SITO + '/'], ['Storico Italia', indirizzo(null, true)], [`Video di ${nomeMese(mese)}`, null]];
+  const g = M.giorno, gg = +g.g.slice(8);
+  const numeri = conPagina
+    ? `<a class="vp-num" href="${indirizzo(mese, ultimo)}">Tutti i numeri di ${nomeMese(mese)}: le regioni, i pluviometri più bagnati, la mappa ›</a>`
+    : `<a class="vp-num" href="${indirizzo(null, true)}">Lo storico della pioggia in Italia, mese per mese ›</a>`;
+  const altri = I.mesi.filter((m, i) => i !== idx && mp4(m.mese, true)).reverse();
+  const altriHtml = !altri.length ? '' : `<h2>Gli altri video</h2>
+<div class="vp-altri">${altri.map(m => `<a href="${indVideo(m.mese)}"><img src="${copertina(m.mese, true)}" alt="${attr(nomeVideo(m.mese))}" width="1280" height="720" loading="lazy"><span>${maiusc(nomeMese(m.mese))}</span></a>`).join('')}</div>`;
+  return `<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${attr(titolo)}</title>
+<meta name="description" content="${attr(descr)}">
+<link rel="canonical" href="${URL}">
+${briciolaJson(BRICIOLA)}
+${ld}
+<meta property="og:title" content="${attr(titolo)}">
+<meta property="og:description" content="${attr(descr)}">
+<meta property="og:image" content="${SITO}${copertina(mese, true)}">
+<meta property="og:video" content="${SITO}${src}">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="1280">
+<meta property="og:video:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="${URL}">
+<meta property="og:type" content="video.other">
+<!-- Google tag: il config solo sul dominio vero, come nelle pagine regione -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  if (/(^|\\.)avventuremicologiche\\.it$/.test(location.hostname)) {
+    gtag('config', '${GA_ID}');
+  }
+</script>
+<style>
+${STILE_BASE}
+${STILE_NUOVO}
+${STILE_IERI}
+${RILIEVO}${IERI_GRANDE}${METEO_CSS}${BRIC_CSS}${TESTATA_CSS}${CSS}</style>
+</head>
+<body>
+${testata({ sito: SITO, canale: CANALE, reg: 'toscana', ga: 'storico-italia-video', attiva: 'storico' })}
+<main data-fine="${[ultimoDelMese(mese), M.fatto || ''].sort().pop()}">
+${briciolaHtml(BRICIOLA)}
+<h1>${attr(nomeVideo(mese))}</h1>
+<div class="vp"><video src="${src}" poster="${copertina(mese, true)}" controls preload="none" muted playsinline width="1280" height="720" title="${attr(nomeVideo(mese))}" data-mese="${mese}"></video></div>
+<p class="vp-info">${sec} secondi · ogni giorno ${aMese(cm).replace(/^ad? /, 'di ')}, poi il mese intero · circa ${num(M.stazioni)} pluviometri</p>
+<p>${attr(testo)} Il giorno più piovoso è stato ${(([1, 8, 11].includes(gg) ? "l'" : 'il ') + gg)} ${cm}, con ${num(g.mm, 1)} mm di media in tutta Italia.</p>
+${numeri}
+${altriHtml}
+</main>
+
+<footer>
+${navAltre('piogge')}
+  Dati: le reti regionali dei pluviometri ·
+  <a href="${SITO}/fonti">tutte le fonti e licenze</a> ·
+  <a href="https://avventuremicologiche.it">Avventure Micologiche</a><br>
+  La mappa copre Italia, Svizzera, Austria, Francia e Slovenia — 5000+ stazioni.
+</footer>
+${SCRIPT_VIDEO}
 </body>
 </html>
 `;
@@ -303,8 +408,15 @@ if (require.main === module) {
       scrivi(path.join(RADICE, 'italia', 'storico', m.mese, 'index.html'), senzaCommenti(pagina(I, i)), true);
       pagine.push(m.mese);
     });
+    // la pagina del video di ogni mese che ha il video largo (paginaVideo, 7/12/2026)
+    const video = [];
+    I.mesi.forEach((m, i) => {
+      if (!mp4(m.mese, true)) return;
+      scrivi(path.join(RADICE, 'italia', 'storico', m.mese, 'video', 'index.html'), senzaCommenti(paginaVideo(I, i)), true);
+      video.push(m.mese);
+    });
     const M = I.mesi[I.mesi.length - 1];
-    console.log(`Storico Italia: ${I.mesi.length} mesi, in cima ${M.mese} (${num(M.media)} mm), video ${mp4(M.mese, true) ? 'sì' : 'NO (manca italia/storico/video/' + M.mese + '-largo.mp4)'}; pagine dei mesi: ${pagine.join(', ') || 'nessuna'}.`);
+    console.log(`Storico Italia: ${I.mesi.length} mesi, in cima ${M.mese} (${num(M.media)} mm), video ${mp4(M.mese, true) ? 'sì' : 'NO (manca italia/storico/video/' + M.mese + '-largo.mp4)'}; pagine dei mesi: ${pagine.join(', ') || 'nessuna'}; pagine dei video: ${video.join(', ') || 'nessuna'}.`);
   })().catch(e => { console.error(e); process.exit(1); });
 }
 

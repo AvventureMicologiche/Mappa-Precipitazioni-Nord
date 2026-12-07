@@ -1530,3 +1530,18 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
 - Dove: `pagina(I, idx)`, `PRIMA_PAGINA`, `RECENTI` in `genera-storico-italia.js`; la sitemap le prende in `genera-sitemap.js`.
 - ⚠️ Novembre 2026 resta com'era (suo): sotto ha agosto-ottobre coi video piccoli, che una pagina loro NON ce l'hanno.
   La prima pagina di mese nasce col giro del 2/1/2027. Provato su copie simulate (dicembre 2026, gennaio 2028).
+
+## La pagina del video di ogni mese, /italia/storico/<AAAA-MM>/video/ (7/12/2026, scheda 152)
+
+- Perche': Search Console (scheda GA4 6) dava /italia/storico/ indicizzata ma il video NO, «non si trova su una pagina
+  di visualizzazione», «contenuto supplementare». Google mette nei risultati video solo il video che e' IL contenuto
+  principale della pagina; lo storico e' una pagina di numeri. In piu' vedeva due file (il largo nei dati strutturati,
+  il verticale nel `<video>` del telefono). Suo «procediamo a sistemare».
+- Ora: ogni mese col video largo ha la sua pagina (`paginaVideo` in `genera-storico-italia.js`): titolo «Video: la
+  pioggia di <mese> in Italia, giorno per giorno», UN solo `<video>` (il largo 16:9, anche al telefono) subito sotto il
+  titolo, i dati `VideoObject` con lo STESSO file, due righe di numeri, il link ai numeri del mese, «Gli altri video».
+  Le pagine dello storico tengono il loro video per chi guarda ma SENZA `VideoObject`, e sotto il video «Apri il video
+  nella sua pagina ›». In `sitemap-storico.xml` (`genera-sitemap.js`).
+- ⚠️ NON sotto /italia/storico/video/: li' ogni indirizzo lo prende la funzione che serve gli mp4 a pezzi
+  (`functions/italia/storico/video/[file].js`). Agosto-ottobre 2026 hanno la pagina del video ma non quella del mese.
+- Misura: Search Console, «Video» della pagina /italia/storico/2026-11/video/, verso il 21/12/2026 (2 settimane).

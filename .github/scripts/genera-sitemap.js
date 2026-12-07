@@ -159,11 +159,16 @@ function scriviSitemap(SITO, RADICE) {
   // 7/12/2026 (scheda 152, genera-storico-italia.js): le pagine dei mesi passati, /italia/storico/<AAAA-MM>/. Non
   // cambiano piu': la data e' quella del mese (data-fine).
   const cartIt = path.join(RADICE, 'italia', 'storico');
+  // Anche la pagina del video di ogni mese, /italia/storico/<AAAA-MM>/video/ (7/12/2026, scheda 152): c'e' anche per
+  // i mesi senza la loro pagina (agosto-ottobre 2026), quindi si guarda a parte.
   if (fs.existsSync(cartIt)) for (const s of fs.readdirSync(cartIt).sort()) {
-    const rel = path.join('italia', 'storico', s, 'index.html');
-    if (!/^\d{4}-\d\d$/.test(s) || !c_e(rel)) continue;
-    const m = /data-fine="(\d{4}-\d\d-\d\d)"/.exec(fs.readFileSync(path.join(RADICE, rel), 'utf8'));
-    fam.storico.push({ loc: `${SITO}/italia/storico/${s}/`, lastmod: m ? m[1] : '2026-12-07', freq: 'monthly', pri: '0.6' });
+    if (!/^\d{4}-\d\d$/.test(s)) continue;
+    for (const sotto of ['', 'video/']) {
+      const rel = path.join('italia', 'storico', s, ...(sotto ? ['video'] : []), 'index.html');
+      if (!c_e(rel)) continue;
+      const m = /data-fine="(\d{4}-\d\d-\d\d)"/.exec(fs.readFileSync(path.join(RADICE, rel), 'utf8'));
+      fam.storico.push({ loc: `${SITO}/italia/storico/${s}/${sotto}`, lastmod: m ? m[1] : '2026-12-07', freq: 'monthly', pri: '0.6' });
+    }
   }
   // «Ieri in Italia» (21/11/2026, scheda 142, genera-ieri-italia.js): una pagina sola, riscritta ogni mattina; nella sua
   // sitemap per misurarla da sola. La data e' il giorno della classifica (data-fine).
