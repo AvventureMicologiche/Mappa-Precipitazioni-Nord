@@ -168,7 +168,8 @@ function scriviSitemap(SITO, RADICE) {
   // «Ieri in Italia» (21/11/2026, scheda 142, genera-ieri-italia.js): una pagina sola, riscritta ogni mattina; nella sua
   // sitemap per misurarla da sola. La data e' il giorno della classifica (data-fine).
   if (c_e(path.join('ieri-in-italia', 'index.html'))) {
-    const m = /data-fine="(d{4}-dd-dd)"/.exec(fs.readFileSync(path.join(RADICE, 'ieri-in-italia', 'index.html'), 'utf8'));
+    // ⚠️ 7/12/2026 (scheda 152): qui mancavano le barre (d{4}-dd-dd) e la data restava ferma al 21/11
+    const m = /data-fine="(\d{4}-\d\d-\d\d)"/.exec(fs.readFileSync(path.join(RADICE, 'ieri-in-italia', 'index.html'), 'utf8'));
     fam.ieri.push({ loc: `${SITO}/ieri-in-italia/`, lastmod: m ? m[1] : '2026-11-21', freq: 'daily', pri: '0.7' });
   }
   // Le pagine funghi restano a 0.7: la priorita' e' solo un peso RELATIVO
