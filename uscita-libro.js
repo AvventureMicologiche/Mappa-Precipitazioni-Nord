@@ -55,6 +55,11 @@
   var REC = '«Libro bellissimo. Punto di vista particolare e narrativa molto coinvolgente. Complimenti!!!»';
   var VER = 'Recensione su Amazon · acquisto verificato';
   var BTN = 'SCOPRILO SU AMAZON';
+  // ⚠️ NATALE (7/12/2026, Promo libro 2): fino al 20/12 la scheda e il promemoria sono rossi con la neve e i campanelli,
+  // come la striscia di Natale; dicono «Idea regalo per chi va a funghi» e le 2 valutazioni a 5 stelle (vere: 5,0 su 2 il 6/12).
+  // Dopo il 20/12 torna da sola la scheda blu con la recensione. Niente neve sotto il testo: si leggeva male (suo 7/12).
+  var NATALE = Date.now() < Date.parse('2026-12-20T23:59:59+01:00');
+  if (NATALE) { OCC = 'Idea regalo per chi va a funghi'; TIT = 'A funghi con delitto'; REC = 'Un gruppo micologico. Vent’anni di amicizia, troppi segreti e una cena finita male.'; VER = 'Se ami i funghi e i gialli, non&nbsp;perdertelo.'; BTN = 'REGALALO · SU AMAZON'; }
   function conta(n) { try { if (typeof gtag === 'function') gtag('event', n); } catch (e) {} }
   function storico() { var b = document.body.classList; return !b.contains('modo-boschi') && !b.contains('modo-radar') && !b.contains('modo-prev') && !b.contains('sat-on'); }
 
@@ -103,7 +108,8 @@
     '#ul-prom img{width:38px;height:54px;object-fit:cover;border-radius:3px;flex:none;box-shadow:0 2px 5px rgba(0,0,0,.4)}' +
     '#ul-prom .ul-pt{flex:1;min-width:0;color:#fff;font:700 17px/1.15 "Segoe UI",Arial,sans-serif}' +
     '#ul-prom .ul-pt small{display:block;font-weight:400;font-size:13.5px;line-height:1.3;opacity:.9;margin-top:2px}' +
-    '#ul-prom .ul-pf{color:#F7C93A;font:700 30px/1 Arial,sans-serif;padding-bottom:3px}';
+    '#ul-prom .ul-pf{color:#F7C93A;font:700 30px/1 Arial,sans-serif;padding-bottom:3px}'
+  if (NATALE) css.textContent += '#ul-sch.ul-nat,#ul-prom.ul-nat{background:linear-gradient(160deg,#b3121f 0%,#8f0d19 60%,#6d0a14 100%);box-shadow:0 0 0 2px #f7c93a inset,0 8px 26px rgba(0,0,0,.38)}#ul-sch.ul-nat::after{content:"";position:absolute;left:-14px;top:-18px;width:44px;height:41px;background:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 60%27%3E%3Cg stroke=%27%238a5a00%27 stroke-width=%271.6%27 fill=%27%23f7c93a%27%3E%3Cpath transform=%27rotate(-18 24 34)%27 d=%27M12 44c0-13 5-23 12-23s12 10 12 23l4 4H8z%27/%3E%3Cpath transform=%27rotate(18 40 34)%27 d=%27M28 44c0-13 5-23 12-23s12 10 12 23l4 4H24z%27/%3E%3C/g%3E%3Ccircle cx=%2719%27 cy=%2753%27 r=%273.2%27 fill=%27%238a5a00%27/%3E%3Ccircle cx=%2745%27 cy=%2753%27 r=%273.2%27 fill=%27%238a5a00%27/%3E%3Cpath d=%27M32 15c-7-9-17-6-14 1 2 4 9 4 14-1zm0 0c7-9 17-6 14 1-2 4-9 4-14-1z%27 fill=%27%23d61f2c%27 stroke=%27%23fff%27 stroke-width=%271.2%27/%3E%3Cpath d=%27M30 17l-6 12M34 17l6 12%27 stroke=%27%23d61f2c%27 stroke-width=%273%27 stroke-linecap=%27round%27/%3E%3Ccircle cx=%2732%27 cy=%2715.5%27 r=%273.4%27 fill=%27%23d61f2c%27 stroke=%27%23fff%27 stroke-width=%271.2%27/%3E%3C/svg%3E") center/contain no-repeat;transform:rotate(-12deg);filter:drop-shadow(0 2px 2px rgba(0,0,0,.35));pointer-events:none;z-index:3}#ul-sch.ul-nat .ul-occ{color:#ffe08a}#ul-sch.ul-nat .ul-st{text-shadow:0 1px 0 #6d0a14}#ul-sch.ul-nat .ul-st{display:none}#ul-sch.ul-nat .ul-tit{color:#ffe08a}#ul-sch.ul-nat .ul-q{font-style:normal;font-size:16px;line-height:1.4}#ul-sch.ul-nat .ul-v{color:#fff;font-weight:700;font-size:13px}#ul-sch.ul-nat .ul-v::before{content:none}#ul-sch.ul-nat .ul-x{background:#b3121f}@media (max-width:600px){#ul-sch.ul-nat::after{left:-10px;top:-14px;width:34px;height:32px}#ul-sch.ul-nat .ul-q{font-size:14px;line-height:1.35}#ul-sch.ul-nat .ul-v{font-size:12px}}';
 
   function libro() { var T = Math.max(3, Math.round(176 * 0.625 * 0.088));
     return '<div class="ul-lb"><div class="ul-l3">' +
@@ -113,7 +119,7 @@
 
   var o, giroColloca;
   function costruisci() {
-    o = document.createElement('div'); o.id = 'ul-sch';
+    o = document.createElement('div'); o.id = 'ul-sch'; if (NATALE) o.className = 'ul-nat';
     o.setAttribute('role', 'complementary'); o.setAttribute('aria-label', 'Il nostro libro');
     o.innerHTML = '<button class="ul-x" aria-label="Chiudi">×</button>' +
       '<a class="ul-vis" href="' + AMAZON + '" target="_blank" rel="noopener"><img class="ul-foto" src="' + FOTO + '" alt="Archie abbraccia il libro">' + libro() + '</a>' +
@@ -133,7 +139,8 @@
   function promemoria() {
     var lp = document.getElementById('legend-panel'); if (!lp || document.getElementById('ul-prom')) return;
     var a = document.createElement('a'); a.id = 'ul-prom'; a.href = AMAZON; a.target = '_blank'; a.rel = 'noopener';
-    a.innerHTML = '<img src="' + COP + '" alt=""><span class="ul-pt">Se ci ripensi, siamo qui.<small>La mappa resta gratis lo stesso.</small></span><span class="ul-pf">›</span>';
+    a.innerHTML = '<img src="' + COP + '" alt=""><span class="ul-pt">' + (NATALE ? 'Un regalo per chi va a funghi?<small>Il nostro giallo, su Amazon.</small>' : 'Se ci ripensi, siamo qui.<small>La mappa resta gratis lo stesso.</small>') + '</span><span class="ul-pf">›</span>';
+    if (NATALE) a.className = 'ul-nat';
     a.addEventListener('click', function () { conta('libro_amazon_promemoria'); });
     var inv = lp.querySelector('.inv-prev'), pill = document.getElementById('channel-pill');
     var prima = inv || (pill && pill.parentNode === lp ? pill : null);
