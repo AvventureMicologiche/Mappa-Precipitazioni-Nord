@@ -2,7 +2,7 @@
  "regione": "altoadige",
  "nome": "Alto Adige",
  "frontiera": "2026-05-22",
- "fine": "2026-12-05",
+ "fine": "2026-12-06",
  "zone": [
   {
    "slug": "monte-di-mezzo",
@@ -402,18 +402,23 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-05",
+   "al": "2026-12-06",
    "intero": false,
-   "giorni": 5,
+   "giorni": 6,
    "stimati": 0,
    "stazioni": 58,
    "media": 0,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-01",
+    "g": "2026-12-06",
     "mm": 0
    },
    "top": [
+    {
+     "n": "Caldaro Pianizza di Sopra",
+     "p": null,
+     "mm": 2
+    },
     {
      "n": "Bronzolo",
      "p": null,
@@ -433,27 +438,22 @@
      "n": "Alta Val Martello",
      "p": null,
      "mm": 0
-    },
-    {
-     "n": "Anterselva di Sopra",
-     "p": null,
-     "mm": 0
     }
    ],
    "province": null,
    "zone": {
-    "monte-di-mezzo": 0,
+    "monte-di-mezzo": 0.7,
     "val-di-tires": 0
    },
    "record": {
-    "n": "Fleres",
+    "n": "Caldaro Pianizza di Sopra",
     "p": null,
-    "g": "2026-12-03",
-    "mm": 0.1,
-    "lat": 46.955726,
-    "lon": 11.379306
+    "g": "2026-12-06",
+    "mm": 2,
+    "lat": 46.442342,
+    "lon": 11.252539
    }
   }
  ],
- "aggiornato": "2026-12-06"
+ "aggiornato": "2026-12-07"
 }

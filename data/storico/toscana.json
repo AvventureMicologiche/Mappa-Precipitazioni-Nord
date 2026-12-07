@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-05",
+ "fine": "2026-12-06",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -518,9 +518,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-05",
+   "al": "2026-12-06",
    "intero": false,
-   "giorni": 5,
+   "giorni": 6,
    "stimati": 0,
    "stazioni": 374,
    "media": 0.2,
@@ -538,35 +538,35 @@
     {
      "n": "Ferrone",
      "p": "FI",
-     "mm": 1.4
+     "mm": 1.6
     },
     {
      "n": "Ponte di Lucchio",
+     "p": "LU",
+     "mm": 1.4
+    },
+    {
+     "n": "Calavorno",
      "p": "LU",
      "mm": 1.2
     },
     {
      "n": "Chifenti",
      "p": "LU",
-     "mm": 1
-    },
-    {
-     "n": "Lido di Camaiore",
-     "p": "LU",
-     "mm": 1
+     "mm": 1.2
     }
    ],
    "province": {
-    "Carrara-Massa": 0.1,
+    "Carrara-Massa": 0.2,
     "Pisa": 0.2,
-    "Arezzo": 0.2,
+    "Arezzo": 0.3,
     "Siena": 0.2,
     "Firenze": 0.2,
     "Prato": 0,
     "Pistoia": 0.1,
     "Livorno": 0.1,
     "Grosseto": 0.1,
-    "Lucca": 0.3
+    "Lucca": 0.4
    },
    "zone": {
     "val-di-magra": 0,
@@ -601,5 +601,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-06"
+ "aggiornato": "2026-12-07"
 }

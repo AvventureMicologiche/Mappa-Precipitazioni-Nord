@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-05",
+ "fine": "2026-12-06",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -553,9 +553,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-05",
+   "al": "2026-12-06",
    "intero": false,
-   "giorni": 5,
+   "giorni": 6,
    "stimati": 0,
    "stazioni": 279,
    "media": 0.7,
@@ -573,7 +573,7 @@
     {
      "n": "FORMAZZA",
      "p": "Verbano-Cusio-Ossola",
-     "mm": 20.6
+     "mm": 20.8
     },
     {
      "n": "VINADIO S. BERNOLFO",
@@ -586,19 +586,19 @@
      "mm": 7
     },
     {
-     "n": "BIELMONTE",
-     "p": "Biella",
+     "n": "BOCCHETTA DELLE PISSE",
+     "p": "Vercelli",
      "mm": 6.2
     }
    ],
    "province": {
     "Cuneo": 0.7,
     "Torino": 0.9,
-    "Vercelli": 0.5,
+    "Vercelli": 0.6,
     "Verbano-Cusio-Ossola": 1.2,
     "Alessandria": 0.2,
     "Asti": 0.2,
-    "Novara": 0.3,
+    "Novara": 0.4,
     "Biella": 0.7
    },
    "zone": {
@@ -623,5 +623,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-06"
+ "aggiornato": "2026-12-07"
 }

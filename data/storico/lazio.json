@@ -2,7 +2,7 @@
  "regione": "lazio",
  "nome": "Lazio",
  "frontiera": "2026-07-06",
- "fine": "2026-12-05",
+ "fine": "2026-12-06",
  "zone": [
   {
    "slug": "piana-del-cavaliere",
@@ -337,9 +337,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-05",
+   "al": "2026-12-06",
    "intero": false,
-   "giorni": 5,
+   "giorni": 6,
    "stimati": 0,
    "stazioni": 207,
    "media": 0.3,
@@ -352,12 +352,17 @@
     {
      "n": "Amatrice",
      "p": null,
-     "mm": 13.5
+     "mm": 17.4
     },
     {
      "n": "Sasso Furbara",
      "p": null,
      "mm": 2.6
+    },
+    {
+     "n": "Torrita Tiberina",
+     "p": null,
+     "mm": 2.1
     },
     {
      "n": "Tevere a Stimigliano",
@@ -368,19 +373,14 @@
      "n": "Santa Severa",
      "p": null,
      "mm": 1.6
-    },
-    {
-     "n": "Torrita Tiberina",
-     "p": null,
-     "mm": 1.5
     }
    ],
    "province": null,
    "zone": {
-    "piana-del-cavaliere": 0.2,
-    "monti-prenestini": 0.1,
+    "piana-del-cavaliere": 0.3,
+    "monti-prenestini": 0.2,
     "sabina": 0.1,
-    "vallonina": 0.2,
+    "vallonina": 0.3,
     "monti-cantari": 0.1,
     "monti-reatini": 0.1,
     "monti-sabini": 0.3
@@ -395,5 +395,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-06"
+ "aggiornato": "2026-12-07"
 }
