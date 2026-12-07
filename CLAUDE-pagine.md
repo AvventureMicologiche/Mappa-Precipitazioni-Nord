@@ -1308,6 +1308,8 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
 - Dove: `DESCR_PLUVIO` e `apre` in `descrMappa` di `genera-pagine-regione.js`.
 - La trappola: la descrizione resta sotto i 158 caratteri scalando le forme; con un nome lungo cade prima la coda e poi i
   7 giorni. Misura: CTR di «pluviometria toscana» su /toscana/ dopo 2-3 settimane, contro 0,49-0,53% del 27/10-16/11.
+- ⚠️ **TOLTA il 7/12/2026 (scheda 152, suo «torna a prima»).** Misura 18/11-5/12: Google mostrava la nostra descrizione,
+  ma il CTR è sceso a 0,13% (3 clic su 2.266) a posizione uguale (5,8). `DESCR_PLUVIO` non c'è più: non rimetterla.
 
 ## La frase delle notti solo dove c'è la riga del freddo (18/11/2026, scheda 139)
 
