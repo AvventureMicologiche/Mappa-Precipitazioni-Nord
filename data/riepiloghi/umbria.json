@@ -1,42 +1,42 @@
 {
  "regione": "umbria",
- "generato": "2026-12-07T04:15:42.461Z",
+ "generato": "2026-12-08T04:15:44.069Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
    "stazioni": 72,
-   "primo": "2026-12-06",
-   "ultimo": "2026-12-06",
+   "primo": "2026-12-07",
+   "ultimo": "2026-12-07",
    "top": [
     {
-     "n": "Azzano",
+     "n": "Allerona",
      "mm": 0.2
     },
     {
-     "n": "Cascia",
+     "n": "Moiano",
      "mm": 0.2
     },
     {
-     "n": "Collepepe",
+     "n": "Tresa",
      "mm": 0.2
     },
     {
-     "n": "Massa Martana",
-     "mm": 0.2
+     "n": "Amelia",
+     "mm": 0
     },
     {
-     "n": "Narni Scalo",
-     "mm": 0.2
+     "n": "Ancaiano",
+     "mm": 0
     }
    ]
   },
   "7": {
-   "media": 0.3,
+   "media": 0.2,
    "giorni": 7,
    "stazioni": 72,
-   "primo": "2026-11-30",
-   "ultimo": "2026-12-06",
+   "primo": "2026-12-01",
+   "ultimo": "2026-12-07",
    "top": [
     {
      "n": "Moiano",
@@ -61,65 +61,66 @@
    ]
   },
   "20": {
-   "media": 80.5,
+   "media": 69.2,
    "giorni": 20,
    "stazioni": 73,
-   "primo": "2026-11-17",
-   "ultimo": "2026-12-06",
+   "primo": "2026-11-18",
+   "ultimo": "2026-12-07",
    "top": [
     {
-     "n": "Armenzano",
-     "mm": 140.3
-    },
-    {
-     "n": "Ancaiano",
-     "mm": 137.4
-    },
-    {
      "n": "Monte Cucco",
-     "mm": 130.2
+     "mm": 112.4
     },
     {
-     "n": "Castagnacupa",
-     "mm": 129.5
+     "n": "Armenzano",
+     "mm": 110.5
     },
     {
      "n": "Torre dell'Olmo",
-     "mm": 129.1
+     "mm": 107.3
+    },
+    {
+     "n": "Scheggia",
+     "mm": 104.7
+    },
+    {
+     "n": "Castagnacupa",
+     "mm": 103.1
     }
    ]
   },
   "30": {
-   "media": 167.6,
+   "media": 167.1,
    "giorni": 30,
    "stazioni": 73,
-   "primo": "2026-11-07",
-   "ultimo": "2026-12-06",
+   "primo": "2026-11-08",
+   "ultimo": "2026-12-07",
    "top": [
     {
      "n": "Scheggia",
-     "mm": 277.6
+     "mm": 277.5
     },
     {
      "n": "Monteleone di Spoleto",
-     "mm": 275.6
+     "mm": 275.3
     },
     {
      "n": "Monte Cucco",
-     "mm": 269.3
+     "mm": 268.8
     },
     {
      "n": "Ancaiano",
-     "mm": 258.6
+     "mm": 256.9
     },
     {
      "n": "Armenzano",
-     "mm": 256.2
+     "mm": 256
     }
    ]
   }
  },
  "serie": [
+  0,
   0,
   0.1,
   0.1,
@@ -148,18 +149,17 @@
   0.4,
   9.1,
   0.5,
-  0.1,
-  0.5
+  0.1
  ],
- "serieDa": "2026-12-06",
+ "serieDa": "2026-12-07",
  "zone": [
   {
    "s": "valtiberina",
    "n": "Valtiberina",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-07",
    "m1": 0,
    "m7": 0,
-   "m30": 192.5,
+   "m30": 191.8,
    "p1": false,
    "p7": false,
    "p30": true
@@ -167,18 +167,18 @@
   {
    "s": "valnerina",
    "n": "Valnerina",
-   "ultimo": "2026-12-06",
-   "m1": 0.1,
+   "ultimo": "2026-12-07",
+   "m1": 0,
    "m7": 0.3,
-   "m30": 207,
-   "p1": true,
+   "m30": 204.6,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "monti-amerini",
    "n": "Monti Amerini",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-07",
    "m1": 0,
    "m7": 0,
    "m30": 184.1,

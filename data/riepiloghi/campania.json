@@ -1,83 +1,79 @@
 {
  "regione": "campania",
- "generato": "2026-12-07T04:15:42.462Z",
+ "generato": "2026-12-08T04:15:44.069Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 0,
    "giorni": 1,
-   "stazioni": 175,
-   "primo": "2026-12-06",
-   "ultimo": "2026-12-06",
+   "stazioni": 176,
+   "primo": "2026-12-07",
+   "ultimo": "2026-12-07",
    "top": [
     {
-     "n": "Castelfranco in Miscano",
-     "mm": 3
-    },
-    {
-     "n": "S.Bartolomeo METEO",
-     "mm": 1.8
-    },
-    {
-     "n": "Ariano Irpino METEO",
-     "mm": 1.4
-    },
-    {
-     "n": "Andretta",
-     "mm": 1
+     "n": "Alfano",
+     "mm": 0.2
     },
     {
      "n": "Bisaccia",
-     "mm": 1
+     "mm": 0.2
+    },
+    {
+     "n": "Paduli",
+     "mm": 0.2
+    },
+    {
+     "n": "S.Ambrogio",
+     "mm": 0.2
+    },
+    {
+     "n": "Agerola",
+     "mm": 0
     }
    ]
   },
   "7": {
-   "media": 0.9,
+   "media": 0.7,
    "giorni": 7,
-   "stazioni": 173,
-   "primo": "2026-11-30",
-   "ultimo": "2026-12-06",
+   "stazioni": 175,
+   "primo": "2026-12-01",
+   "ultimo": "2026-12-07",
    "top": [
     {
      "n": "Bagnoli Irpino",
-     "mm": 14.4
-    },
-    {
-     "n": "Castelfranco in Miscano",
-     "mm": 13.2
+     "mm": 12.8
     },
     {
      "n": "S.Bartolomeo METEO",
-     "mm": 10
+     "mm": 8.4
+    },
+    {
+     "n": "Castelfranco in Miscano",
+     "mm": 8
     },
     {
      "n": "Bisaccia",
-     "mm": 6.4
+     "mm": 5.8
     },
     {
-     "n": "Montella METEO",
-     "mm": 5.8
+     "n": "Ofanto a Monticchio",
+     "mm": 5.6
     }
    ]
   },
   "20": {
-   "media": 101.6,
+   "media": 99,
    "giorni": 20,
-   "stazioni": 174,
-   "primo": "2026-11-17",
-   "ultimo": "2026-12-06",
+   "stazioni": 175,
+   "primo": "2026-11-18",
+   "ultimo": "2026-12-07",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 361.6
+     "mm": 359.8
     },
     {
      "n": "Cusano Mutri",
-     "mm": 254
-    },
-    {
-     "n": "Morcone",
-     "mm": 218.2
+     "mm": 243.4
     },
     {
      "n": "Ponte Camerelle",
@@ -85,32 +81,36 @@
     },
     {
      "n": "Mercogliano",
-     "mm": 207.9
+     "mm": 206.7
+    },
+    {
+     "n": "Solofra",
+     "mm": 206.6
     }
    ]
   },
   "30": {
-   "media": 179.4,
+   "media": 177.7,
    "giorni": 30,
    "stazioni": 175,
-   "primo": "2026-11-07",
-   "ultimo": "2026-12-06",
+   "primo": "2026-11-08",
+   "ultimo": "2026-12-07",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 532.6
+     "mm": 532.1
     },
     {
      "n": "Tramonti",
-     "mm": 436.3
+     "mm": 436.2
     },
     {
      "n": "Cusano Mutri",
-     "mm": 426.2
+     "mm": 425.9
     },
     {
      "n": "Cava Casa Riceri",
-     "mm": 398.8
+     "mm": 398.7
     },
     {
      "n": "Bagnoli Irpino",
@@ -120,6 +120,7 @@
   }
  },
  "serie": [
+  0,
   0.1,
   0,
   0,
@@ -148,18 +149,17 @@
   2.1,
   1.8,
   0,
-  0.1,
-  1.7
+  0.1
  ],
- "serieDa": "2026-12-06",
+ "serieDa": "2026-12-07",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-07",
    "m1": 0,
    "m7": 0.1,
-   "m30": 199,
+   "m30": 198.8,
    "p1": false,
    "p7": true,
    "p30": true
@@ -167,21 +167,21 @@
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-07",
    "m1": 0,
-   "m7": 0.2,
-   "m30": 205.6,
-   "p1": true,
+   "m7": 0.1,
+   "m30": 204.3,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-07",
    "m1": 0,
-   "m7": 1.6,
-   "m30": 171.2,
+   "m7": 1,
+   "m30": 167.7,
    "p1": false,
    "p7": true,
    "p30": true
@@ -189,10 +189,10 @@
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-07",
    "m1": 0,
-   "m7": 1.9,
-   "m30": 302,
+   "m7": 1.3,
+   "m30": 300.9,
    "p1": false,
    "p7": true,
    "p30": true
