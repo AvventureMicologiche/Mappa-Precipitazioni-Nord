@@ -2,7 +2,7 @@
  "regione": "friuli",
  "nome": "Friuli Venezia Giulia",
  "frontiera": "2026-06-26",
- "fine": "2026-12-06",
+ "fine": "2026-12-07",
  "zone": [
   {
    "slug": "val-d-aupa",
@@ -417,9 +417,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-06",
+   "al": "2026-12-07",
    "intero": false,
-   "giorni": 6,
+   "giorni": 7,
    "stimati": 0,
    "stazioni": 132,
    "media": 0.3,
@@ -440,14 +440,14 @@
      "mm": 7.8
     },
     {
+     "n": "Val Ugovizza",
+     "p": null,
+     "mm": 7.4
+    },
+    {
      "n": "Malga Acomizza",
      "p": null,
      "mm": 6.6
-    },
-    {
-     "n": "Val Ugovizza",
-     "p": null,
-     "mm": 5
     },
     {
      "n": "Barcis",
@@ -460,12 +460,12 @@
     "val-d-aupa": 0,
     "val-settimana": 1.7,
     "val-chiarso": 2.6,
-    "carnia": 0.1,
-    "val-rio-del-lago": 0.7,
+    "carnia": 0.2,
+    "val-rio-del-lago": 1.1,
     "val-raccolana": 0.1,
     "val-resia": 0,
     "val-pesarina": 0,
-    "gran-monte": 0.2,
+    "gran-monte": 0.4,
     "valle-del-but": 0
    },
    "record": {
@@ -478,5 +478,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-07"
+ "aggiornato": "2026-12-08"
 }

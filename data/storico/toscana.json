@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-06",
+ "fine": "2026-12-07",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -518,9 +518,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-06",
+   "al": "2026-12-07",
    "intero": false,
-   "giorni": 6,
+   "giorni": 7,
    "stimati": 0,
    "stazioni": 374,
    "media": 0.2,
@@ -541,19 +541,19 @@
      "mm": 1.6
     },
     {
-     "n": "Ponte di Lucchio",
+     "n": "Calavorno",
      "p": "LU",
      "mm": 1.4
     },
     {
-     "n": "Calavorno",
-     "p": "LU",
-     "mm": 1.2
-    },
-    {
      "n": "Chifenti",
      "p": "LU",
-     "mm": 1.2
+     "mm": 1.4
+    },
+    {
+     "n": "Ponte di Lucchio",
+     "p": "LU",
+     "mm": 1.4
     }
    ],
    "province": {
@@ -570,11 +570,11 @@
    },
    "zone": {
     "val-di-magra": 0,
-    "lunigiana": 0.1,
+    "lunigiana": 0.2,
     "garfagnana": 0.4,
-    "stretti-di-giaredo": 0.2,
+    "stretti-di-giaredo": 0.3,
     "mugello": 0.1,
-    "casentino": 0.2,
+    "casentino": 0.3,
     "calvana": 0,
     "val-di-luce": 0.2,
     "val-d-orcia": 0,
@@ -582,7 +582,7 @@
     "alpe-di-poti": 0.1,
     "colline-metallifere": 0.1,
     "alpi-apuane": 0,
-    "valdarno": 0.1,
+    "valdarno": 0.2,
     "media-valle-del-serchio": 0,
     "valdelsa": 0,
     "candalla": 0.1,
@@ -601,5 +601,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-07"
+ "aggiornato": "2026-12-08"
 }

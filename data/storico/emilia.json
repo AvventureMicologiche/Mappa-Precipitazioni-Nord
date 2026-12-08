@@ -2,7 +2,7 @@
  "regione": "emilia",
  "nome": "Emilia-Romagna",
  "frontiera": "2026-05-03",
- "fine": "2026-12-06",
+ "fine": "2026-12-07",
  "zone": [
   {
    "slug": "valle-del-carlone",
@@ -457,11 +457,11 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-06",
+   "al": "2026-12-07",
    "intero": false,
-   "giorni": 6,
+   "giorni": 7,
    "stimati": 0,
-   "stazioni": 295,
+   "stazioni": 293,
    "media": 0.2,
    "giorniPioggia": 0,
    "giornoPiovoso": {
@@ -480,14 +480,14 @@
      "mm": 3.6
     },
     {
-     "n": "Marra",
-     "p": null,
-     "mm": 1.4
-    },
-    {
      "n": "Salsominore",
      "p": null,
-     "mm": 1.4
+     "mm": 2.3
+    },
+    {
+     "n": "Marra",
+     "p": null,
+     "mm": 1.6
     },
     {
      "n": "Corte Centrale",
@@ -497,12 +497,12 @@
    ],
    "province": null,
    "zone": {
-    "valle-del-carlone": 0.1,
+    "valle-del-carlone": 0.3,
     "alta-val-d-enza": 0.2,
-    "val-trebbia": 0.4,
+    "val-trebbia": 0.7,
     "val-nure": 0.1,
     "val-di-taro": 0,
-    "romagna-toscana": 0.1,
+    "romagna-toscana": 0.2,
     "val-d-enza": 0.1
    },
    "record": {
@@ -515,5 +515,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-07"
+ "aggiornato": "2026-12-08"
 }
