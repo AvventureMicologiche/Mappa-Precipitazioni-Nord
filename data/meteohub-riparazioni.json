@@ -1,40 +1,11 @@
 {
  "nota": "collect-meteohub.js: giorni vecchi gia' riprovati. ultimo = giorno italiano del tentativo, vuoti = volte di fila con meno di 10 stazioni",
  "reti": {
-  "dpcn-marche": {
-   "2026-11-18": {
-    "ultimo": "2026-11-22",
-    "vuoti": 2,
-    "stazioni": 0
-   }
-  },
-  "dpcn-umbria": {
-   "2026-11-18": {
-    "ultimo": "2026-11-22",
-    "vuoti": 2,
-    "stazioni": 0
-   }
-  },
-  "dpcn-lazio": {
-   "2026-11-18": {
-    "ultimo": "2026-11-22",
-    "vuoti": 2,
-    "stazioni": 0
-   }
-  },
-  "dpcn-campania": {
-   "2026-11-18": {
-    "ultimo": "2026-11-22",
-    "vuoti": 2,
-    "stazioni": 0
-   }
-  },
+  "dpcn-marche": {},
+  "dpcn-umbria": {},
+  "dpcn-lazio": {},
+  "dpcn-campania": {},
   "dpcn-puglia": {
-   "2026-11-18": {
-    "ultimo": "2026-11-22",
-    "vuoti": 2,
-    "stazioni": 0
-   },
    "2026-11-28": {
     "ultimo": "2026-12-02",
     "vuoti": 2,
@@ -46,80 +17,57 @@
     "stazioni": 1
    },
    "2026-12-02": {
-    "ultimo": "2026-12-09",
+    "ultimo": "2026-12-10",
     "vuoti": 0,
     "stazioni": 66
    },
    "2026-12-03": {
-    "ultimo": "2026-12-09",
+    "ultimo": "2026-12-10",
     "vuoti": 0,
     "stazioni": 77
    }
   },
-  "dpcn-calabria": {
-   "2026-11-18": {
-    "ultimo": "2026-11-22",
-    "vuoti": 2,
-    "stazioni": 0
-   }
-  },
+  "dpcn-calabria": {},
   "dpcn-sicilia": {
-   "2026-11-18": {
-    "ultimo": "2026-11-22",
-    "vuoti": 2,
-    "stazioni": 0
-   },
    "2026-11-23": {
-    "ultimo": "2026-12-09",
+    "ultimo": "2026-12-10",
     "vuoti": 0,
     "stazioni": 340
    },
    "2026-11-24": {
-    "ultimo": "2026-12-09",
+    "ultimo": "2026-12-10",
     "vuoti": 0,
     "stazioni": 342
-   }
-  },
-  "dpcn-sardegna": {
-   "2026-11-18": {
-    "ultimo": "2026-11-22",
-    "vuoti": 2,
-    "stazioni": 0
-   }
-  },
-  "dpcn-basilicata": {
-   "2026-11-18": {
-    "ultimo": "2026-11-22",
-    "vuoti": 2,
-    "stazioni": 0
    },
+   "2026-12-07": {
+    "ultimo": "2026-12-10",
+    "vuoti": 0,
+    "stazioni": 334
+   }
+  },
+  "dpcn-sardegna": {},
+  "dpcn-basilicata": {
    "2026-11-25": {
-    "ultimo": "2026-12-09",
+    "ultimo": "2026-12-10",
     "vuoti": 0,
     "stazioni": 16
    },
    "2026-11-26": {
-    "ultimo": "2026-12-09",
+    "ultimo": "2026-12-10",
     "vuoti": 0,
     "stazioni": 49
    },
    "2026-11-28": {
-    "ultimo": "2026-12-09",
+    "ultimo": "2026-12-10",
     "vuoti": 0,
     "stazioni": 50
    },
    "2026-11-29": {
-    "ultimo": "2026-12-09",
+    "ultimo": "2026-12-10",
     "vuoti": 0,
     "stazioni": 50
    }
   },
-  "dpcn-molise": {
-   "2026-11-18": {
-    "ultimo": "2026-11-22",
-    "vuoti": 2,
-    "stazioni": 0
-   }
-  }
+  "dpcn-molise": {}
  }
 }
