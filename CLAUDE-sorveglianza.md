@@ -604,3 +604,12 @@ guardata su un iPhone» (`/?r=lombardia,puglia,sicilia&da=2026-10-01&a=2026-10-2
 - Verifica: le tre letture (mappa, `lib-escluse.js`, le due di `check-stazioni-ferme.js`) danno le stesse 6 uscite e 8
   entrate; mappa 1-29/11 col file nuovo: Emilia 313→315, Liguria 194→195, Piemonte 281→282, Umbria 72→73, Marche
   115→114, Molise 24→22, Toscana e Campania pari (una esce e una entra).
+
+## Le escluse rientrano da sole il lunedì (9/12/2026, scheda 152)
+
+- Ogni lunedì, dopo i pluviometri fermi in `alert-fonti.yml`, `rientro-escluse.js` ripassa tutte le `*_ESCLUSE`: chi è in
+  riga (almeno il 25% della mediana dei 5 vicini) in tutti i giorni di pioggia delle ultime 4 settimane, almeno 5 e uno
+  da 10 mm, col 60% sul totale e il dato in 9 giorni su 10, esce dalla lista. Al suo posto un commento, commit suo; online
+  col giro del mattino dopo. Le esclusioni restano a mano. Il primo: S.Severo, il 9/12.
+- ⚠️ La voce si TOGLIE, non si mette a 0: la terza porta di `check-stazioni-ferme.js` conta ogni chiave scritta. I giorni
+  in cui la rete intera è una stima ICON-2I non contano contro la stazione. Doppioni e gemelle stanno in `MAI_DA_SOLE`.

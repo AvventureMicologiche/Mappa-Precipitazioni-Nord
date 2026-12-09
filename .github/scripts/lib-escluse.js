@@ -84,4 +84,5 @@ function escluso(ESC, reg, p) {
   return !!(s && (s.has(String(p[0])) || s.has(String(p[1]))));
 }
 
-module.exports = { escluse, escluso };
+// `blocco` serve anche a rientro-escluse.js (9/12/2026), che toglie dalle liste le escluse guarite.
+module.exports = { escluse, escluso, blocco };

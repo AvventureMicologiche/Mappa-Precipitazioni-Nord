@@ -262,6 +262,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - Le pagine leggono le escluse come la mappa (18/11, 139)
 - ⚠️ Doppioni toscani: il testimone di mezzogiorno `m12` (18/11, 139)
 - Sei escluse e otto rientrate dalla mail del 30/11 (30/11, 148)
+- Le escluse rientrano da sole il lunedì (9/12, 152): esame di 4 settimane
 
 ### `CLAUDE-prod-e-test.md`: prod e test, migrazioni e promozioni, la ricetta del pubblicare
 

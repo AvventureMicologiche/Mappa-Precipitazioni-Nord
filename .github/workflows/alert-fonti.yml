@@ -11,7 +11,7 @@ on:
         required: false
         default: ''
       ferme_ora:
-        description: 'Controlla subito i pluviometri fermi, senza aspettare lunedì'
+        description: 'Controlla subito i pluviometri fermi e il rientro delle escluse, senza aspettare lunedì'
         type: boolean
         default: false
   schedule:
@@ -153,6 +153,25 @@ jobs:
           [ "$ok" = "1" ] || { echo "::error::Mail non inviata dopo 3 tentativi"; exit 1; }
           echo "Mail inviata."
 
+      # ── Il RIENTRO delle escluse (9/12/2026, scheda 152) ─────────────────
+      # Lo stesso lunedì dei pluviometri fermi, dopo di loro: ripassa le liste
+      # *_ESCLUSE di index.html e toglie da sola la voce di chi è tornato in riga
+      # coi vicini in tutti i giorni di pioggia delle ultime 4 settimane. La voce
+      # tolta va online col giro del mattino dopo (pagine-regione.yml pubblica
+      # tutto main). Le esclusioni restano a mano. Non legge fonti esterne e non
+      # manda mail: chi rientra sta nel messaggio del commit.
+      # Vedi .github/scripts/rientro-escluse.js
+      - name: Rientro delle escluse (lunedì)
+        id: rientro
+        run: |
+          if [ "${{ inputs.ferme_ora }}" != "true" ] && [ "$(date -u +%u)" != "1" ]; then
+            echo "Non è lunedì: il rientro delle escluse si salta."
+            echo "indice=false" >> $GITHUB_OUTPUT
+            exit 0
+          fi
+          node .github/scripts/rientro-escluse.js
+        continue-on-error: true
+
       # ── Terzo inquilino: la PIOGGIA DOPPIA (30/9/2026) ────────────────────
       # Tutti i giorni, tutte le regioni: stazioni con lo stesso valore in due
       # giorni consecutivi, la firma della pioggia trascinata sul giorno dopo
@@ -269,10 +288,15 @@ jobs:
       # spariti, che col registro non c'entra) e il registro non si salvava: il giorno dopo ripartiva «nuovo
       # allarme» invece del promemoria. La mail persa la segnala GitHub col giro rosso.
       - name: Commit del registro
-        if: "!cancelled() && (steps.check.outputs.registro == 'true' || steps.ferme.outputs.registro == 'true')"
+        if: "!cancelled() && (steps.check.outputs.registro == 'true' || steps.ferme.outputs.registro == 'true' || steps.rientro.outputs.indice == 'true')"
         run: |
           git config user.name "bot"
           git config user.email "bot@bot.com"
+          # Il rientro delle escluse ha il suo commit col suo messaggio: chi rientra e perché (9/12/2026)
+          if [ "${{ steps.rientro.outputs.indice }}" = "true" ] && [ -f rientro-commit.txt ]; then
+            git add index.html
+            git commit -F rientro-commit.txt
+          fi
           git add data/alert-fonti.json
           # Il registro dei fermi nasce al primo lunedì: prima di allora non
           # esiste, e `git add` su un file che non c'è farebbe fallire il passo.

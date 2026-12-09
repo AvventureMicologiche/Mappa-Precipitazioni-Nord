@@ -7749,6 +7749,11 @@ else if(!stMeta[key].q && s.q){ stMeta[key].q=s.q; stMeta[key].qt=s.qt; }   // l
 // E' la stessa lezione delle due Giralda in Emilia e dei quattro nomi doppi
 // in Toscana. Verificato il 10/9 che tutte e 1.583 le stazioni MeteoHub hanno
 // l'id, quindi non serve nessun ripiego sul nome.
+// ⚠️ LE ESCLUSE RIENTRANO DA SOLE (9/12/2026, scheda 152), in TUTTE le liste *_ESCLUSE: ogni lunedi'
+// .github/scripts/rientro-escluse.js toglie la voce di chi e' tornato in riga coi vicini in tutti i giorni di
+// pioggia delle ultime 4 settimane (almeno 5, uno da 10 mm) e lascia al suo posto il commento «rientrata da sola».
+// Le esclusioni restano a mano. Un'esclusione che NON e' un guasto (doppione, gemella, coordinate sbagliate) va
+// scritta anche in MAI_DA_SOLE dello script: misura bene, e il lunedi' dopo rientrerebbe.
 var MH_ESCLUSE={
   // Sellia Superiore (CZ): 41,4 mm negli ultimi 45 giorni, il 30% della
   // mediana dei cinque vicini (136,8) e il 30% di Sant'Elia-Jano, che sta a
