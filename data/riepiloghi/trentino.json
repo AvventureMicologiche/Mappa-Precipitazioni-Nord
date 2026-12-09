@@ -1,16 +1,16 @@
 {
  "regione": "trentino",
- "generato": "2026-12-08T04:15:44.068Z",
+ "generato": "2026-12-09T04:15:45.734Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
-   "stazioni": 105,
-   "primo": "2026-12-07",
-   "ultimo": "2026-12-07",
+   "stazioni": 106,
+   "primo": "2026-12-08",
+   "ultimo": "2026-12-08",
    "top": [
     {
-     "n": "Val Genova (Malga Caret)",
+     "n": "Pergine Valsugana",
      "mm": 0.2
     },
     {
@@ -35,8 +35,8 @@
    "media": 0,
    "giorni": 7,
    "stazioni": 106,
-   "primo": "2026-12-01",
-   "ultimo": "2026-12-07",
+   "primo": "2026-12-02",
+   "ultimo": "2026-12-08",
    "top": [
     {
      "n": "Passo Brocon",
@@ -52,20 +52,20 @@
     },
     {
      "n": "Val Genova (Malga Caret)",
-     "mm": 0.8
+     "mm": 0.6
     },
     {
-     "n": "Passo Pian Delle Fugazze",
-     "mm": 0.4
+     "n": "Ghiacciaio di Fradusta",
+     "mm": 0.2
     }
    ]
   },
   "20": {
-   "media": 47.9,
+   "media": 47.8,
    "giorni": 20,
    "stazioni": 103,
-   "primo": "2026-11-18",
-   "ultimo": "2026-12-07",
+   "primo": "2026-11-19",
+   "ultimo": "2026-12-08",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
@@ -90,11 +90,11 @@
    ]
   },
   "30": {
-   "media": 73.5,
+   "media": 73.2,
    "giorni": 30,
    "stazioni": 103,
-   "primo": "2026-11-08",
-   "ultimo": "2026-12-07",
+   "primo": "2026-11-09",
+   "ultimo": "2026-12-08",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
@@ -114,12 +114,13 @@
     },
     {
      "n": "Val D'Ambiez",
-     "mm": 105.6
+     "mm": 105
     }
    ]
   }
  },
  "serie": [
+  0,
   0,
   0,
   0,
@@ -148,29 +149,28 @@
   19.2,
   0.7,
   1.5,
-  0.4,
-  0.3
+  0.4
  ],
- "serieDa": "2026-12-07",
+ "serieDa": "2026-12-08",
  "zone": [
   {
    "s": "valle-del-chiese",
    "n": "Valle del Chiese",
-   "ultimo": "2026-12-07",
+   "ultimo": "2026-12-08",
    "m1": 0,
-   "m7": 0.1,
-   "m30": 112.7,
+   "m7": 0,
+   "m30": 112.6,
    "p1": false,
-   "p7": true,
+   "p7": false,
    "p30": true
   },
   {
    "s": "altopiano-del-tesino",
    "n": "Altopiano del Tesino",
-   "ultimo": "2026-12-07",
+   "ultimo": "2026-12-08",
    "m1": 0,
    "m7": 0,
-   "m30": 77.6,
+   "m30": 77.5,
    "p1": false,
    "p7": false,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "val-terragnolo",
    "n": "Val Terragnolo",
-   "ultimo": "2026-12-07",
+   "ultimo": "2026-12-08",
    "m1": 0,
    "m7": 0,
-   "m30": 82.9,
+   "m30": 82.8,
    "p1": false,
    "p7": false,
    "p30": true
@@ -189,10 +189,10 @@
   {
    "s": "val-di-non",
    "n": "Val di Non",
-   "ultimo": "2026-12-07",
+   "ultimo": "2026-12-08",
    "m1": 0,
    "m7": 0,
-   "m30": 53.7,
+   "m30": 52.8,
    "p1": false,
    "p7": false,
    "p30": true
@@ -200,10 +200,10 @@
   {
    "s": "giudicarie",
    "n": "Giudicarie",
-   "ultimo": "2026-12-07",
+   "ultimo": "2026-12-08",
    "m1": 0,
    "m7": 0,
-   "m30": 73.4,
+   "m30": 73.1,
    "p1": false,
    "p7": false,
    "p30": true
@@ -211,10 +211,10 @@
   {
    "s": "valle-dei-laghi",
    "n": "Valle dei Laghi",
-   "ultimo": "2026-12-07",
+   "ultimo": "2026-12-08",
    "m1": 0,
    "m7": 0,
-   "m30": 86.7,
+   "m30": 86.1,
    "p1": false,
    "p7": false,
    "p30": true

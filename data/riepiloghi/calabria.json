@@ -1,100 +1,100 @@
 {
  "regione": "calabria",
- "generato": "2026-12-08T04:15:44.070Z",
+ "generato": "2026-12-09T04:15:45.736Z",
  "periodi": {
   "1": {
-   "media": 0.5,
+   "media": 0.1,
    "giorni": 1,
-   "stazioni": 138,
-   "primo": "2026-12-07",
-   "ultimo": "2026-12-07",
+   "stazioni": 137,
+   "primo": "2026-12-08",
+   "ultimo": "2026-12-08",
    "top": [
     {
-     "n": "Cropalati",
-     "mm": 11.4
-    },
-    {
-     "n": "Longobucco",
-     "mm": 11
-    },
-    {
      "n": "Cecita",
-     "mm": 6.6
+     "mm": 4.4
     },
     {
      "n": "Savelli",
-     "mm": 5.4
+     "mm": 3.6
     },
     {
-     "n": "Monte Curcio-Camigl.",
-     "mm": 3
+     "n": "Bagnara Calabra",
+     "mm": 1.4
+    },
+    {
+     "n": "Cardeto",
+     "mm": 0.2
+    },
+    {
+     "n": "Cassari",
+     "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 2.4,
+   "media": 1.2,
    "giorni": 7,
-   "stazioni": 139,
-   "primo": "2026-12-01",
-   "ultimo": "2026-12-07",
+   "stazioni": 138,
+   "primo": "2026-12-02",
+   "ultimo": "2026-12-08",
    "top": [
     {
      "n": "Longobucco",
-     "mm": 56.4
-    },
-    {
-     "n": "Cropalati",
-     "mm": 40.8
-    },
-    {
-     "n": "Acri",
      "mm": 23
     },
     {
+     "n": "Cropalati",
+     "mm": 13.8
+    },
+    {
      "n": "Cecita",
-     "mm": 18.4
+     "mm": 12.4
+    },
+    {
+     "n": "Savelli",
+     "mm": 11.6
     },
     {
      "n": "S.Nicola dell'Alto",
-     "mm": 18.2
+     "mm": 9.2
     }
    ]
   },
   "20": {
-   "media": 41.6,
+   "media": 41.5,
    "giorni": 20,
    "stazioni": 139,
-   "primo": "2026-11-18",
-   "ultimo": "2026-12-07",
+   "primo": "2026-11-19",
+   "ultimo": "2026-12-08",
    "top": [
     {
      "n": "Montalto Uffugo",
-     "mm": 127.4
+     "mm": 127
     },
     {
      "n": "San Sosti",
-     "mm": 118.4
+     "mm": 118
     },
     {
      "n": "Mormanno",
-     "mm": 104.6
+     "mm": 103.8
     },
     {
      "n": "Laino Borgo",
-     "mm": 95.2
+     "mm": 94.6
     },
     {
      "n": "Punta Stilo",
-     "mm": 92.1
+     "mm": 92
     }
    ]
   },
   "30": {
-   "media": 55.7,
+   "media": 55.6,
    "giorni": 30,
    "stazioni": 139,
-   "primo": "2026-11-08",
-   "ultimo": "2026-12-07",
+   "primo": "2026-11-09",
+   "ultimo": "2026-12-08",
    "top": [
     {
      "n": "Mormanno",
@@ -102,11 +102,11 @@
     },
     {
      "n": "Laino Borgo",
-     "mm": 242.2
+     "mm": 242.4
     },
     {
      "n": "Papasidero",
-     "mm": 197
+     "mm": 196.8
     },
     {
      "n": "San Sosti",
@@ -120,6 +120,7 @@
   }
  },
  "serie": [
+  0.1,
   0.5,
   0.4,
   0,
@@ -148,18 +149,17 @@
   1.2,
   0,
   0.6,
-  0,
-  0.1
+  0
  ],
- "serieDa": "2026-12-07",
+ "serieDa": "2026-12-08",
  "zone": [
   {
    "s": "serre-calabresi",
    "n": "Serre calabresi",
-   "ultimo": "2026-12-07",
+   "ultimo": "2026-12-08",
    "m1": 0.1,
-   "m7": 0.2,
-   "m30": 44.4,
+   "m7": 0.3,
+   "m30": 44.5,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,9 +167,9 @@
   {
    "s": "sila-grande",
    "n": "Sila Grande",
-   "ultimo": "2026-12-07",
-   "m1": 2,
-   "m7": 5.8,
+   "ultimo": "2026-12-08",
+   "m1": 0.1,
+   "m7": 3.5,
    "m30": 76.8,
    "p1": true,
    "p7": true,

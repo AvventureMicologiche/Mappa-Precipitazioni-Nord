@@ -1,13 +1,13 @@
 {
  "regione": "altoadige",
- "generato": "2026-12-08T04:15:44.068Z",
+ "generato": "2026-12-09T04:15:45.735Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
    "stazioni": 58,
-   "primo": "2026-12-07",
-   "ultimo": "2026-12-07",
+   "primo": "2026-12-08",
+   "ultimo": "2026-12-08",
    "top": [
     {
      "n": "Alta Val Martello",
@@ -35,41 +35,41 @@
    "media": 0,
    "giorni": 7,
    "stazioni": 58,
-   "primo": "2026-12-01",
-   "ultimo": "2026-12-07",
+   "primo": "2026-12-02",
+   "ultimo": "2026-12-08",
    "top": [
     {
      "n": "Caldaro Pianizza di Sopra",
      "mm": 2
     },
     {
-     "n": "Bronzolo",
-     "mm": 0.1
-    },
-    {
      "n": "Fleres",
-     "mm": 0.1
-    },
-    {
-     "n": "Ora",
      "mm": 0.1
     },
     {
      "n": "Alta Val Martello",
      "mm": 0
+    },
+    {
+     "n": "Anterselva di Sopra",
+     "mm": 0
+    },
+    {
+     "n": "Barbiano Colma",
+     "mm": 0
     }
    ]
   },
   "20": {
-   "media": 27.2,
+   "media": 27.1,
    "giorni": 20,
    "stazioni": 58,
-   "primo": "2026-11-18",
-   "ultimo": "2026-12-07",
+   "primo": "2026-11-19",
+   "ultimo": "2026-12-08",
    "top": [
     {
      "n": "Plan",
-     "mm": 50.5
+     "mm": 50
     },
     {
      "n": "Ora",
@@ -90,11 +90,11 @@
    ]
   },
   "30": {
-   "media": 47.6,
+   "media": 47.4,
    "giorni": 30,
    "stazioni": 57,
-   "primo": "2026-11-08",
-   "ultimo": "2026-12-07",
+   "primo": "2026-11-09",
+   "ultimo": "2026-12-08",
    "top": [
     {
      "n": "Plan",
@@ -114,12 +114,13 @@
     },
     {
      "n": "Ora",
-     "mm": 58.4
+     "mm": 58.3
     }
    ]
   }
  },
  "serie": [
+  0,
   0,
   0,
   0,
@@ -148,18 +149,17 @@
   15.8,
   0.7,
   1.6,
-  0.8,
-  0.2
+  0.8
  ],
- "serieDa": "2026-12-07",
+ "serieDa": "2026-12-08",
  "zone": [
   {
    "s": "monte-di-mezzo",
    "n": "Monte di Mezzo",
-   "ultimo": "2026-12-07",
+   "ultimo": "2026-12-08",
    "m1": 0,
    "m7": 0.7,
-   "m30": 49.3,
+   "m30": 48.8,
    "p1": false,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "val-di-tires",
    "n": "Val di Tires",
-   "ultimo": "2026-12-07",
+   "ultimo": "2026-12-08",
    "m1": 0,
    "m7": 0,
-   "m30": 50.2,
+   "m30": 50.1,
    "p1": false,
    "p7": false,
    "p30": true
