@@ -2,7 +2,7 @@
  "regione": "marche",
  "nome": "Marche",
  "frontiera": "2026-07-13",
- "fine": "2026-12-07",
+ "fine": "2026-12-08",
  "zone": [
   {
    "slug": "montefeltro",
@@ -301,12 +301,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-07",
+   "al": "2026-12-08",
    "intero": false,
-   "giorni": 7,
+   "giorni": 8,
    "stimati": 0,
-   "stazioni": 101,
-   "media": 0.2,
+   "stazioni": 110,
+   "media": 0.3,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-03",
@@ -314,29 +314,29 @@
    },
    "top": [
     {
+     "n": "Sefro",
+     "p": null,
+     "mm": 1.2
+    },
+    {
+     "n": "Cantiano",
+     "p": null,
+     "mm": 1
+    },
+    {
      "n": "Pintura di Bolognola",
      "p": null,
      "mm": 1
     },
     {
-     "n": "Cantiano",
-     "p": null,
-     "mm": 0.8
-    },
-    {
-     "n": "Monte Carpegna",
-     "p": null,
-     "mm": 0.8
-    },
-    {
      "n": "Sant Angelo in Vado",
      "p": null,
-     "mm": 0.8
+     "mm": 1
     },
     {
      "n": "Acqualagna",
      "p": null,
-     "mm": 0.6
+     "mm": 0.8
     }
    ],
    "province": null,
@@ -355,5 +355,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-08"
+ "aggiornato": "2026-12-09"
 }

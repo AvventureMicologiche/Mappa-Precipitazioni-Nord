@@ -2,7 +2,7 @@
  "regione": "umbria",
  "nome": "Umbria",
  "frontiera": "2026-07-13",
- "fine": "2026-12-07",
+ "fine": "2026-12-08",
  "zone": [
   {
    "slug": "valtiberina",
@@ -301,12 +301,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-07",
+   "al": "2026-12-08",
    "intero": false,
-   "giorni": 7,
+   "giorni": 8,
    "stimati": 0,
    "stazioni": 72,
-   "media": 0.2,
+   "media": 0.3,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-04",
@@ -316,27 +316,27 @@
     {
      "n": "Moiano",
      "p": null,
-     "mm": 1
+     "mm": 1.2
     },
     {
      "n": "Trestina",
      "p": null,
-     "mm": 0.8
-    },
-    {
-     "n": "Bevagna",
-     "p": null,
-     "mm": 0.6
-    },
-    {
-     "n": "Carestello Meteo",
-     "p": null,
-     "mm": 0.6
+     "mm": 1
     },
     {
      "n": "Casigliano",
      "p": null,
-     "mm": 0.6
+     "mm": 0.8
+    },
+    {
+     "n": "Cassa Molino di Bagni",
+     "p": null,
+     "mm": 0.8
+    },
+    {
+     "n": "La Bruna",
+     "p": null,
+     "mm": 0.8
     }
    ],
    "province": null,
@@ -355,5 +355,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-08"
+ "aggiornato": "2026-12-09"
 }

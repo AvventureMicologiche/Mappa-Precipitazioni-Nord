@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-07",
+ "fine": "2026-12-08",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -553,9 +553,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-07",
+   "al": "2026-12-08",
    "intero": false,
-   "giorni": 7,
+   "giorni": 8,
    "stimati": 0,
    "stazioni": 279,
    "media": 0.8,
@@ -581,31 +581,31 @@
      "mm": 16.2
     },
     {
+     "n": "BARDONECCHIA PIAN DEL SOLE",
+     "p": "Torino",
+     "mm": 7.4
+    },
+    {
      "n": "NERAISSA",
      "p": "Cuneo",
      "mm": 7
-    },
-    {
-     "n": "BOCCHETTA DELLE PISSE",
-     "p": "Vercelli",
-     "mm": 6.4
     }
    ],
    "province": {
-    "Cuneo": 0.7,
-    "Torino": 0.9,
+    "Cuneo": 0.8,
+    "Torino": 1,
     "Vercelli": 0.6,
-    "Verbano-Cusio-Ossola": 1.2,
+    "Verbano-Cusio-Ossola": 1.3,
     "Alessandria": 0.3,
-    "Asti": 0.2,
-    "Novara": 0.4,
+    "Asti": 0.3,
+    "Novara": 0.5,
     "Biella": 0.7
    },
    "zone": {
     "val-d-ala": 1.3,
     "valle-sessera": 1.7,
     "valle-vermenagna": 0.2,
-    "valle-di-viu": 0.3,
+    "valle-di-viu": 0.6,
     "val-borbera": 0.4,
     "valle-po": 0.1,
     "val-mastallone": 0,
@@ -623,5 +623,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-08"
+ "aggiornato": "2026-12-09"
 }

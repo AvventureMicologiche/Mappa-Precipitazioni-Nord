@@ -2,7 +2,7 @@
  "regione": "liguria",
  "nome": "Liguria",
  "frontiera": "2026-05-15",
- "fine": "2026-12-07",
+ "fine": "2026-12-08",
  "zone": [
   {
    "slug": "valle-dei-campassi",
@@ -512,12 +512,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-07",
+   "al": "2026-12-08",
    "intero": false,
-   "giorni": 7,
+   "giorni": 8,
    "stimati": 0,
    "stazioni": 173,
-   "media": 0.2,
+   "media": 0.3,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-03",
@@ -527,10 +527,15 @@
     {
      "n": "S. Margherita Vara",
      "p": null,
-     "mm": 2.6
+     "mm": 3
     },
     {
      "n": "Brugnato",
+     "p": null,
+     "mm": 2.4
+    },
+    {
+     "n": "Padivarma",
      "p": null,
      "mm": 2.2
     },
@@ -540,14 +545,9 @@
      "mm": 2
     },
     {
-     "n": "Padivarma",
-     "p": null,
-     "mm": 2
-    },
-    {
      "n": "Montoggio",
      "p": null,
-     "mm": 1.6
+     "mm": 2
     }
    ],
    "province": null,
@@ -555,7 +555,7 @@
     "valle-dei-campassi": 0,
     "val-bormida": 0.4,
     "val-varenna": 0.2,
-    "val-neva": 0.2,
+    "val-neva": 0.3,
     "terra-brigasca": 0,
     "riviera-di-levante": 0,
     "val-bisagno": 0,
@@ -575,5 +575,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-08"
+ "aggiornato": "2026-12-09"
 }

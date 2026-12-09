@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-12-07",
+ "fine": "2026-12-08",
  "zone": [
   {
    "slug": "val-grigna",
@@ -945,12 +945,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-07",
+   "al": "2026-12-08",
    "intero": false,
-   "giorni": 7,
+   "giorni": 8,
    "stimati": 0,
-   "stazioni": 251,
-   "media": 0.6,
+   "stazioni": 252,
+   "media": 0.7,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-01",
@@ -973,41 +973,41 @@
      "mm": 10.2
     },
     {
-     "n": "Lanzada Campo Franscia RTU 120",
-     "p": "SO",
+     "n": "Crema v.XI febbraio",
+     "p": "CR",
      "mm": 9
     },
     {
-     "n": "Valfurva Confinale",
+     "n": "Lanzada Campo Franscia RTU 120",
      "p": "SO",
-     "mm": 8
+     "mm": 9
     }
    ],
    "province": {
     "Sondrio": 1.2,
-    "Varese": 0.4,
+    "Varese": 0.5,
     "Lecco": 0.3,
-    "Lodi": 1.1,
+    "Lodi": 1.2,
     "Brescia": 0.2,
     "Bergamo": 0.4,
-    "Cremona": 1.2,
-    "Pavia": 0.9,
-    "Milano": 0.3,
+    "Cremona": 1.5,
+    "Pavia": 1,
+    "Milano": 0.4,
     "Como": 0.3,
-    "Monza": 0.8,
-    "Mantova": 1
+    "Monza": 0.9,
+    "Mantova": 1.1
    },
    "zone": {
     "val-grigna": 0,
     "valle-sabbia": 0.2,
-    "val-trompia": 0.5,
+    "val-trompia": 0.6,
     "val-brembana": 0.5,
     "val-sedornia": 0,
     "val-cavargna": 0.2,
     "val-serina": 0,
     "valmalenco": 0,
     "valsassina": 0,
-    "monte-san-giorgio": 0.4,
+    "monte-san-giorgio": 0.5,
     "valle-dei-ratti": 0.2,
     "val-paisco": 0,
     "valle-san-giacomo": 0,
@@ -1023,5 +1023,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-08"
+ "aggiornato": "2026-12-09"
 }
