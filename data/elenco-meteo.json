@@ -1,13 +1,33 @@
 {
- "totale": 124,
+ "totale": 162,
  "regioni": [
   {
    "k": "lombardia",
    "nome": "Lombardia",
    "valli": [
     {
+     "u": "/meteo/monte-san-giorgio/",
+     "n": "Monte San Giorgio"
+    },
+    {
      "u": "/meteo/val-brembana/",
      "n": "Val Brembana"
+    },
+    {
+     "u": "/meteo/val-cavargna/",
+     "n": "Val Cavargna"
+    },
+    {
+     "u": "/meteo/val-grigna/",
+     "n": "Val Grigna"
+    },
+    {
+     "u": "/meteo/val-paisco/",
+     "n": "Val Paisco"
+    },
+    {
+     "u": "/meteo/val-sedornia/",
+     "n": "Val Sedornia"
     },
     {
      "u": "/meteo/val-trompia/",
@@ -18,8 +38,16 @@
      "n": "Val Veddasca"
     },
     {
+     "u": "/meteo/valle-dei-ratti/",
+     "n": "Valle dei Ratti"
+    },
+    {
      "u": "/meteo/valle-sabbia/",
      "n": "Valle Sabbia"
+    },
+    {
+     "u": "/meteo/valle-san-giacomo/",
+     "n": "Valle San Giacomo"
     },
     {
      "u": "/meteo/valmalenco/",
@@ -50,12 +78,20 @@
      "n": "Val Borbera"
     },
     {
+     "u": "/meteo/val-clarea/",
+     "n": "Val Clarea"
+    },
+    {
      "u": "/meteo/val-d-ala/",
      "n": "Val d'Ala"
     },
     {
      "u": "/meteo/val-loana/",
      "n": "Val Loana"
+    },
+    {
+     "u": "/meteo/val-mastallone/",
+     "n": "Val Mastallone"
     },
     {
      "u": "/meteo/valle-di-viu/",
@@ -118,12 +154,39 @@
    ]
   },
   {
+   "k": "valledaosta",
+   "nome": "Valle d'Aosta",
+   "valli": [
+    {
+     "u": "/meteo/valle-del-gran-san-bernardo/",
+     "n": "Valle del Gran San Bernardo"
+    },
+    {
+     "u": "/meteo/valle-di-champorcher/",
+     "n": "Valle di Champorcher"
+    },
+    {
+     "u": "/meteo/vallone-di-champdepraz/",
+     "n": "Vallone di Champdepraz"
+    },
+    {
+     "u": "/meteo/vallone-di-san-grato/",
+     "n": "Vallone di San Grato"
+    }
+   ],
+   "paesi": []
+  },
+  {
    "k": "liguria",
    "nome": "Liguria",
    "valli": [
     {
      "u": "/meteo/riviera-di-levante/",
      "n": "Riviera di Levante"
+    },
+    {
+     "u": "/meteo/terra-brigasca/",
+     "n": "Terra brigasca"
     },
     {
      "u": "/meteo/val-bisagno/",
@@ -144,6 +207,26 @@
     {
      "u": "/meteo/val-di-vara/",
      "n": "Val di Vara"
+    },
+    {
+     "u": "/meteo/val-neva/",
+     "n": "Val Neva"
+    },
+    {
+     "u": "/meteo/val-roia/",
+     "n": "Val Roia"
+    },
+    {
+     "u": "/meteo/val-varatella/",
+     "n": "Val Varatella"
+    },
+    {
+     "u": "/meteo/val-varenna/",
+     "n": "Val Varenna"
+    },
+    {
+     "u": "/meteo/valle-dei-campassi/",
+     "n": "Valle dei Campassi"
     }
    ],
    "paesi": [
@@ -178,8 +261,16 @@
    "nome": "Emilia-Romagna",
    "valli": [
     {
+     "u": "/meteo/alta-val-d-enza/",
+     "n": "Alta Val d'Enza"
+    },
+    {
      "u": "/meteo/romagna-toscana/",
      "n": "Romagna toscana"
+    },
+    {
+     "u": "/meteo/val-d-enza/",
+     "n": "Val d'Enza"
     },
     {
      "u": "/meteo/val-di-taro/",
@@ -192,6 +283,10 @@
     {
      "u": "/meteo/val-trebbia/",
      "n": "Val Trebbia"
+    },
+    {
+     "u": "/meteo/valle-del-carlone/",
+     "n": "Valle del Carlone"
     }
    ],
    "paesi": [
@@ -210,6 +305,10 @@
    "nome": "Veneto",
    "valli": [
     {
+     "u": "/meteo/colli-asolani/",
+     "n": "Colli Asolani"
+    },
+    {
      "u": "/meteo/comelico/",
      "n": "Comelico"
     },
@@ -218,8 +317,20 @@
      "n": "Val Canale"
     },
     {
+     "u": "/meteo/val-d-astico/",
+     "n": "Val d'Astico"
+    },
+    {
+     "u": "/meteo/val-gallina/",
+     "n": "Val Gallina"
+    },
+    {
      "u": "/meteo/valbelluna/",
      "n": "Valbelluna"
+    },
+    {
+     "u": "/meteo/valle-del-boite/",
+     "n": "Valle del Boite"
     }
    ],
    "paesi": [
@@ -238,8 +349,28 @@
      "n": "Carnia"
     },
     {
+     "u": "/meteo/gran-monte/",
+     "n": "Gran Monte"
+    },
+    {
+     "u": "/meteo/val-d-aupa/",
+     "n": "Val d'Aupa"
+    },
+    {
      "u": "/meteo/val-pesarina/",
      "n": "Val Pesarina"
+    },
+    {
+     "u": "/meteo/val-raccolana/",
+     "n": "Val Raccolana"
+    },
+    {
+     "u": "/meteo/val-settimana/",
+     "n": "Val Settimana"
+    },
+    {
+     "u": "/meteo/valle-del-but/",
+     "n": "Valle del But"
     }
    ],
    "paesi": [
@@ -262,12 +393,24 @@
      "n": "Altopiano del Tesino"
     },
     {
+     "u": "/meteo/giudicarie/",
+     "n": "Giudicarie"
+    },
+    {
      "u": "/meteo/val-di-non/",
      "n": "Val di Non"
     },
     {
+     "u": "/meteo/val-terragnolo/",
+     "n": "Val Terragnolo"
+    },
+    {
      "u": "/meteo/valle-dei-laghi/",
      "n": "Valle dei Laghi"
+    },
+    {
+     "u": "/meteo/valle-del-chiese/",
+     "n": "Valle del Chiese"
     }
    ],
    "paesi": [
@@ -292,6 +435,10 @@
     {
      "u": "/meteo/monte-di-mezzo/",
      "n": "Monte di Mezzo"
+    },
+    {
+     "u": "/meteo/val-di-tires/",
+     "n": "Val di Tires"
     }
    ],
    "paesi": [
@@ -305,6 +452,10 @@
    "k": "toscana",
    "nome": "Toscana",
    "valli": [
+    {
+     "u": "/meteo/alpe-di-poti/",
+     "n": "Alpe di Poti"
+    },
     {
      "u": "/meteo/alpi-apuane/",
      "n": "Alpi Apuane"
@@ -445,8 +596,16 @@
    "nome": "Marche",
    "valli": [
     {
+     "u": "/meteo/montefeltro/",
+     "n": "Montefeltro"
+    },
+    {
      "u": "/meteo/monti-sibillini/",
      "n": "Monti Sibillini"
+    },
+    {
+     "u": "/meteo/val-di-bove/",
+     "n": "Val di Bove"
     }
    ],
    "paesi": [

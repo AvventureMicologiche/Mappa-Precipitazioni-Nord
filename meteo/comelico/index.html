@@ -196,6 +196,16 @@ td.fr small{display:block;font-weight:400;font-size:12px;color:#6b7a8d;line-heig
 .yt-btn:hover{background:linear-gradient(180deg,#e8323a,#c01820);}
 .yt-btn:active{transform:translateY(3px);box-shadow:0 1px 0 #7d0d12,0 4px 8px rgba(160,20,27,.3);}
 
+.coppia-btn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0 4px;}
+.coppia-btn a{justify-content:center;box-sizing:border-box;min-height:53px;width:100%;}
+.coppia-btn svg{width:26px;flex:none;}
+.quiz-btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(180deg,#F9C93E,#EDA40C);color:#3d1f04 !important;
+  font-weight:800;font-size:16.5px;text-decoration:none !important;padding:13px 20px 14px;border-radius:12px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 0 #a06a08,0 9px 18px rgba(150,95,10,.32);transition:transform .08s,box-shadow .08s;}
+.quiz-btn:hover{background:linear-gradient(180deg,#FBD150,#F0AC1A);}
+.quiz-btn:active{transform:translateY(3px);box-shadow:0 1px 0 #a06a08,0 4px 8px rgba(150,95,10,.3);}
+@media(max-width:560px){.coppia-btn{grid-template-columns:1fr;}}
+
 .ieri-btn{padding:16px 16px 17px 20px;}
 .ieri-btn b{font-size:23px;}
 .ieri-btn small{font-size:17px;}
@@ -467,7 +477,7 @@ header.tB.mk-aperto .t-marchio,header.tB.mk-aperto .t-ytp,header.tB.mk-aperto .m
 <h2>Previsioni meteo in Veneto</h2>
 <h3 class="cit-tit">Previsioni meteo valle per valle</h3>
 <p class="nota mv-nota">I paesi di ogni valle, ognuno alla sua quota: previsioni a 7 giorni, ora per ora.</p>
-<div class="mv"><a class="mv-c" href="https://precipitazioni.avventuremicologiche.it/meteo/val-canale/" onclick="try{gtag('event','apri_meteo_zona',{da:'meteo-comelico'})}catch(e){}">Meteo Val Canale</a><a class="mv-c" href="https://precipitazioni.avventuremicologiche.it/meteo/valbelluna/" onclick="try{gtag('event','apri_meteo_zona',{da:'meteo-comelico'})}catch(e){}">Meteo Valbelluna</a></div>
+<div class="mv"><a class="mv-c" href="https://precipitazioni.avventuremicologiche.it/meteo/colli-asolani/" onclick="try{gtag('event','apri_meteo_zona',{da:'meteo-comelico'})}catch(e){}">Meteo Colli Asolani</a><a class="mv-c" href="https://precipitazioni.avventuremicologiche.it/meteo/val-canale/" onclick="try{gtag('event','apri_meteo_zona',{da:'meteo-comelico'})}catch(e){}">Meteo Val Canale</a><a class="mv-c" href="https://precipitazioni.avventuremicologiche.it/meteo/val-d-astico/" onclick="try{gtag('event','apri_meteo_zona',{da:'meteo-comelico'})}catch(e){}">Meteo Val d'Astico</a><a class="mv-c" href="https://precipitazioni.avventuremicologiche.it/meteo/val-gallina/" onclick="try{gtag('event','apri_meteo_zona',{da:'meteo-comelico'})}catch(e){}">Meteo Val Gallina</a><a class="mv-c" href="https://precipitazioni.avventuremicologiche.it/meteo/valbelluna/" onclick="try{gtag('event','apri_meteo_zona',{da:'meteo-comelico'})}catch(e){}">Meteo Valbelluna</a><a class="mv-c" href="https://precipitazioni.avventuremicologiche.it/meteo/valle-del-boite/" onclick="try{gtag('event','apri_meteo_zona',{da:'meteo-comelico'})}catch(e){}">Meteo Valle del Boite</a></div>
 <h3 class="cit-tit">Previsioni meteo paese per paese</h3>
 <div class="mv"><a class="mv-c" href="https://precipitazioni.avventuremicologiche.it/meteo/veneto/crespano-del-grappa/" onclick="try{gtag('event','apri_meteo_paese',{da:'meteo-comelico'})}catch(e){}">Meteo Crespano del Grappa</a></div>
 

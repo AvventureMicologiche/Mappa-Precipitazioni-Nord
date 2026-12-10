@@ -243,6 +243,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - La prova B una volta al giorno (30/11, 148): tolta il 10/12
 - /previsioni/ con un testo e i link alle pagine meteo (30/11, 148)
 - La prova B tolta (10/12, 154): le 20 valli tornano gusci
+- Il gruppo E delle pagine meteo di zona (10/12, 154): le ultime 38 valli, sitemap sua
 
 ### `CLAUDE-sorveglianza.md`: la sorveglianza automatica e i check
 

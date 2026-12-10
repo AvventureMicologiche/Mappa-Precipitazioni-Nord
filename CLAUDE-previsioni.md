@@ -1444,3 +1444,26 @@ due versioni nel banco (`mockup-vista-italia-zoom\`, scatti veri, PC e telefono)
   al giorno a MET in meno. Numeri in `D:\video youtube\claudio\analisi-ga4\2026-12-09_pagine-meteo-base.md`.
 - ⚠️ Per misurare un gruppo di valli: gruppo per gruppo e mediana pagina per pagina, mai un conto unico (D è nato il
   17/11 e Sila Grande da sola fa due terzi delle impressioni della B).
+
+## Il gruppo E delle pagine meteo di zona: le ultime 38 valli (10/12/2026, scheda 154)
+
+- Suo «Sì, preparale» dopo la prova B tolta: `ZONE_METEO_E` in `genera-pagine-meteo-zona.js`, tutte le zone che
+  restavano delle 114, in ordine di viste su Google delle loro pagine zona (Search Console 10/11-7/12: dal Montefeltro
+  75 al Vallone di Champdepraz 3). Sitemap loro `sitemap-meteo-e.xml` (`meteoE` in `genera-sitemap.js`). Nascono gusci.
+  La Valle d'Aosta è una regione nuova per le pagine meteo.
+- Quattro doppioni in `METEO_ASSORBITE` (due terzi dei paesi o più in comune; le loro pagine zona linkano la pagina che
+  le contiene): Val di Magra → Stretti di Giaredo (8 su 10), Val Chiarso → Valle del But (9 su 10), Val Rio del Lago
+  (8 su 8) e Val Resia (6 su 8) → Val Raccolana. Tenuta al limite la Valle del Carlone (7 su 11 con la Val Trebbia, ma
+  porta quattro paesi dell'Oltrepò). Ora ogni zona ha la sua pagina meteo o linka quella che la contiene: 107 pagine,
+  7 assorbite.
+- Link, come per il D: riga `linkMeteo` in 42 zone piogge + 42 zone funghi (iniettata, una riga a file); riga del
+  blocco `linkMeteoRegione` nelle pagine meteo, «adesso» e funghi di 11 regioni (in «adesso» e funghi regione cambia
+  SOLO quella riga). ⚠️ In una regione che non aveva valli (qui la Valle d'Aosta) il blocco nasce intero e nella funghi
+  regione va aggiunto anche `MV_CSS`: il generatore lo mette solo se la regione ha valli. `data/elenco-meteo.json`
+  (la pagina /previsioni/) lo riscrive il generatore: da 124 a 162 voci.
+- Fonti: generare non chiede niente (le quote dei 470 paesi erano già in `quote-paesi.json`). Online una valle chiede a
+  MET un punto per paese (al massimo 12) solo quando qualcuno la apre a cache fredda: nessun giro fisso.
+- ⚠️ Provare senza chiamare MET: la pagina dal worktree sul sito vero, e `/api/previsioni` che risponde con numeri
+  finti scritti nella prova (`?zona=` i 7 giorni dei paesi, `?lat=` le ore), tutto il resto di esterno bloccato. 38 su
+  38 al telefono e al PC; al telefono da 4 a 10 etichette sulla cartina.
+- Misura: due settimane dopo l'uscita, gruppo per gruppo (vedi la nota qui sopra).

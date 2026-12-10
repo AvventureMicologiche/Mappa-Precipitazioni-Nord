@@ -100,14 +100,30 @@ const ZONE_METEO_C = ['riviera-di-levante', 'monti-cantari', 'val-di-merse', 'mo
 const ZONE_METEO_D = ['val-d-orcia', 'monti-amerini', 'valle-sessera', 'monte-pisano', 'valle-vermenagna', 'val-cichero',
   'valle-del-fitalia', 'valbelluna', 'piana-del-cavaliere', 'comelico', 'val-canale', 'valnerina', 'stretti-di-giaredo',
   'valle-caudina', 'val-d-ala', 'valle-dei-laghi', 'val-bisagno', 'monte-di-mezzo', 'val-pesarina', 'calvana'];
-const ZONE_METEO_TUTTE = ZONE_METEO.concat(ZONE_METEO_B, ZONE_METEO_C, ZONE_METEO_D);
+// E (10/12/2026, scheda 154, suo: «Sì, preparale», dopo la misura della prova B): le ULTIME, tutte quelle che restavano
+// delle 114 zone. In ordine di viste su Google delle loro pagine zona (Search Console 10/11-7/12, piogge + funghi: dal
+// Montefeltro 75 al Vallone di Champdepraz 3). Fuori quattro doppioni, in METEO_ASSORBITE qui sotto. Nascono gusci come
+// A, C e D (la previsione scritta nella pagina, la prova B, e' stata tolta lo stesso giorno). Sitemap loro,
+// sitemap-meteo-e.xml. Con queste ogni zona ha la sua pagina meteo o linka quella che la contiene.
+const ZONE_METEO_E = ['montefeltro', 'gran-monte', 'val-terragnolo', 'val-mastallone', 'valle-del-chiese', 'val-cavargna',
+  'alta-val-d-enza', 'alpe-di-poti', 'val-settimana', 'monte-san-giorgio', 'giudicarie', 'val-neva', 'val-raccolana',
+  'val-di-bove', 'val-varatella', 'val-d-enza', 'valle-del-carlone', 'val-clarea', 'valle-di-champorcher', 'val-d-aupa',
+  'valle-dei-campassi', 'val-sedornia', 'val-roia', 'val-gallina', 'val-d-astico', 'val-grigna', 'valle-del-but',
+  'valle-san-giacomo', 'valle-dei-ratti', 'val-varenna', 'terra-brigasca', 'vallone-di-san-grato', 'valle-del-boite',
+  'valle-del-gran-san-bernardo', 'val-paisco', 'colli-asolani', 'val-di-tires', 'vallone-di-champdepraz'];
+const ZONE_METEO_TUTTE = ZONE_METEO.concat(ZONE_METEO_B, ZONE_METEO_C, ZONE_METEO_D, ZONE_METEO_E);
 // ⚠️ DUE ZONE DEL GRUPPO C TOLTE (1/11/2026, scheda 105 bis, analisi delle famiglie di pagine, suo «procedi come hai
 // detto»): Val Serina aveva 8 paesi su 12 in comune con la Val Brembana, Candalla 7 su 9 con le Alpi Apuane. Due pagine
 // quasi uguali si rubano le ricerche a vicenda. Le loro pagine meteo non ci sono piu' (rimando 301 in _redirects) e le
 // pagine zona piogge e zona funghi di quelle due zone linkano la pagina meteo che le contiene (linkMeteo).
 // Dal 17/11/2026 (scheda 137, gruppo D) anche la Vallonina: 9 paesi su 12 sono quelli dei Monti Reatini, e la pagina
 // meteo sua non e' mai nata.
-const METEO_ASSORBITE = { 'val-serina': 'val-brembana', candalla: 'alpi-apuane', vallonina: 'monti-reatini' };
+// Dal 10/12/2026 (scheda 154, gruppo E) altre quattro, stessa regola (due terzi dei paesi o piu' in comune), mai nate:
+// Val di Magra (8 paesi su 10 degli Stretti di Giaredo), Val Chiarso (9 su 10 della Valle del But), Val Rio del Lago
+// (8 su 8) e Val Resia (6 su 8) della Val Raccolana. Al limite e tenuta: Valle del Carlone (7 su 11 della Val Trebbia,
+// ma porta i quattro paesi dell'Oltrepo').
+const METEO_ASSORBITE = { 'val-serina': 'val-brembana', candalla: 'alpi-apuane', vallonina: 'monti-reatini',
+  'val-di-magra': 'stretti-di-giaredo', 'val-chiarso': 'valle-del-but', 'val-rio-del-lago': 'val-raccolana', 'val-resia': 'val-raccolana' };
 
 // ⚠️ LE PAGINE «METEO <PAESE>» DEL TEST (28/10/2026, suo: «20 pagine meteo paese di prova, i paesi più cliccati»): le
 // 20 pagine paese funghi con piu' clic da Google negli ultimi 28 giorni (Search Console; GA4 dice lo stesso). Le scrive
@@ -1439,7 +1455,7 @@ ${ALTRE}
    › <zona>». C'era dal 28/10 mattina (paginaIndice): le 31 zone per regione, i 20 paesi e il bottone verso /previsioni/.
    Google le zone e i paesi li trova dalle loro sitemap e dai link delle pagine piogge e funghi (linkMeteo, linkMeteoPaese). */
 
-module.exports = { ZONE_METEO, ZONE_METEO_B, ZONE_METEO_C, ZONE_METEO_D, ZONE_METEO_TUTTE, linkMeteo, METEO_PAESI, METEO_PAESI_B, METEO_PAESI_C, METEO_PAESI_DA_SCRIVERE, METEO_PAESI_TUTTI, linkMeteoPaese, indirizzoMeteoPaese, linkMeteoRegione,
+module.exports = { ZONE_METEO, ZONE_METEO_B, ZONE_METEO_C, ZONE_METEO_D, ZONE_METEO_E, ZONE_METEO_TUTTE, linkMeteo, METEO_PAESI, METEO_PAESI_B, METEO_PAESI_C, METEO_PAESI_DA_SCRIVERE, METEO_PAESI_TUTTI, linkMeteoPaese, indirizzoMeteoPaese, linkMeteoRegione,
   MV_CSS, altreMeteo, tabellaFissa,
   // per genera-pagine-meteo-paese.js, che fa le pagine «Meteo <paese>» con lo stesso stile e lo stesso codice del browser
   CSS, CSS_ANT, clientePagina, mappeHtml, nastroHtml, SCHEDA_HTML, scrivi, esc, agenziaDi, SITO, RAW, RILIEVO, VICINA, FOTO, GA_ID, CANALE, POSTI, ZONE, SLUG_REG };
