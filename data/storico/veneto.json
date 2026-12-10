@@ -517,8 +517,8 @@
    "intero": false,
    "giorni": 9,
    "stimati": 0,
-   "stazioni": 168,
-   "media": 0.5,
+   "stazioni": 167,
+   "media": 0.4,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-04",
@@ -536,26 +536,26 @@
      "mm": 10.1
     },
     {
-     "n": "Verona - Santa Caterina",
-     "p": "VR",
-     "mm": 3
-    },
-    {
-     "n": "Montagnana",
-     "p": "PD",
-     "mm": 2.2
-    },
-    {
      "n": "Bagnolo di Po - Pellizzare",
      "p": "RO",
+     "mm": 2
+    },
+    {
+     "n": "Buttapietra",
+     "p": "VR",
+     "mm": 2
+    },
+    {
+     "n": "Verona - Santa Caterina",
+     "p": "VR",
      "mm": 2
     }
    ],
    "province": {
-    "Treviso": 0.2,
+    "Treviso": 0.1,
     "Rovigo": 0.9,
-    "Verona": 0.6,
-    "Vicenza": 0.8,
+    "Verona": 0.5,
+    "Vicenza": 0.9,
     "Padova": 0.8,
     "Belluno": 0.1,
     "Venezia": 0.3
@@ -563,10 +563,10 @@
    "zone": {
     "val-d-astico": 0,
     "val-gallina": 0.1,
-    "comelico": 0.4,
+    "comelico": 0,
     "val-canale": 2.1,
     "colli-asolani": 0,
-    "valbelluna": 0.3,
+    "valbelluna": 0,
     "valle-del-boite": 0
    },
    "record": {
