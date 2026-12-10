@@ -1433,3 +1433,14 @@ due versioni nel banco (`mockup-vista-italia-zoom\`, scatti veri, PC e telefono)
 - L'elenco è `data/elenco-meteo.json`, da `genera-elenco-meteo.js`, che `scriviSitemap` richiama a ogni giro.
 - ⚠️ Chiusa la striscia resta di 21 px: l'elenco aperto non toglie spazio alla mappa. Dove la radice la nasconde
   (telefono, telefono girato, finestra del PC sotto i 900 px) resta nascosta; sui tablet a dito dai 601 px si vede. In locale wrangler va sulla porta 8788: la mappa chiede lì le previsioni (`pa` in index.html).
+
+## La prova B tolta (10/12/2026, scheda 154)
+
+- Suo «Sì, toglila»: misurata il 10/12 (10-23/11 contro 30/11-8/12), le 20 valli con la previsione scritta nella pagina
+  non sono andate meglio di A e C: posizione migliorata uguale (da ~10 a ~9,4), clic calati come le altre. Le 20 pagine
+  di `sitemap-meteo-b.xml` sono di nuovo gusci come le altre 104 (rigenerate con `SOLO=<valle>`: cambiano solo le due
+  descrizioni e il riquadro `#punto`).
+- Dove: tolto il passo da `pagine-regione.yml` e cancellato `cuoci-meteo.js` (resta nella storia di git); ~240 chiamate
+  al giorno a MET in meno. Numeri in `D:\video youtube\claudio\analisi-ga4\2026-12-09_pagine-meteo-base.md`.
+- ⚠️ Per misurare un gruppo di valli: gruppo per gruppo e mediana pagina per pagina, mai un conto unico (D è nato il
+  17/11 e Sila Grande da sola fa due terzi delle impressioni della B).
