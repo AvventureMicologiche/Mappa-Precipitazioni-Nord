@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-08",
+ "fine": "2026-12-09",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -518,16 +518,16 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-08",
+   "al": "2026-12-09",
    "intero": false,
-   "giorni": 8,
+   "giorni": 9,
    "stimati": 0,
    "stazioni": 374,
-   "media": 0.2,
+   "media": 0.3,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-04",
-    "mm": 0
+    "g": "2026-12-09",
+    "mm": 0.1
    },
    "top": [
     {
@@ -536,35 +536,35 @@
      "mm": 3.6
     },
     {
-     "n": "Ferrone",
-     "p": "FI",
-     "mm": 1.8
+     "n": "Collesalvetti",
+     "p": "LI",
+     "mm": 3.4
+    },
+    {
+     "n": "Siberia",
+     "p": "PI",
+     "mm": 3
+    },
+    {
+     "n": "Stagno",
+     "p": "LI",
+     "mm": 2.8
     },
     {
      "n": "Calavorno",
      "p": "LU",
-     "mm": 1.6
-    },
-    {
-     "n": "Chifenti",
-     "p": "LU",
-     "mm": 1.6
-    },
-    {
-     "n": "Ponte di Lucchio",
-     "p": "LU",
-     "mm": 1.6
+     "mm": 1.8
     }
    ],
    "province": {
     "Carrara-Massa": 0.2,
-    "Pisa": 0.3,
-    "Arezzo": 0.3,
+    "Pisa": 0.5,
+    "Arezzo": 0.4,
     "Siena": 0.2,
     "Firenze": 0.2,
     "Prato": 0,
     "Pistoia": 0.1,
-    "Livorno": 0.2,
+    "Livorno": 0.5,
     "Grosseto": 0.2,
     "Lucca": 0.4
    },
@@ -579,27 +579,27 @@
     "val-di-luce": 0.2,
     "val-d-orcia": 0,
     "valdinievole": 0,
-    "alpe-di-poti": 0.1,
+    "alpe-di-poti": 0.2,
     "colline-metallifere": 0.1,
     "alpi-apuane": 0,
-    "valdarno": 0.2,
+    "valdarno": 0.5,
     "media-valle-del-serchio": 0,
-    "valdelsa": 0,
+    "valdelsa": 0.2,
     "candalla": 0.1,
-    "colline-metallifere-grossetane": 0.1,
-    "monte-pisano": 0,
-    "colline-livornesi": 0.1,
+    "colline-metallifere-grossetane": 0.3,
+    "monte-pisano": 0.1,
+    "colline-livornesi": 0.6,
     "val-di-merse": 0.1
    },
    "record": {
-    "n": "Passo Radici",
-    "p": "LU",
-    "g": "2026-12-01",
-    "mm": 2.2,
-    "lat": 44.21,
-    "lon": 10.489
+    "n": "Stagno",
+    "p": "LI",
+    "g": "2026-12-09",
+    "mm": 2.8,
+    "lat": 43.6,
+    "lon": 10.352
    }
   }
  ],
- "aggiornato": "2026-12-09"
+ "aggiornato": "2026-12-10"
 }

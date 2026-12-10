@@ -2,7 +2,7 @@
  "regione": "veneto",
  "nome": "Veneto",
  "frontiera": "2026-05-05",
- "fine": "2026-12-08",
+ "fine": "2026-12-09",
  "zone": [
   {
    "slug": "val-d-astico",
@@ -513,12 +513,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-08",
+   "al": "2026-12-09",
    "intero": false,
-   "giorni": 8,
+   "giorni": 9,
    "stimati": 0,
    "stazioni": 168,
-   "media": 0.4,
+   "media": 0.5,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-04",
@@ -536,25 +536,25 @@
      "mm": 10.1
     },
     {
-     "n": "Buttapietra",
+     "n": "Verona - Santa Caterina",
      "p": "VR",
-     "mm": 2
+     "mm": 3
     },
     {
-     "n": "Masi",
+     "n": "Montagnana",
      "p": "PD",
-     "mm": 1.8
+     "mm": 2.2
     },
     {
      "n": "Bagnolo di Po - Pellizzare",
      "p": "RO",
-     "mm": 1.8
+     "mm": 2
     }
    ],
    "province": {
-    "Treviso": 0.1,
+    "Treviso": 0.2,
     "Rovigo": 0.9,
-    "Verona": 0.4,
+    "Verona": 0.6,
     "Vicenza": 0.8,
     "Padova": 0.8,
     "Belluno": 0.1,
@@ -563,10 +563,10 @@
    "zone": {
     "val-d-astico": 0,
     "val-gallina": 0.1,
-    "comelico": 0,
+    "comelico": 0.4,
     "val-canale": 2.1,
     "colli-asolani": 0,
-    "valbelluna": 0,
+    "valbelluna": 0.3,
     "valle-del-boite": 0
    },
    "record": {
@@ -579,5 +579,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-09"
+ "aggiornato": "2026-12-10"
 }

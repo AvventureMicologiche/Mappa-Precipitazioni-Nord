@@ -2,7 +2,7 @@
  "regione": "lazio",
  "nome": "Lazio",
  "frontiera": "2026-07-06",
- "fine": "2026-12-08",
+ "fine": "2026-12-09",
  "zone": [
   {
    "slug": "piana-del-cavaliere",
@@ -337,53 +337,53 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-08",
+   "al": "2026-12-09",
    "intero": false,
-   "giorni": 8,
+   "giorni": 9,
    "stimati": 0,
    "stazioni": 207,
-   "media": 0.4,
+   "media": 0.9,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-01",
-    "mm": 0.1
+    "g": "2026-12-09",
+    "mm": 0.6
    },
    "top": [
     {
      "n": "Amatrice",
      "p": null,
-     "mm": 28.4
+     "mm": 30.1
     },
     {
      "n": "Torrita Tiberina",
      "p": null,
-     "mm": 2.7
+     "mm": 3.7
     },
     {
-     "n": "Sasso Furbara",
+     "n": "Aniene a Subiaco",
      "p": null,
-     "mm": 2.6
+     "mm": 3
     },
     {
-     "n": "Tevere a Stimigliano",
+     "n": "Isola Sacra",
      "p": null,
-     "mm": 1.9
+     "mm": 3
     },
     {
-     "n": "Santa Severa",
+     "n": "Rocca Santo Stefano",
      "p": null,
-     "mm": 1.6
+     "mm": 3
     }
    ],
    "province": null,
    "zone": {
-    "piana-del-cavaliere": 0.3,
-    "monti-prenestini": 0.2,
-    "sabina": 0.1,
-    "vallonina": 0.4,
-    "monti-cantari": 0.1,
-    "monti-reatini": 0.1,
-    "monti-sabini": 0.3
+    "piana-del-cavaliere": 1.8,
+    "monti-prenestini": 2.4,
+    "sabina": 0.4,
+    "vallonina": 0.9,
+    "monti-cantari": 1.2,
+    "monti-reatini": 0.7,
+    "monti-sabini": 0.9
    },
    "record": {
     "n": "Amatrice",
@@ -395,5 +395,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-09"
+ "aggiornato": "2026-12-10"
 }

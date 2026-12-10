@@ -2,7 +2,7 @@
  "regione": "valledaosta",
  "nome": "Valle d'Aosta",
  "frontiera": "2026-07-16",
- "fine": "2026-12-08",
+ "fine": "2026-12-09",
  "zone": [
   {
    "slug": "vallone-di-san-grato",
@@ -310,16 +310,16 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-08",
+   "al": "2026-12-09",
    "intero": false,
-   "giorni": 8,
+   "giorni": 9,
    "stimati": 0,
    "stazioni": 62,
-   "media": 0.1,
+   "media": 0.5,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-02",
-    "mm": 0.1
+    "g": "2026-12-09",
+    "mm": 0.4
    },
    "top": [
     {
@@ -328,30 +328,30 @@
      "mm": 7.8
     },
     {
-     "n": "Gressoney-Saint-Jean - lago di Seebna",
+     "n": "Courmayeur - Ferrachet",
      "p": null,
-     "mm": 0.9
+     "mm": 4.7
     },
     {
-     "n": "Aosta - Mont-Fleury",
+     "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
      "p": null,
-     "mm": 0.2
+     "mm": 3.8
     },
     {
-     "n": "Arvier - Chamençon",
+     "n": "Morgex - Lavancher",
      "p": null,
-     "mm": 0
+     "mm": 3.5
     },
     {
-     "n": "Arvier - Cooperativa Enfer",
+     "n": "Bionaz - Place Moulin",
      "p": null,
-     "mm": 0
+     "mm": 2.3
     }
    ],
    "province": null,
    "zone": {
     "vallone-di-san-grato": 0,
-    "vallone-di-champdepraz": 0,
+    "vallone-di-champdepraz": 0.7,
     "valle-del-gran-san-bernardo": 0,
     "valle-di-champorcher": 0
    },

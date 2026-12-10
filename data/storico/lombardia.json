@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-12-08",
+ "fine": "2026-12-09",
  "zone": [
   {
    "slug": "val-grigna",
@@ -945,9 +945,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-08",
+   "al": "2026-12-09",
    "intero": false,
-   "giorni": 8,
+   "giorni": 9,
    "stimati": 0,
    "stazioni": 252,
    "media": 0.7,
@@ -975,7 +975,7 @@
     {
      "n": "Crema v.XI febbraio",
      "p": "CR",
-     "mm": 9
+     "mm": 10
     },
     {
      "n": "Lanzada Campo Franscia RTU 120",
@@ -984,18 +984,18 @@
     }
    ],
    "province": {
-    "Sondrio": 1.2,
+    "Sondrio": 1.3,
     "Varese": 0.5,
     "Lecco": 0.3,
     "Lodi": 1.2,
-    "Brescia": 0.2,
+    "Brescia": 0.3,
     "Bergamo": 0.4,
-    "Cremona": 1.5,
+    "Cremona": 1.6,
     "Pavia": 1,
     "Milano": 0.4,
     "Como": 0.3,
     "Monza": 0.9,
-    "Mantova": 1.1
+    "Mantova": 1.2
    },
    "zone": {
     "val-grigna": 0,
@@ -1023,5 +1023,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-09"
+ "aggiornato": "2026-12-10"
 }

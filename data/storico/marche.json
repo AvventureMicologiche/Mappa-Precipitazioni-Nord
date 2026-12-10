@@ -2,7 +2,7 @@
  "regione": "marche",
  "nome": "Marche",
  "frontiera": "2026-07-13",
- "fine": "2026-12-08",
+ "fine": "2026-12-09",
  "zone": [
   {
    "slug": "montefeltro",
@@ -301,9 +301,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-08",
+   "al": "2026-12-09",
    "intero": false,
-   "giorni": 8,
+   "giorni": 9,
    "stimati": 0,
    "stazioni": 110,
    "media": 0.3,
@@ -315,6 +315,11 @@
    "top": [
     {
      "n": "Sefro",
+     "p": null,
+     "mm": 1.4
+    },
+    {
+     "n": "Endesa",
      "p": null,
      "mm": 1.2
     },
@@ -329,21 +334,16 @@
      "mm": 1
     },
     {
-     "n": "Sant Angelo in Vado",
+     "n": "Rostighello",
      "p": null,
      "mm": 1
-    },
-    {
-     "n": "Acqualagna",
-     "p": null,
-     "mm": 0.8
     }
    ],
    "province": null,
    "zone": {
     "montefeltro": 0.3,
-    "val-di-bove": 0.4,
-    "monti-sibillini": 0.1
+    "val-di-bove": 0.7,
+    "monti-sibillini": 0.4
    },
    "record": {
     "n": "Pintura di Bolognola",
@@ -355,5 +355,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-09"
+ "aggiornato": "2026-12-10"
 }

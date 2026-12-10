@@ -2,7 +2,7 @@
  "regione": "umbria",
  "nome": "Umbria",
  "frontiera": "2026-07-13",
- "fine": "2026-12-08",
+ "fine": "2026-12-09",
  "zone": [
   {
    "slug": "valtiberina",
@@ -301,59 +301,59 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-08",
+   "al": "2026-12-09",
    "intero": false,
-   "giorni": 8,
+   "giorni": 9,
    "stimati": 0,
    "stazioni": 72,
-   "media": 0.3,
+   "media": 0.4,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-04",
+    "g": "2026-12-09",
     "mm": 0.1
    },
    "top": [
+    {
+     "n": "Vallo di Nera",
+     "p": null,
+     "mm": 2.4
+    },
+    {
+     "n": "Cascia",
+     "p": null,
+     "mm": 1.2
+    },
+    {
+     "n": "Forsivo",
+     "p": null,
+     "mm": 1.2
+    },
     {
      "n": "Moiano",
      "p": null,
      "mm": 1.2
     },
     {
-     "n": "Trestina",
+     "n": "Monteleone di Spoleto",
      "p": null,
-     "mm": 1
-    },
-    {
-     "n": "Casigliano",
-     "p": null,
-     "mm": 0.8
-    },
-    {
-     "n": "Cassa Molino di Bagni",
-     "p": null,
-     "mm": 0.8
-    },
-    {
-     "n": "La Bruna",
-     "p": null,
-     "mm": 0.8
+     "mm": 1.2
     }
    ],
    "province": null,
    "zone": {
     "valtiberina": 0,
-    "valnerina": 0.3,
+    "valnerina": 1.5,
     "monti-amerini": 0
    },
    "record": {
-    "n": "Passignano Alta",
+    "n": "Vallo di Nera",
     "p": null,
-    "g": "2026-12-05",
-    "mm": 0.4,
-    "lat": 43.1833,
-    "lon": 12.1417
+    "g": "2026-12-09",
+    "mm": 2,
+    "lat": 42.7517,
+    "lon": 12.8508
    }
   }
  ],
- "aggiornato": "2026-12-09"
+ "aggiornato": "2026-12-10"
 }
