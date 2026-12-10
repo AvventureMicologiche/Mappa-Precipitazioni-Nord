@@ -1,125 +1,126 @@
 {
  "regione": "valledaosta",
- "generato": "2026-12-10T00:02:25.230Z",
+ "generato": "2026-12-10T04:15:46.610Z",
  "periodi": {
   "1": {
-   "media": 0,
+   "media": 0.4,
    "giorni": 1,
-   "stazioni": 61,
-   "primo": "2026-12-08",
-   "ultimo": "2026-12-08",
+   "stazioni": 62,
+   "primo": "2026-12-09",
+   "ultimo": "2026-12-09",
    "top": [
     {
-     "n": "Aosta - Mont-Fleury",
-     "mm": 0
+     "n": "Courmayeur - Ferrachet",
+     "mm": 4.7
     },
     {
-     "n": "Arvier - Chamençon",
-     "mm": 0
+     "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
+     "mm": 3.8
     },
     {
-     "n": "Arvier - Cooperativa Enfer",
-     "mm": 0
+     "n": "Morgex - Lavancher",
+     "mm": 3.5
     },
     {
-     "n": "Ayas - Alpe Aventine",
-     "mm": 0
+     "n": "Bionaz - Place Moulin",
+     "mm": 2.3
     },
     {
-     "n": "Ayas - Champoluc",
-     "mm": 0
+     "n": "Pontey - Ponte Dora Baltea",
+     "mm": 2.2
     }
    ]
   },
   "7": {
-   "media": 0.1,
+   "media": 0.4,
    "giorni": 7,
    "stazioni": 62,
-   "primo": "2026-12-02",
-   "ultimo": "2026-12-08",
+   "primo": "2026-12-03",
+   "ultimo": "2026-12-09",
    "top": [
     {
-     "n": "Valtournenche - Lago Goillet",
-     "mm": 5
+     "n": "Courmayeur - Ferrachet",
+     "mm": 4.7
     },
     {
-     "n": "Aosta - Mont-Fleury",
-     "mm": 0
+     "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
+     "mm": 3.8
     },
     {
-     "n": "Arvier - Chamençon",
-     "mm": 0
+     "n": "Morgex - Lavancher",
+     "mm": 3.5
     },
     {
-     "n": "Arvier - Cooperativa Enfer",
-     "mm": 0
+     "n": "Bionaz - Place Moulin",
+     "mm": 2.3
     },
     {
-     "n": "Ayas - Alpe Aventine",
-     "mm": 0
+     "n": "Pontey - Ponte Dora Baltea",
+     "mm": 2.2
     }
    ]
   },
   "20": {
-   "media": 46.6,
+   "media": 31.3,
    "giorni": 20,
    "stazioni": 62,
-   "primo": "2026-11-19",
-   "ultimo": "2026-12-08",
+   "primo": "2026-11-20",
+   "ultimo": "2026-12-09",
    "top": [
     {
      "n": "Courmayeur - Ferrachet",
-     "mm": 138.1
+     "mm": 119.9
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 137.6
+     "mm": 109.5
     },
     {
      "n": "Pré-Saint-Didier - Plan Praz",
-     "mm": 119.8
+     "mm": 88.9
     },
     {
      "n": "Courmayeur - Mont de la Saxe",
-     "mm": 117.8
+     "mm": 85.9
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Crévacol",
-     "mm": 107.4
+     "mm": 77.4
     }
    ]
   },
   "30": {
-   "media": 109.4,
+   "media": 108,
    "giorni": 30,
    "stazioni": 62,
-   "primo": "2026-11-09",
-   "ultimo": "2026-12-08",
+   "primo": "2026-11-10",
+   "ultimo": "2026-12-09",
    "top": [
     {
      "n": "Courmayeur - Ferrachet",
-     "mm": 281.2
-    },
-    {
-     "n": "Courmayeur - Mont de la Saxe",
-     "mm": 274.8
+     "mm": 279.7
     },
     {
      "n": "Pré-Saint-Didier - Plan Praz",
-     "mm": 272.4
+     "mm": 266.2
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 263.2
+     "mm": 264.2
+    },
+    {
+     "n": "Courmayeur - Mont de la Saxe",
+     "mm": 262.4
     },
     {
      "n": "Courmayeur - Dolonne",
-     "mm": 237
+     "mm": 224
     }
    ]
   }
  },
  "serie": [
+  0.4,
   0,
   0,
   0,
@@ -148,15 +149,14 @@
   0.3,
   20.1,
   1.6,
-  3.9,
-  1.9
+  3.9
  ],
- "serieDa": "2026-12-08",
+ "serieDa": "2026-12-09",
  "zone": [
   {
    "s": "vallone-di-san-grato",
    "n": "Vallone di San Grato",
-   "ultimo": "2026-12-08",
+   "ultimo": "2026-12-09",
    "m1": 0,
    "m7": 0,
    "m30": 48.7,
@@ -167,21 +167,21 @@
   {
    "s": "vallone-di-champdepraz",
    "n": "Vallone di Champdepraz",
-   "ultimo": "2026-12-08",
-   "m1": 0,
-   "m7": 0,
-   "m30": 53.1,
-   "p1": false,
-   "p7": false,
+   "ultimo": "2026-12-09",
+   "m1": 0.7,
+   "m7": 0.7,
+   "m30": 53.8,
+   "p1": true,
+   "p7": true,
    "p30": true
   },
   {
    "s": "valle-del-gran-san-bernardo",
    "n": "Valle del Gran San Bernardo",
-   "ultimo": "2026-12-08",
+   "ultimo": "2026-12-09",
    "m1": 0,
    "m7": 0,
-   "m30": 110.3,
+   "m30": 107.9,
    "p1": false,
    "p7": false,
    "p30": true
@@ -189,7 +189,7 @@
   {
    "s": "valle-di-champorcher",
    "n": "Valle di Champorcher",
-   "ultimo": "2026-12-08",
+   "ultimo": "2026-12-09",
    "m1": 0,
    "m7": 0,
    "m30": 48.9,
