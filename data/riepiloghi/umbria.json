@@ -1,125 +1,126 @@
 {
  "regione": "umbria",
- "generato": "2026-12-11T02:34:17.481Z",
+ "generato": "2026-12-11T04:15:46.614Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 0.2,
    "giorni": 1,
-   "stazioni": 72,
-   "primo": "2026-12-09",
-   "ultimo": "2026-12-09",
+   "stazioni": 73,
+   "primo": "2026-12-10",
+   "ultimo": "2026-12-10",
    "top": [
     {
-     "n": "Vallo di Nera",
-     "mm": 2
+     "n": "Bocca Serriola",
+     "mm": 7.5
     },
     {
      "n": "Forsivo",
-     "mm": 1
+     "mm": 1.2
     },
     {
-     "n": "Monteleone di Spoleto",
-     "mm": 1
+     "n": "Norcia",
+     "mm": 0.8
     },
     {
-     "n": "Terni",
-     "mm": 1
+     "n": "Forca Canapine",
+     "mm": 0.6
     },
     {
      "n": "Cascia",
-     "mm": 0.8
+     "mm": 0.4
     }
    ]
   },
   "7": {
-   "media": 0.4,
+   "media": 0.5,
    "giorni": 7,
    "stazioni": 72,
-   "primo": "2026-12-03",
-   "ultimo": "2026-12-09",
+   "primo": "2026-12-04",
+   "ultimo": "2026-12-10",
    "top": [
     {
+     "n": "Bocca Serriola",
+     "mm": 7.5
+    },
+    {
      "n": "Vallo di Nera",
-     "mm": 2.4
-    },
-    {
-     "n": "Cascia",
-     "mm": 1
-    },
-    {
-     "n": "Cassa Molino di Bagni",
-     "mm": 1
+     "mm": 2.6
     },
     {
      "n": "Forsivo",
-     "mm": 1
+     "mm": 2.2
     },
     {
-     "n": "Moiano",
-     "mm": 1
+     "n": "Cascia",
+     "mm": 1.4
+    },
+    {
+     "n": "Norcia",
+     "mm": 1.4
     }
    ]
   },
   "20": {
-   "media": 50.4,
+   "media": 47.8,
    "giorni": 20,
    "stazioni": 73,
-   "primo": "2026-11-20",
-   "ultimo": "2026-12-09",
+   "primo": "2026-11-21",
+   "ultimo": "2026-12-10",
    "top": [
     {
      "n": "Monte Cucco",
-     "mm": 102.6
+     "mm": 101.6
     },
     {
      "n": "Torre dell'Olmo",
-     "mm": 92.2
-    },
-    {
-     "n": "Gualdo Tadino",
-     "mm": 91.2
+     "mm": 92
     },
     {
      "n": "Armenzano",
-     "mm": 90.6
+     "mm": 90.2
+    },
+    {
+     "n": "Gualdo Tadino",
+     "mm": 86.4
     },
     {
      "n": "Scheggia",
-     "mm": 87
+     "mm": 84.6
     }
    ]
   },
   "30": {
-   "media": 166.7,
+   "media": 158,
    "giorni": 30,
    "stazioni": 73,
-   "primo": "2026-11-10",
-   "ultimo": "2026-12-09",
+   "primo": "2026-11-11",
+   "ultimo": "2026-12-10",
    "top": [
     {
      "n": "Monteleone di Spoleto",
-     "mm": 276.1
+     "mm": 265.9
     },
     {
-     "n": "Scheggia",
-     "mm": 273.5
-    },
-    {
-     "n": "Monte Cucco",
-     "mm": 264
+     "n": "Castagnacupa",
+     "mm": 244.3
     },
     {
      "n": "Ancaiano",
-     "mm": 256.9
+     "mm": 243.5
     },
     {
      "n": "Armenzano",
-     "mm": 254.6
+     "mm": 241.6
+    },
+    {
+     "n": "Nocera Umbra",
+     "mm": 240
     }
    ]
   }
  },
  "serie": [
+  0.2,
   0.1,
   0,
   0,
@@ -148,29 +149,28 @@
   0.3,
   28.1,
   25.4,
-  0.4,
-  9.1
+  0.4
  ],
- "serieDa": "2026-12-09",
+ "serieDa": "2026-12-10",
  "zone": [
   {
    "s": "valtiberina",
    "n": "Valtiberina",
-   "ultimo": "2026-12-09",
-   "m1": 0,
-   "m7": 0,
-   "m30": 189.6,
-   "p1": false,
-   "p7": false,
+   "ultimo": "2026-12-10",
+   "m1": 1.5,
+   "m7": 1.5,
+   "m30": 166.1,
+   "p1": true,
+   "p7": true,
    "p30": true
   },
   {
    "s": "valnerina",
    "n": "Valnerina",
-   "ultimo": "2026-12-09",
-   "m1": 1.2,
-   "m7": 1.4,
-   "m30": 205.7,
+   "ultimo": "2026-12-10",
+   "m1": 0.5,
+   "m7": 1.8,
+   "m30": 200.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,12 +178,12 @@
   {
    "s": "monti-amerini",
    "n": "Monti Amerini",
-   "ultimo": "2026-12-09",
-   "m1": 0,
-   "m7": 0,
-   "m30": 183.6,
-   "p1": false,
-   "p7": false,
+   "ultimo": "2026-12-10",
+   "m1": 0.1,
+   "m7": 0.1,
+   "m30": 179.6,
+   "p1": true,
+   "p7": true,
    "p30": true
   }
  ]

@@ -1,125 +1,126 @@
 {
  "regione": "campania",
- "generato": "2026-12-11T02:34:17.482Z",
+ "generato": "2026-12-11T04:15:46.615Z",
  "periodi": {
   "1": {
    "media": 0.5,
    "giorni": 1,
    "stazioni": 175,
-   "primo": "2026-12-09",
-   "ultimo": "2026-12-09",
+   "primo": "2026-12-10",
+   "ultimo": "2026-12-10",
    "top": [
     {
-     "n": "S.Mauro la Bruca",
-     "mm": 8.3
+     "n": "Corleto Monforte-Savuco Serra Nu",
+     "mm": 4
     },
     {
-     "n": "Ceraso-Isca Vivaio Forestale",
-     "mm": 6.6
+     "n": "Persano Sele",
+     "mm": 4
     },
     {
-     "n": "Torchiara",
-     "mm": 6.5
+     "n": "Capri",
+     "mm": 3.7
     },
     {
-     "n": "Perito-Ostigliano",
-     "mm": 5
+     "n": "Capaccio",
+     "mm": 3.2
     },
     {
-     "n": "Gioi Cilento",
-     "mm": 4.8
+     "n": "Postiglione METEO",
+     "mm": 3.2
     }
    ]
   },
   "7": {
-   "media": 0.7,
+   "media": 1.2,
    "giorni": 7,
    "stazioni": 175,
-   "primo": "2026-12-03",
-   "ultimo": "2026-12-09",
+   "primo": "2026-12-04",
+   "ultimo": "2026-12-10",
    "top": [
     {
      "n": "S.Mauro la Bruca",
-     "mm": 8.5
+     "mm": 10.3
     },
     {
      "n": "Ceraso-Isca Vivaio Forestale",
-     "mm": 7.4
+     "mm": 9.4
     },
     {
      "n": "Torchiara",
-     "mm": 6.5
-    },
-    {
-     "n": "Perito-Ostigliano",
-     "mm": 5
+     "mm": 9.3
     },
     {
      "n": "Gioi Cilento",
-     "mm": 4.8
+     "mm": 7.2
+    },
+    {
+     "n": "Corleto Monforte-Savuco Serra Nu",
+     "mm": 7
     }
    ]
   },
   "20": {
-   "media": 89.5,
+   "media": 88.3,
    "giorni": 20,
    "stazioni": 175,
-   "primo": "2026-11-20",
-   "ultimo": "2026-12-09",
+   "primo": "2026-11-21",
+   "ultimo": "2026-12-10",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 296.7
+     "mm": 285
     },
     {
      "n": "Ponte Camerelle",
-     "mm": 208.2
+     "mm": 198.6
     },
     {
      "n": "Solofra",
-     "mm": 192
+     "mm": 188
+    },
+    {
+     "n": "Cusano Mutri",
+     "mm": 183.3
     },
     {
      "n": "Tramonti",
-     "mm": 185
-    },
-    {
-     "n": "Mercogliano",
-     "mm": 183.6
+     "mm": 182.4
     }
    ]
   },
   "30": {
-   "media": 178.2,
+   "media": 176.8,
    "giorni": 30,
    "stazioni": 175,
-   "primo": "2026-11-10",
-   "ultimo": "2026-12-09",
+   "primo": "2026-11-11",
+   "ultimo": "2026-12-10",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 534.9
+     "mm": 537.5
     },
     {
      "n": "Tramonti",
-     "mm": 436.2
+     "mm": 435.8
     },
     {
      "n": "Cusano Mutri",
-     "mm": 425.9
+     "mm": 424.1
     },
     {
      "n": "Cava Casa Riceri",
-     "mm": 398.7
+     "mm": 396.7
     },
     {
      "n": "Bagnoli Irpino",
-     "mm": 383.7
+     "mm": 383.5
     }
    ]
   }
  },
  "serie": [
+  0.5,
   0.5,
   0,
   0,
@@ -148,18 +149,17 @@
   2.1,
   19,
   6.1,
-  2.1,
-  1.8
+  2.1
  ],
- "serieDa": "2026-12-09",
+ "serieDa": "2026-12-10",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-09",
-   "m1": 0.7,
-   "m7": 0.8,
-   "m30": 199.5,
+   "ultimo": "2026-12-10",
+   "m1": 0.2,
+   "m7": 1,
+   "m30": 198.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-09",
-   "m1": 3.2,
-   "m7": 3.3,
-   "m30": 207.3,
+   "ultimo": "2026-12-10",
+   "m1": 2.3,
+   "m7": 5.6,
+   "m30": 205.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,7 +178,7 @@
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-09",
+   "ultimo": "2026-12-10",
    "m1": 0,
    "m7": 0,
    "m30": 167.6,
@@ -189,10 +189,10 @@
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-09",
+   "ultimo": "2026-12-10",
    "m1": 0,
    "m7": 0.1,
-   "m30": 300.9,
+   "m30": 300.5,
    "p1": false,
    "p7": true,
    "p30": true

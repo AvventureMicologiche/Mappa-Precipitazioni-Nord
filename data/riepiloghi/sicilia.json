@@ -1,42 +1,42 @@
 {
  "regione": "sicilia",
- "generato": "2026-12-11T02:34:17.482Z",
+ "generato": "2026-12-11T04:15:46.615Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 1.2,
    "giorni": 1,
-   "stazioni": 417,
-   "primo": "2026-12-09",
-   "ultimo": "2026-12-09",
+   "stazioni": 404,
+   "primo": "2026-12-10",
+   "ultimo": "2026-12-10",
    "top": [
     {
-     "n": "Favignana",
-     "mm": 5.2
+     "n": "Monforte San Giorgio",
+     "mm": 10.6
     },
     {
-     "n": "Marsala Strasatti",
-     "mm": 3.3
-    },
-    {
-     "n": "Chinisia-Birgi a Birgi",
-     "mm": 3.2
+     "n": "Messina SP50Bis",
+     "mm": 7.8
     },
     {
      "n": "Sciacca_DRPC",
-     "mm": 2.2
+     "mm": 7.7
     },
     {
-     "n": "Trapani Fontanasalsa",
-     "mm": 1.8
+     "n": "Sant'Angelo di Brolo",
+     "mm": 7
+    },
+    {
+     "n": "Erice SIAS",
+     "mm": 6.2
     }
    ]
   },
   "7": {
-   "media": 2.3,
+   "media": 3.5,
    "giorni": 7,
-   "stazioni": 418,
-   "primo": "2026-12-03",
-   "ultimo": "2026-12-09",
+   "stazioni": 416,
+   "primo": "2026-12-04",
+   "ultimo": "2026-12-10",
    "top": [
     {
      "n": "Solarino",
@@ -52,7 +52,7 @@
     },
     {
      "n": "Albareseda",
-     "mm": 21.6
+     "mm": 21.4
     },
     {
      "n": "Carlentini Nord",
@@ -61,19 +61,19 @@
    ]
   },
   "20": {
-   "media": 31.2,
+   "media": 32.4,
    "giorni": 20,
-   "stazioni": 420,
-   "primo": "2026-11-20",
-   "ultimo": "2026-12-09",
+   "stazioni": 419,
+   "primo": "2026-11-21",
+   "ultimo": "2026-12-10",
    "top": [
     {
      "n": "Castanea delle Furie",
-     "mm": 229.7
+     "mm": 231.5
     },
     {
      "n": "Salice",
-     "mm": 171.8
+     "mm": 174
     },
     {
      "n": "Santa Domenica Vittoria",
@@ -81,28 +81,28 @@
     },
     {
      "n": "Solarino",
-     "mm": 160.3
+     "mm": 158.9
     },
     {
-     "n": "Cozzo su Cola",
-     "mm": 114.5
+     "n": "Mastrostefano",
+     "mm": 115.7
     }
    ]
   },
   "30": {
-   "media": 31.7,
+   "media": 32.9,
    "giorni": 30,
-   "stazioni": 421,
-   "primo": "2026-11-10",
-   "ultimo": "2026-12-09",
+   "stazioni": 420,
+   "primo": "2026-11-11",
+   "ultimo": "2026-12-10",
    "top": [
     {
      "n": "Castanea delle Furie",
-     "mm": 232.7
+     "mm": 234.5
     },
     {
      "n": "Salice",
-     "mm": 173.4
+     "mm": 175.6
     },
     {
      "n": "Santa Domenica Vittoria",
@@ -113,13 +113,14 @@
      "mm": 160.3
     },
     {
-     "n": "Cozzo su Cola",
-     "mm": 114.5
+     "n": "Biviere di Cesarò",
+     "mm": 116.4
     }
    ]
   }
  },
  "serie": [
+  1.2,
   0.1,
   0.6,
   1.7,
@@ -148,29 +149,28 @@
   0.1,
   0,
   0,
-  0.1,
-  0
+  0.1
  ],
- "serieDa": "2026-12-09",
+ "serieDa": "2026-12-10",
  "zone": [
   {
    "s": "valle-del-fitalia",
    "n": "Valle del Fitalia",
-   "ultimo": "2026-12-09",
-   "m1": 0,
-   "m7": 1.7,
-   "m30": 100.5,
-   "p1": false,
+   "ultimo": "2026-12-10",
+   "m1": 1.8,
+   "m7": 3.5,
+   "m30": 102.3,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "nebrodi",
    "n": "Nebrodi",
-   "ultimo": "2026-12-09",
-   "m1": 0.1,
-   "m7": 2.2,
-   "m30": 71.6,
+   "ultimo": "2026-12-10",
+   "m1": 1.6,
+   "m7": 3.8,
+   "m30": 72.9,
    "p1": true,
    "p7": true,
    "p30": true

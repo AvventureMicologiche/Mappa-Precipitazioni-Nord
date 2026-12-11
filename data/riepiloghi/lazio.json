@@ -1,125 +1,126 @@
 {
  "regione": "lazio",
- "generato": "2026-12-11T02:34:17.482Z",
+ "generato": "2026-12-11T04:15:46.615Z",
  "periodi": {
   "1": {
-   "media": 0.6,
+   "media": 0.3,
    "giorni": 1,
    "stazioni": 207,
-   "primo": "2026-12-09",
-   "ultimo": "2026-12-09",
+   "primo": "2026-12-10",
+   "ultimo": "2026-12-10",
    "top": [
     {
-     "n": "Gaeta",
+     "n": "Monte Terminillo",
+     "mm": 5
+    },
+    {
+     "n": "Amatrice",
+     "mm": 3.6
+    },
+    {
+     "n": "Posticciola",
+     "mm": 3.2
+    },
+    {
+     "n": "Brusciano",
+     "mm": 3
+    },
+    {
+     "n": "Salto a San Martino",
      "mm": 2.8
-    },
-    {
-     "n": "Rocca Santo Stefano",
-     "mm": 2.8
-    },
-    {
-     "n": "Subiaco (Scolastica)",
-     "mm": 2.4
-    },
-    {
-     "n": "Aniene a Subiaco",
-     "mm": 2.2
-    },
-    {
-     "n": "Campaegli",
-     "mm": 2.2
     }
    ]
   },
   "7": {
-   "media": 0.8,
+   "media": 1.1,
    "giorni": 7,
    "stazioni": 207,
-   "primo": "2026-12-03",
-   "ultimo": "2026-12-09",
+   "primo": "2026-12-04",
+   "ultimo": "2026-12-10",
    "top": [
     {
      "n": "Amatrice",
-     "mm": 23.4
+     "mm": 25
     },
     {
-     "n": "Torrita Tiberina",
-     "mm": 3.5
+     "n": "Monte Terminillo",
+     "mm": 5
     },
     {
-     "n": "Aniene a Subiaco",
-     "mm": 3
+     "n": "Brusciano",
+     "mm": 4.4
     },
     {
      "n": "Rocca Santo Stefano",
-     "mm": 3
+     "mm": 4.4
     },
     {
-     "n": "Gaeta",
-     "mm": 2.8
+     "n": "Salto a San Martino",
+     "mm": 4.2
     }
    ]
   },
   "20": {
-   "media": 46.4,
+   "media": 46.2,
    "giorni": 20,
    "stazioni": 207,
-   "primo": "2026-11-20",
-   "ultimo": "2026-12-09",
+   "primo": "2026-11-21",
+   "ultimo": "2026-12-10",
    "top": [
     {
      "n": "Vallecorsa",
-     "mm": 198.7
+     "mm": 197.1
     },
     {
      "n": "S.Apollinare",
-     "mm": 190
+     "mm": 190.2
     },
     {
      "n": "Supino",
-     "mm": 187
-    },
-    {
-     "n": "Lenola",
-     "mm": 174.5
+     "mm": 186.2
     },
     {
      "n": "San Biagio Saracinisco",
-     "mm": 173.9
+     "mm": 171.3
+    },
+    {
+     "n": "Lenola",
+     "mm": 170.9
     }
    ]
   },
   "30": {
-   "media": 141.8,
+   "media": 139.9,
    "giorni": 30,
-   "stazioni": 208,
-   "primo": "2026-11-10",
-   "ultimo": "2026-12-09",
+   "stazioni": 207,
+   "primo": "2026-11-11",
+   "ultimo": "2026-12-10",
    "top": [
     {
      "n": "Monte Terminillo",
-     "mm": 499.1
+     "mm": 481
     },
     {
      "n": "Micigliano",
-     "mm": 454.3
+     "mm": 434.5
     },
     {
      "n": "Posta",
-     "mm": 435.8
+     "mm": 425.8
     },
     {
      "n": "San Biagio Saracinisco",
-     "mm": 366.8
+     "mm": 365
     },
     {
      "n": "Supino",
-     "mm": 352.6
+     "mm": 349.8
     }
    ]
   }
  },
  "serie": [
+  0.3,
   0.6,
   0,
   0,
@@ -148,18 +149,17 @@
   1,
   9.8,
   17,
-  0.1,
-  2.5
+  0.1
  ],
- "serieDa": "2026-12-09",
+ "serieDa": "2026-12-10",
  "zone": [
   {
    "s": "piana-del-cavaliere",
    "n": "Piana del Cavaliere",
-   "ultimo": "2026-12-09",
-   "m1": 1.4,
-   "m7": 1.6,
-   "m30": 210.2,
+   "ultimo": "2026-12-10",
+   "m1": 0.9,
+   "m7": 2.5,
+   "m30": 206.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "monti-prenestini",
    "n": "Monti Prenestini",
-   "ultimo": "2026-12-09",
-   "m1": 2.2,
-   "m7": 2.4,
-   "m30": 135.8,
+   "ultimo": "2026-12-10",
+   "m1": 0.9,
+   "m7": 3.3,
+   "m30": 133.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "sabina",
    "n": "Sabina",
-   "ultimo": "2026-12-09",
-   "m1": 0.3,
-   "m7": 0.4,
-   "m30": 259.1,
+   "ultimo": "2026-12-10",
+   "m1": 1.9,
+   "m7": 2.2,
+   "m30": 255.3,
    "p1": true,
    "p7": true,
    "p30": true
@@ -189,10 +189,10 @@
   {
    "s": "vallonina",
    "n": "Vallonina",
-   "ultimo": "2026-12-09",
-   "m1": 0.5,
-   "m7": 0.9,
-   "m30": 298.4,
+   "ultimo": "2026-12-10",
+   "m1": 0.3,
+   "m7": 1,
+   "m30": 291.5,
    "p1": true,
    "p7": true,
    "p30": true
@@ -200,10 +200,10 @@
   {
    "s": "monti-cantari",
    "n": "Monti Cantari",
-   "ultimo": "2026-12-09",
-   "m1": 1.1,
-   "m7": 1.1,
-   "m30": 245.6,
+   "ultimo": "2026-12-10",
+   "m1": 0.2,
+   "m7": 1.3,
+   "m30": 242.3,
    "p1": true,
    "p7": true,
    "p30": true
@@ -211,10 +211,10 @@
   {
    "s": "monti-reatini",
    "n": "Monti Reatini",
-   "ultimo": "2026-12-09",
-   "m1": 0.7,
-   "m7": 0.7,
-   "m30": 390.1,
+   "ultimo": "2026-12-10",
+   "m1": 2.1,
+   "m7": 2.7,
+   "m30": 375.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -222,10 +222,10 @@
   {
    "s": "monti-sabini",
    "n": "Monti Sabini",
-   "ultimo": "2026-12-09",
-   "m1": 0.6,
-   "m7": 0.9,
-   "m30": 171.4,
+   "ultimo": "2026-12-10",
+   "m1": 2.2,
+   "m7": 3,
+   "m30": 170.8,
    "p1": true,
    "p7": true,
    "p30": true
