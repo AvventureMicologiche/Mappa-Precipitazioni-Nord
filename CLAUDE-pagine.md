@@ -1545,3 +1545,21 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
 - ⚠️ NON sotto /italia/storico/video/: li' ogni indirizzo lo prende la funzione che serve gli mp4 a pezzi
   (`functions/italia/storico/video/[file].js`). Agosto-ottobre 2026 hanno la pagina del video ma non quella del mese.
 - Misura: Search Console, «Video» della pagina /italia/storico/2026-11/video/, verso il 21/12/2026 (2 settimane).
+
+## Lo storico rifatto: le mappe dei mesi, il calendario, la prova del titolo (4/12/2026, scheda 148)
+
+- Dall'analisi della 148 quinquies (`claudio\analisi-148-quinquies\`): sul mockup della pagina intera ha scelto la
+  **B**. Le schede «I pluviometri più bagnati» sono sparite dalla pagina (restano solo nell'archivio degli anni):
+  ripetevano riquadro blu, barre e mappa grande e al telefono erano alte ~600 px l'una. Al loro posto «Le mappe dei
+  mesi», mappe piccole SENZA il mese in cima: in vista 6 (3x2, 2x3 al telefono) o 4 (2x2, classe `st-due`), le altre
+  nella tendina «Gli altri mesi». Veneto al telefono: da 6.311 a ~4.300 px.
+- Il mese appena cominciato (meno di 7 giorni, non in cima) non c'è più da nessuna parte (`mesiV`): faceva «0 mm»,
+  una colonna di zeri nelle zone e «1,2 mm» fra i giorni più bagnati.
+- Idea 7, il calendario «<Mese> giorno per giorno» sotto la mappa grande: una barretta per giorno (`giorniMm`, la media
+  della regione), grigia sotto 1 mm, il numero sui tre giorni più piovosi mai attaccati; apre la mappa di quel giorno.
+  `giorniMm` resta nel riassunto solo sugli ultimi due mesi.
+- Idea 3: la riga «Aggiornato ogni mattina: l'ultima volta il …» e `dateModified` nel JSON-LD `WebPage`, da
+  `S.aggiornato`, su tutte e 20. ⚠️ Titolo con l'anno e descrizione coi numeri del mese SOLO sulle 10 di
+  `PROVA_TITOLO` (le altre 10 fanno da confronto): misura verso l'11/1/2027, poi si estende o si torna indietro.
+- Su main dopo la misura dello storico dell'11/12/2026 (scheda 154): i numeri di partenza regione per regione, base
+  della prova del titolo, sono in `claudio\analisi-148-quinquies\misura-storico-11-12.md` (e nel `.json` accanto).

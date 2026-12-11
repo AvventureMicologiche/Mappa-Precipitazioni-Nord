@@ -198,6 +198,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - Lo storico d'Italia col video del mese, /italia/storico/ (6/12, 151): numeri e copertine li fa il PC
 - Una pagina per mese dello storico d'Italia (7/12, 152): 12 in vista, poi l'anno
 - La pagina del video di ogni mese, /italia/storico/<mese>/video/ (7/12, 152): Google indicizza solo lì il video
+- Lo storico rifatto: le mappe dei mesi, il calendario, la prova del titolo (4/12, 148): su main dopo la misura dell'11/12
 
 ### `CLAUDE-previsioni.md`: le previsioni meteo
 

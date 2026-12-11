@@ -7,10 +7,13 @@
  * posizione 5-7, sulle pagine regione, che non sono fatte per questo. ilMeteo e 3B hanno lo storico di UNA stazione
  * per citta'; qui c'e' la regione mese per mese con centinaia di pluviometri, e la mappa di ogni mese.
  *
- * COSA C'E', dall'alto: il riquadro blu col mese in cima (il mese in corso fino a ieri; nei primi 6 giorni del mese il
- * mese prima), la mappa grande di quel mese, le barre mese per mese, una scheda per mese con la sua miniatura, le zone
- * (link alle pagine zona), le province dove la rete le dice, il giorno piu' bagnato di ogni mese (link alla mappa di
- * quel giorno sul pluviometro).
+ * COSA C'E', dall'alto: la riga «Aggiornato ogni mattina», il riquadro blu col mese in cima (il mese in corso fino a
+ * ieri; nei primi 6 giorni del mese il mese prima, e allora il mese appena cominciato non c'e' da nessuna parte), la
+ * mappa grande di quel mese, il suo calendario giorno per giorno, le barre mese per mese, le mappe piccole degli altri
+ * mesi, le zone (link alle pagine zona), le province dove la rete le dice, il giorno piu' bagnato di ogni mese (link
+ * alla mappa di quel giorno sul pluviometro), l'archivio degli anni finiti (li' ancora le schede, una per mese).
+ * Dal 4/12/2026 (scheda 148, scelta «B» sul mockup della pagina intera) al posto delle schede «I pluviometri più
+ * bagnati» ci sono le mappe dei mesi.
  *
  * LE REGOLE DEI NUMERI sono quelle della mappa e dei riepiloghi (genera-riepiloghi.js): un pluviometro conta nel mese
  * se c'e' almeno il 60% dei giorni in cui la regione ha il file (80% in Friuli), gli esclusi della mappa fuori, le
@@ -55,6 +58,14 @@ const ESC = escluse(RADICE);
 const STIMA = /open-meteo|icon-2i|gapfill|backfill|stima/;     // un file fatto da un modello, non dai pluviometri
 const GAPFILL = /-gapfill$/;                                    // stima DOPO la frontiera: rete ferma qualche giorno
 const COPERTURA = { friuli: 0.8 };                              // come genera-riepiloghi.js (COPERTURA_REGIONE)
+/* ⚠️ TITOLO E DESCRIZIONE IN PROVA (4/12/2026, scheda 148, idea 3 della 148 quinquies, suo «Sì, teniamola»): su Google
+   mancavano le parole che si cercano («2026», «accumuli», «dati pluviometrici») e la data era vecchia («1 nov 2026»).
+   Titolo con l'anno e descrizione coi numeri del mese SOLO su queste 10 regioni; le altre 10 restano come prima e fanno
+   da confronto. Scelte a coppie per clic e impressioni del 22/11-2/12 (259+254 clic contro 243+248 circa), con Sicilia e
+   Sardegna, dove si cerca «2026», divise. Misura verso l'11/1/2027: clic su 100 e posizione delle 10 contro le altre
+   10, da quando Google le rilegge; poi si estende alle altre o si torna indietro. La riga «Aggiornato ogni mattina» e
+   la data nei dati strutturati invece sono su tutte e 20. */
+const PROVA_TITOLO = ['veneto', 'emilia', 'lazio', 'sicilia', 'marche', 'friuli', 'piemonte', 'molise', 'calabria', 'altoadige'];
 const MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
 const ZONE = JSON.parse(fs.readFileSync(path.join(__dirname, 'funghi-zone.json'), 'utf8'));
 const POSTI = JSON.parse(fs.readFileSync(path.join(__dirname, 'funghi-posti.json'), 'utf8'));
@@ -176,7 +187,10 @@ function calcola(r, fine) {
     mesi.push({ mese: m, dal: gg[0], al: gg[gg.length - 1], intero: gg[0].endsWith('-01') && gg[gg.length - 1] === ultimoDelMese(m),
       giorni: presenti, stimati, stazioni: ids.length, media: +media.toFixed(1), giorniPioggia: medie.filter(x => x[1] >= 1).length,
       giornoPiovoso: piu ? { g: piu[0], mm: +piu[1].toFixed(1) } : null, top, province, zone: {},
-      record: { n: nome[rec], p: etichetta(rec), g: max[rec][0], mm: max[rec][1], lat: pos[rec][0], lon: pos[rec][1] } });
+      record: { n: nome[rec], p: etichetta(rec), g: max[rec][0], mm: max[rec][1], lat: pos[rec][0], lon: pos[rec][1] },
+      // il calendario del mese in cima (4/12/2026, scheda 148, idea 7 della 148 quinquies): [giorno, media in mm] per
+      // ogni giorno con almeno un file, la stessa media che conta i giorni di pioggia. Trenta numeri al mese.
+      giorniMm: medie.map(([g, v]) => [+g.slice(8), +v.toFixed(1)]) });
   }
   return { frontiera, mesi, somme };
 }
@@ -213,7 +227,21 @@ const ST_CSS = `
 .st-scala .l{display:flex;justify-content:space-between;font-size:13px;font-weight:600;color:#5a7192;margin-top:3px}
 .st-rec{margin:6px 0 0 20px;line-height:1.7}.st-rec a{color:inherit;text-decoration:none}.st-rec a:hover{text-decoration:underline}.st-rec a b{color:var(--blu)}
 @media(max-width:480px){.st-tab td,.st-tab th{padding:7px 5px;font-size:15px}.st-tab td:first-child{min-width:6.5em}.st-tab .v6{display:none}}
-@media(max-width:483px){.st-gia .st-mini{display:none}}
+.st-agg{font-size:14.5px;color:#5a7192;font-weight:600;margin:-4px 0 6px}
+.st-mappe{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:12px 0 4px}
+.st-mappe a{flex:0 0 calc((100% - 24px) / 3);display:block;background:var(--grigio);border:1px solid var(--bordo);border-radius:9px;padding:8px 8px 10px;text-decoration:none;color:inherit}
+.st-mappe img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid #c9d6e6;margin-bottom:7px}
+.st-mappe .mm{display:block;font-size:17px;font-weight:700;color:var(--blu)}.st-mappe .mm b{color:var(--blu-scuro)}
+.st-mappe small{display:block;font-size:13.5px;line-height:1.4;color:#5a7192;margin-top:2px}.st-mappe.st-due a{flex-basis:calc((100% - 12px) / 2)}
+.st-cal{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:3px;align-items:end;height:150px;padding-top:20px;margin:10px 0 0;border-bottom:2px solid var(--bordo)}
+.st-cal a{position:relative;display:flex;align-items:flex-end;height:100%;text-decoration:none}
+.st-cal a i{display:block;width:100%;background:#2f74e8;border-radius:3px 3px 0 0;min-height:3px}
+.st-cal a.secco i{background:#c9d6e6}.st-cal a:hover i{background:#0f2d4d}
+.st-cal a b{position:absolute;left:50%;transform:translateX(-50%);font-size:12px;font-weight:700;color:var(--blu);white-space:nowrap}
+.st-cal-l{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:3px;font-size:12px;font-weight:600;color:#5a7192;margin-top:4px}
+.st-cal-l span{display:flex;justify-content:center;white-space:nowrap}
+@media(max-width:600px){.st-mappe{gap:10px}.st-mappe a,.st-mappe.st-due a{flex-basis:calc((100% - 10px) / 2);padding:6px 6px 8px}.st-mappe .mm{font-size:15.5px}.st-mappe small{font-size:12.5px}
+.st-cal{gap:2px;height:130px}.st-cal-l{gap:2px}.st-cal-l .x{visibility:hidden}.st-cal a b{font-size:11px}}
 `;
 
 function pagina(r, S) {
@@ -252,13 +280,45 @@ function pagina(r, S) {
 <a href="${mappa(primo)}" ${ga('mappa-grande')}><img class="st-grande" src="${foto(primo)}" ${nascondi} alt="La mappa delle piogge di ${nomeMese(primo.mese)} ${r.prep} ${attr(r.nome)}, pluviometro per pluviometro" width="1600" height="916"></a>
 ${scala}
 <p class="nota">La mappa vera${primo === inCorso ? ', fino a ieri' : ''}: toccala per aprirla e guardare ogni pluviometro.</p>`;
+  /* ⚠️ IL CALENDARIO DEL MESE IN CIMA (4/12/2026, scheda 148, idea 7 della 148 quinquies, mockup approvato): una barretta
+     per giorno con la media della regione (giorniMm, la stessa media che conta i giorni di pioggia), grigia sotto 1 mm,
+     il numero sopra i tre giorni piu' piovosi; ognuna apre la mappa di quel giorno. Le colonne sono tutti i giorni del
+     mese anche quando e' in corso: quelli che verranno restano vuoti. Un onclick solo sulla griglia per GA4 (uno per
+     barretta erano 3 KB in piu'). Sul telefono le etichette solo a 1, 5, 10, 15, 20, 25, 30. */
+  const calendario = (() => {
+    const gm = primo.giorniMm;
+    if (!gm || !gm.length) return '';
+    const nG = +ultimoDelMese(primo.mese).slice(8), per = Object.fromEntries(gm), max = Math.max(1, ...gm.map(x => x[1]));
+    // i tre piu' piovosi, mai due attaccati: al telefono una barretta e' larga 9-10 px e due numeri vicini si
+    // accavallavano («1414» in Lombardia, 25 e 26 novembre)
+    const primi3 = gm.filter(x => x[1] >= 1).sort((a, b) => b[1] - a[1])
+      .reduce((L, [d]) => L.length < 3 && !L.some(x => Math.abs(x - d) <= 1) ? L.concat(d) : L, []);
+    const barrette = Array.from({ length: nG }, (_, i) => {
+      const d = i + 1, v = per[d];
+      if (v == null) return '<span></span>';
+      const g = `${primo.mese}-${String(d).padStart(2, '0')}`, pct = Math.max(2, Math.round(v / max * 100));
+      return `<a${v < 1 ? ' class="secco"' : ''} href="${SITO}/?r=${k}&amp;da=${g}&amp;a=${g}&amp;s=p" title="${d} ${corto(primo)}: ${num(v)} mm di media">`
+        + `${primi3.includes(d) ? `<b style="bottom:calc(${pct}% + 3px)">${num(v, 0)}</b>` : ''}<i style="height:${pct}%"></i></a>`;
+    }).join('');
+    const etichette = Array.from({ length: nG }, (_, i) => `<span${[1, 5, 10, 15, 20, 25, 30].includes(i + 1) ? '' : ' class="x"'}>${i + 1}</span>`).join('');
+    const gp = primo.giornoPiovoso;
+    return `<h2>${maiusc(corto(primo))} giorno per giorno</h2>
+<div class="st-cal" style="--n:${nG}" onclick="try{if(event.target.closest('a'))gtag('event','apri_mappa',{da:'storico-${k}-giorno'})}catch(e){}">${barrette}</div>
+<div class="st-cal-l" style="--n:${nG}">${etichette}</div>
+<p class="nota">La media dei pluviometri in ogni giorno, in millimetri${primo === inCorso ? ', fino a ieri' : ''}: ${primo.giorniPioggia === 1 ? 'un giorno' : primo.giorniPioggia + ' giorni'} sopra 1 mm${gp && gp.mm >= 1 ? `, il più piovoso ${ilGiorno(gp.g)} con ${num(gp.mm)}&nbsp;mm` : ''}. Tocca una barretta per aprire la mappa di quel giorno.</p>`;
+  })();
   /* ⚠️ IN VISTA GLI ULTIMI 12 MESI, GLI ANNI PRIMA NELL'ARCHIVIO (21/11/2026, scheda 142, suo: «la pagina crescerà
      all'infinito, ci siano sempre gli ultimi 12 mesi, poi l'archivio 2026 2027 2028, cliccando l'anno si aprono i 12
      mesi»). Barre, schede e record della pagina sono i 12 mesi piu' recenti; sotto, «L'archivio» ha una tendina per
      ogni anno FINITO (prima dell'anno di S.fine), con l'anno intero da gennaio, anche i mesi che sono ancora fra gli
      ultimi 12. Il primo anno e' corto: parte dalla frontiera. Le miniature dell'archivio sono lazy dentro una tendina
      chiusa: non si scaricano finche' non si apre l'anno. */
-  const recenti = mesi.slice(0, 12);
+  /* ⚠️ IL MESE APPENA COMINCIATO NON C'E' FINCHE' NON SALE IN CIMA (4/12/2026, scheda 148, suo «questa parte non mi
+     convince», poi «B, mappe dei mesi»): nei primi 6 giorni dicembre faceva «0 mm di media», «0 giorni di pioggia», una
+     colonna di zeri nelle zone e «1,2 mm a Codevigo» fra i giorni piu' bagnati. Fuori da barre, mappe dei mesi, tabelle
+     e record; dal 7 sale in cima e rientra dappertutto. */
+  const mesiV = mesi.filter(m => !(m === inCorso && m !== primo));
+  const recenti = mesiV.slice(0, 12);
   const barreDi = (lista, da) => {   // lista in ordine di tempo
     const max = Math.max(...lista.map(m => m.media));
     const parziali = lista.filter(m => !m.intero).map(m => m.dal !== m.mese + '-01' ? `${corto(m)} ${dalN(m.dal.slice(8))}` : `${corto(m)} fino a ${m === inCorso ? 'ieri' : giorno(m.al)}`);
@@ -268,23 +328,34 @@ ${scala}
   };
   const barre = barreDi(recenti.slice().reverse(), 'barra');
   const dalAl = m => m.intero ? '' : `${maiusc(dalN(m.dal.slice(8)))} al ${giorno(m.al)}${m === inCorso ? ', fino a ieri' : ''}. `;
-  /* ⚠️ LE SCHEDE IN VISTA SONO LE ULTIME 6 (21/11/2026): la Lombardia ha gia' 11 mesi e fra un anno saranno 23; con la
-     miniatura ogni scheda al telefono e' alta ~600 px. Le altre stanno in una tendina chiusa (loading=lazy).
-     ⚠️ LA SCHEDA DEL MESE IN CIMA NON HA LA MINIATURA AL TELEFONO (21/11/2026, scheda 141, suo «si vede due volte
-     novembre la mappa di fila», scelta «A, solo al telefono»): con la griglia a una colonna la miniatura e' larga quasi
-     quanto la mappa grande poco sopra. La classe st-gia la toglie solo sotto i 484 px, dove .griglia (minmax 220px)
-     ha una colonna sola; da due colonne in su resta, se no la fila delle schede non e' piu' simmetrica. */
-  const scheda = (m, da = '') => `<div class="card${m === primo && !da ? ' st-gia' : ''}"><h3>${maiusc(nomeMese(m.mese))}</h3><div class="numerone">${num(m.media, 0)} mm <small>di media</small></div>`
+  /* ⚠️ LE MAPPE DEI MESI AL POSTO DELLE SCHEDE (4/12/2026, scheda 148, sua scelta «B, mappe dei mesi» sul mockup della
+     pagina intera). Le schede «I pluviometri più bagnati» ripetevano il riquadro blu (il mese in cima aveva la sua
+     scheda con gli stessi numeri), le barre e la mappa grande, e al telefono ognuna era alta ~600 px (il 21/11, scheda
+     141, alla scheda del mese in cima si era gia' dovuta togliere la miniatura: «si vede due volte novembre»). Ora una
+     griglia di mappe piccole SENZA il mese in cima, con sotto mese, media, giorni di pioggia e il pluviometro piu'
+     bagnato: al telefono la pagina del Veneto scende da 6.311 a ~4.300 px, calendario compreso, con 2 foto in meno.
+     SIMMETRIA (suo, sempre): in vista 6 (3x2 al PC, 2x3 al telefono) o 4 (2x2 anche al PC, classe st-due); le altre
+     nella tendina chiusa «Gli altri mesi», a due colonne se sono 1, 2 o 4; l'ultima fila, se non e' piena, sta al
+     centro (flex, non grid: nel Friuli l'unico mese della tendina stava tutto a sinistra). Le foto sono lazy: la tendina chiusa non
+     scarica niente. Le schede (scheda) restano solo nell'archivio degli anni finiti. */
+  const scheda = (m, da = '') => `<div class="card"><h3>${maiusc(nomeMese(m.mese))}</h3><div class="numerone">${num(m.media, 0)} mm <small>di media</small></div>`
     + `<a href="${mappa(m)}" ${ga(da + 'miniatura')}><img class="st-mini" src="${foto(m, true)}" ${nascondi} loading="lazy" width="640" height="366" alt="La pioggia di ${nomeMese(m.mese)} ${r.prep} ${attr(r.nome)} sulla mappa"></a>`
     + `<ol class="top-staz">${m.top.slice(0, 3).map(t => `<li>${attr(lab(t))} — ${num(t.mm)} mm</li>`).join('')}</ol>`
     + `<p class="nota">${dalAl(m)}${m.giorniPioggia} giorni di pioggia${m.giornoPiovoso ? `; il più piovoso ${ilGiorno(m.giornoPiovoso.g)} (${num(m.giornoPiovoso.mm)} mm di media)` : ''}.${stime(m)}</p>`
     + `<a class="vai" href="${mappa(m)}" ${ga(da + 'scheda')}>Apri la mappa →</a></div>`;
-  const carte = `<div class="griglia">\n${recenti.slice(0, 6).map(m => scheda(m)).join('\n')}\n</div>`
-    + (recenti.length > 6 ? `\n<details class="st-prov"><summary>Gli altri mesi (${recenti.length - 6})</summary><div class="griglia">\n${recenti.slice(6).map(m => scheda(m)).join('\n')}\n</div></details>` : '');
+  const mappaMese = m => `<a href="${mappa(m)}" ${ga('miniatura')}><img src="${foto(m, true)}" ${nascondi} loading="lazy" width="640" height="366" alt="La pioggia di ${nomeMese(m.mese)} ${r.prep} ${attr(r.nome)} sulla mappa">`
+    + `<span class="mm"><b>${maiusc(corto(m))}</b> ${num(m.media, 0)} mm</span><small>${m.intero ? '' : dalN(m.dal.slice(8)) + ', '}`
+    + `${m.giorniPioggia === 1 ? 'un giorno' : m.giorniPioggia + ' giorni'} di pioggia${m.top[0] ? `<br>il più bagnato ${attr(m.top[0].n)}, ${num(m.top[0].mm, 0)}&nbsp;mm` : ''}</small></a>`;
+  const grigliaMappe = L => `<div class="st-mappe${[1, 2, 4].includes(L.length) ? ' st-due' : ''}">\n${L.map(mappaMese).join('\n')}\n</div>`;
+  const altriMesi = recenti.filter(m => m !== primo);
+  const inVista = altriMesi.length >= 6 ? 6 : altriMesi.length >= 4 ? 4 : altriMesi.length;
+  const mappeMesi = !altriMesi.length ? '' : `<h2>Le mappe dei mesi</h2>\n${scala}\n${grigliaMappe(altriMesi.slice(0, inVista))}`
+    + (altriMesi.length > inVista ? `\n<details class="st-prov"><summary>Gli altri mesi (${altriMesi.length - inVista})</summary>${grigliaMappe(altriMesi.slice(inVista))}</details>` : '')
+    + `\n<p class="nota">Millimetri: la media dei pluviometri del mese. Tocca una mappa per aprirla.</p>`;
   /* nelle tabelle i mesi dal piu' recente: al telefono il mese in cima sta accanto al nome, non fuori schermo.
      ⚠️ AL MASSIMO 12 MESI, AL TELEFONO 5 (21/11/2026): con gli 11 mesi della Lombardia la tabella delle zone usciva dallo
      schermo del telefono. Le colonne dopo la quinta hanno la classe v6; i mesi prima stanno nelle schede e nelle barre. */
-  const mesiTab = mesi.slice(0, 12), cl = i => i >= 5 ? ' class="v6"' : '';
+  const mesiTab = mesiV.slice(0, 12), cl = i => i >= 5 ? ' class="v6"' : '';
   const testaMesi = mesiTab.map((m, i) => `<th${cl(i)}>${corto(m).slice(0, 3)}${m.intero ? '' : '*'}</th>`).join('');
   const notaTel = mesiTab.length > 5 ? ' Al telefono gli ultimi 5 mesi.' : '';
   const zone = S.zone.filter(z => mesi.some(m => m.zone[z.slug] != null)).sort((a, b) => (primo.zone[b.slug] || 0) - (primo.zone[a.slug] || 0));
@@ -312,12 +383,32 @@ ${recordDi(L, 'archivio-record')}
 </details>`; }).join('\n')}`;
 
   const BRICIOLA = [['Mappa pluviometrica', SITO + '/'], [nomeCorto, `${SITO}/${k}/`], ['Storico', null]];
-  const titolo = [`Storico precipitazioni ${nomeCorto}: la pioggia mese per mese`, `Storico precipitazioni ${nomeCorto}: mese per mese`,
-    `Storico precipitazioni ${nomeCorto}`].find(t => t.length <= 62);
+  /* ⚠️ TITOLO E DESCRIZIONE DELLA PROVA (4/12/2026, scheda 148, idea 3 della 148 quinquies, suo «Sì, teniamola»): solo
+     nelle 10 regioni di PROVA_TITOLO l'anno nel titolo («storico precipitazioni 2026» e «accumuli» sono parole cercate)
+     e nella descrizione i numeri del mese in cima al posto della frase generica; le altre 10 come prima. Si prende la
+     prima voce che sta nei 62 caratteri del titolo e nei 158 della descrizione. */
+  const prova = PROVA_TITOLO.includes(k), anno = primo.mese.slice(0, 4);
+  const sta = (L, n) => L.find(t => t.length <= n) || L[L.length - 1];
+  const titolo = sta((prova ? [`Storico precipitazioni ${nomeCorto} ${anno}: gli accumuli mese per mese`, `Storico precipitazioni ${nomeCorto} ${anno}: accumuli mese per mese`,
+    `Storico precipitazioni ${nomeCorto} ${anno}: mese per mese`, `Storico precipitazioni ${nomeCorto} ${anno}`] : [])
+    .concat([`Storico precipitazioni ${nomeCorto}: la pioggia mese per mese`, `Storico precipitazioni ${nomeCorto}: mese per mese`,
+      `Storico precipitazioni ${nomeCorto}`]), 62);
   const ag = r.agenziaCorta || r.agenzia;
-  const descr = [`Quanta pioggia è caduta ${r.prep} ${r.nome} mese per mese: la media di ${primo.stazioni} pluviometri ${diEnte(ag)}, i giorni di pioggia, il giorno più piovoso, la mappa di ogni mese.`,
-    `Quanta pioggia è caduta ${r.prep} ${r.nome} mese per mese: la media di ${primo.stazioni} pluviometri, i giorni di pioggia e la mappa di ogni mese.`,
-    `La pioggia ${r.prep} ${r.nome} mese per mese, dai pluviometri: media, giorni di pioggia e la mappa di ogni mese.`].find(t => t.length <= 158);
+  const frMese = MESI[+S.frontiera.slice(5, 7) - 1] + (S.frontiera.slice(0, 4) === anno ? '' : ' ' + S.frontiera.slice(0, 4));
+  const numeri = `${maiusc(nomeMese(primo.mese))}${primo === inCorso ? ', fino a ieri' : ''}: ${num(primo.media, 0)} mm di media su ${primo.stazioni} pluviometri, `
+    + `${primo.giorniPioggia === 1 ? 'un giorno' : primo.giorniPioggia + ' giorni'} di pioggia`;
+  const bagnato = primo.top[0] ? `; il più bagnato ${primo.top[0].n}, ${num(primo.top[0].mm, 0)} mm` : '';
+  const descr = sta((prova ? [`${numeri}${bagnato}. Dati pluviometrici e mappa di ogni mese da ${frMese}.`, `${numeri}${bagnato}. La mappa di ogni mese da ${frMese}.`,
+    `${numeri}${bagnato}.`, `${numeri}. Dati pluviometrici e mappa di ogni mese da ${frMese}.`] : [])
+    .concat([`Quanta pioggia è caduta ${r.prep} ${r.nome} mese per mese: la media di ${primo.stazioni} pluviometri ${diEnte(ag)}, i giorni di pioggia, il giorno più piovoso, la mappa di ogni mese.`,
+      `Quanta pioggia è caduta ${r.prep} ${r.nome} mese per mese: la media di ${primo.stazioni} pluviometri, i giorni di pioggia e la mappa di ogni mese.`,
+      `La pioggia ${r.prep} ${r.nome} mese per mese, dai pluviometri: media, giorni di pioggia e la mappa di ogni mese.`]), 158);
+  /* ⚠️ LA DATA DELL'ULTIMO AGGIORNAMENTO, SU TUTTE E 20 (4/12/2026, idea 3): una riga sotto il sottotitolo e dateModified
+     nei dati strutturati, da S.aggiornato, che cambia solo quando cambiano i numeri (quindi e' vera anche con una rete
+     ferma). Google la puo' mostrare accanto al risultato al posto della data della prima pubblicazione. */
+  const aggiornato = S.aggiornato ? `\n<p class="st-agg">Aggiornato ogni mattina: l'ultima volta ${ilGiorno(S.aggiornato)} ${S.aggiornato.slice(0, 4)}.</p>` : '';
+  const ldPagina = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage', name: titolo, description: descr,
+    url: `${SITO}/${k}/storico/`, inLanguage: 'it', datePublished: '2026-11-21', ...(S.aggiornato ? { dateModified: S.aggiornato } : {}) }).replace(/</g, '\\u003c')}</script>`;
   const fonteFooter = r.url ? `<a href="${r.url}" target="_blank" rel="noopener">${r.agenzia}</a>` : r.agenzia;
   return `<!DOCTYPE html>
 <html lang="it">
@@ -328,6 +419,7 @@ ${recordDi(L, 'archivio-record')}
 <meta name="description" content="${attr(descr)}">
 <link rel="canonical" href="${SITO}/${k}/storico/">
 ${briciolaJson(BRICIOLA)}
+${ldPagina}
 <meta property="og:title" content="${attr(titolo)}">
 <meta property="og:description" content="${attr(descr)}">
 <meta property="og:image" content="${foto(primo)}">
@@ -355,14 +447,13 @@ ${testata({ sito: SITO, canale: CANALE, reg: k, ga: 'storico-' + k, attiva: 'sto
 <main data-fine="${S.fine}">
 ${briciolaHtml(BRICIOLA)}
 <h1>${attr(titolo)}</h1>
-<p class="sotto"><b>Quanta pioggia è caduta ${r.prep} ${attr(r.nome)}, mese per mese</b>: la media di ${primo.stazioni} pluviometri ${diEnte(r.agenzia)}, i giorni di pioggia, il giorno più piovoso, zona per zona. Lo storico misurato parte ${dalN(S.frontiera.slice(8))} ${MESI[+S.frontiera.slice(5, 7) - 1]} ${S.frontiera.slice(0, 4)}.</p>
+<p class="sotto"><b>Quanta pioggia è caduta ${r.prep} ${attr(r.nome)}, mese per mese</b>: la media di ${primo.stazioni} pluviometri ${diEnte(r.agenzia)}, i giorni di pioggia, il giorno più piovoso, zona per zona. Lo storico misurato parte ${dalN(S.frontiera.slice(8))} ${MESI[+S.frontiera.slice(5, 7) - 1]} ${S.frontiera.slice(0, 4)}.</p>${aggiornato}
 ${verdetto}
 ${grande}
+${calendario}
 <h2>La pioggia mese per mese</h2>
 ${barre}
-<h2>I pluviometri più bagnati</h2>
-${scala}
-${carte}
+${mappeMesi}
 ${tabZone}
 ${tabProv}
 <h2>I giorni più bagnati</h2>
@@ -416,6 +507,9 @@ if (require.main === module) {
     const tenuti = vecchio ? vecchio.mesi.filter(m => !nuovi.has(m.mese) && m.mese < C.mesi[0].mese) : [];
     const S = { regione: r.k, nome: r.nome, frontiera: vecchio && vecchio.frontiera < C.frontiera ? vecchio.frontiera : C.frontiera, fine: C.fine,
       zone: zone.map(z => ({ slug: z.slug, n: z.n })), mesi: tenuti.concat(C.mesi) };
+    // giorniMm serve solo al calendario del mese in cima, che e' uno degli ultimi due: sugli altri si toglie, se no il
+    // riassunto del Veneto passava da 10 a 16 KB (4/12/2026)
+    S.mesi.slice(0, -2).forEach(m => { delete m.giorniMm; });
     const prima = vecchio ? JSON.stringify(Object.assign({}, vecchio, { aggiornato: null })) : '';
     if (JSON.stringify(Object.assign({}, S, { aggiornato: null })) !== prima) S.aggiornato = oggiItalia();
     else S.aggiornato = vecchio.aggiornato;
