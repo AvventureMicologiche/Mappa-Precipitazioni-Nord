@@ -2,7 +2,7 @@
  "regione": "friuli",
  "nome": "Friuli Venezia Giulia",
  "frontiera": "2026-06-26",
- "fine": "2026-12-09",
+ "fine": "2026-12-10",
  "zone": [
   {
    "slug": "val-d-aupa",
@@ -417,11 +417,11 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-09",
+   "al": "2026-12-10",
    "intero": false,
-   "giorni": 9,
+   "giorni": 10,
    "stimati": 0,
-   "stazioni": 132,
+   "stazioni": 134,
    "media": 0.5,
    "giorniPioggia": 0,
    "giornoPiovoso": {
@@ -430,14 +430,14 @@
    },
    "top": [
     {
+     "n": "Val Ugovizza",
+     "p": null,
+     "mm": 15.5
+    },
+    {
      "n": "Malga Valine",
      "p": null,
      "mm": 12
-    },
-    {
-     "n": "Val Ugovizza",
-     "p": null,
-     "mm": 11.2
     },
     {
      "n": "Passo Pramollo",
@@ -450,9 +450,9 @@
      "mm": 6.6
     },
     {
-     "n": "Claut Tre Pini",
+     "n": "Sella di Sompdogna",
      "p": null,
-     "mm": 3.2
+     "mm": 3.8
     }
    ],
    "province": null,
@@ -461,11 +461,11 @@
     "val-settimana": 1.9,
     "val-chiarso": 2.6,
     "carnia": 0.2,
-    "val-rio-del-lago": 2,
-    "val-raccolana": 1,
+    "val-rio-del-lago": 2.7,
+    "val-raccolana": 1.3,
     "val-resia": 0,
     "val-pesarina": 0,
-    "gran-monte": 0.9,
+    "gran-monte": 1.1,
     "valle-del-but": 0
    },
    "record": {
@@ -478,5 +478,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-10"
+ "aggiornato": "2026-12-11"
 }

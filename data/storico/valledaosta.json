@@ -2,7 +2,7 @@
  "regione": "valledaosta",
  "nome": "Valle d'Aosta",
  "frontiera": "2026-07-16",
- "fine": "2026-12-09",
+ "fine": "2026-12-10",
  "zone": [
   {
    "slug": "vallone-di-san-grato",
@@ -310,60 +310,60 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-09",
+   "al": "2026-12-10",
    "intero": false,
-   "giorni": 9,
+   "giorni": 10,
    "stimati": 0,
    "stazioni": 62,
-   "media": 0.5,
-   "giorniPioggia": 0,
+   "media": 2.8,
+   "giorniPioggia": 1,
    "giornoPiovoso": {
-    "g": "2026-12-09",
-    "mm": 0.4
+    "g": "2026-12-10",
+    "mm": 2.3
    },
    "top": [
     {
-     "n": "Valtournenche - Lago Goillet",
+     "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
      "p": null,
-     "mm": 7.8
+     "mm": 18.3
     },
     {
      "n": "Courmayeur - Ferrachet",
      "p": null,
-     "mm": 4.7
-    },
-    {
-     "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "p": null,
-     "mm": 3.8
+     "mm": 15.7
     },
     {
      "n": "Morgex - Lavancher",
      "p": null,
-     "mm": 3.5
+     "mm": 15.4
     },
     {
      "n": "Bionaz - Place Moulin",
      "p": null,
-     "mm": 2.3
+     "mm": 12.7
+    },
+    {
+     "n": "Saint-Pierre - Lago delle Rane",
+     "p": null,
+     "mm": 9.6
     }
    ],
    "province": null,
    "zone": {
-    "vallone-di-san-grato": 0,
+    "vallone-di-san-grato": 0.2,
     "vallone-di-champdepraz": 0.7,
-    "valle-del-gran-san-bernardo": 0,
+    "valle-del-gran-san-bernardo": 2.9,
     "valle-di-champorcher": 0
    },
    "record": {
-    "n": "Valtournenche - Lago Goillet",
+    "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
     "p": null,
-    "g": "2026-12-02",
-    "mm": 5,
-    "lat": 45.9313,
-    "lon": 7.6627
+    "g": "2026-12-10",
+    "mm": 14.5,
+    "lat": 45.8695,
+    "lon": 7.1536
    }
   }
  ],
- "aggiornato": "2026-12-10"
+ "aggiornato": "2026-12-11"
 }

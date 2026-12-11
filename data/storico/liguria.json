@@ -2,7 +2,7 @@
  "regione": "liguria",
  "nome": "Liguria",
  "frontiera": "2026-05-15",
- "fine": "2026-12-09",
+ "fine": "2026-12-10",
  "zone": [
   {
    "slug": "valle-dei-campassi",
@@ -512,16 +512,16 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-09",
+   "al": "2026-12-10",
    "intero": false,
-   "giorni": 9,
+   "giorni": 10,
    "stimati": 0,
    "stazioni": 173,
    "media": 0.3,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-03",
-    "mm": 0
+    "g": "2026-12-10",
+    "mm": 0.1
    },
    "top": [
     {
@@ -535,6 +535,11 @@
      "mm": 2.4
     },
     {
+     "n": "La Spezia - Fabiano",
+     "p": null,
+     "mm": 2.4
+    },
+    {
      "n": "Padivarma",
      "p": null,
      "mm": 2.2
@@ -543,25 +548,20 @@
      "n": "Monte Settepani",
      "p": null,
      "mm": 2
-    },
-    {
-     "n": "Montoggio",
-     "p": null,
-     "mm": 2
     }
    ],
    "province": null,
    "zone": {
     "valle-dei-campassi": 0,
-    "val-bormida": 0.4,
+    "val-bormida": 0.5,
     "val-varenna": 0.3,
     "val-neva": 0.3,
     "terra-brigasca": 0,
     "riviera-di-levante": 0,
     "val-bisagno": 0,
-    "val-cichero": 0,
+    "val-cichero": 0.1,
     "val-di-vara": 0,
-    "val-d-aveto": 0.2,
+    "val-d-aveto": 0.4,
     "val-varatella": 0.4,
     "val-roia": 0.3
    },
@@ -575,5 +575,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-10"
+ "aggiornato": "2026-12-11"
 }

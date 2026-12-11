@@ -2,7 +2,7 @@
  "regione": "sardegna",
  "nome": "Sardegna",
  "frontiera": "2026-07-19",
- "fine": "2026-12-09",
+ "fine": "2026-12-10",
  "zone": [],
  "mesi": [
   {
@@ -268,22 +268,32 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-09",
+   "al": "2026-12-10",
    "intero": false,
-   "giorni": 9,
+   "giorni": 10,
    "stimati": 0,
    "stazioni": 92,
-   "media": 1.2,
+   "media": 1.7,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-02",
-    "mm": 0.4
+    "g": "2026-12-10",
+    "mm": 0.5
    },
    "top": [
     {
      "n": "Siniscola",
      "p": null,
      "mm": 12.2
+    },
+    {
+     "n": "San Michele",
+     "p": null,
+     "mm": 6.4
+    },
+    {
+     "n": "Is Cannoneris",
+     "p": null,
+     "mm": 5.6
     },
     {
      "n": "Orosei",
@@ -294,16 +304,6 @@
      "n": "San Priamo",
      "p": null,
      "mm": 5.4
-    },
-    {
-     "n": "Baunei",
-     "p": null,
-     "mm": 4.4
-    },
-    {
-     "n": "Monte Tului",
-     "p": null,
-     "mm": 3.6
     }
    ],
    "province": null,
@@ -318,5 +318,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-10"
+ "aggiornato": "2026-12-11"
 }

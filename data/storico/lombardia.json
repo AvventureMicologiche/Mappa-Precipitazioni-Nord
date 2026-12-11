@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-12-09",
+ "fine": "2026-12-10",
  "zone": [
   {
    "slug": "val-grigna",
@@ -945,12 +945,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-09",
+   "al": "2026-12-10",
    "intero": false,
-   "giorni": 9,
+   "giorni": 10,
    "stimati": 0,
    "stazioni": 252,
-   "media": 0.7,
+   "media": 0.8,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-01",
@@ -968,6 +968,11 @@
      "mm": 11.6
     },
     {
+     "n": "Saviore dell'Adamello Valle UR01",
+     "p": "BS",
+     "mm": 10.4
+    },
+    {
      "n": "Val Masino Merdarola",
      "p": "SO",
      "mm": 10.2
@@ -976,26 +981,21 @@
      "n": "Crema v.XI febbraio",
      "p": "CR",
      "mm": 10
-    },
-    {
-     "n": "Lanzada Campo Franscia RTU 120",
-     "p": "SO",
-     "mm": 9
     }
    ],
    "province": {
     "Sondrio": 1.3,
-    "Varese": 0.5,
+    "Varese": 0.6,
     "Lecco": 0.3,
-    "Lodi": 1.2,
-    "Brescia": 0.3,
+    "Lodi": 1.4,
+    "Brescia": 0.6,
     "Bergamo": 0.4,
-    "Cremona": 1.6,
-    "Pavia": 1,
+    "Cremona": 1.8,
+    "Pavia": 1.1,
     "Milano": 0.4,
     "Como": 0.3,
-    "Monza": 0.9,
-    "Mantova": 1.2
+    "Monza": 1,
+    "Mantova": 1.3
    },
    "zone": {
     "val-grigna": 0,
@@ -1014,14 +1014,14 @@
     "val-veddasca": 0
    },
    "record": {
-    "n": "Valdisotto Val Pola RTU 004/5",
-    "p": "SO",
-    "g": "2026-12-02",
-    "mm": 5.4,
-    "lat": 46.38355,
-    "lon": 10.3303
+    "n": "Saviore dell'Adamello Valle UR01",
+    "p": "BS",
+    "g": "2026-12-10",
+    "mm": 10.4,
+    "lat": 46.06848,
+    "lon": 10.4249
    }
   }
  ],
- "aggiornato": "2026-12-10"
+ "aggiornato": "2026-12-11"
 }

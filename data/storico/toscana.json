@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-09",
+ "fine": "2026-12-10",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -518,9 +518,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-09",
+   "al": "2026-12-10",
    "intero": false,
-   "giorni": 9,
+   "giorni": 10,
    "stimati": 0,
    "stazioni": 374,
    "media": 0.3,
@@ -531,14 +531,14 @@
    },
    "top": [
     {
-     "n": "Passo Radici",
-     "p": "LU",
+     "n": "Collesalvetti",
+     "p": "LI",
      "mm": 3.6
     },
     {
-     "n": "Collesalvetti",
-     "p": "LI",
-     "mm": 3.4
+     "n": "Passo Radici",
+     "p": "LU",
+     "mm": 3.6
     },
     {
      "n": "Siberia",
@@ -551,27 +551,27 @@
      "mm": 2.8
     },
     {
-     "n": "Calavorno",
-     "p": "LU",
-     "mm": 1.8
+     "n": "Capannoli",
+     "p": "PI",
+     "mm": 2
     }
    ],
    "province": {
-    "Carrara-Massa": 0.2,
+    "Carrara-Massa": 0.3,
     "Pisa": 0.5,
     "Arezzo": 0.4,
-    "Siena": 0.2,
+    "Siena": 0.3,
     "Firenze": 0.2,
     "Prato": 0,
     "Pistoia": 0.1,
     "Livorno": 0.5,
-    "Grosseto": 0.2,
-    "Lucca": 0.4
+    "Grosseto": 0.3,
+    "Lucca": 0.5
    },
    "zone": {
-    "val-di-magra": 0,
-    "lunigiana": 0.2,
-    "garfagnana": 0.4,
+    "val-di-magra": 0.1,
+    "lunigiana": 0.4,
+    "garfagnana": 0.5,
     "stretti-di-giaredo": 0.3,
     "mugello": 0.1,
     "casentino": 0.3,
@@ -580,12 +580,12 @@
     "val-d-orcia": 0,
     "valdinievole": 0,
     "alpe-di-poti": 0.2,
-    "colline-metallifere": 0.1,
+    "colline-metallifere": 0.2,
     "alpi-apuane": 0,
     "valdarno": 0.5,
     "media-valle-del-serchio": 0,
     "valdelsa": 0.2,
-    "candalla": 0.1,
+    "candalla": 0.2,
     "colline-metallifere-grossetane": 0.3,
     "monte-pisano": 0.1,
     "colline-livornesi": 0.6,
@@ -601,5 +601,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-10"
+ "aggiornato": "2026-12-11"
 }
