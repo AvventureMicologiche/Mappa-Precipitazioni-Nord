@@ -47,7 +47,7 @@ const { coppiaQuiz } = require('./lib-pagina-funghi.js');
 // della zona (non le citta' della regione) e il grafico coi 7 giorni previsti. Il codice nel browser e' lo stesso
 // della regione (lib-meteo-regione.js, con le opzioni di zona): una regola sola, un posto solo.
 const { METEO_CSS, meteoHtml, meteoClient } = require('./lib-meteo-regione.js');
-const { STRISCIA_CSS, strisciaScript } = require('./lib-striscia.js');
+const { STRISCIA_CSS, STRISCIA_ATTESA_CSS, strisciaScript } = require('./lib-striscia.js');
 const { senzaCommenti } = require('./lib-senza-commenti.js');   // i commenti restano qui, non nelle pagine (2/11/2026)
 const { TESTATA_CSS, testata } = require('./lib-testata.js');   // la testata del sito (28/10/2026)
 // il bottone lungo verso la pagina radar della regione, sotto «Previsioni» (20/11/2026, scheda 140): vedi bottoneRadar in
@@ -357,7 +357,7 @@ ${briciolaJson([['Mappa pluviometrica', `${SITO}/`], [nomeReg, `${SITO}/${casa.k
 .altre-zone{font-size:15px;line-height:1.9;color:#555;}
 .altre-zone a{color:var(--blu);}
 @media(max-width:420px){.tab{font-size:14px;}.tab td,.tab th{padding-left:3px;padding-right:3px;}}
-${METEO_CSS}${STRISCIA_CSS}
+${METEO_CSS}${STRISCIA_CSS}${STRISCIA_ATTESA_CSS}
 /* i paesi hanno nomi lunghi («Castelnuovo di Garfagnana»): a capo invece dei puntini, colonna un filo piu' larga */
 #meteo .mk-cr{grid-template-columns:1.45fr 1fr 1fr 1fr;}
 #meteo .mk-cr b{white-space:normal;overflow:visible;line-height:1.2;font-size:14.5px;}

@@ -55,7 +55,7 @@ const { numeriRegione } = require('./lib-numeri-regione.js');
 const { METEO_CSS, meteoHtml, meteoClient } = require('./lib-meteo-regione.js');   // la pagina anche meteo (19/10/2026)
 // 20/10/2026 (lib-striscia.js, sua scelta B): il bottone «Apri la mappa di ieri» diventa la mappa della pioggia di
 // IERI (<regione>-ieri.webp, dal giro delle anteprime), con la sua scritta su un'etichetta gialla all'85%
-const { STRISCIA_CSS, strisciaScript } = require('./lib-striscia.js');
+const { STRISCIA_CSS, STRISCIA_ATTESA_CSS, strisciaScript } = require('./lib-striscia.js');
 const { TESTATA_CSS, testata } = require('./lib-testata.js');   // la testata del sito (28/10/2026)
 // «Apri la mappa di ieri» con le scritte piu' grandi (suo, 20/10/2026), una riga anche a 360 px. Solo qui e non in
 // STILE_IERI, che usano anche le pagine «adesso» con testi diversi. Sta PRIMA di METEO_CSS perche' le zone piogge
@@ -812,7 +812,7 @@ ${briciolaJson(BRICIOLA)}
 ${STILE_BASE}
 ${STILE_NUOVO}
 ${STILE_IERI}
-${RILIEVO}${QUIZ_REGIONI[r.k] ? QUIZ_CSS : ''}${IERI_GRANDE}${METEO_CSS}${STRISCIA_CSS}${valli ? MZ.MV_CSS : ''}${BRIC_CSS}${TESTATA_CSS}${EVENTO_CSS}${RADAR_CSS}</style>
+${RILIEVO}${QUIZ_REGIONI[r.k] ? QUIZ_CSS : ''}${IERI_GRANDE}${METEO_CSS}${STRISCIA_CSS}${STRISCIA_ATTESA_CSS}${valli ? MZ.MV_CSS : ''}${BRIC_CSS}${TESTATA_CSS}${EVENTO_CSS}${RADAR_CSS}</style>
 </head>
 <body>
 ${testata({ sito: SITO, canale: CANALE, reg: r.k, ga: 'pagina-' + r.k, attiva: 'storico' })}

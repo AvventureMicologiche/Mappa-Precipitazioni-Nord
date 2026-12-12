@@ -1563,3 +1563,15 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
   `PROVA_TITOLO` (le altre 10 fanno da confronto): misura verso l'11/1/2027, poi si estende o si torna indietro.
 - Su main dopo la misura dello storico dell'11/12/2026 (scheda 154): i numeri di partenza regione per regione, base
   della prova del titolo, sono in `claudio\analisi-148-quinquies\misura-storico-11-12.md` (e nel `.json` accanto).
+
+## La cartina delle pagine piogge tiene già il suo spazio (12/12/2026, scheda 155)
+
+- **Cosa cambia.** Nelle pagine regione e zona piogge il bottone «Apri la mappa di ieri» dell'HTML diventava la cartina
+  solo con lo script in fondo alla pagina, e cartina e bottone giallo spingevano giù tutto il resto: CLS 0,03-0,045,
+  l'ultimo salto rimasto dall'analisi notturna dell'8/11. Ora il blocco del bottone nasce già alto quasi quanto loro:
+  CLS 0,000 su telefono e PC (Toscana e Mugello rigenerate in locale; una zona non rigenerata, per confronto, 0,04-0,05).
+- **Dove.** `STRISCIA_ATTESA_CSS` in `lib-striscia.js` (346 px sotto i 700, 488 sopra: 2-4 px MENO del vero, mai di
+  più), messa dopo `STRISCIA_CSS` da `genera-pagine-regione.js` e `genera-pagine-zona-piogge.js`.
+- ⚠️ **La trappola.** NON dentro `STRISCIA_CSS`: `stileDelModello` lo toglie dalle pagine modello cercandone il testo
+  identico, e cambiandolo il blocco uscirebbe doppio nelle pagine funghi. Se cambiano le altezze della cartina
+  (300 / 440) o il bottone giallo, i due numeri si rimisurano con `claudio\proposte-155\attrezzi\misura-striscia.js`.

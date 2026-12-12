@@ -80,6 +80,26 @@ div.mk-str.mk-grandi.mk-giallo a span{background:linear-gradient(180deg,rgba(249
   box-shadow:0 2px 0 rgba(160,106,8,.85),0 4px 10px rgba(0,0,0,.3);}
 `;
 
+/* ⚠️ LO SPAZIO DELLA CARTINA C'E' GIA' PRIMA CHE ARRIVI (12/12/2026, scheda 155). Nelle pagine piogge (regione e zona)
+   il bottone «Apri la mappa di ieri» dell'HTML diventa la cartina solo quando parte lo script in fondo alla pagina: al
+   telefono la pagina si disegnava una volta prima, poi cartina e bottone giallo spingevano giu' le quattro porte e
+   tutto il resto (CLS 0,03-0,045 → 0,000; misure e attrezzi nel banco, claudio/proposte-155). Il blocco del bottone
+   nasce alto quasi quanto quello che lo sostituisce (misurato 348-350 px sotto i 700 e 490 sopra: qui 2-4 px di MENO,
+   mai di piu', la regola della 128), col bottone in alto (align-content: senza, la riga si allunga e il bottone con
+   lei). Vale solo col bottone di ieri da solo, cioe' quando metti() lo trasforma: il blocco viene sostituito e la
+   regola smette da sola.
+   ⚠️ E' UNA COSTANTE A PARTE, NON DENTRO STRISCIA_CSS: stileDelModello (lib-pagina-funghi.js) toglie STRISCIA_CSS dalle
+   pagine modello cercandone il testo identico, e cambiandolo il blocco uscirebbe doppio in paesi, zone, indice funghi e
+   mappa forestale finche' il modello non si rigenera. Questa la mettono da se' solo i due generatori delle pagine
+   piogge (genera-pagine-regione.js, genera-pagine-zona-piogge.js), DOPO STRISCIA_CSS.
+   ⚠️ Se cambiano le altezze della cartina (300 / 440 in STRISCIA_CSS) o il bottone giallo, cambiano anche questi due
+   numeri: si rimisurano con claudio/proposte-155/attrezzi/misura-striscia.js. */
+const STRISCIA_ATTESA_CSS = `
+/* lo spazio della cartina prima che arrivi (lib-striscia.js, 12/12/2026) */
+#verdetto .capo-btns:has(>a.ieri-btn:only-child){min-height:346px;align-content:flex-start;}
+@media(min-width:700px){#verdetto .capo-btns:has(>a.ieri-btn:only-child){min-height:488px;}}
+`;
+
 function strisciaMappa(OPZ) {
   // OPZ: reg, tipo ('punto' | 'zona' | 'regione'), lat, lon, ga (prefisso degli eventi), boschi (testo del riquadro)
   var LOCALE = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
@@ -227,4 +247,4 @@ function strisciaMappa(OPZ) {
 // lo script da mettere in fondo alla pagina, gia' chiamato coi suoi valori
 const strisciaScript = opz => `<script>\n(${strisciaMappa.toString()})(${JSON.stringify(opz)});\n</script>`;
 
-module.exports = { STRISCIA_CSS, strisciaMappa, strisciaScript };
+module.exports = { STRISCIA_CSS, STRISCIA_ATTESA_CSS, strisciaMappa, strisciaScript };

@@ -199,6 +199,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - Una pagina per mese dello storico d'Italia (7/12, 152): 12 in vista, poi l'anno
 - La pagina del video di ogni mese, /italia/storico/<mese>/video/ (7/12, 152): Google indicizza solo lì il video
 - Lo storico rifatto: le mappe dei mesi, il calendario, la prova del titolo (4/12, 148): su main dopo la misura dell'11/12
+- La cartina delle pagine piogge tiene già il suo spazio (12/12, 155): niente salto all'apertura
 
 ### `CLAUDE-previsioni.md`: le previsioni meteo
 
