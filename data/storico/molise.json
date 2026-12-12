@@ -2,7 +2,7 @@
  "regione": "molise",
  "nome": "Molise",
  "frontiera": "2026-07-19",
- "fine": "2026-12-10",
+ "fine": "2026-12-11",
  "zone": [],
  "mesi": [
   {
@@ -390,42 +390,42 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-10",
+   "al": "2026-12-11",
    "intero": false,
-   "giorni": 10,
+   "giorni": 11,
    "stimati": 0,
    "stazioni": 21,
-   "media": 4.6,
-   "giorniPioggia": 1,
+   "media": 9.1,
+   "giorniPioggia": 2,
    "giornoPiovoso": {
-    "g": "2026-12-01",
-    "mm": 1.5
+    "g": "2026-12-11",
+    "mm": 4.5
    },
    "top": [
     {
      "n": "Capracotta",
      "p": null,
-     "mm": 45
+     "mm": 47.2
     },
     {
-     "n": "Campochiaro Quirino",
+     "n": "Roccamandolfi",
      "p": null,
-     "mm": 6.2
-    },
-    {
-     "n": "Trivento PLUVIO",
-     "p": null,
-     "mm": 6.2
+     "mm": 20.2
     },
     {
      "n": "Campochiaro",
      "p": null,
-     "mm": 5.6
+     "mm": 13.8
     },
     {
-     "n": "Lucito Biferno",
+     "n": "Campochiaro Quirino",
      "p": null,
-     "mm": 5.2
+     "mm": 13.2
+    },
+    {
+     "n": "Colli al Volturno",
+     "p": null,
+     "mm": 10.2
     }
    ],
    "province": null,
@@ -478,9 +478,13 @@
     [
      10,
      0.1
+    ],
+    [
+     11,
+     4.5
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-11"
+ "aggiornato": "2026-12-12"
 }

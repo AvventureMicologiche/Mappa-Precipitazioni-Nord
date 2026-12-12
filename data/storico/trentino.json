@@ -2,7 +2,7 @@
  "regione": "trentino",
  "nome": "Trentino",
  "frontiera": "2026-05-16",
- "fine": "2026-12-10",
+ "fine": "2026-12-11",
  "zone": [
   {
    "slug": "valle-del-chiese",
@@ -568,27 +568,32 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-10",
+   "al": "2026-12-11",
    "intero": false,
-   "giorni": 10,
+   "giorni": 11,
    "stimati": 0,
    "stazioni": 106,
-   "media": 0.1,
+   "media": 0.2,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-02",
-    "mm": 0
+    "g": "2026-12-11",
+    "mm": 0.1
    },
    "top": [
     {
      "n": "Pergine Valsugana",
      "p": null,
-     "mm": 2.6
+     "mm": 6
     },
     {
      "n": "Marmolada (Sas Del Mul)",
      "p": null,
-     "mm": 1.4
+     "mm": 2.6
+    },
+    {
+     "n": "Vermiglio (Capanna Presena)",
+     "p": null,
+     "mm": 2.2
     },
     {
      "n": "Passo Brocon",
@@ -596,14 +601,9 @@
      "mm": 1.4
     },
     {
-     "n": "Vermiglio (Capanna Presena)",
+     "n": "Canazei (Ciampac)",
      "p": null,
-     "mm": 1.4
-    },
-    {
-     "n": "Val Genova (Malga Caret)",
-     "p": null,
-     "mm": 0.8
+     "mm": 1
     }
    ],
    "province": null,
@@ -616,12 +616,12 @@
     "valle-dei-laghi": 0
    },
    "record": {
-    "n": "Passo Brocon",
+    "n": "Pergine Valsugana",
     "p": null,
-    "g": "2026-12-02",
-    "mm": 1.4,
-    "lat": 46.116677,
-    "lon": 11.663267
+    "g": "2026-12-11",
+    "mm": 3.4,
+    "lat": 46.06188027,
+    "lon": 11.24426731
    },
    "giorniMm": [
     [
@@ -663,9 +663,13 @@
     [
      10,
      0
+    ],
+    [
+     11,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-11"
+ "aggiornato": "2026-12-12"
 }

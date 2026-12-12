@@ -2,7 +2,7 @@
  "regione": "sardegna",
  "nome": "Sardegna",
  "frontiera": "2026-07-19",
- "fine": "2026-12-10",
+ "fine": "2026-12-11",
  "zone": [],
  "mesi": [
   {
@@ -390,53 +390,53 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-10",
+   "al": "2026-12-11",
    "intero": false,
-   "giorni": 10,
+   "giorni": 11,
    "stimati": 0,
    "stazioni": 92,
-   "media": 1.7,
-   "giorniPioggia": 0,
+   "media": 6,
+   "giorniPioggia": 1,
    "giornoPiovoso": {
-    "g": "2026-12-10",
-    "mm": 0.5
+    "g": "2026-12-11",
+    "mm": 4.3
    },
    "top": [
     {
-     "n": "Siniscola",
+     "n": "Serpeddi' Meteo",
      "p": null,
-     "mm": 12.2
+     "mm": 24.6
     },
     {
      "n": "San Michele",
      "p": null,
-     "mm": 6.4
+     "mm": 20.2
+    },
+    {
+     "n": "Tempio",
+     "p": null,
+     "mm": 18.2
+    },
+    {
+     "n": "Monte Santa Vittoria",
+     "p": null,
+     "mm": 17.6
     },
     {
      "n": "Is Cannoneris",
      "p": null,
-     "mm": 5.6
-    },
-    {
-     "n": "Orosei",
-     "p": null,
-     "mm": 5.4
-    },
-    {
-     "n": "San Priamo",
-     "p": null,
-     "mm": 5.4
+     "mm": 16.6
     }
    ],
    "province": null,
    "zone": {},
    "record": {
-    "n": "Siniscola",
+    "n": "Serpeddi' Meteo",
     "p": null,
-    "g": "2026-12-01",
-    "mm": 11,
-    "lat": 40.5694,
-    "lon": 9.6975
+    "g": "2026-12-11",
+    "mm": 24,
+    "lat": 39.3581,
+    "lon": 9.3006
    },
    "giorniMm": [
     [
@@ -478,9 +478,13 @@
     [
      10,
      0.5
+    ],
+    [
+     11,
+     4.3
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-11"
+ "aggiornato": "2026-12-12"
 }

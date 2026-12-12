@@ -2,7 +2,7 @@
  "regione": "campania",
  "nome": "Campania",
  "frontiera": "2026-07-19",
- "fine": "2026-12-10",
+ "fine": "2026-12-11",
  "zone": [
   {
    "slug": "monti-lattari",
@@ -432,58 +432,58 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-10",
+   "al": "2026-12-11",
    "intero": false,
-   "giorni": 10,
+   "giorni": 11,
    "stimati": 0,
    "stazioni": 175,
-   "media": 1.8,
-   "giorniPioggia": 0,
+   "media": 18.2,
+   "giorniPioggia": 1,
    "giornoPiovoso": {
-    "g": "2026-12-09",
-    "mm": 0.5
+    "g": "2026-12-11",
+    "mm": 16.5
    },
    "top": [
     {
-     "n": "Bagnoli Irpino",
+     "n": "Campora",
      "p": null,
-     "mm": 12.8
+     "mm": 64.6
+    },
+    {
+     "n": "Senerchia",
+     "p": null,
+     "mm": 49.1
+    },
+    {
+     "n": "Gioi Cilento",
+     "p": null,
+     "mm": 47.1
+    },
+    {
+     "n": "Casaletto Spartano-Melette Sorge",
+     "p": null,
+     "mm": 45.8
     },
     {
      "n": "S.Mauro la Bruca",
      "p": null,
-     "mm": 10.3
-    },
-    {
-     "n": "Ceraso-Isca Vivaio Forestale",
-     "p": null,
-     "mm": 9.6
-    },
-    {
-     "n": "Torchiara",
-     "p": null,
-     "mm": 9.3
-    },
-    {
-     "n": "S.Bartolomeo METEO",
-     "p": null,
-     "mm": 8.4
+     "mm": 45.6
     }
    ],
    "province": null,
    "zone": {
-    "monti-lattari": 1,
-    "cilento": 5.6,
-    "valle-caudina": 1,
-    "monti-del-partenio": 1.3
+    "monti-lattari": 16.7,
+    "cilento": 41.2,
+    "valle-caudina": 33.3,
+    "monti-del-partenio": 31.3
    },
    "record": {
-    "n": "Bagnoli Irpino",
+    "n": "Campora",
     "p": null,
-    "g": "2026-12-01",
-    "mm": 12.4,
-    "lat": 40.8306,
-    "lon": 15.0722
+    "g": "2026-12-11",
+    "mm": 59.8,
+    "lat": 40.2939,
+    "lon": 15.3051
    },
    "giorniMm": [
     [
@@ -525,9 +525,13 @@
     [
      10,
      0.5
+    ],
+    [
+     11,
+     16.5
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-11"
+ "aggiornato": "2026-12-12"
 }

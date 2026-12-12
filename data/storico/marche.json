@@ -2,7 +2,7 @@
  "regione": "marche",
  "nome": "Marche",
  "frontiera": "2026-07-13",
- "fine": "2026-12-10",
+ "fine": "2026-12-11",
  "zone": [
   {
    "slug": "montefeltro",
@@ -423,57 +423,57 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-10",
+   "al": "2026-12-11",
    "intero": false,
-   "giorni": 10,
+   "giorni": 11,
    "stimati": 0,
    "stazioni": 110,
-   "media": 0.4,
+   "media": 1,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-03",
-    "mm": 0.1
+    "g": "2026-12-11",
+    "mm": 0.7
    },
    "top": [
     {
-     "n": "Endesa",
+     "n": "Sorti",
      "p": null,
-     "mm": 1.6
-    },
-    {
-     "n": "Sefro",
-     "p": null,
-     "mm": 1.4
-    },
-    {
-     "n": "Capodacqua",
-     "p": null,
-     "mm": 1.3
+     "mm": 4.7
     },
     {
      "n": "Monte Prata",
      "p": null,
-     "mm": 1.2
+     "mm": 4.5
     },
     {
-     "n": "Sant Angelo in Vado",
+     "n": "Serravalle di Chienti",
      "p": null,
-     "mm": 1.2
+     "mm": 4.5
+    },
+    {
+     "n": "Monte Bove Sud",
+     "p": null,
+     "mm": 4.1
+    },
+    {
+     "n": "Ussita",
+     "p": null,
+     "mm": 4
     }
    ],
    "province": null,
    "zone": {
-    "montefeltro": 0.3,
-    "val-di-bove": 0.8,
-    "monti-sibillini": 0.6
+    "montefeltro": 0.7,
+    "val-di-bove": 2,
+    "monti-sibillini": 2.7
    },
    "record": {
-    "n": "Pintura di Bolognola",
+    "n": "Serravalle di Chienti",
     "p": null,
-    "g": "2026-12-02",
-    "mm": 1,
-    "lat": 42.9911,
-    "lon": 13.2392
+    "g": "2026-12-11",
+    "mm": 4.2,
+    "lat": 43.0306,
+    "lon": 12.9175
    },
    "giorniMm": [
     [
@@ -515,9 +515,13 @@
     [
      10,
      0
+    ],
+    [
+     11,
+     0.7
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-11"
+ "aggiornato": "2026-12-12"
 }

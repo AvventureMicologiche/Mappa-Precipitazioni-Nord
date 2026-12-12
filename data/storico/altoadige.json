@@ -2,7 +2,7 @@
  "regione": "altoadige",
  "nome": "Alto Adige",
  "frontiera": "2026-05-22",
- "fine": "2026-12-10",
+ "fine": "2026-12-11",
  "zone": [
   {
    "slug": "monte-di-mezzo",
@@ -524,56 +524,56 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-10",
+   "al": "2026-12-11",
    "intero": false,
-   "giorni": 10,
+   "giorni": 11,
    "stimati": 0,
    "stazioni": 58,
-   "media": 1,
-   "giorniPioggia": 0,
+   "media": 3.1,
+   "giorniPioggia": 1,
    "giornoPiovoso": {
-    "g": "2026-12-10",
-    "mm": 0.8
+    "g": "2026-12-11",
+    "mm": 2.2
    },
    "top": [
     {
+     "n": "Fleres",
+     "p": null,
+     "mm": 20.8
+    },
+    {
      "n": "Vallelunga Grub",
      "p": null,
-     "mm": 10
+     "mm": 19.4
     },
     {
      "n": "Riva di Tures",
      "p": null,
-     "mm": 9.5
+     "mm": 16.8
     },
     {
      "n": "Predoi",
      "p": null,
-     "mm": 7.3
-    },
-    {
-     "n": "S. Valentino alla Muta",
-     "p": null,
-     "mm": 5
+     "mm": 15
     },
     {
      "n": "Plan",
      "p": null,
-     "mm": 2.9
+     "mm": 13.9
     }
    ],
    "province": null,
    "zone": {
     "monte-di-mezzo": 0.7,
-    "val-di-tires": 0
+    "val-di-tires": 0.1
    },
    "record": {
-    "n": "Vallelunga Grub",
+    "n": "Fleres",
     "p": null,
-    "g": "2026-12-10",
-    "mm": 8.7,
-    "lat": 46.836547,
-    "lon": 10.633002
+    "g": "2026-12-11",
+    "mm": 18,
+    "lat": 46.955726,
+    "lon": 11.379306
    },
    "giorniMm": [
     [
@@ -615,9 +615,13 @@
     [
      10,
      0.8
+    ],
+    [
+     11,
+     2.2
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-11"
+ "aggiornato": "2026-12-12"
 }

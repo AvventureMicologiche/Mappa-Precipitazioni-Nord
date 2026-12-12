@@ -2,7 +2,7 @@
  "regione": "sicilia",
  "nome": "Sicilia",
  "frontiera": "2026-07-19",
- "fine": "2026-12-10",
+ "fine": "2026-12-11",
  "zone": [
   {
    "slug": "valle-del-fitalia",
@@ -414,13 +414,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-10",
+   "al": "2026-12-11",
    "intero": false,
-   "giorni": 10,
+   "giorni": 11,
    "stimati": 0,
-   "stazioni": 418,
-   "media": 9.6,
-   "giorniPioggia": 4,
+   "stazioni": 416,
+   "media": 12,
+   "giorniPioggia": 5,
    "giornoPiovoso": {
     "g": "2026-12-01",
     "mm": 3.8
@@ -439,7 +439,7 @@
     {
      "n": "Albareseda",
      "p": null,
-     "mm": 104.4
+     "mm": 104.6
     },
     {
      "n": "Siracusa SIAS",
@@ -454,8 +454,8 @@
    ],
    "province": null,
    "zone": {
-    "valle-del-fitalia": 11.3,
-    "nebrodi": 10
+    "valle-del-fitalia": 11.9,
+    "nebrodi": 10.1
    },
    "record": {
     "n": "Solarino",
@@ -505,9 +505,13 @@
     [
      10,
      1.2
+    ],
+    [
+     11,
+     2.5
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-11"
+ "aggiornato": "2026-12-12"
 }

@@ -2,7 +2,7 @@
  "regione": "liguria",
  "nome": "Liguria",
  "frontiera": "2026-05-15",
- "fine": "2026-12-10",
+ "fine": "2026-12-11",
  "zone": [
   {
    "slug": "valle-dei-campassi",
@@ -634,66 +634,66 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-10",
+   "al": "2026-12-11",
    "intero": false,
-   "giorni": 10,
+   "giorni": 11,
    "stimati": 0,
    "stazioni": 173,
-   "media": 0.3,
+   "media": 0.9,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-10",
-    "mm": 0.1
+    "g": "2026-12-11",
+    "mm": 0.5
    },
    "top": [
     {
      "n": "S. Margherita Vara",
      "p": null,
-     "mm": 3
+     "mm": 4.8
     },
     {
-     "n": "Brugnato",
+     "n": "Ricco' del Golfo",
      "p": null,
-     "mm": 2.4
+     "mm": 4.2
     },
     {
-     "n": "La Spezia - Fabiano",
+     "n": "Cuccarello",
      "p": null,
-     "mm": 2.4
+     "mm": 4
+    },
+    {
+     "n": "La Foce - Mte Viseggi",
+     "p": null,
+     "mm": 3.8
     },
     {
      "n": "Padivarma",
      "p": null,
-     "mm": 2.2
-    },
-    {
-     "n": "Monte Settepani",
-     "p": null,
-     "mm": 2
+     "mm": 3.6
     }
    ],
    "province": null,
    "zone": {
-    "valle-dei-campassi": 0,
+    "valle-dei-campassi": 0.2,
     "val-bormida": 0.5,
     "val-varenna": 0.3,
     "val-neva": 0.3,
     "terra-brigasca": 0,
-    "riviera-di-levante": 0,
-    "val-bisagno": 0,
-    "val-cichero": 0.1,
-    "val-di-vara": 0,
-    "val-d-aveto": 0.4,
+    "riviera-di-levante": 1.7,
+    "val-bisagno": 0.7,
+    "val-cichero": 1.1,
+    "val-di-vara": 2.2,
+    "val-d-aveto": 1.1,
     "val-varatella": 0.4,
     "val-roia": 0.3
    },
    "record": {
-    "n": "Monte Settepani",
+    "n": "Cuccarello",
     "p": null,
-    "g": "2026-12-02",
-    "mm": 1.4,
-    "lat": 44.244,
-    "lon": 8.1958
+    "g": "2026-12-11",
+    "mm": 3.6,
+    "lat": 44.3497,
+    "lon": 9.6991
    },
    "giorniMm": [
     [
@@ -735,9 +735,13 @@
     [
      10,
      0.1
+    ],
+    [
+     11,
+     0.5
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-11"
+ "aggiornato": "2026-12-12"
 }

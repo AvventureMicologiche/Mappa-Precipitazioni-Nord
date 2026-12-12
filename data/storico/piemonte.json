@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-10",
+ "fine": "2026-12-11",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -675,12 +675,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-10",
+   "al": "2026-12-11",
    "intero": false,
-   "giorni": 10,
+   "giorni": 11,
    "stimati": 0,
    "stazioni": 280,
-   "media": 1.1,
+   "media": 1.2,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-10",
@@ -690,7 +690,7 @@
     {
      "n": "COLLE BERCIA",
      "p": "Torino",
-     "mm": 24
+     "mm": 24.4
     },
     {
      "n": "FORMAZZA",
@@ -700,7 +700,7 @@
     {
      "n": "ALPE VEGLIA",
      "p": "Verbano-Cusio-Ossola",
-     "mm": 18.4
+     "mm": 20.6
     },
     {
      "n": "VINADIO S. BERNOLFO",
@@ -708,16 +708,16 @@
      "mm": 16.2
     },
     {
-     "n": "BARDONECCHIA PIAN DEL SOLE",
-     "p": "Torino",
-     "mm": 10.8
+     "n": "VARZO",
+     "p": "Verbano-Cusio-Ossola",
+     "mm": 13.6
     }
    ],
    "province": {
     "Cuneo": 1.2,
-    "Torino": 1.1,
+    "Torino": 1.2,
     "Vercelli": 0.6,
-    "Verbano-Cusio-Ossola": 2.3,
+    "Verbano-Cusio-Ossola": 2.7,
     "Alessandria": 0.3,
     "Asti": 0.3,
     "Novara": 0.5,
@@ -731,9 +731,9 @@
     "val-borbera": 0.4,
     "valle-po": 0.1,
     "val-mastallone": 0,
-    "val-loana": 0.1,
+    "val-loana": 0.2,
     "valle-germanasca": 1,
-    "val-clarea": 0
+    "val-clarea": 0.1
    },
    "record": {
     "n": "ALPE VEGLIA",
@@ -783,9 +783,13 @@
     [
      10,
      0.2
+    ],
+    [
+     11,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-11"
+ "aggiornato": "2026-12-12"
 }

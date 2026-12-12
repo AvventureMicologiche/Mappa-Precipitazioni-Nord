@@ -2,7 +2,7 @@
  "regione": "puglia",
  "nome": "Puglia",
  "frontiera": "2026-07-19",
- "fine": "2026-12-10",
+ "fine": "2026-12-11",
  "zone": [],
  "mesi": [
   {
@@ -390,13 +390,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-10",
+   "al": "2026-12-11",
    "intero": false,
-   "giorni": 10,
+   "giorni": 11,
    "stimati": 0,
    "stazioni": 131,
-   "media": 3.8,
-   "giorniPioggia": 1,
+   "media": 4.9,
+   "giorniPioggia": 2,
    "giornoPiovoso": {
     "g": "2026-12-01",
     "mm": 2.6
@@ -410,22 +410,22 @@
     {
      "n": "Minervino di Lecce",
      "p": null,
-     "mm": 20
+     "mm": 20.2
     },
     {
-     "n": "Sannicandro Garganico",
+     "n": "Bosco Umbra",
      "p": null,
-     "mm": 16
+     "mm": 19.4
     },
     {
      "n": "Carpino",
      "p": null,
-     "mm": 15.8
+     "mm": 18.8
     },
     {
-     "n": "Cagnano Varano",
+     "n": "Sannicandro Garganico",
      "p": null,
-     "mm": 14.6
+     "mm": 18
     }
    ],
    "province": null,
@@ -478,9 +478,13 @@
     [
      10,
      0
+    ],
+    [
+     11,
+     1.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-11"
+ "aggiornato": "2026-12-12"
 }

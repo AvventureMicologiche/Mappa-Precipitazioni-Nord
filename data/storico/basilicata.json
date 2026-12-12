@@ -2,7 +2,7 @@
  "regione": "basilicata",
  "nome": "Basilicata",
  "frontiera": "2026-07-19",
- "fine": "2026-12-10",
+ "fine": "2026-12-11",
  "zone": [],
  "mesi": [
   {
@@ -390,53 +390,53 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-10",
+   "al": "2026-12-11",
    "intero": false,
-   "giorni": 10,
+   "giorni": 11,
    "stimati": 0,
    "stazioni": 60,
-   "media": 5.4,
-   "giorniPioggia": 1,
+   "media": 9.6,
+   "giorniPioggia": 2,
    "giornoPiovoso": {
-    "g": "2026-12-01",
-    "mm": 3.1
+    "g": "2026-12-11",
+    "mm": 4.2
    },
    "top": [
     {
-     "n": "Maratea",
-     "p": null,
-     "mm": 24.5
-    },
-    {
      "n": "Castrocucco",
      "p": null,
-     "mm": 18.6
+     "mm": 55.7
     },
     {
-     "n": "Abriola a Sellata Pierfaone",
+     "n": "Maratea",
      "p": null,
-     "mm": 15.2
+     "mm": 52
     },
     {
-     "n": "M.te Vulture",
+     "n": "Lagonegro",
      "p": null,
-     "mm": 14.2
+     "mm": 41.9
     },
     {
-     "n": "Tricarico",
+     "n": "Castelsaraceno",
      "p": null,
-     "mm": 10.8
+     "mm": 22.4
+    },
+    {
+     "n": "Pescopagano",
+     "p": null,
+     "mm": 21.8
     }
    ],
    "province": null,
    "zone": {},
    "record": {
-    "n": "Maratea",
+    "n": "Lagonegro",
     "p": null,
-    "g": "2026-12-09",
-    "mm": 23.3,
-    "lat": 39.9798,
-    "lon": 15.717
+    "g": "2026-12-11",
+    "mm": 39.9,
+    "lat": 40.1344,
+    "lon": 15.7622
    },
    "giorniMm": [
     [
@@ -478,9 +478,13 @@
     [
      10,
      0.3
+    ],
+    [
+     11,
+     4.2
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-11"
+ "aggiornato": "2026-12-12"
 }

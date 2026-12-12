@@ -2,7 +2,7 @@
  "regione": "calabria",
  "nome": "Calabria",
  "frontiera": "2026-07-19",
- "fine": "2026-12-10",
+ "fine": "2026-12-11",
  "zone": [
   {
    "slug": "serre-calabresi",
@@ -414,56 +414,56 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-10",
+   "al": "2026-12-11",
    "intero": false,
-   "giorni": 10,
+   "giorni": 11,
    "stimati": 0,
    "stazioni": 138,
-   "media": 4.6,
-   "giorniPioggia": 2,
+   "media": 12.3,
+   "giorniPioggia": 3,
    "giornoPiovoso": {
-    "g": "2026-12-01",
-    "mm": 1.3
+    "g": "2026-12-11",
+    "mm": 7.8
    },
    "top": [
     {
      "n": "Longobucco",
      "p": null,
-     "mm": 58.2
+     "mm": 60.2
+    },
+    {
+     "n": "Belvedere Marittimo",
+     "p": null,
+     "mm": 45.4
+    },
+    {
+     "n": "Papasidero",
+     "p": null,
+     "mm": 43.6
     },
     {
      "n": "Cropalati",
      "p": null,
-     "mm": 41.8
+     "mm": 42
     },
     {
-     "n": "Acri",
+     "n": "Tortora",
      "p": null,
-     "mm": 24.8
-    },
-    {
-     "n": "Cecita",
-     "p": null,
-     "mm": 24.2
-    },
-    {
-     "n": "Savelli",
-     "p": null,
-     "mm": 21.2
+     "mm": 36
     }
    ],
    "province": null,
    "zone": {
-    "serre-calabresi": 0.6,
-    "sila-grande": 8.9
+    "serre-calabresi": 17,
+    "sila-grande": 15.4
    },
    "record": {
-    "n": "Longobucco",
+    "n": "Papasidero",
     "p": null,
-    "g": "2026-12-01",
-    "mm": 33.4,
-    "lat": 39.4497,
-    "lon": 16.6142
+    "g": "2026-12-11",
+    "mm": 35.6,
+    "lat": 39.8711,
+    "lon": 15.9058
    },
    "giorniMm": [
     [
@@ -505,9 +505,13 @@
     [
      10,
      1.2
+    ],
+    [
+     11,
+     7.8
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-11"
+ "aggiornato": "2026-12-12"
 }

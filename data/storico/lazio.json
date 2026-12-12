@@ -2,7 +2,7 @@
  "regione": "lazio",
  "nome": "Lazio",
  "frontiera": "2026-07-06",
- "fine": "2026-12-10",
+ "fine": "2026-12-11",
  "zone": [
   {
    "slug": "piana-del-cavaliere",
@@ -459,61 +459,61 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-10",
+   "al": "2026-12-11",
    "intero": false,
-   "giorni": 10,
+   "giorni": 11,
    "stimati": 0,
    "stazioni": 207,
-   "media": 1.2,
-   "giorniPioggia": 0,
+   "media": 9.5,
+   "giorniPioggia": 1,
    "giornoPiovoso": {
-    "g": "2026-12-09",
-    "mm": 0.6
+    "g": "2026-12-11",
+    "mm": 8.3
    },
    "top": [
     {
+     "n": "Spigno Saturnia",
+     "p": null,
+     "mm": 45.7
+    },
+    {
      "n": "Amatrice",
      "p": null,
-     "mm": 33.7
+     "mm": 37
     },
     {
-     "n": "Monte Terminillo",
+     "n": "SS.Cosma e Damiano",
      "p": null,
-     "mm": 5.2
+     "mm": 34.6
     },
     {
-     "n": "Brusciano",
+     "n": "S.Vito Romano",
      "p": null,
-     "mm": 4.8
+     "mm": 25.2
     },
     {
-     "n": "Rocca Santo Stefano",
+     "n": "Giuliano di Roma",
      "p": null,
-     "mm": 4.4
-    },
-    {
-     "n": "Salto a San Martino",
-     "p": null,
-     "mm": 4.4
+     "mm": 24.9
     }
    ],
    "province": null,
    "zone": {
-    "piana-del-cavaliere": 2.6,
-    "monti-prenestini": 3.4,
-    "sabina": 2.3,
-    "vallonina": 1.2,
-    "monti-cantari": 1.4,
-    "monti-reatini": 2.8,
-    "monti-sabini": 3.1
+    "piana-del-cavaliere": 15.6,
+    "monti-prenestini": 16.5,
+    "sabina": 10.5,
+    "vallonina": 8.2,
+    "monti-cantari": 14.7,
+    "monti-reatini": 11.9,
+    "monti-sabini": 12.3
    },
    "record": {
-    "n": "Amatrice",
+    "n": "Spigno Saturnia",
     "p": null,
-    "g": "2026-12-07",
-    "mm": 6.5,
-    "lat": 42.6296,
-    "lon": 13.2946
+    "g": "2026-12-11",
+    "mm": 45.5,
+    "lat": 41.305,
+    "lon": 13.7286
    },
    "giorniMm": [
     [
@@ -555,9 +555,13 @@
     [
      10,
      0.3
+    ],
+    [
+     11,
+     8.3
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-11"
+ "aggiornato": "2026-12-12"
 }
