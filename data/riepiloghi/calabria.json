@@ -1,125 +1,126 @@
 {
  "regione": "calabria",
- "generato": "2026-12-12T01:57:41.441Z",
+ "generato": "2026-12-12T04:15:45.583Z",
  "periodi": {
   "1": {
-   "media": 1.2,
+   "media": 7.8,
    "giorni": 1,
-   "stazioni": 138,
-   "primo": "2026-12-10",
-   "ultimo": "2026-12-10",
+   "stazioni": 139,
+   "primo": "2026-12-11",
+   "ultimo": "2026-12-11",
    "top": [
     {
-     "n": "Scilla - Villaggio del Pino",
-     "mm": 9.4
+     "n": "Papasidero",
+     "mm": 35.6
     },
     {
-     "n": "Cetraro Superiore",
-     "mm": 7.6
+     "n": "Cassari",
+     "mm": 28
     },
     {
-     "n": "Paola",
-     "mm": 7.2
+     "n": "Mormanno",
+     "mm": 28
     },
     {
-     "n": "Bagnara Calabra",
-     "mm": 7
+     "n": "Tortora",
+     "mm": 27.8
     },
     {
-     "n": "Monte Scrisi",
-     "mm": 6.8
+     "n": "Cenadi - Serralta",
+     "mm": 27.4
     }
    ]
   },
   "7": {
-   "media": 3.1,
+   "media": 10.7,
    "giorni": 7,
    "stazioni": 138,
-   "primo": "2026-12-04",
-   "ultimo": "2026-12-10",
+   "primo": "2026-12-05",
+   "ultimo": "2026-12-11",
    "top": [
     {
-     "n": "Longobucco",
-     "mm": 24.8
-    },
-    {
      "n": "Belvedere Marittimo",
-     "mm": 20.4
+     "mm": 45.4
     },
     {
-     "n": "Paola",
-     "mm": 16.4
+     "n": "Papasidero",
+     "mm": 43.6
     },
     {
-     "n": "Cropalati",
-     "mm": 14.8
+     "n": "Tortora",
+     "mm": 36
     },
     {
-     "n": "Cetraro Superiore",
-     "mm": 13.8
+     "n": "Mormanno",
+     "mm": 35.4
+    },
+    {
+     "n": "Montalto Uffugo",
+     "mm": 32.4
     }
    ]
   },
   "20": {
-   "media": 41.5,
+   "media": 48.7,
    "giorni": 20,
    "stazioni": 139,
-   "primo": "2026-11-21",
-   "ultimo": "2026-12-10",
+   "primo": "2026-11-22",
+   "ultimo": "2026-12-11",
    "top": [
     {
      "n": "Montalto Uffugo",
-     "mm": 127.2
+     "mm": 146.2
     },
     {
-     "n": "San Sosti",
-     "mm": 99.4
+     "n": "Papasidero",
+     "mm": 120.4
     },
     {
      "n": "Mormanno",
-     "mm": 98.6
+     "mm": 119
     },
     {
-     "n": "Punta Stilo",
-     "mm": 92
+     "n": "San Sosti",
+     "mm": 118.2
     },
     {
-     "n": "Longobucco",
-     "mm": 89
+     "n": "Laino Borgo",
+     "mm": 104.2
     }
    ]
   },
   "30": {
-   "media": 57,
+   "media": 64.8,
    "giorni": 30,
    "stazioni": 139,
-   "primo": "2026-11-11",
-   "ultimo": "2026-12-10",
+   "primo": "2026-11-12",
+   "ultimo": "2026-12-11",
    "top": [
     {
      "n": "Mormanno",
-     "mm": 248.4
+     "mm": 276.4
     },
     {
      "n": "Laino Borgo",
-     "mm": 241.4
+     "mm": 265.2
     },
     {
      "n": "Papasidero",
-     "mm": 197.4
+     "mm": 233
     },
     {
      "n": "San Sosti",
-     "mm": 193.6
+     "mm": 215.2
     },
     {
      "n": "Montalto Uffugo",
-     "mm": 190.4
+     "mm": 214.2
     }
    ]
   }
  },
  "serie": [
+  7.8,
   1.2,
   0.8,
   0.1,
@@ -148,18 +149,17 @@
   5.7,
   1.9,
   1,
-  1.2,
-  0
+  1.2
  ],
- "serieDa": "2026-12-10",
+ "serieDa": "2026-12-11",
  "zone": [
   {
    "s": "serre-calabresi",
    "n": "Serre calabresi",
-   "ultimo": "2026-12-10",
-   "m1": 0.3,
-   "m7": 0.6,
-   "m30": 44.8,
+   "ultimo": "2026-12-11",
+   "m1": 16.4,
+   "m7": 16.9,
+   "m30": 61.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "sila-grande",
    "n": "Sila Grande",
-   "ultimo": "2026-12-10",
-   "m1": 0.8,
-   "m7": 6.4,
-   "m30": 78.4,
+   "ultimo": "2026-12-11",
+   "m1": 6.5,
+   "m7": 12.9,
+   "m30": 84.8,
    "p1": true,
    "p7": true,
    "p30": true

@@ -1,125 +1,126 @@
 {
  "regione": "campania",
- "generato": "2026-12-12T01:57:41.440Z",
+ "generato": "2026-12-12T04:15:45.583Z",
  "periodi": {
   "1": {
-   "media": 0.5,
+   "media": 16.5,
    "giorni": 1,
    "stazioni": 175,
-   "primo": "2026-12-10",
-   "ultimo": "2026-12-10",
+   "primo": "2026-12-11",
+   "ultimo": "2026-12-11",
    "top": [
     {
-     "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 4
+     "n": "Campora",
+     "mm": 59.8
     },
     {
-     "n": "Persano Sele",
-     "mm": 4
+     "n": "Senerchia",
+     "mm": 45.9
     },
     {
-     "n": "Capri",
-     "mm": 3.7
+     "n": "Caiazzo",
+     "mm": 41.3
     },
     {
-     "n": "Capaccio",
-     "mm": 3.2
+     "n": "Casaletto Spartano-Melette Sorge",
+     "mm": 40.8
     },
     {
-     "n": "Postiglione METEO",
-     "mm": 3.2
+     "n": "Gioi Cilento",
+     "mm": 39.9
     }
    ]
   },
   "7": {
-   "media": 1.2,
+   "media": 17.5,
    "giorni": 7,
-   "stazioni": 175,
-   "primo": "2026-12-04",
-   "ultimo": "2026-12-10",
+   "stazioni": 176,
+   "primo": "2026-12-05",
+   "ultimo": "2026-12-11",
    "top": [
     {
-     "n": "S.Mauro la Bruca",
-     "mm": 10.3
-    },
-    {
-     "n": "Ceraso-Isca Vivaio Forestale",
-     "mm": 9.4
-    },
-    {
-     "n": "Torchiara",
-     "mm": 9.3
+     "n": "Campora",
+     "mm": 64.6
     },
     {
      "n": "Gioi Cilento",
-     "mm": 7.2
+     "mm": 47.1
     },
     {
-     "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 7
+     "n": "Senerchia",
+     "mm": 46.1
+    },
+    {
+     "n": "S.Mauro la Bruca",
+     "mm": 45.6
+    },
+    {
+     "n": "Casaletto Spartano-Melette Sorge",
+     "mm": 44.8
     }
    ]
   },
   "20": {
-   "media": 88.3,
+   "media": 103.8,
    "giorni": 20,
    "stazioni": 175,
-   "primo": "2026-11-21",
-   "ultimo": "2026-12-10",
+   "primo": "2026-11-22",
+   "ultimo": "2026-12-11",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 285
-    },
-    {
-     "n": "Ponte Camerelle",
-     "mm": 198.6
-    },
-    {
-     "n": "Solofra",
-     "mm": 188
+     "mm": 288.9
     },
     {
      "n": "Cusano Mutri",
-     "mm": 183.3
+     "mm": 211.5
     },
     {
-     "n": "Tramonti",
-     "mm": 182.4
+     "n": "Ponte Camerelle",
+     "mm": 207
+    },
+    {
+     "n": "Solofra",
+     "mm": 203.8
+    },
+    {
+     "n": "Mercogliano",
+     "mm": 202.7
     }
    ]
   },
   "30": {
-   "media": 176.8,
+   "media": 190.6,
    "giorni": 30,
-   "stazioni": 175,
-   "primo": "2026-11-11",
-   "ultimo": "2026-12-10",
+   "stazioni": 176,
+   "primo": "2026-11-12",
+   "ultimo": "2026-12-11",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 537.5
+     "mm": 555.7
     },
     {
      "n": "Tramonti",
-     "mm": 435.8
+     "mm": 453.4
     },
     {
      "n": "Cusano Mutri",
-     "mm": 424.1
+     "mm": 452.1
     },
     {
      "n": "Cava Casa Riceri",
-     "mm": 396.7
+     "mm": 410.2
     },
     {
-     "n": "Bagnoli Irpino",
-     "mm": 383.5
+     "n": "Castiglione del Genovesi",
+     "mm": 401.8
     }
    ]
   }
  },
  "serie": [
+  16.5,
   0.5,
   0.5,
   0,
@@ -148,18 +149,17 @@
   29.1,
   2.1,
   19,
-  6.1,
-  2.1
+  6.1
  ],
- "serieDa": "2026-12-10",
+ "serieDa": "2026-12-11",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-10",
-   "m1": 0.2,
-   "m7": 1,
-   "m30": 198.6,
+   "ultimo": "2026-12-11",
+   "m1": 19.6,
+   "m7": 16.7,
+   "m30": 210.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-10",
-   "m1": 2.3,
-   "m7": 5.6,
-   "m30": 205.9,
+   "ultimo": "2026-12-11",
+   "m1": 35.6,
+   "m7": 41.1,
+   "m30": 241.5,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,22 +178,22 @@
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-10",
-   "m1": 0,
-   "m7": 0,
-   "m30": 167.6,
-   "p1": false,
-   "p7": false,
+   "ultimo": "2026-12-11",
+   "m1": 32.3,
+   "m7": 32.3,
+   "m30": 199.9,
+   "p1": true,
+   "p7": true,
    "p30": true
   },
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-10",
-   "m1": 0,
-   "m7": 0.1,
-   "m30": 300.5,
-   "p1": false,
+   "ultimo": "2026-12-11",
+   "m1": 30,
+   "m7": 30.1,
+   "m30": 330.6,
+   "p1": true,
    "p7": true,
    "p30": true
   }
