@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-11",
+ "fine": "2026-12-12",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -640,9 +640,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-11",
+   "al": "2026-12-12",
    "intero": false,
-   "giorni": 11,
+   "giorni": 12,
    "stimati": 0,
    "stazioni": 374,
    "media": 1.7,
@@ -665,12 +665,12 @@
     {
      "n": "Donoratico",
      "p": "LI",
-     "mm": 10.7
+     "mm": 10.9
     },
     {
      "n": "S. Vincenzo",
      "p": "LI",
-     "mm": 8.2
+     "mm": 8.4
     },
     {
      "n": "Bibbona",
@@ -680,38 +680,38 @@
    ],
    "province": {
     "Carrara-Massa": 1.3,
-    "Pisa": 1.6,
-    "Arezzo": 3.2,
-    "Siena": 2.4,
+    "Pisa": 1.7,
+    "Arezzo": 3.3,
+    "Siena": 2.5,
     "Firenze": 1.4,
-    "Prato": 0,
+    "Prato": 0.1,
     "Pistoia": 0.2,
     "Livorno": 2.6,
     "Grosseto": 2.4,
     "Lucca": 0.7
    },
    "zone": {
-    "val-di-magra": 0.7,
+    "val-di-magra": 0.8,
     "lunigiana": 1.9,
     "garfagnana": 0.9,
-    "stretti-di-giaredo": 2,
-    "mugello": 0.7,
+    "stretti-di-giaredo": 2.1,
+    "mugello": 0.8,
     "casentino": 3.2,
     "calvana": 0.1,
     "val-di-luce": 0.3,
     "val-d-orcia": 3,
     "valdinievole": 0,
     "alpe-di-poti": 2.5,
-    "colline-metallifere": 3.3,
+    "colline-metallifere": 3.4,
     "alpi-apuane": 0.3,
     "valdarno": 5.1,
     "media-valle-del-serchio": 0,
     "valdelsa": 3.6,
-    "candalla": 0.5,
-    "colline-metallifere-grossetane": 4.2,
+    "candalla": 0.6,
+    "colline-metallifere-grossetane": 4.3,
     "monte-pisano": 0.3,
-    "colline-livornesi": 0.9,
-    "val-di-merse": 2.1
+    "colline-livornesi": 1,
+    "val-di-merse": 2.4
    },
    "record": {
     "n": "Roccalbegna",
@@ -765,9 +765,13 @@
     [
      11,
      1.3
+    ],
+    [
+     12,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-12"
+ "aggiornato": "2026-12-13"
 }

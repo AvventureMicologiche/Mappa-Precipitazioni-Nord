@@ -2,7 +2,7 @@
  "regione": "emilia",
  "nome": "Emilia-Romagna",
  "frontiera": "2026-05-03",
- "fine": "2026-12-11",
+ "fine": "2026-12-12",
  "zone": [
   {
    "slug": "valle-del-carlone",
@@ -579,12 +579,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-11",
+   "al": "2026-12-12",
    "intero": false,
-   "giorni": 11,
+   "giorni": 12,
    "stimati": 0,
    "stazioni": 297,
-   "media": 0.5,
+   "media": 0.6,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-11",
@@ -621,7 +621,7 @@
    "zone": {
     "valle-del-carlone": 0.4,
     "alta-val-d-enza": 2.8,
-    "val-trebbia": 0.9,
+    "val-trebbia": 1,
     "val-nure": 0.2,
     "val-di-taro": 0,
     "romagna-toscana": 0.5,
@@ -679,9 +679,13 @@
     [
      11,
      0.1
+    ],
+    [
+     12,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-12"
+ "aggiornato": "2026-12-13"
 }

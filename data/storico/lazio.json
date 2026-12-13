@@ -2,7 +2,7 @@
  "regione": "lazio",
  "nome": "Lazio",
  "frontiera": "2026-07-06",
- "fine": "2026-12-11",
+ "fine": "2026-12-12",
  "zone": [
   {
    "slug": "piana-del-cavaliere",
@@ -459,12 +459,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-11",
+   "al": "2026-12-12",
    "intero": false,
-   "giorni": 11,
+   "giorni": 12,
    "stimati": 0,
    "stazioni": 207,
-   "media": 9.5,
+   "media": 9.6,
    "giorniPioggia": 1,
    "giornoPiovoso": {
     "g": "2026-12-11",
@@ -479,7 +479,7 @@
     {
      "n": "Amatrice",
      "p": null,
-     "mm": 37
+     "mm": 41.5
     },
     {
      "n": "SS.Cosma e Damiano",
@@ -494,7 +494,7 @@
     {
      "n": "Giuliano di Roma",
      "p": null,
-     "mm": 24.9
+     "mm": 25.1
     }
    ],
    "province": null,
@@ -502,10 +502,10 @@
     "piana-del-cavaliere": 15.6,
     "monti-prenestini": 16.5,
     "sabina": 10.5,
-    "vallonina": 8.2,
+    "vallonina": 8.4,
     "monti-cantari": 14.7,
-    "monti-reatini": 11.9,
-    "monti-sabini": 12.3
+    "monti-reatini": 12,
+    "monti-sabini": 12.4
    },
    "record": {
     "n": "Spigno Saturnia",
@@ -559,9 +559,13 @@
     [
      11,
      8.3
+    ],
+    [
+     12,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-12"
+ "aggiornato": "2026-12-13"
 }

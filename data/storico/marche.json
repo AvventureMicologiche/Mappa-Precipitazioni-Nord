@@ -2,7 +2,7 @@
  "regione": "marche",
  "nome": "Marche",
  "frontiera": "2026-07-13",
- "fine": "2026-12-11",
+ "fine": "2026-12-12",
  "zone": [
   {
    "slug": "montefeltro",
@@ -423,57 +423,57 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-11",
+   "al": "2026-12-12",
    "intero": false,
-   "giorni": 11,
+   "giorni": 12,
    "stimati": 0,
-   "stazioni": 110,
-   "media": 1,
-   "giorniPioggia": 0,
+   "stazioni": 102,
+   "media": 2.1,
+   "giorniPioggia": 1,
    "giornoPiovoso": {
-    "g": "2026-12-11",
-    "mm": 0.7
+    "g": "2026-12-12",
+    "mm": 1.1
    },
    "top": [
     {
-     "n": "Sorti",
+     "n": "Rotella",
      "p": null,
-     "mm": 4.7
+     "mm": 12.8
     },
     {
-     "n": "Monte Prata",
+     "n": "Arquata del Tronto",
      "p": null,
-     "mm": 4.5
+     "mm": 8.9
     },
     {
-     "n": "Serravalle di Chienti",
+     "n": "Tesino",
      "p": null,
-     "mm": 4.5
+     "mm": 7.6
     },
     {
-     "n": "Monte Bove Sud",
+     "n": "Force",
      "p": null,
-     "mm": 4.1
+     "mm": 7.4
     },
     {
-     "n": "Ussita",
+     "n": "Montemonaco",
      "p": null,
-     "mm": 4
+     "mm": 7.3
     }
    ],
    "province": null,
    "zone": {
     "montefeltro": 0.7,
-    "val-di-bove": 2,
-    "monti-sibillini": 2.7
+    "val-di-bove": 3.1,
+    "monti-sibillini": 6.5
    },
    "record": {
-    "n": "Serravalle di Chienti",
+    "n": "Rotella",
     "p": null,
-    "g": "2026-12-11",
-    "mm": 4.2,
-    "lat": 43.0306,
-    "lon": 12.9175
+    "g": "2026-12-12",
+    "mm": 10,
+    "lat": 42.9542,
+    "lon": 13.5686
    },
    "giorniMm": [
     [
@@ -519,9 +519,13 @@
     [
      11,
      0.7
+    ],
+    [
+     12,
+     1.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-12"
+ "aggiornato": "2026-12-13"
 }

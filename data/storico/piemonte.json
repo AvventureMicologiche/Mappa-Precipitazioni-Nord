@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-11",
+ "fine": "2026-12-12",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -675,9 +675,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-11",
+   "al": "2026-12-12",
    "intero": false,
-   "giorni": 11,
+   "giorni": 12,
    "stimati": 0,
    "stazioni": 280,
    "media": 1.2,
@@ -719,8 +719,8 @@
     "Vercelli": 0.6,
     "Verbano-Cusio-Ossola": 2.7,
     "Alessandria": 0.3,
-    "Asti": 0.3,
-    "Novara": 0.5,
+    "Asti": 0.4,
+    "Novara": 0.6,
     "Biella": 0.7
    },
    "zone": {
@@ -787,9 +787,13 @@
     [
      11,
      0.1
+    ],
+    [
+     12,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-12"
+ "aggiornato": "2026-12-13"
 }

@@ -2,7 +2,7 @@
  "regione": "calabria",
  "nome": "Calabria",
  "frontiera": "2026-07-19",
- "fine": "2026-12-11",
+ "fine": "2026-12-12",
  "zone": [
   {
    "slug": "serre-calabresi",
@@ -414,13 +414,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-11",
+   "al": "2026-12-12",
    "intero": false,
-   "giorni": 11,
+   "giorni": 12,
    "stimati": 0,
    "stazioni": 138,
-   "media": 12.3,
-   "giorniPioggia": 3,
+   "media": 18.8,
+   "giorniPioggia": 4,
    "giornoPiovoso": {
     "g": "2026-12-11",
     "mm": 7.8
@@ -429,41 +429,41 @@
     {
      "n": "Longobucco",
      "p": null,
-     "mm": 60.2
+     "mm": 65.2
     },
     {
-     "n": "Belvedere Marittimo",
+     "n": "Feroleto",
      "p": null,
-     "mm": 45.4
+     "mm": 63.4
     },
     {
-     "n": "Papasidero",
+     "n": "Polistena",
      "p": null,
-     "mm": 43.6
+     "mm": 56.4
     },
     {
-     "n": "Cropalati",
+     "n": "Rizziconi",
      "p": null,
-     "mm": 42
+     "mm": 56.2
     },
     {
-     "n": "Tortora",
+     "n": "Giffone",
      "p": null,
-     "mm": 36
+     "mm": 55
     }
    ],
    "province": null,
    "zone": {
-    "serre-calabresi": 17,
-    "sila-grande": 15.4
+    "serre-calabresi": 34.8,
+    "sila-grande": 18.7
    },
    "record": {
-    "n": "Papasidero",
+    "n": "Gioia Tauro SS18",
     "p": null,
-    "g": "2026-12-11",
-    "mm": 35.6,
-    "lat": 39.8711,
-    "lon": 15.9058
+    "g": "2026-12-12",
+    "mm": 39.4,
+    "lat": 38.4308,
+    "lon": 15.9072
    },
    "giorniMm": [
     [
@@ -509,9 +509,13 @@
     [
      11,
      7.8
+    ],
+    [
+     12,
+     6.5
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-12"
+ "aggiornato": "2026-12-13"
 }

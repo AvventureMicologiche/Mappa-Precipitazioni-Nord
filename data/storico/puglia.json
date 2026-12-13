@@ -2,7 +2,7 @@
  "regione": "puglia",
  "nome": "Puglia",
  "frontiera": "2026-07-19",
- "fine": "2026-12-11",
+ "fine": "2026-12-12",
  "zone": [],
  "mesi": [
   {
@@ -390,53 +390,53 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-11",
+   "al": "2026-12-12",
    "intero": false,
-   "giorni": 11,
+   "giorni": 12,
    "stimati": 0,
    "stazioni": 131,
-   "media": 4.9,
-   "giorniPioggia": 2,
+   "media": 8.8,
+   "giorniPioggia": 3,
    "giornoPiovoso": {
-    "g": "2026-12-01",
-    "mm": 2.6
+    "g": "2026-12-12",
+    "mm": 3.9
    },
    "top": [
     {
-     "n": "Otranto",
+     "n": "Carpino",
      "p": null,
-     "mm": 30
-    },
-    {
-     "n": "Minervino di Lecce",
-     "p": null,
-     "mm": 20.2
+     "mm": 47.8
     },
     {
      "n": "Bosco Umbra",
      "p": null,
-     "mm": 19.4
+     "mm": 39
     },
     {
-     "n": "Carpino",
+     "n": "Cagnano Varano",
      "p": null,
-     "mm": 18.8
+     "mm": 35.9
     },
     {
-     "n": "Sannicandro Garganico",
+     "n": "S.Giovanni Rotondo",
      "p": null,
-     "mm": 18
+     "mm": 34.2
+    },
+    {
+     "n": "Vico del Gargano",
+     "p": null,
+     "mm": 33.2
     }
    ],
    "province": null,
    "zone": {},
    "record": {
-    "n": "Otranto",
+    "n": "Carpino",
     "p": null,
-    "g": "2026-12-01",
-    "mm": 20.8,
-    "lat": 40.1198,
-    "lon": 18.4762
+    "g": "2026-12-12",
+    "mm": 29,
+    "lat": 41.8447,
+    "lon": 15.8553
    },
    "giorniMm": [
     [
@@ -482,9 +482,13 @@
     [
      11,
      1.1
+    ],
+    [
+     12,
+     3.9
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-12"
+ "aggiornato": "2026-12-13"
 }

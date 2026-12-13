@@ -2,7 +2,7 @@
  "regione": "liguria",
  "nome": "Liguria",
  "frontiera": "2026-05-15",
- "fine": "2026-12-11",
+ "fine": "2026-12-12",
  "zone": [
   {
    "slug": "valle-dei-campassi",
@@ -634,9 +634,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-11",
+   "al": "2026-12-12",
    "intero": false,
-   "giorni": 11,
+   "giorni": 12,
    "stimati": 0,
    "stazioni": 173,
    "media": 0.9,
@@ -649,12 +649,12 @@
     {
      "n": "S. Margherita Vara",
      "p": null,
-     "mm": 4.8
+     "mm": 5.2
     },
     {
      "n": "Ricco' del Golfo",
      "p": null,
-     "mm": 4.2
+     "mm": 4.6
     },
     {
      "n": "Cuccarello",
@@ -669,13 +669,13 @@
     {
      "n": "Padivarma",
      "p": null,
-     "mm": 3.6
+     "mm": 3.8
     }
    ],
    "province": null,
    "zone": {
     "valle-dei-campassi": 0.2,
-    "val-bormida": 0.5,
+    "val-bormida": 0.6,
     "val-varenna": 0.3,
     "val-neva": 0.3,
     "terra-brigasca": 0,
@@ -739,9 +739,13 @@
     [
      11,
      0.5
+    ],
+    [
+     12,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-12"
+ "aggiornato": "2026-12-13"
 }
