@@ -1,54 +1,54 @@
 {
  "regione": "campania",
- "generato": "2026-12-13T01:08:06.774Z",
+ "generato": "2026-12-13T04:15:44.111Z",
  "periodi": {
   "1": {
-   "media": 16.5,
+   "media": 0.2,
    "giorni": 1,
-   "stazioni": 175,
-   "primo": "2026-12-11",
-   "ultimo": "2026-12-11",
+   "stazioni": 176,
+   "primo": "2026-12-12",
+   "ultimo": "2026-12-12",
    "top": [
     {
-     "n": "Campora",
-     "mm": 59.8
+     "n": "Castelfranco in Miscano",
+     "mm": 3
     },
     {
-     "n": "Senerchia",
-     "mm": 45.9
+     "n": "Colle Sannita",
+     "mm": 2.4
     },
     {
-     "n": "Caiazzo",
-     "mm": 41.3
+     "n": "Ofanto a Monticchio",
+     "mm": 1.8
     },
     {
-     "n": "Casaletto Spartano-Melette Sorge",
-     "mm": 40.8
+     "n": "S.Bartolomeo METEO",
+     "mm": 1.6
     },
     {
-     "n": "Gioi Cilento",
-     "mm": 39.9
+     "n": "Diga Osento",
+     "mm": 1.4
     }
    ]
   },
   "7": {
-   "media": 17.5,
+   "media": 17.7,
    "giorni": 7,
    "stazioni": 176,
-   "primo": "2026-12-05",
-   "ultimo": "2026-12-11",
+   "primo": "2026-12-06",
+   "ultimo": "2026-12-12",
    "top": [
     {
      "n": "Campora",
-     "mm": 64.6
+     "mm": 64.8
     },
     {
      "n": "Gioi Cilento",
-     "mm": 47.1
+     "mm": 47.3
     },
     {
      "n": "Senerchia",
-     "mm": 46.1
+     "mm": 46.7
     },
     {
      "n": "S.Mauro la Bruca",
@@ -56,70 +56,71 @@
     },
     {
      "n": "Casaletto Spartano-Melette Sorge",
-     "mm": 44.8
+     "mm": 45
     }
    ]
   },
   "20": {
-   "media": 103.8,
+   "media": 100.3,
    "giorni": 20,
    "stazioni": 175,
-   "primo": "2026-11-22",
-   "ultimo": "2026-12-11",
+   "primo": "2026-11-23",
+   "ultimo": "2026-12-12",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 288.9
+     "mm": 287.7
     },
     {
      "n": "Cusano Mutri",
-     "mm": 211.5
-    },
-    {
-     "n": "Ponte Camerelle",
-     "mm": 207
+     "mm": 202.9
     },
     {
      "n": "Solofra",
-     "mm": 203.8
+     "mm": 200
     },
     {
      "n": "Mercogliano",
-     "mm": 202.7
+     "mm": 199.9
+    },
+    {
+     "n": "Ponte Camerelle",
+     "mm": 193.7
     }
    ]
   },
   "30": {
-   "media": 190.6,
+   "media": 184.8,
    "giorni": 30,
    "stazioni": 176,
-   "primo": "2026-11-12",
-   "ultimo": "2026-12-11",
+   "primo": "2026-11-13",
+   "ultimo": "2026-12-12",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 555.7
+     "mm": 548.1
     },
     {
      "n": "Tramonti",
-     "mm": 453.4
+     "mm": 447.8
     },
     {
      "n": "Cusano Mutri",
-     "mm": 452.1
+     "mm": 413
     },
     {
      "n": "Cava Casa Riceri",
-     "mm": 410.2
+     "mm": 403.8
     },
     {
      "n": "Castiglione del Genovesi",
-     "mm": 401.8
+     "mm": 395.8
     }
    ]
   }
  },
  "serie": [
+  0.2,
   16.5,
   0.5,
   0.5,
@@ -148,18 +149,17 @@
   17,
   29.1,
   2.1,
-  19,
-  6.1
+  19
  ],
- "serieDa": "2026-12-11",
+ "serieDa": "2026-12-12",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-11",
-   "m1": 19.6,
+   "ultimo": "2026-12-12",
+   "m1": 0,
    "m7": 16.7,
-   "m30": 210.6,
+   "m30": 205.3,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-11",
-   "m1": 35.6,
-   "m7": 41.1,
-   "m30": 241.5,
+   "ultimo": "2026-12-12",
+   "m1": 0.2,
+   "m7": 41.3,
+   "m30": 227.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,22 +178,22 @@
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-11",
-   "m1": 32.3,
+   "ultimo": "2026-12-12",
+   "m1": 0,
    "m7": 32.3,
-   "m30": 199.9,
-   "p1": true,
+   "m30": 195,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-11",
-   "m1": 30,
-   "m7": 30.1,
-   "m30": 330.6,
-   "p1": true,
+   "ultimo": "2026-12-12",
+   "m1": 0,
+   "m7": 30,
+   "m30": 321.6,
+   "p1": false,
    "p7": true,
    "p30": true
   }

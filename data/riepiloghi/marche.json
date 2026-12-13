@@ -1,125 +1,126 @@
 {
  "regione": "marche",
- "generato": "2026-12-13T01:08:06.774Z",
+ "generato": "2026-12-13T04:15:44.111Z",
  "periodi": {
   "1": {
-   "media": 0.7,
+   "media": 1.1,
    "giorni": 1,
-   "stazioni": 100,
-   "primo": "2026-12-11",
-   "ultimo": "2026-12-11",
+   "stazioni": 101,
+   "primo": "2026-12-12",
+   "ultimo": "2026-12-12",
    "top": [
     {
-     "n": "Serravalle di Chienti",
-     "mm": 4.2
+     "n": "Rotella",
+     "mm": 10
     },
     {
-     "n": "Sorti",
-     "mm": 4.1
+     "n": "Force",
+     "mm": 6
     },
     {
-     "n": "Monte Bove Sud",
-     "mm": 3.7
+     "n": "Montemonaco",
+     "mm": 5.3
+    },
+    {
+     "n": "Illice",
+     "mm": 5.2
     },
     {
      "n": "Arquata del Tronto",
-     "mm": 3.6
-    },
-    {
-     "n": "Monte Petrano",
-     "mm": 3.4
+     "mm": 5
     }
    ]
   },
   "7": {
-   "media": 0.8,
+   "media": 1.8,
    "giorni": 7,
    "stazioni": 110,
-   "primo": "2026-12-05",
-   "ultimo": "2026-12-11",
+   "primo": "2026-12-06",
+   "ultimo": "2026-12-12",
    "top": [
     {
-     "n": "Monte Prata",
-     "mm": 4.5
+     "n": "Rotella",
+     "mm": 12.6
     },
     {
-     "n": "Sorti",
-     "mm": 4.5
+     "n": "Arquata del Tronto",
+     "mm": 8.8
     },
     {
-     "n": "Serravalle di Chienti",
-     "mm": 4.3
+     "n": "Force",
+     "mm": 7.4
     },
     {
-     "n": "Monte Bove Sud",
-     "mm": 4.1
+     "n": "Tesino",
+     "mm": 7.4
     },
     {
-     "n": "Ussita",
-     "mm": 4
+     "n": "Montemonaco",
+     "mm": 7.2
     }
    ]
   },
   "20": {
-   "media": 45.2,
+   "media": 38.4,
    "giorni": 20,
    "stazioni": 111,
-   "primo": "2026-11-22",
-   "ultimo": "2026-12-11",
+   "primo": "2026-11-23",
+   "ultimo": "2026-12-12",
    "top": [
     {
      "n": "Campodiegoli",
-     "mm": 112.2
-    },
-    {
-     "n": "Spindoli",
-     "mm": 105.4
-    },
-    {
-     "n": "Fonte Avellana",
-     "mm": 98.6
+     "mm": 103.5
     },
     {
      "n": "Esanatoglia2",
-     "mm": 93.2
+     "mm": 82.2
+    },
+    {
+     "n": "Spindoli",
+     "mm": 80
     },
     {
      "n": "Fabriano Centro",
-     "mm": 84.4
+     "mm": 77
+    },
+    {
+     "n": "Fonte Avellana",
+     "mm": 74.8
     }
    ]
   },
   "30": {
-   "media": 128,
+   "media": 111.8,
    "giorni": 30,
    "stazioni": 111,
-   "primo": "2026-11-12",
-   "ultimo": "2026-12-11",
+   "primo": "2026-11-13",
+   "ultimo": "2026-12-12",
    "top": [
     {
      "n": "Fonte Avellana",
-     "mm": 342.6
+     "mm": 271.2
     },
     {
      "n": "Montecavallo",
-     "mm": 289.4
+     "mm": 269
     },
     {
      "n": "Spindoli",
-     "mm": 282.3
-    },
-    {
-     "n": "Monte Petrano",
-     "mm": 268.3
+     "mm": 259.7
     },
     {
      "n": "Sorti",
-     "mm": 268
+     "mm": 245.5
+    },
+    {
+     "n": "Serravalle di Chienti",
+     "mm": 230.7
     }
    ]
   }
  },
  "serie": [
+  1.1,
   0.7,
   0,
   0,
@@ -148,29 +149,28 @@
   7.7,
   5,
   1.1,
-  35,
-  17.5
+  35
  ],
- "serieDa": "2026-12-11",
+ "serieDa": "2026-12-12",
  "zone": [
   {
    "s": "montefeltro",
    "n": "Montefeltro",
-   "ultimo": "2026-12-11",
-   "m1": 0.3,
-   "m7": 0.5,
-   "m30": 118.5,
-   "p1": true,
+   "ultimo": "2026-12-12",
+   "m1": 0,
+   "m7": 0.4,
+   "m30": 88.2,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-di-bove",
    "n": "Val di Bove",
-   "ultimo": "2026-12-11",
-   "m1": 1.6,
-   "m7": 1.8,
-   "m30": 206.3,
+   "ultimo": "2026-12-12",
+   "m1": 1.5,
+   "m7": 2.7,
+   "m30": 187.4,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "monti-sibillini",
    "n": "Monti Sibillini",
-   "ultimo": "2026-12-11",
-   "m1": 2.1,
-   "m7": 2.7,
-   "m30": 120.5,
+   "ultimo": "2026-12-12",
+   "m1": 3.7,
+   "m7": 6.4,
+   "m30": 118,
    "p1": true,
    "p7": true,
    "p30": true
