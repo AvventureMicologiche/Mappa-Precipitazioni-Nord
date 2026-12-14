@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-12",
+ "fine": "2026-12-13",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -640,12 +640,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-12",
+   "al": "2026-12-13",
    "intero": false,
-   "giorni": 12,
+   "giorni": 13,
    "stimati": 0,
    "stazioni": 374,
-   "media": 1.7,
+   "media": 2.2,
    "giorniPioggia": 1,
    "giornoPiovoso": {
     "g": "2026-12-11",
@@ -655,12 +655,12 @@
     {
      "n": "Trappola",
      "p": "AR",
-     "mm": 12.4
+     "mm": 12.6
     },
     {
      "n": "Roccalbegna",
      "p": "GR",
-     "mm": 11.4
+     "mm": 12
     },
     {
      "n": "Donoratico",
@@ -668,50 +668,50 @@
      "mm": 10.9
     },
     {
-     "n": "S. Vincenzo",
-     "p": "LI",
-     "mm": 8.4
+     "n": "Sorano Meteo",
+     "p": "GR",
+     "mm": 9.2
     },
     {
-     "n": "Bibbona",
+     "n": "S. Vincenzo",
      "p": "LI",
-     "mm": 8
+     "mm": 8.6
     }
    ],
    "province": {
-    "Carrara-Massa": 1.3,
+    "Carrara-Massa": 2.1,
     "Pisa": 1.7,
-    "Arezzo": 3.3,
-    "Siena": 2.5,
+    "Arezzo": 3.7,
+    "Siena": 3,
     "Firenze": 1.4,
     "Prato": 0.1,
-    "Pistoia": 0.2,
-    "Livorno": 2.6,
-    "Grosseto": 2.4,
-    "Lucca": 0.7
+    "Pistoia": 0.3,
+    "Livorno": 2.9,
+    "Grosseto": 3.2,
+    "Lucca": 1.9
    },
    "zone": {
-    "val-di-magra": 0.8,
-    "lunigiana": 1.9,
-    "garfagnana": 0.9,
-    "stretti-di-giaredo": 2.1,
+    "val-di-magra": 0.9,
+    "lunigiana": 2.7,
+    "garfagnana": 1.6,
+    "stretti-di-giaredo": 2.2,
     "mugello": 0.8,
-    "casentino": 3.2,
+    "casentino": 3.3,
     "calvana": 0.1,
-    "val-di-luce": 0.3,
-    "val-d-orcia": 3,
-    "valdinievole": 0,
-    "alpe-di-poti": 2.5,
-    "colline-metallifere": 3.4,
-    "alpi-apuane": 0.3,
-    "valdarno": 5.1,
-    "media-valle-del-serchio": 0,
+    "val-di-luce": 0.6,
+    "val-d-orcia": 4,
+    "valdinievole": 0.1,
+    "alpe-di-poti": 3.5,
+    "colline-metallifere": 3.5,
+    "alpi-apuane": 3.6,
+    "valdarno": 5.3,
+    "media-valle-del-serchio": 0.8,
     "valdelsa": 3.6,
-    "candalla": 0.6,
-    "colline-metallifere-grossetane": 4.3,
+    "candalla": 3.9,
+    "colline-metallifere-grossetane": 6.3,
     "monte-pisano": 0.3,
     "colline-livornesi": 1,
-    "val-di-merse": 2.4
+    "val-di-merse": 2.8
    },
    "record": {
     "n": "Roccalbegna",
@@ -769,9 +769,13 @@
     [
      12,
      0
+    ],
+    [
+     13,
+     0.5
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-13"
+ "aggiornato": "2026-12-14"
 }

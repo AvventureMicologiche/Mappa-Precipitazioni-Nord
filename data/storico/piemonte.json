@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-12",
+ "fine": "2026-12-13",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -675,11 +675,11 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-12",
+   "al": "2026-12-13",
    "intero": false,
-   "giorni": 12,
+   "giorni": 13,
    "stimati": 0,
-   "stazioni": 280,
+   "stazioni": 281,
    "media": 1.2,
    "giorniPioggia": 0,
    "giornoPiovoso": {
@@ -688,6 +688,11 @@
    },
    "top": [
     {
+     "n": "ALPE VEGLIA",
+     "p": "Verbano-Cusio-Ossola",
+     "mm": 29
+    },
+    {
      "n": "COLLE BERCIA",
      "p": "Torino",
      "mm": 24.4
@@ -695,12 +700,7 @@
     {
      "n": "FORMAZZA",
      "p": "Verbano-Cusio-Ossola",
-     "mm": 22.2
-    },
-    {
-     "n": "ALPE VEGLIA",
-     "p": "Verbano-Cusio-Ossola",
-     "mm": 20.6
+     "mm": 22.4
     },
     {
      "n": "VINADIO S. BERNOLFO",
@@ -710,14 +710,14 @@
     {
      "n": "VARZO",
      "p": "Verbano-Cusio-Ossola",
-     "mm": 13.6
+     "mm": 14
     }
    ],
    "province": {
     "Cuneo": 1.2,
     "Torino": 1.2,
     "Vercelli": 0.6,
-    "Verbano-Cusio-Ossola": 2.7,
+    "Verbano-Cusio-Ossola": 3,
     "Alessandria": 0.3,
     "Asti": 0.4,
     "Novara": 0.6,
@@ -791,9 +791,13 @@
     [
      12,
      0
+    ],
+    [
+     13,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-13"
+ "aggiornato": "2026-12-14"
 }

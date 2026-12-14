@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-12-12",
+ "fine": "2026-12-13",
  "zone": [
   {
    "slug": "val-grigna",
@@ -1067,9 +1067,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-12",
+   "al": "2026-12-13",
    "intero": false,
-   "giorni": 12,
+   "giorni": 13,
    "stimati": 0,
    "stazioni": 252,
    "media": 1,
@@ -1082,7 +1082,7 @@
     {
      "n": "Valdisotto Val Pola RTU 004/5",
      "p": "SO",
-     "mm": 15.6
+     "mm": 16.4
     },
     {
      "n": "Gerola Alta Pescegallo",
@@ -1109,15 +1109,15 @@
     "Sondrio": 1.9,
     "Varese": 0.6,
     "Lecco": 0.4,
-    "Lodi": 1.7,
+    "Lodi": 1.8,
     "Brescia": 0.7,
-    "Bergamo": 0.4,
-    "Cremona": 1.9,
+    "Bergamo": 0.5,
+    "Cremona": 2,
     "Pavia": 1.3,
-    "Milano": 0.4,
+    "Milano": 0.5,
     "Como": 0.3,
-    "Monza": 1.1,
-    "Mantova": 1.4
+    "Monza": 1.2,
+    "Mantova": 1.5
    },
    "zone": {
     "val-grigna": 0,
@@ -1191,9 +1191,13 @@
     [
      12,
      0
+    ],
+    [
+     13,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-13"
+ "aggiornato": "2026-12-14"
 }
