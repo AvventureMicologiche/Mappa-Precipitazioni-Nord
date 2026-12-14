@@ -1,38 +1,38 @@
 {
  "regione": "piemonte",
- "generato": "2026-12-14T00:50:55.947Z",
+ "generato": "2026-12-14T04:15:41.352Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
    "stazioni": 281,
-   "primo": "2026-12-12",
-   "ultimo": "2026-12-12",
+   "primo": "2026-12-13",
+   "ultimo": "2026-12-13",
    "top": [
     {
-     "n": "Acqui Terme (Alessandria)",
-     "nb": "Acqui Terme",
-     "mm": 0.2
+     "n": "Alpe Veglia (Verbano-Cusio-Ossola)",
+     "nb": "Alpe Veglia",
+     "mm": 8.4
     },
     {
-     "n": "Asti Tanaro (Asti)",
-     "nb": "Asti Tanaro",
-     "mm": 0.2
+     "n": "Bardonecchia Pranudin (Torino)",
+     "nb": "Bardonecchia Pranudin",
+     "mm": 1.6
     },
     {
-     "n": "Brandizzo Malone (Torino)",
-     "nb": "Brandizzo Malone",
-     "mm": 0.2
+     "n": "Formazza Bruggi (Verbano-Cusio-Ossola)",
+     "nb": "Formazza Bruggi",
+     "mm": 0.4
     },
     {
-     "n": "Caluso (Torino)",
-     "nb": "Caluso",
-     "mm": 0.2
+     "n": "Rochemolles (Torino)",
+     "nb": "Rochemolles",
+     "mm": 0.4
     },
     {
-     "n": "Candia Lago (Torino)",
-     "nb": "Candia Lago",
-     "mm": 0.2
+     "n": "Varzo (Verbano-Cusio-Ossola)",
+     "nb": "Varzo",
+     "mm": 0.4
     }
    ]
   },
@@ -40,18 +40,18 @@
    "media": 0.5,
    "giorni": 7,
    "stazioni": 280,
-   "primo": "2026-12-06",
-   "ultimo": "2026-12-12",
+   "primo": "2026-12-07",
+   "ultimo": "2026-12-13",
    "top": [
     {
      "n": "Alpe Veglia (Verbano-Cusio-Ossola)",
      "nb": "Alpe Veglia",
-     "mm": 17.8
+     "mm": 25.8
     },
     {
      "n": "Varzo (Verbano-Cusio-Ossola)",
      "nb": "Varzo",
-     "mm": 13.6
+     "mm": 14
     },
     {
      "n": "Bellino (Cuneo)",
@@ -61,7 +61,7 @@
     {
      "n": "Vinadio Stura di Demonte (Cuneo)",
      "nb": "Vinadio Stura di Demonte",
-     "mm": 9
+     "mm": 9.2
     },
     {
      "n": "Argentera (Cuneo)",
@@ -71,11 +71,11 @@
    ]
   },
   "20": {
-   "media": 23.6,
+   "media": 23.5,
    "giorni": 20,
    "stazioni": 281,
-   "primo": "2026-11-23",
-   "ultimo": "2026-12-12",
+   "primo": "2026-11-24",
+   "ultimo": "2026-12-13",
    "top": [
     {
      "n": "Fraconalto (Alessandria)",
@@ -85,7 +85,7 @@
     {
      "n": "Bric Castellaro (Alessandria)",
      "nb": "Bric Castellaro",
-     "mm": 67.4
+     "mm": 67.2
     },
     {
      "n": "Piani di Carrega (Alessandria)",
@@ -100,46 +100,47 @@
     {
      "n": "Sardigliano (Alessandria)",
      "nb": "Sardigliano",
-     "mm": 64.2
+     "mm": 64
     }
    ]
   },
   "30": {
-   "media": 50.2,
+   "media": 48.6,
    "giorni": 30,
    "stazioni": 281,
-   "primo": "2026-11-13",
-   "ultimo": "2026-12-12",
+   "primo": "2026-11-14",
+   "ultimo": "2026-12-13",
    "top": [
     {
      "n": "Rochemolles (Torino)",
      "nb": "Rochemolles",
-     "mm": 133.6
+     "mm": 133.8
     },
     {
      "n": "Piani di Carrega (Alessandria)",
      "nb": "Piani di Carrega",
-     "mm": 131.2
-    },
-    {
-     "n": "Caldirola (Alessandria)",
-     "nb": "Caldirola",
      "mm": 125.4
-    },
-    {
-     "n": "Colle Bercia (Torino)",
-     "nb": "Colle Bercia",
-     "mm": 122.2
     },
     {
      "n": "Fraconalto (Alessandria)",
      "nb": "Fraconalto",
-     "mm": 121
+     "mm": 118.2
+    },
+    {
+     "n": "Valdieri (Cuneo)",
+     "nb": "Valdieri",
+     "mm": 112
+    },
+    {
+     "n": "Caldirola (Alessandria)",
+     "nb": "Caldirola",
+     "mm": 111.3
     }
    ]
   }
  },
  "serie": [
+  0,
   0,
   0.1,
   0.2,
@@ -168,15 +169,14 @@
   3.1,
   0.6,
   1.6,
-  3.2,
-  1.6
+  3.2
  ],
- "serieDa": "2026-12-12",
+ "serieDa": "2026-12-13",
  "zone": [
   {
    "s": "val-d-ala",
    "n": "Val d'Ala",
-   "ultimo": "2026-12-12",
+   "ultimo": "2026-12-13",
    "m1": 0,
    "m7": 0,
    "m30": 53.5,
@@ -187,62 +187,7 @@
   {
    "s": "valle-sessera",
    "n": "Valle Sessera",
-   "ultimo": "2026-12-12",
-   "m1": 0,
-   "m7": 0,
-   "m30": 52.2,
-   "p1": false,
-   "p7": false,
-   "p30": true
-  },
-  {
-   "s": "valle-vermenagna",
-   "n": "Valle Vermenagna",
-   "ultimo": "2026-12-12",
-   "m1": 0,
-   "m7": 0,
-   "m30": 50.8,
-   "p1": false,
-   "p7": false,
-   "p30": true
-  },
-  {
-   "s": "valle-di-viu",
-   "n": "Valle di Viù",
-   "ultimo": "2026-12-12",
-   "m1": 0,
-   "m7": 0.4,
-   "m30": 56.5,
-   "p1": false,
-   "p7": true,
-   "p30": true
-  },
-  {
-   "s": "val-borbera",
-   "n": "Val Borbera",
-   "ultimo": "2026-12-12",
-   "m1": 0,
-   "m7": 0.1,
-   "m30": 95.5,
-   "p1": false,
-   "p7": true,
-   "p30": true
-  },
-  {
-   "s": "valle-po",
-   "n": "Valle Po",
-   "ultimo": "2026-12-12",
-   "m1": 0,
-   "m7": 0,
-   "m30": 37.4,
-   "p1": false,
-   "p7": false,
-   "p30": true
-  },
-  {
-   "s": "val-mastallone",
-   "n": "Val Mastallone",
-   "ultimo": "2026-12-12",
+   "ultimo": "2026-12-13",
    "m1": 0,
    "m7": 0,
    "m30": 44.5,
@@ -251,12 +196,67 @@
    "p30": true
   },
   {
-   "s": "val-loana",
-   "n": "Val Loana",
-   "ultimo": "2026-12-12",
+   "s": "valle-vermenagna",
+   "n": "Valle Vermenagna",
+   "ultimo": "2026-12-13",
+   "m1": 0,
+   "m7": 0,
+   "m30": 49,
+   "p1": false,
+   "p7": false,
+   "p30": true
+  },
+  {
+   "s": "valle-di-viu",
+   "n": "Valle di Viù",
+   "ultimo": "2026-12-13",
+   "m1": 0,
+   "m7": 0.4,
+   "m30": 56.3,
+   "p1": false,
+   "p7": true,
+   "p30": true
+  },
+  {
+   "s": "val-borbera",
+   "n": "Val Borbera",
+   "ultimo": "2026-12-13",
    "m1": 0,
    "m7": 0.1,
-   "m30": 33.3,
+   "m30": 93.5,
+   "p1": false,
+   "p7": true,
+   "p30": true
+  },
+  {
+   "s": "valle-po",
+   "n": "Valle Po",
+   "ultimo": "2026-12-13",
+   "m1": 0,
+   "m7": 0,
+   "m30": 37.3,
+   "p1": false,
+   "p7": false,
+   "p30": true
+  },
+  {
+   "s": "val-mastallone",
+   "n": "Val Mastallone",
+   "ultimo": "2026-12-13",
+   "m1": 0,
+   "m7": 0,
+   "m30": 42.1,
+   "p1": false,
+   "p7": false,
+   "p30": true
+  },
+  {
+   "s": "val-loana",
+   "n": "Val Loana",
+   "ultimo": "2026-12-13",
+   "m1": 0,
+   "m7": 0.1,
+   "m30": 33.2,
    "p1": false,
    "p7": true,
    "p30": true
@@ -264,7 +264,7 @@
   {
    "s": "valle-germanasca",
    "n": "Valle Germanasca",
-   "ultimo": "2026-12-12",
+   "ultimo": "2026-12-13",
    "m1": 0,
    "m7": 0,
    "m30": 54.1,
@@ -275,7 +275,7 @@
   {
    "s": "val-clarea",
    "n": "Val Clarea",
-   "ultimo": "2026-12-12",
+   "ultimo": "2026-12-13",
    "m1": 0,
    "m7": 0.1,
    "m30": 66.7,

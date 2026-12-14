@@ -1,33 +1,33 @@
 {
  "regione": "campania",
- "generato": "2026-12-14T00:50:55.948Z",
+ "generato": "2026-12-14T04:15:41.354Z",
  "periodi": {
   "1": {
-   "media": 0.2,
+   "media": 0.1,
    "giorni": 1,
-   "stazioni": 176,
-   "primo": "2026-12-12",
-   "ultimo": "2026-12-12",
+   "stazioni": 175,
+   "primo": "2026-12-13",
+   "ultimo": "2026-12-13",
    "top": [
     {
-     "n": "Castelfranco in Miscano",
-     "mm": 3
+     "n": "Capaccio",
+     "mm": 2.2
     },
     {
-     "n": "Colle Sannita",
-     "mm": 2.4
-    },
-    {
-     "n": "Ofanto a Monticchio",
-     "mm": 1.8
-    },
-    {
-     "n": "S.Bartolomeo METEO",
-     "mm": 1.6
-    },
-    {
-     "n": "Diga Osento",
+     "n": "Persano Sele",
      "mm": 1.4
+    },
+    {
+     "n": "Albanella",
+     "mm": 1.2
+    },
+    {
+     "n": "Roccadaspide",
+     "mm": 1
+    },
+    {
+     "n": "Agerola METEO",
+     "mm": 0.8
     }
    ]
   },
@@ -35,8 +35,8 @@
    "media": 17.7,
    "giorni": 7,
    "stazioni": 176,
-   "primo": "2026-12-06",
-   "ultimo": "2026-12-12",
+   "primo": "2026-12-07",
+   "ultimo": "2026-12-13",
    "top": [
     {
      "n": "Campora",
@@ -48,7 +48,7 @@
     },
     {
      "n": "Senerchia",
-     "mm": 46.7
+     "mm": 46.5
     },
     {
      "n": "S.Mauro la Bruca",
@@ -56,70 +56,71 @@
     },
     {
      "n": "Casaletto Spartano-Melette Sorge",
-     "mm": 45
+     "mm": 44.8
     }
    ]
   },
   "20": {
-   "media": 100.3,
+   "media": 93.8,
    "giorni": 20,
    "stazioni": 175,
-   "primo": "2026-11-23",
-   "ultimo": "2026-12-12",
+   "primo": "2026-11-24",
+   "ultimo": "2026-12-13",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 287.7
+     "mm": 231.8
     },
     {
      "n": "Cusano Mutri",
-     "mm": 202.9
-    },
-    {
-     "n": "Solofra",
-     "mm": 200
+     "mm": 193.9
     },
     {
      "n": "Mercogliano",
-     "mm": 199.9
+     "mm": 189.7
     },
     {
      "n": "Ponte Camerelle",
-     "mm": 193.7
+     "mm": 180.5
+    },
+    {
+     "n": "Solofra",
+     "mm": 178.7
     }
    ]
   },
   "30": {
-   "media": 184.8,
+   "media": 166.1,
    "giorni": 30,
    "stazioni": 176,
-   "primo": "2026-11-13",
-   "ultimo": "2026-12-12",
+   "primo": "2026-11-14",
+   "ultimo": "2026-12-13",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 548.1
+     "mm": 520.3
     },
     {
      "n": "Tramonti",
-     "mm": 447.8
+     "mm": 411.2
     },
     {
      "n": "Cusano Mutri",
-     "mm": 413
+     "mm": 352.6
     },
     {
      "n": "Cava Casa Riceri",
-     "mm": 403.8
+     "mm": 351.8
     },
     {
-     "n": "Castiglione del Genovesi",
-     "mm": 395.8
+     "n": "Cologna",
+     "mm": 316.2
     }
    ]
   }
  },
  "serie": [
+  0.1,
   0.2,
   16.5,
   0.5,
@@ -148,18 +149,17 @@
   2.3,
   17,
   29.1,
-  2.1,
-  19
+  2.1
  ],
- "serieDa": "2026-12-12",
+ "serieDa": "2026-12-13",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-12",
-   "m1": 0,
-   "m7": 16.7,
-   "m30": 205.3,
+   "ultimo": "2026-12-13",
+   "m1": 0.4,
+   "m7": 17.1,
+   "m30": 191.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,21 +167,21 @@
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-12",
-   "m1": 0.2,
+   "ultimo": "2026-12-13",
+   "m1": 0,
    "m7": 41.3,
-   "m30": 227.6,
-   "p1": true,
+   "m30": 190.9,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-12",
+   "ultimo": "2026-12-13",
    "m1": 0,
    "m7": 32.3,
-   "m30": 195,
+   "m30": 185.2,
    "p1": false,
    "p7": true,
    "p30": true
@@ -189,11 +189,11 @@
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-12",
-   "m1": 0,
-   "m7": 30,
-   "m30": 321.6,
-   "p1": false,
+   "ultimo": "2026-12-13",
+   "m1": 0.1,
+   "m7": 30.2,
+   "m30": 269.7,
+   "p1": true,
    "p7": true,
    "p30": true
   }
