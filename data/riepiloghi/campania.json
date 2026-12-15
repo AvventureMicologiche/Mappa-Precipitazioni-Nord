@@ -1,125 +1,126 @@
 {
  "regione": "campania",
- "generato": "2026-12-15T02:42:49.397Z",
+ "generato": "2026-12-15T04:15:48.044Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 4.1,
    "giorni": 1,
    "stazioni": 175,
-   "primo": "2026-12-13",
-   "ultimo": "2026-12-13",
+   "primo": "2026-12-14",
+   "ultimo": "2026-12-14",
    "top": [
     {
-     "n": "Capaccio",
-     "mm": 2.2
+     "n": "Pontelatone",
+     "mm": 30
     },
     {
-     "n": "Persano Sele",
-     "mm": 1.4
+     "n": "Liberi",
+     "mm": 25.3
     },
     {
-     "n": "Albanella",
-     "mm": 1.2
+     "n": "Castel Volturno",
+     "mm": 22.1
     },
     {
-     "n": "Roccadaspide",
-     "mm": 1
+     "n": "Monte Epomeo (Ischia)",
+     "mm": 19.9
     },
     {
-     "n": "Agerola METEO",
-     "mm": 0.8
+     "n": "Forio",
+     "mm": 19.3
     }
    ]
   },
   "7": {
-   "media": 17.7,
+   "media": 21.8,
    "giorni": 7,
    "stazioni": 176,
-   "primo": "2026-12-07",
-   "ultimo": "2026-12-13",
+   "primo": "2026-12-08",
+   "ultimo": "2026-12-14",
    "top": [
     {
+     "n": "Pontelatone",
+     "mm": 69.8
+    },
+    {
      "n": "Campora",
-     "mm": 64.8
+     "mm": 65
     },
     {
-     "n": "Gioi Cilento",
-     "mm": 47.3
+     "n": "Liberi",
+     "mm": 60.7
     },
     {
-     "n": "Senerchia",
-     "mm": 46.5
+     "n": "Caiazzo",
+     "mm": 55.3
     },
     {
-     "n": "S.Mauro la Bruca",
-     "mm": 45.6
-    },
-    {
-     "n": "Casaletto Spartano-Melette Sorge",
-     "mm": 44.8
+     "n": "San Martino Valle Caudina",
+     "mm": 51.9
     }
    ]
   },
   "20": {
-   "media": 93.8,
+   "media": 97.7,
    "giorni": 20,
-   "stazioni": 175,
-   "primo": "2026-11-24",
-   "ultimo": "2026-12-13",
+   "stazioni": 176,
+   "primo": "2026-11-25",
+   "ultimo": "2026-12-14",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 231.8
+     "mm": 234.8
     },
     {
      "n": "Cusano Mutri",
-     "mm": 193.9
+     "mm": 210.9
     },
     {
      "n": "Mercogliano",
-     "mm": 189.7
+     "mm": 195.5
     },
     {
      "n": "Ponte Camerelle",
-     "mm": 180.5
+     "mm": 181.3
     },
     {
      "n": "Solofra",
-     "mm": 178.7
+     "mm": 180.5
     }
    ]
   },
   "30": {
-   "media": 166.1,
+   "media": 168.2,
    "giorni": 30,
    "stazioni": 176,
-   "primo": "2026-11-14",
-   "ultimo": "2026-12-13",
+   "primo": "2026-11-15",
+   "ultimo": "2026-12-14",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 520.3
+     "mm": 508.9
     },
     {
      "n": "Tramonti",
-     "mm": 411.2
+     "mm": 409.2
     },
     {
      "n": "Cusano Mutri",
-     "mm": 352.6
+     "mm": 369.8
     },
     {
      "n": "Cava Casa Riceri",
-     "mm": 351.8
+     "mm": 350.2
     },
     {
      "n": "Cologna",
-     "mm": 316.2
+     "mm": 316.8
     }
    ]
   }
  },
  "serie": [
+  4.1,
   0.1,
   0.2,
   16.5,
@@ -148,18 +149,17 @@
   1.7,
   2.3,
   17,
-  29.1,
-  2.1
+  29.1
  ],
- "serieDa": "2026-12-13",
+ "serieDa": "2026-12-14",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-13",
-   "m1": 0.4,
-   "m7": 17.1,
-   "m30": 191.9,
+   "ultimo": "2026-12-14",
+   "m1": 5.3,
+   "m7": 22.4,
+   "m30": 195.7,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,32 +167,32 @@
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-13",
-   "m1": 0,
-   "m7": 41.3,
-   "m30": 190.9,
-   "p1": false,
+   "ultimo": "2026-12-14",
+   "m1": 0.5,
+   "m7": 41.8,
+   "m30": 187.1,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-13",
-   "m1": 0,
-   "m7": 32.3,
-   "m30": 185.2,
-   "p1": false,
+   "ultimo": "2026-12-14",
+   "m1": 10,
+   "m7": 42.3,
+   "m30": 194.5,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-13",
-   "m1": 0.1,
-   "m7": 30.2,
-   "m30": 269.7,
+   "ultimo": "2026-12-14",
+   "m1": 4.4,
+   "m7": 34.6,
+   "m30": 270.6,
    "p1": true,
    "p7": true,
    "p30": true

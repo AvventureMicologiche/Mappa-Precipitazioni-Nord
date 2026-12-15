@@ -1,125 +1,126 @@
 {
  "regione": "sicilia",
- "generato": "2026-12-15T02:42:49.398Z",
+ "generato": "2026-12-15T04:15:48.044Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 4.2,
    "giorni": 1,
-   "stazioni": 418,
-   "primo": "2026-12-13",
-   "ultimo": "2026-12-13",
+   "stazioni": 405,
+   "primo": "2026-12-14",
+   "ultimo": "2026-12-14",
    "top": [
     {
-     "n": "Campobello di Mazara",
-     "mm": 4.2
+     "n": "Caronia Pomiere SIAS",
+     "mm": 23
     },
     {
-     "n": "Manali",
-     "mm": 2.6
+     "n": "Isnello SP54",
+     "mm": 22.6
     },
     {
-     "n": "Pantelleria",
-     "mm": 2
+     "n": "Miraglia",
+     "mm": 22.4
     },
     {
-     "n": "Grisì",
-     "mm": 1.8
+     "n": "Ambola",
+     "mm": 19.6
     },
     {
-     "n": "Maganoce Diga R2",
-     "mm": 1.8
+     "n": "Cesarò Monte Soro SIAS",
+     "mm": 19.2
     }
    ]
   },
   "7": {
-   "media": 8.9,
+   "media": 11.8,
    "giorni": 7,
-   "stazioni": 407,
-   "primo": "2026-12-07",
-   "ultimo": "2026-12-13",
+   "stazioni": 406,
+   "primo": "2026-12-08",
+   "ultimo": "2026-12-14",
    "top": [
     {
      "n": "Salice",
-     "mm": 44.2
+     "mm": 53.6
+    },
+    {
+     "n": "Castanea delle Furie",
+     "mm": 46.2
+    },
+    {
+     "n": "Cumia",
+     "mm": 45.8
+    },
+    {
+     "n": "Cesarò Monte Soro SIAS",
+     "mm": 45
     },
     {
      "n": "Messina SP44",
-     "mm": 43.2
-    },
-    {
-     "n": "Venetico",
-     "mm": 41.2
-    },
-    {
-     "n": "Napola",
-     "mm": 40.3
-    },
-    {
-     "n": "Rometta",
-     "mm": 36.8
+     "mm": 44.9
     }
    ]
   },
   "20": {
-   "media": 38,
+   "media": 42.1,
    "giorni": 20,
-   "stazioni": 417,
-   "primo": "2026-11-24",
-   "ultimo": "2026-12-13",
+   "stazioni": 414,
+   "primo": "2026-11-25",
+   "ultimo": "2026-12-14",
    "top": [
     {
      "n": "Castanea delle Furie",
-     "mm": 258.8
+     "mm": 275.7
     },
     {
      "n": "Salice",
-     "mm": 206.4
+     "mm": 225
     },
     {
      "n": "Santa Domenica Vittoria",
-     "mm": 172.5
+     "mm": 179.3
     },
     {
      "n": "Solarino",
-     "mm": 160.3
+     "mm": 160.5
     },
     {
      "n": "Messina SP44",
-     "mm": 143.7
+     "mm": 154.1
     }
    ]
   },
   "30": {
-   "media": 38.3,
+   "media": 42.3,
    "giorni": 30,
    "stazioni": 420,
-   "primo": "2026-11-14",
-   "ultimo": "2026-12-13",
+   "primo": "2026-11-15",
+   "ultimo": "2026-12-14",
    "top": [
     {
      "n": "Castanea delle Furie",
-     "mm": 261.8
+     "mm": 275.9
     },
     {
      "n": "Salice",
-     "mm": 208
+     "mm": 225
     },
     {
      "n": "Santa Domenica Vittoria",
-     "mm": 172.5
+     "mm": 179.7
     },
     {
      "n": "Solarino",
-     "mm": 161.7
+     "mm": 161.9
     },
     {
      "n": "Messina SP44",
-     "mm": 145.9
+     "mm": 154.5
     }
    ]
   }
  },
  "serie": [
+  4.2,
   0.1,
   3.2,
   2.5,
@@ -148,29 +149,28 @@
   0,
   0.1,
   0.1,
-  0.1,
   0.1
  ],
- "serieDa": "2026-12-13",
+ "serieDa": "2026-12-14",
  "zone": [
   {
    "s": "valle-del-fitalia",
    "n": "Valle del Fitalia",
-   "ultimo": "2026-12-13",
-   "m1": 0,
-   "m7": 14.4,
-   "m30": 113.1,
-   "p1": false,
+   "ultimo": "2026-12-14",
+   "m1": 14.4,
+   "m7": 27.3,
+   "m30": 127.5,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "nebrodi",
    "n": "Nebrodi",
-   "ultimo": "2026-12-13",
-   "m1": 0.1,
-   "m7": 10.1,
-   "m30": 80.2,
+   "ultimo": "2026-12-14",
+   "m1": 16.2,
+   "m7": 24.6,
+   "m30": 96.4,
    "p1": true,
    "p7": true,
    "p30": true

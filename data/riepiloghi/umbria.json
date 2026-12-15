@@ -1,58 +1,58 @@
 {
  "regione": "umbria",
- "generato": "2026-12-15T02:42:49.397Z",
+ "generato": "2026-12-15T04:15:48.043Z",
  "periodi": {
   "1": {
-   "media": 1,
+   "media": 0.3,
    "giorni": 1,
    "stazioni": 73,
-   "primo": "2026-12-13",
-   "ultimo": "2026-12-13",
+   "primo": "2026-12-14",
+   "ultimo": "2026-12-14",
    "top": [
     {
      "n": "Bocca Serriola",
-     "mm": 13.7
+     "mm": 12
+    },
+    {
+     "n": "Piediluco",
+     "mm": 0.8
     },
     {
      "n": "Ancaiano",
-     "mm": 3
+     "mm": 0.4
     },
     {
-     "n": "Avigliano Umbro",
-     "mm": 2.6
+     "n": "Forsivo",
+     "mm": 0.4
     },
     {
-     "n": "Castagnacupa",
-     "mm": 2.6
-    },
-    {
-     "n": "Orvieto",
-     "mm": 2.4
+     "n": "Monteleone di Spoleto",
+     "mm": 0.4
     }
    ]
   },
   "7": {
-   "media": 4.9,
+   "media": 5.1,
    "giorni": 7,
-   "stazioni": 72,
-   "primo": "2026-12-07",
-   "ultimo": "2026-12-13",
+   "stazioni": 73,
+   "primo": "2026-12-08",
+   "ultimo": "2026-12-14",
    "top": [
     {
      "n": "Bocca Serriola",
-     "mm": 39.6
+     "mm": 51.6
     },
     {
      "n": "Ancaiano",
-     "mm": 16.6
+     "mm": 17
     },
     {
      "n": "Castagnacupa",
-     "mm": 13.2
+     "mm": 13.4
     },
     {
      "n": "Montemartano",
-     "mm": 11.2
+     "mm": 11.4
     },
     {
      "n": "Armenzano",
@@ -64,20 +64,20 @@
    "media": 42.7,
    "giorni": 20,
    "stazioni": 73,
-   "primo": "2026-11-24",
-   "ultimo": "2026-12-13",
+   "primo": "2026-11-25",
+   "ultimo": "2026-12-14",
    "top": [
+    {
+     "n": "Bocca Serriola",
+     "mm": 95.1
+    },
     {
      "n": "Monte Cucco",
      "mm": 87
     },
     {
      "n": "Armenzano",
-     "mm": 83.2
-    },
-    {
-     "n": "Bocca Serriola",
-     "mm": 83.1
+     "mm": 82.8
     },
     {
      "n": "Torre dell'Olmo",
@@ -85,7 +85,7 @@
     },
     {
      "n": "Gualdo Tadino",
-     "mm": 75.8
+     "mm": 75.4
     }
    ]
   },
@@ -93,12 +93,12 @@
    "media": 109.5,
    "giorni": 30,
    "stazioni": 73,
-   "primo": "2026-11-14",
-   "ultimo": "2026-12-13",
+   "primo": "2026-11-15",
+   "ultimo": "2026-12-14",
    "top": [
     {
      "n": "Armenzano",
-     "mm": 194.7
+     "mm": 194.5
     },
     {
      "n": "Ancaiano",
@@ -106,20 +106,21 @@
     },
     {
      "n": "Monteleone di Spoleto",
-     "mm": 179.4
+     "mm": 177.2
     },
     {
      "n": "Castagnacupa",
-     "mm": 173.5
+     "mm": 173.3
     },
     {
      "n": "Nocera Umbra",
-     "mm": 169.5
+     "mm": 169.3
     }
    ]
   }
  },
  "serie": [
+  0.3,
   1,
   0.3,
   3.3,
@@ -148,18 +149,17 @@
   0.5,
   11.2,
   8.6,
-  15.6,
-  0.3
+  15.6
  ],
- "serieDa": "2026-12-13",
+ "serieDa": "2026-12-14",
  "zone": [
   {
    "s": "valtiberina",
    "n": "Valtiberina",
-   "ultimo": "2026-12-13",
-   "m1": 2.9,
-   "m7": 9.8,
-   "m30": 92.2,
+   "ultimo": "2026-12-14",
+   "m1": 2.4,
+   "m7": 12.2,
+   "m30": 94.4,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "valnerina",
    "n": "Valnerina",
-   "ultimo": "2026-12-13",
+   "ultimo": "2026-12-14",
    "m1": 0.3,
-   "m7": 5.2,
-   "m30": 126.8,
+   "m7": 5.5,
+   "m30": 125.4,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "monti-amerini",
    "n": "Monti Amerini",
-   "ultimo": "2026-12-13",
-   "m1": 1.6,
-   "m7": 5,
-   "m30": 138.6,
+   "ultimo": "2026-12-14",
+   "m1": 0.2,
+   "m7": 5.2,
+   "m30": 138.5,
    "p1": true,
    "p7": true,
    "p30": true
