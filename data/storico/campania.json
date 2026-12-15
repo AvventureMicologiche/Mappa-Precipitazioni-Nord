@@ -2,7 +2,7 @@
  "regione": "campania",
  "nome": "Campania",
  "frontiera": "2026-07-19",
- "fine": "2026-12-13",
+ "fine": "2026-12-14",
  "zone": [
   {
    "slug": "monti-lattari",
@@ -432,50 +432,50 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-13",
+   "al": "2026-12-14",
    "intero": false,
-   "giorni": 13,
+   "giorni": 14,
    "stimati": 0,
    "stazioni": 176,
-   "media": 18.4,
-   "giorniPioggia": 1,
+   "media": 22.6,
+   "giorniPioggia": 2,
    "giornoPiovoso": {
     "g": "2026-12-11",
     "mm": 16.5
    },
    "top": [
     {
+     "n": "Pontelatone",
+     "p": null,
+     "mm": 69.8
+    },
+    {
      "n": "Campora",
      "p": null,
-     "mm": 64.8
+     "mm": 65
+    },
+    {
+     "n": "Liberi",
+     "p": null,
+     "mm": 60.9
+    },
+    {
+     "n": "Caiazzo",
+     "p": null,
+     "mm": 55.3
     },
     {
      "n": "Senerchia",
      "p": null,
-     "mm": 49.7
-    },
-    {
-     "n": "Gioi Cilento",
-     "p": null,
-     "mm": 47.3
-    },
-    {
-     "n": "Casaletto Spartano-Melette Sorge",
-     "p": null,
-     "mm": 46
-    },
-    {
-     "n": "S.Mauro la Bruca",
-     "p": null,
-     "mm": 45.8
+     "mm": 54.5
     }
    ],
    "province": null,
    "zone": {
-    "monti-lattari": 17.1,
-    "cilento": 41.4,
-    "valle-caudina": 33.3,
-    "monti-del-partenio": 31.4
+    "monti-lattari": 22.5,
+    "cilento": 41.9,
+    "valle-caudina": 43.3,
+    "monti-del-partenio": 35.9
    },
    "record": {
     "n": "Campora",
@@ -537,9 +537,13 @@
     [
      13,
      0.1
+    ],
+    [
+     14,
+     4.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-14"
+ "aggiornato": "2026-12-15"
 }

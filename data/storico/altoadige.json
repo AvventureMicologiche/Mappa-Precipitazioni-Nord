@@ -2,7 +2,7 @@
  "regione": "altoadige",
  "nome": "Alto Adige",
  "frontiera": "2026-05-22",
- "fine": "2026-12-13",
+ "fine": "2026-12-14",
  "zone": [
   {
    "slug": "monte-di-mezzo",
@@ -524,12 +524,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-13",
+   "al": "2026-12-14",
    "intero": false,
-   "giorni": 13,
+   "giorni": 14,
    "stimati": 0,
    "stazioni": 58,
-   "media": 3.6,
+   "media": 3.8,
    "giorniPioggia": 1,
    "giornoPiovoso": {
     "g": "2026-12-11",
@@ -539,33 +539,33 @@
     {
      "n": "Fleres",
      "p": null,
-     "mm": 24.9
+     "mm": 33.8
     },
     {
      "n": "Vallelunga Grub",
      "p": null,
-     "mm": 24.4
+     "mm": 25.6
     },
     {
      "n": "Riva di Tures",
      "p": null,
-     "mm": 23.5
+     "mm": 23.8
     },
     {
      "n": "Predoi",
      "p": null,
-     "mm": 18.5
+     "mm": 19
     },
     {
      "n": "Plan",
      "p": null,
-     "mm": 15.4
+     "mm": 15.7
     }
    ],
    "province": null,
    "zone": {
     "monte-di-mezzo": 0.7,
-    "val-di-tires": 0.1
+    "val-di-tires": 0.2
    },
    "record": {
     "n": "Fleres",
@@ -627,9 +627,13 @@
     [
      13,
      0.5
+    ],
+    [
+     14,
+     0.2
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-14"
+ "aggiornato": "2026-12-15"
 }

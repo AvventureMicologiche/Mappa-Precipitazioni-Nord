@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-13",
+ "fine": "2026-12-14",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -640,12 +640,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-13",
+   "al": "2026-12-14",
    "intero": false,
-   "giorni": 13,
+   "giorni": 14,
    "stimati": 0,
    "stazioni": 374,
-   "media": 2.2,
+   "media": 2.3,
    "giorniPioggia": 1,
    "giornoPiovoso": {
     "g": "2026-12-11",
@@ -660,7 +660,7 @@
     {
      "n": "Roccalbegna",
      "p": "GR",
-     "mm": 12
+     "mm": 12.2
     },
     {
      "n": "Donoratico",
@@ -670,48 +670,48 @@
     {
      "n": "Sorano Meteo",
      "p": "GR",
-     "mm": 9.2
+     "mm": 9.4
     },
     {
      "n": "S. Vincenzo",
      "p": "LI",
-     "mm": 8.6
+     "mm": 8.8
     }
    ],
    "province": {
-    "Carrara-Massa": 2.1,
-    "Pisa": 1.7,
-    "Arezzo": 3.7,
-    "Siena": 3,
-    "Firenze": 1.4,
+    "Carrara-Massa": 2.2,
+    "Pisa": 1.8,
+    "Arezzo": 3.8,
+    "Siena": 3.2,
+    "Firenze": 1.5,
     "Prato": 0.1,
     "Pistoia": 0.3,
     "Livorno": 2.9,
-    "Grosseto": 3.2,
-    "Lucca": 1.9
+    "Grosseto": 3.3,
+    "Lucca": 2
    },
    "zone": {
-    "val-di-magra": 0.9,
-    "lunigiana": 2.7,
-    "garfagnana": 1.6,
+    "val-di-magra": 1,
+    "lunigiana": 2.8,
+    "garfagnana": 1.7,
     "stretti-di-giaredo": 2.2,
     "mugello": 0.8,
     "casentino": 3.3,
     "calvana": 0.1,
     "val-di-luce": 0.6,
-    "val-d-orcia": 4,
+    "val-d-orcia": 4.2,
     "valdinievole": 0.1,
-    "alpe-di-poti": 3.5,
-    "colline-metallifere": 3.5,
+    "alpe-di-poti": 3.6,
+    "colline-metallifere": 3.7,
     "alpi-apuane": 3.6,
     "valdarno": 5.3,
-    "media-valle-del-serchio": 0.8,
-    "valdelsa": 3.6,
-    "candalla": 3.9,
-    "colline-metallifere-grossetane": 6.3,
+    "media-valle-del-serchio": 1,
+    "valdelsa": 3.7,
+    "candalla": 4,
+    "colline-metallifere-grossetane": 6.6,
     "monte-pisano": 0.3,
     "colline-livornesi": 1,
-    "val-di-merse": 2.8
+    "val-di-merse": 3
    },
    "record": {
     "n": "Roccalbegna",
@@ -773,9 +773,13 @@
     [
      13,
      0.5
+    ],
+    [
+     14,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-14"
+ "aggiornato": "2026-12-15"
 }

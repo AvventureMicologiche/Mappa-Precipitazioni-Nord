@@ -2,7 +2,7 @@
  "regione": "veneto",
  "nome": "Veneto",
  "frontiera": "2026-05-05",
- "fine": "2026-12-13",
+ "fine": "2026-12-14",
  "zone": [
   {
    "slug": "val-d-astico",
@@ -635,9 +635,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-13",
+   "al": "2026-12-14",
    "intero": false,
-   "giorni": 13,
+   "giorni": 14,
    "stimati": 0,
    "stazioni": 164,
    "media": 0.8,
@@ -648,14 +648,14 @@
    },
    "top": [
     {
+     "n": "Passo Santa Caterina (Valdagno)",
+     "p": "VI",
+     "mm": 11.1
+    },
+    {
      "n": "Crosara (Marostica)",
      "p": "VI",
      "mm": 10.4
-    },
-    {
-     "n": "Passo Santa Caterina (Valdagno)",
-     "p": "VI",
-     "mm": 10.1
     },
     {
      "n": "Valli del Pasubio",
@@ -665,26 +665,26 @@
     {
      "n": "Masi",
      "p": "PD",
-     "mm": 2.8
+     "mm": 3
     },
     {
-     "n": "Bagnolo di Po - Pellizzare",
-     "p": "RO",
-     "mm": 2.6
+     "n": "Villafranca di Verona",
+     "p": "VR",
+     "mm": 3
     }
    ],
    "province": {
     "Treviso": 0.2,
-    "Rovigo": 1.3,
-    "Verona": 0.7,
-    "Vicenza": 1.4,
-    "Padova": 1.3,
+    "Rovigo": 1.4,
+    "Verona": 0.9,
+    "Vicenza": 1.5,
+    "Padova": 1.4,
     "Belluno": 0.3,
     "Venezia": 0.8
    },
    "zone": {
     "val-d-astico": 0,
-    "val-gallina": 0.1,
+    "val-gallina": 0.2,
     "comelico": 0,
     "val-canale": 2.1,
     "colli-asolani": 0,
@@ -751,9 +751,13 @@
     [
      13,
      0.1
+    ],
+    [
+     14,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-14"
+ "aggiornato": "2026-12-15"
 }

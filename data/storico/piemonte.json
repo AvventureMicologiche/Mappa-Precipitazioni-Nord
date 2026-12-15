@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-13",
+ "fine": "2026-12-14",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -675,12 +675,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-13",
+   "al": "2026-12-14",
    "intero": false,
-   "giorni": 13,
+   "giorni": 14,
    "stimati": 0,
    "stazioni": 281,
-   "media": 1.2,
+   "media": 1.3,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-10",
@@ -690,7 +690,7 @@
     {
      "n": "ALPE VEGLIA",
      "p": "Verbano-Cusio-Ossola",
-     "mm": 29
+     "mm": 32.8
     },
     {
      "n": "COLLE BERCIA",
@@ -717,7 +717,7 @@
     "Cuneo": 1.2,
     "Torino": 1.2,
     "Vercelli": 0.6,
-    "Verbano-Cusio-Ossola": 3,
+    "Verbano-Cusio-Ossola": 3.3,
     "Alessandria": 0.3,
     "Asti": 0.4,
     "Novara": 0.6,
@@ -795,9 +795,13 @@
     [
      13,
      0
+    ],
+    [
+     14,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-14"
+ "aggiornato": "2026-12-15"
 }

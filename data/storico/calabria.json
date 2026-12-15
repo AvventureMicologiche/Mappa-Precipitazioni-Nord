@@ -2,7 +2,7 @@
  "regione": "calabria",
  "nome": "Calabria",
  "frontiera": "2026-07-19",
- "fine": "2026-12-13",
+ "fine": "2026-12-14",
  "zone": [
   {
    "slug": "serre-calabresi",
@@ -414,12 +414,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-13",
+   "al": "2026-12-14",
    "intero": false,
-   "giorni": 13,
+   "giorni": 14,
    "stimati": 0,
    "stazioni": 139,
-   "media": 18.9,
+   "media": 19.6,
    "giorniPioggia": 4,
    "giornoPiovoso": {
     "g": "2026-12-11",
@@ -429,12 +429,17 @@
     {
      "n": "Longobucco",
      "p": null,
-     "mm": 65.2
+     "mm": 67.4
     },
     {
      "n": "Feroleto",
      "p": null,
      "mm": 63.4
+    },
+    {
+     "n": "Palmi",
+     "p": null,
+     "mm": 57.6
     },
     {
      "n": "Polistena",
@@ -445,16 +450,11 @@
      "n": "Rizziconi",
      "p": null,
      "mm": 56.2
-    },
-    {
-     "n": "Giffone",
-     "p": null,
-     "mm": 55
     }
    ],
    "province": null,
    "zone": {
-    "serre-calabresi": 34.9,
+    "serre-calabresi": 35.1,
     "sila-grande": 18.7
    },
    "record": {
@@ -517,9 +517,13 @@
     [
      13,
      0
+    ],
+    [
+     14,
+     0.7
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-14"
+ "aggiornato": "2026-12-15"
 }
