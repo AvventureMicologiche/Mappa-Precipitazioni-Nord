@@ -1072,18 +1072,13 @@
    "giorni": 15,
    "stimati": 0,
    "stazioni": 252,
-   "media": 1.9,
+   "media": 1.1,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-14",
-    "mm": 0.8
+    "g": "2026-12-01",
+    "mm": 0.2
    },
    "top": [
-    {
-     "n": "Crema v.XI febbraio",
-     "p": "CR",
-     "mm": 208
-    },
     {
      "n": "Valdisotto Val Pola RTU 004/5",
      "p": "SO",
@@ -1092,7 +1087,7 @@
     {
      "n": "Edolo Pantano d`Avio",
      "p": "BS",
-     "mm": 13
+     "mm": 13.2
     },
     {
      "n": "Gerola Alta Pescegallo",
@@ -1103,6 +1098,11 @@
      "n": "Saviore dell'Adamello Valle UR01",
      "p": "BS",
      "mm": 10.4
+    },
+    {
+     "n": "Val Masino Merdarola",
+     "p": "SO",
+     "mm": 10.2
     }
    ],
    "province": {
@@ -1112,7 +1112,7 @@
     "Lodi": 2,
     "Brescia": 0.9,
     "Bergamo": 0.5,
-    "Cremona": 20.1,
+    "Cremona": 2.1,
     "Pavia": 1.4,
     "Milano": 0.5,
     "Como": 0.3,
@@ -1136,12 +1136,12 @@
     "val-veddasca": 0
    },
    "record": {
-    "n": "Crema v.XI febbraio",
-    "p": "CR",
-    "g": "2026-12-14",
-    "mm": 198,
-    "lat": 45.36631,
-    "lon": 9.70395
+    "n": "Saviore dell'Adamello Valle UR01",
+    "p": "BS",
+    "g": "2026-12-10",
+    "mm": 10.4,
+    "lat": 46.06848,
+    "lon": 10.4249
    },
    "giorniMm": [
     [
@@ -1198,7 +1198,7 @@
     ],
     [
      14,
-     0.8
+     0
     ],
     [
      15,

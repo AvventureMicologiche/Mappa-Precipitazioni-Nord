@@ -640,7 +640,7 @@
    "giorni": 15,
    "stimati": 0,
    "stazioni": 164,
-   "media": 0.9,
+   "media": 0.8,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-04",
@@ -648,17 +648,17 @@
    },
    "top": [
     {
-     "n": "Valli del Pasubio",
-     "p": "VI",
-     "mm": 11.7
-    },
-    {
      "n": "Crosara (Marostica)",
      "p": "VI",
      "mm": 10.4
     },
     {
      "n": "Passo Santa Caterina (Valdagno)",
+     "p": "VI",
+     "mm": 10.1
+    },
+    {
+     "n": "Valli del Pasubio",
      "p": "VI",
      "mm": 10.1
     },
@@ -676,8 +676,8 @@
    "province": {
     "Treviso": 0.2,
     "Rovigo": 1.5,
-    "Verona": 0.8,
-    "Vicenza": 1.5,
+    "Verona": 0.7,
+    "Vicenza": 1.4,
     "Padova": 1.4,
     "Belluno": 0.3,
     "Venezia": 0.8
@@ -686,7 +686,7 @@
     "val-d-astico": 0,
     "val-gallina": 0.2,
     "comelico": 0,
-    "val-canale": 2.4,
+    "val-canale": 2.1,
     "colli-asolani": 0,
     "valbelluna": 0,
     "valle-del-boite": 0
@@ -758,7 +758,7 @@
     ],
     [
      15,
-     0.1
+     0
     ]
    ]
   }
