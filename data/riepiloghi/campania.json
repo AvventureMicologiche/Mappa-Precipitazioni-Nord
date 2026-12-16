@@ -1,42 +1,42 @@
 {
  "regione": "campania",
- "generato": "2026-12-16T00:46:52.914Z",
+ "generato": "2026-12-16T04:17:47.999Z",
  "periodi": {
   "1": {
-   "media": 4.1,
+   "media": 0,
    "giorni": 1,
    "stazioni": 175,
-   "primo": "2026-12-14",
-   "ultimo": "2026-12-14",
+   "primo": "2026-12-15",
+   "ultimo": "2026-12-15",
    "top": [
     {
-     "n": "Pontelatone",
-     "mm": 30
+     "n": "Ailano",
+     "mm": 0.2
     },
     {
-     "n": "Liberi",
-     "mm": 25.3
+     "n": "Alfano",
+     "mm": 0.2
     },
     {
-     "n": "Castel Volturno",
-     "mm": 22.1
+     "n": "Andretta",
+     "mm": 0.2
     },
     {
-     "n": "Monte Epomeo (Ischia)",
-     "mm": 19.9
+     "n": "Auletta",
+     "mm": 0.2
     },
     {
-     "n": "Forio",
-     "mm": 19.3
+     "n": "Bagnoli Irpino",
+     "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 21.8,
+   "media": 21.7,
    "giorni": 7,
-   "stazioni": 176,
-   "primo": "2026-12-08",
-   "ultimo": "2026-12-14",
+   "stazioni": 175,
+   "primo": "2026-12-09",
+   "ultimo": "2026-12-15",
    "top": [
     {
      "n": "Pontelatone",
@@ -61,65 +61,66 @@
    ]
   },
   "20": {
-   "media": 97.7,
+   "media": 62.4,
    "giorni": 20,
    "stazioni": 176,
-   "primo": "2026-11-25",
-   "ultimo": "2026-12-14",
+   "primo": "2026-11-26",
+   "ultimo": "2026-12-15",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 234.8
-    },
-    {
-     "n": "Cusano Mutri",
-     "mm": 210.9
+     "mm": 201.3
     },
     {
      "n": "Mercogliano",
-     "mm": 195.5
+     "mm": 148.8
     },
     {
-     "n": "Ponte Camerelle",
-     "mm": 181.3
+     "n": "Monteforte Irpino",
+     "mm": 124.1
     },
     {
-     "n": "Solofra",
-     "mm": 180.5
+     "n": "Rotondi",
+     "mm": 120.5
+    },
+    {
+     "n": "Gioi Cilento",
+     "mm": 119.4
     }
    ]
   },
   "30": {
-   "media": 168.2,
+   "media": 139.5,
    "giorni": 30,
    "stazioni": 176,
-   "primo": "2026-11-15",
-   "ultimo": "2026-12-14",
+   "primo": "2026-11-16",
+   "ultimo": "2026-12-15",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 508.9
-    },
-    {
-     "n": "Tramonti",
-     "mm": 409.2
+     "mm": 456
     },
     {
      "n": "Cusano Mutri",
-     "mm": 369.8
+     "mm": 332.1
+    },
+    {
+     "n": "Mercogliano",
+     "mm": 280.3
     },
     {
      "n": "Cava Casa Riceri",
-     "mm": 350.2
+     "mm": 276.3
     },
     {
-     "n": "Cologna",
-     "mm": 316.8
+     "n": "Morcone",
+     "mm": 272
     }
    ]
   }
  },
  "serie": [
+  0,
   4.1,
   0.1,
   0.2,
@@ -148,29 +149,28 @@
   8.6,
   1.7,
   2.3,
-  17,
-  29.1
+  17
  ],
- "serieDa": "2026-12-14",
+ "serieDa": "2026-12-15",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-14",
-   "m1": 5.3,
+   "ultimo": "2026-12-15",
+   "m1": 0,
    "m7": 22.4,
-   "m30": 195.7,
-   "p1": true,
+   "m30": 168.7,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-14",
-   "m1": 0.5,
+   "ultimo": "2026-12-15",
+   "m1": 0,
    "m7": 41.8,
-   "m30": 187.1,
+   "m30": 156.8,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,22 +178,22 @@
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-14",
-   "m1": 10,
+   "ultimo": "2026-12-15",
+   "m1": 0,
    "m7": 42.3,
-   "m30": 194.5,
-   "p1": true,
+   "m30": 175.1,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-14",
-   "m1": 4.4,
+   "ultimo": "2026-12-15",
+   "m1": 0,
    "m7": 34.6,
-   "m30": 270.6,
-   "p1": true,
+   "m30": 253.6,
+   "p1": false,
    "p7": true,
    "p30": true
   }

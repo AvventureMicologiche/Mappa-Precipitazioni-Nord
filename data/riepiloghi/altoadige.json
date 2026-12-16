@@ -1,125 +1,126 @@
 {
  "regione": "altoadige",
- "generato": "2026-12-16T00:46:52.913Z",
+ "generato": "2026-12-16T04:17:47.998Z",
  "periodi": {
   "1": {
    "media": 0.2,
    "giorni": 1,
    "stazioni": 58,
-   "primo": "2026-12-14",
-   "ultimo": "2026-12-14",
+   "primo": "2026-12-15",
+   "ultimo": "2026-12-15",
    "top": [
     {
-     "n": "Fleres",
-     "mm": 8.9
-    },
-    {
-     "n": "Vallelunga Grub",
-     "mm": 1.2
-    },
-    {
-     "n": "Ridanna",
-     "mm": 0.7
-    },
-    {
      "n": "Predoi",
-     "mm": 0.5
+     "mm": 2.9
     },
     {
-     "n": "Renon Siffian",
-     "mm": 0.4
+     "n": "Riva di Tures",
+     "mm": 2.4
+    },
+    {
+     "n": "Selva dei Molini",
+     "mm": 0.9
+    },
+    {
+     "n": "Anterselva di Sopra",
+     "mm": 0.8
+    },
+    {
+     "n": "Corvara",
+     "mm": 0.6
     }
    ]
   },
   "7": {
-   "media": 3.8,
+   "media": 3.9,
    "giorni": 7,
    "stazioni": 58,
-   "primo": "2026-12-08",
-   "ultimo": "2026-12-14",
+   "primo": "2026-12-09",
+   "ultimo": "2026-12-15",
    "top": [
     {
      "n": "Fleres",
-     "mm": 33.7
-    },
-    {
-     "n": "Vallelunga Grub",
-     "mm": 25.6
+     "mm": 34.1
     },
     {
      "n": "Riva di Tures",
-     "mm": 23.8
+     "mm": 26.2
+    },
+    {
+     "n": "Vallelunga Grub",
+     "mm": 25.9
     },
     {
      "n": "Predoi",
-     "mm": 19
+     "mm": 21.9
     },
     {
      "n": "Plan",
-     "mm": 15.7
+     "mm": 15.8
     }
    ]
   },
   "20": {
-   "media": 18.9,
+   "media": 17.3,
    "giorni": 20,
    "stazioni": 58,
-   "primo": "2026-11-25",
-   "ultimo": "2026-12-14",
+   "primo": "2026-11-26",
+   "ultimo": "2026-12-15",
    "top": [
     {
      "n": "Plan",
-     "mm": 51.2
+     "mm": 47.7
     },
     {
      "n": "Fleres",
-     "mm": 47.9
+     "mm": 47.2
+    },
+    {
+     "n": "Riva di Tures",
+     "mm": 30.9
     },
     {
      "n": "Ultimo Fontana Bianca",
-     "mm": 32.7
+     "mm": 29.6
     },
     {
      "n": "Santa Valburga",
-     "mm": 31.6
-    },
-    {
-     "n": "Ridanna",
-     "mm": 31.2
+     "mm": 29.3
     }
    ]
   },
   "30": {
-   "media": 31.3,
+   "media": 31.4,
    "giorni": 30,
    "stazioni": 58,
-   "primo": "2026-11-15",
-   "ultimo": "2026-12-14",
+   "primo": "2026-11-16",
+   "ultimo": "2026-12-15",
    "top": [
     {
      "n": "Fleres",
-     "mm": 68.8
+     "mm": 69.2
     },
     {
      "n": "Plan",
-     "mm": 66.3
+     "mm": 66.4
     },
     {
      "n": "Vallelunga Grub",
-     "mm": 44.7
+     "mm": 45
     },
     {
      "n": "Riva di Tures",
-     "mm": 41.4
+     "mm": 43.8
     },
     {
-     "n": "Ultimo Fontana Bianca",
-     "mm": 41.4
+     "n": "Predoi",
+     "mm": 41.7
     }
    ]
   }
  },
  "serie": [
+  0.2,
   0.2,
   0.5,
   0,
@@ -148,15 +149,14 @@
   8.3,
   0.1,
   0.2,
-  0.1,
-  0
+  0.1
  ],
- "serieDa": "2026-12-14",
+ "serieDa": "2026-12-15",
  "zone": [
   {
    "s": "monte-di-mezzo",
    "n": "Monte di Mezzo",
-   "ultimo": "2026-12-14",
+   "ultimo": "2026-12-15",
    "m1": 0,
    "m7": 0,
    "m30": 35.1,
@@ -167,11 +167,11 @@
   {
    "s": "val-di-tires",
    "n": "Val di Tires",
-   "ultimo": "2026-12-14",
-   "m1": 0.1,
+   "ultimo": "2026-12-15",
+   "m1": 0,
    "m7": 0.2,
    "m30": 28.6,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   }

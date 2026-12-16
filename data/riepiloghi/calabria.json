@@ -1,42 +1,42 @@
 {
  "regione": "calabria",
- "generato": "2026-12-16T00:46:52.914Z",
+ "generato": "2026-12-16T04:17:47.999Z",
  "periodi": {
   "1": {
-   "media": 0.7,
+   "media": 0.2,
    "giorni": 1,
    "stazioni": 139,
-   "primo": "2026-12-14",
-   "ultimo": "2026-12-14",
+   "primo": "2026-12-15",
+   "ultimo": "2026-12-15",
    "top": [
     {
-     "n": "Scilla - Piano delle Aquile",
-     "mm": 9.4
+     "n": "Cirò Marina",
+     "mm": 10
+    },
+    {
+     "n": "Savelli",
+     "mm": 3.4
+    },
+    {
+     "n": "Crotone Molo Giunti",
+     "mm": 2.6
+    },
+    {
+     "n": "Salica",
+     "mm": 2.4
     },
     {
      "n": "Reggio Calabria - Catona",
-     "mm": 8.8
-    },
-    {
-     "n": "Reggio Calabria",
-     "mm": 8
-    },
-    {
-     "n": "Pietrastorta",
-     "mm": 6.6
-    },
-    {
-     "n": "Bagnara Calabra",
-     "mm": 6.4
+     "mm": 1.8
     }
    ]
   },
   "7": {
-   "media": 17.1,
+   "media": 17.3,
    "giorni": 7,
-   "stazioni": 138,
-   "primo": "2026-12-08",
-   "ultimo": "2026-12-14",
+   "stazioni": 139,
+   "primo": "2026-12-09",
+   "ultimo": "2026-12-15",
    "top": [
     {
      "n": "Feroleto",
@@ -61,11 +61,11 @@
    ]
   },
   "20": {
-   "media": 48.3,
+   "media": 47.7,
    "giorni": 20,
    "stazioni": 139,
-   "primo": "2026-11-25",
-   "ultimo": "2026-12-14",
+   "primo": "2026-11-26",
+   "ultimo": "2026-12-15",
    "top": [
     {
      "n": "Montalto Uffugo",
@@ -77,7 +77,7 @@
     },
     {
      "n": "Rizziconi",
-     "mm": 125.6
+     "mm": 125.4
     },
     {
      "n": "Ponte Vecchio",
@@ -90,36 +90,37 @@
    ]
   },
   "30": {
-   "media": 68.2,
+   "media": 62.7,
    "giorni": 30,
    "stazioni": 139,
-   "primo": "2026-11-15",
-   "ultimo": "2026-12-14",
+   "primo": "2026-11-16",
+   "ultimo": "2026-12-15",
    "top": [
     {
      "n": "Mormanno",
-     "mm": 241.6
+     "mm": 197.8
     },
     {
      "n": "Montalto Uffugo",
-     "mm": 220.2
+     "mm": 187.6
     },
     {
      "n": "Laino Borgo",
-     "mm": 213.4
-    },
-    {
-     "n": "Papasidero",
-     "mm": 209.4
+     "mm": 179.4
     },
     {
      "n": "San Sosti",
-     "mm": 190
+     "mm": 164
+    },
+    {
+     "n": "Papasidero",
+     "mm": 152
     }
    ]
   }
  },
  "serie": [
+  0.2,
   0.7,
   0,
   6.5,
@@ -148,18 +149,17 @@
   1.5,
   0.1,
   0.9,
-  2.8,
-  5.7
+  2.8
  ],
- "serieDa": "2026-12-14",
+ "serieDa": "2026-12-15",
  "zone": [
   {
    "s": "serre-calabresi",
    "n": "Serre calabresi",
-   "ultimo": "2026-12-14",
-   "m1": 0.2,
+   "ultimo": "2026-12-15",
+   "m1": 0.1,
    "m7": 34.9,
-   "m30": 77.8,
+   "m30": 76.5,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,11 +167,11 @@
   {
    "s": "sila-grande",
    "n": "Sila Grande",
-   "ultimo": "2026-12-14",
-   "m1": 0,
-   "m7": 12.9,
-   "m30": 82.2,
-   "p1": false,
+   "ultimo": "2026-12-15",
+   "m1": 0.3,
+   "m7": 13.1,
+   "m30": 68.8,
+   "p1": true,
    "p7": true,
    "p30": true
   }

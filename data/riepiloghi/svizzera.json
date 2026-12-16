@@ -1,38 +1,38 @@
 {
  "regione": "svizzera",
- "generato": "2026-12-16T00:46:52.915Z",
+ "generato": "2026-12-16T04:17:48.000Z",
  "periodi": {
   "1": {
-   "media": 0.3,
+   "media": 0.1,
    "giorni": 1,
-   "stazioni": 305,
-   "primo": "2026-12-14",
-   "ultimo": "2026-12-14",
+   "stazioni": 304,
+   "primo": "2026-12-15",
+   "ultimo": "2026-12-15",
    "top": [
+    {
+     "n": "Weissfluhjoch (GR)",
+     "nb": "Weissfluhjoch",
+     "mm": 2
+    },
+    {
+     "n": "Baltschiedertal (VS)",
+     "nb": "Baltschiedertal",
+     "mm": 1.6
+    },
     {
      "n": "Säntis (AI)",
      "nb": "Säntis",
-     "mm": 13.3
+     "mm": 1.3
     },
     {
-     "n": "Grimsel Hospiz (BE)",
-     "nb": "Grimsel Hospiz",
-     "mm": 9.2
+     "n": "Leukerbad (VS)",
+     "nb": "Leukerbad",
+     "mm": 1.1
     },
     {
-     "n": "Starkenbach (SG)",
-     "nb": "Starkenbach",
-     "mm": 7
-    },
-    {
-     "n": "Ebnat-Kappel (SG)",
-     "nb": "Ebnat-Kappel",
-     "mm": 3.5
-    },
-    {
-     "n": "Piora, CBA (TI)",
-     "nb": "Piora, CBA",
-     "mm": 2.6
+     "n": "Bivio (GR)",
+     "nb": "Bivio",
+     "mm": 1
     }
    ]
   },
@@ -40,13 +40,13 @@
    "media": 34.9,
    "giorni": 7,
    "stazioni": 305,
-   "primo": "2026-12-08",
-   "ultimo": "2026-12-14",
+   "primo": "2026-12-09",
+   "ultimo": "2026-12-15",
    "top": [
     {
      "n": "Säntis (AI)",
      "nb": "Säntis",
-     "mm": 247.8
+     "mm": 244.5
     },
     {
      "n": "Braunwald (GL)",
@@ -56,31 +56,31 @@
     {
      "n": "Ebnat-Kappel (SG)",
      "nb": "Ebnat-Kappel",
-     "mm": 116.3
-    },
-    {
-     "n": "Starkenbach (SG)",
-     "nb": "Starkenbach",
-     "mm": 97.8
+     "mm": 116.4
     },
     {
      "n": "Weissfluhjoch (GR)",
      "nb": "Weissfluhjoch",
-     "mm": 97.1
+     "mm": 99
+    },
+    {
+     "n": "Starkenbach (SG)",
+     "nb": "Starkenbach",
+     "mm": 97.6
     }
    ]
   },
   "20": {
-   "media": 44.2,
+   "media": 39.6,
    "giorni": 20,
-   "stazioni": 306,
-   "primo": "2026-11-25",
-   "ultimo": "2026-12-14",
+   "stazioni": 305,
+   "primo": "2026-11-26",
+   "ultimo": "2026-12-15",
    "top": [
     {
      "n": "Säntis (AI)",
      "nb": "Säntis",
-     "mm": 251.4
+     "mm": 252.5
     },
     {
      "n": "Braunwald (GL)",
@@ -90,56 +90,57 @@
     {
      "n": "Ebnat-Kappel (SG)",
      "nb": "Ebnat-Kappel",
-     "mm": 119.6
+     "mm": 119.7
     },
     {
      "n": "Weissfluhjoch (GR)",
      "nb": "Weissfluhjoch",
-     "mm": 113.2
+     "mm": 113.4
     },
     {
      "n": "Oberiberg (SZ)",
      "nb": "Oberiberg",
-     "mm": 106.4
+     "mm": 106.3
     }
    ]
   },
   "30": {
-   "media": 125.2,
+   "media": 122.7,
    "giorni": 30,
    "stazioni": 306,
-   "primo": "2026-11-15",
-   "ultimo": "2026-12-14",
+   "primo": "2026-11-16",
+   "ultimo": "2026-12-15",
    "top": [
     {
      "n": "Säntis (AI)",
      "nb": "Säntis",
-     "mm": 489.6
+     "mm": 489.7
     },
     {
      "n": "La Dôle (VD)",
      "nb": "La Dôle",
-     "mm": 388.8
-    },
-    {
-     "n": "Le Moléson / Les Joux (FR)",
-     "nb": "Le Moléson / Les Joux",
-     "mm": 362.4
-    },
-    {
-     "n": "Clusanfe (VS)",
-     "nb": "Clusanfe",
-     "mm": 358.1
+     "mm": 363
     },
     {
      "n": "Derborence (VS)",
      "nb": "Derborence",
-     "mm": 353.3
+     "mm": 346.3
+    },
+    {
+     "n": "Le Moléson / Les Joux (FR)",
+     "nb": "Le Moléson / Les Joux",
+     "mm": 343.4
+    },
+    {
+     "n": "Les Marécottes (VS)",
+     "nb": "Les Marécottes",
+     "mm": 322.3
     }
    ]
   }
  },
  "serie": [
+  0.1,
   0.3,
   3.6,
   0,
@@ -168,9 +169,8 @@
   12.9,
   7.9,
   10.2,
-  4.7,
-  2.6
+  4.7
  ],
- "serieDa": "2026-12-14",
+ "serieDa": "2026-12-15",
  "zone": []
 }
