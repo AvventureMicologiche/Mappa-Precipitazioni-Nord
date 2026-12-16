@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-14",
+ "fine": "2026-12-15",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -640,9 +640,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-14",
+   "al": "2026-12-15",
    "intero": false,
-   "giorni": 14,
+   "giorni": 15,
    "stimati": 0,
    "stazioni": 374,
    "media": 2.3,
@@ -665,7 +665,7 @@
     {
      "n": "Donoratico",
      "p": "LI",
-     "mm": 10.9
+     "mm": 11.1
     },
     {
      "n": "Sorano Meteo",
@@ -682,36 +682,36 @@
     "Carrara-Massa": 2.2,
     "Pisa": 1.8,
     "Arezzo": 3.8,
-    "Siena": 3.2,
+    "Siena": 3.3,
     "Firenze": 1.5,
     "Prato": 0.1,
     "Pistoia": 0.3,
-    "Livorno": 2.9,
-    "Grosseto": 3.3,
+    "Livorno": 3,
+    "Grosseto": 3.4,
     "Lucca": 2
    },
    "zone": {
     "val-di-magra": 1,
-    "lunigiana": 2.8,
+    "lunigiana": 2.9,
     "garfagnana": 1.7,
-    "stretti-di-giaredo": 2.2,
+    "stretti-di-giaredo": 2.3,
     "mugello": 0.8,
     "casentino": 3.3,
-    "calvana": 0.1,
+    "calvana": 0.2,
     "val-di-luce": 0.6,
     "val-d-orcia": 4.2,
     "valdinievole": 0.1,
-    "alpe-di-poti": 3.6,
-    "colline-metallifere": 3.7,
+    "alpe-di-poti": 3.7,
+    "colline-metallifere": 3.8,
     "alpi-apuane": 3.6,
-    "valdarno": 5.3,
+    "valdarno": 5.4,
     "media-valle-del-serchio": 1,
-    "valdelsa": 3.7,
-    "candalla": 4,
-    "colline-metallifere-grossetane": 6.6,
+    "valdelsa": 3.8,
+    "candalla": 4.1,
+    "colline-metallifere-grossetane": 6.7,
     "monte-pisano": 0.3,
-    "colline-livornesi": 1,
-    "val-di-merse": 3
+    "colline-livornesi": 1.1,
+    "val-di-merse": 3.1
    },
    "record": {
     "n": "Roccalbegna",
@@ -777,9 +777,13 @@
     [
      14,
      0.1
+    ],
+    [
+     15,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-15"
+ "aggiornato": "2026-12-16"
 }

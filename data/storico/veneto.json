@@ -2,7 +2,7 @@
  "regione": "veneto",
  "nome": "Veneto",
  "frontiera": "2026-05-05",
- "fine": "2026-12-14",
+ "fine": "2026-12-15",
  "zone": [
   {
    "slug": "val-d-astico",
@@ -635,18 +635,23 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-14",
+   "al": "2026-12-15",
    "intero": false,
-   "giorni": 14,
+   "giorni": 15,
    "stimati": 0,
    "stazioni": 164,
-   "media": 0.8,
+   "media": 0.9,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-04",
     "mm": 0.2
    },
    "top": [
+    {
+     "n": "Valli del Pasubio",
+     "p": "VI",
+     "mm": 11.7
+    },
     {
      "n": "Crosara (Marostica)",
      "p": "VI",
@@ -658,26 +663,21 @@
      "mm": 10.1
     },
     {
-     "n": "Valli del Pasubio",
-     "p": "VI",
-     "mm": 10.1
-    },
-    {
      "n": "Masi",
      "p": "PD",
-     "mm": 3
+     "mm": 3.2
     },
     {
-     "n": "Bagnolo di Po - Pellizzare",
-     "p": "RO",
-     "mm": 2.8
+     "n": "Buttapietra",
+     "p": "VR",
+     "mm": 3
     }
    ],
    "province": {
     "Treviso": 0.2,
-    "Rovigo": 1.4,
-    "Verona": 0.7,
-    "Vicenza": 1.4,
+    "Rovigo": 1.5,
+    "Verona": 0.8,
+    "Vicenza": 1.5,
     "Padova": 1.4,
     "Belluno": 0.3,
     "Venezia": 0.8
@@ -686,7 +686,7 @@
     "val-d-astico": 0,
     "val-gallina": 0.2,
     "comelico": 0,
-    "val-canale": 2.1,
+    "val-canale": 2.4,
     "colli-asolani": 0,
     "valbelluna": 0,
     "valle-del-boite": 0
@@ -755,6 +755,10 @@
     [
      14,
      0
+    ],
+    [
+     15,
+     0.1
     ]
    ]
   }
