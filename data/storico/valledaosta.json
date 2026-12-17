@@ -2,7 +2,7 @@
  "regione": "valledaosta",
  "nome": "Valle d'Aosta",
  "frontiera": "2026-07-16",
- "fine": "2026-12-15",
+ "fine": "2026-12-16",
  "zone": [
   {
    "slug": "vallone-di-san-grato",
@@ -432,9 +432,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-15",
+   "al": "2026-12-16",
    "intero": false,
-   "giorni": 15,
+   "giorni": 16,
    "stimati": 0,
    "stazioni": 62,
    "media": 3.9,
@@ -473,7 +473,7 @@
    "province": null,
    "zone": {
     "vallone-di-san-grato": 0.3,
-    "vallone-di-champdepraz": 0,
+    "vallone-di-champdepraz": 0.1,
     "valle-del-gran-san-bernardo": 3,
     "valle-di-champorcher": 0
    },
@@ -545,9 +545,13 @@
     [
      15,
      0
+    ],
+    [
+     16,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-16"
+ "aggiornato": "2026-12-17"
 }

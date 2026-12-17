@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-15",
+ "fine": "2026-12-16",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -640,12 +640,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-15",
+   "al": "2026-12-16",
    "intero": false,
-   "giorni": 15,
+   "giorni": 16,
    "stimati": 0,
    "stazioni": 374,
-   "media": 2.3,
+   "media": 2.4,
    "giorniPioggia": 1,
    "giornoPiovoso": {
     "g": "2026-12-11",
@@ -675,43 +675,43 @@
     {
      "n": "S. Vincenzo",
      "p": "LI",
-     "mm": 8.8
+     "mm": 9
     }
    ],
    "province": {
-    "Carrara-Massa": 2.2,
-    "Pisa": 1.8,
-    "Arezzo": 3.8,
-    "Siena": 3.3,
+    "Carrara-Massa": 2.3,
+    "Pisa": 1.9,
+    "Arezzo": 3.9,
+    "Siena": 3.4,
     "Firenze": 1.5,
     "Prato": 0.1,
     "Pistoia": 0.3,
     "Livorno": 3,
     "Grosseto": 3.4,
-    "Lucca": 2
+    "Lucca": 2.1
    },
    "zone": {
-    "val-di-magra": 1,
-    "lunigiana": 2.9,
+    "val-di-magra": 1.1,
+    "lunigiana": 3,
     "garfagnana": 1.7,
-    "stretti-di-giaredo": 2.3,
+    "stretti-di-giaredo": 2.4,
     "mugello": 0.8,
-    "casentino": 3.3,
+    "casentino": 3.4,
     "calvana": 0.2,
     "val-di-luce": 0.6,
     "val-d-orcia": 4.2,
     "valdinievole": 0.1,
     "alpe-di-poti": 3.7,
-    "colline-metallifere": 3.8,
+    "colline-metallifere": 3.9,
     "alpi-apuane": 3.6,
-    "valdarno": 5.4,
-    "media-valle-del-serchio": 1,
-    "valdelsa": 3.8,
-    "candalla": 4.1,
-    "colline-metallifere-grossetane": 6.7,
+    "valdarno": 5.5,
+    "media-valle-del-serchio": 1.1,
+    "valdelsa": 3.9,
+    "candalla": 4.2,
+    "colline-metallifere-grossetane": 6.8,
     "monte-pisano": 0.3,
-    "colline-livornesi": 1.1,
-    "val-di-merse": 3.1
+    "colline-livornesi": 1.3,
+    "val-di-merse": 3.2
    },
    "record": {
     "n": "Roccalbegna",
@@ -781,9 +781,13 @@
     [
      15,
      0.1
+    ],
+    [
+     16,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-16"
+ "aggiornato": "2026-12-17"
 }

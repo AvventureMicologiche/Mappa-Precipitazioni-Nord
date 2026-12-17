@@ -2,7 +2,7 @@
  "regione": "sicilia",
  "nome": "Sicilia",
  "frontiera": "2026-07-19",
- "fine": "2026-12-15",
+ "fine": "2026-12-16",
  "zone": [
   {
    "slug": "valle-del-fitalia",
@@ -414,12 +414,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-15",
+   "al": "2026-12-16",
    "intero": false,
-   "giorni": 15,
+   "giorni": 16,
    "stimati": 0,
    "stazioni": 418,
-   "media": 19.8,
+   "media": 19.9,
    "giorniPioggia": 7,
    "giornoPiovoso": {
     "g": "2026-12-14",
@@ -449,13 +449,13 @@
     {
      "n": "Cesarò Monte Soro SIAS",
      "p": null,
-     "mm": 75
+     "mm": 75.4
     }
    ],
    "province": null,
    "zone": {
-    "valle-del-fitalia": 40.1,
-    "nebrodi": 36.2
+    "valle-del-fitalia": 40.2,
+    "nebrodi": 36.3
    },
    "record": {
     "n": "Solarino",
@@ -525,9 +525,13 @@
     [
      15,
      0.5
+    ],
+    [
+     16,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-16"
+ "aggiornato": "2026-12-17"
 }

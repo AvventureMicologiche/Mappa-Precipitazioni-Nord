@@ -2,7 +2,7 @@
  "regione": "marche",
  "nome": "Marche",
  "frontiera": "2026-07-13",
- "fine": "2026-12-15",
+ "fine": "2026-12-16",
  "zone": [
   {
    "slug": "montefeltro",
@@ -423,9 +423,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-15",
+   "al": "2026-12-16",
    "intero": false,
-   "giorni": 15,
+   "giorni": 16,
    "stimati": 0,
    "stazioni": 111,
    "media": 2.2,
@@ -438,7 +438,7 @@
     {
      "n": "Rotella",
      "p": null,
-     "mm": 13.2
+     "mm": 13.4
     },
     {
      "n": "Arquata del Tronto",
@@ -448,12 +448,12 @@
     {
      "n": "Tesino",
      "p": null,
-     "mm": 8
+     "mm": 8.2
     },
     {
      "n": "Montemonaco",
      "p": null,
-     "mm": 7.8
+     "mm": 7.9
     },
     {
      "n": "Force",
@@ -464,7 +464,7 @@
    "province": null,
    "zone": {
     "montefeltro": 0.6,
-    "val-di-bove": 3.5,
+    "val-di-bove": 3.6,
     "monti-sibillini": 6.6
    },
    "record": {
@@ -535,9 +535,13 @@
     [
      15,
      0.1
+    ],
+    [
+     16,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-16"
+ "aggiornato": "2026-12-17"
 }

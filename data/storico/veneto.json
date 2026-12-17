@@ -2,7 +2,7 @@
  "regione": "veneto",
  "nome": "Veneto",
  "frontiera": "2026-05-05",
- "fine": "2026-12-15",
+ "fine": "2026-12-16",
  "zone": [
   {
    "slug": "val-d-astico",
@@ -635,12 +635,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-15",
+   "al": "2026-12-16",
    "intero": false,
-   "giorni": 15,
+   "giorni": 16,
    "stimati": 0,
    "stazioni": 164,
-   "media": 0.8,
+   "media": 0.9,
    "giorniPioggia": 0,
    "giornoPiovoso": {
     "g": "2026-12-04",
@@ -663,24 +663,24 @@
      "mm": 10.1
     },
     {
-     "n": "Masi",
-     "p": "PD",
-     "mm": 3.2
+     "n": "Bagnolo di Po - Pellizzare",
+     "p": "RO",
+     "mm": 4
     },
     {
-     "n": "Buttapietra",
-     "p": "VR",
-     "mm": 3
+     "n": "Frassinelle Polesine",
+     "p": "RO",
+     "mm": 3.5
     }
    ],
    "province": {
     "Treviso": 0.2,
-    "Rovigo": 1.5,
-    "Verona": 0.7,
-    "Vicenza": 1.4,
-    "Padova": 1.4,
+    "Rovigo": 1.8,
+    "Verona": 0.8,
+    "Vicenza": 1.5,
+    "Padova": 1.5,
     "Belluno": 0.3,
-    "Venezia": 0.8
+    "Venezia": 0.9
    },
    "zone": {
     "val-d-astico": 0,
@@ -759,9 +759,13 @@
     [
      15,
      0
+    ],
+    [
+     16,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-16"
+ "aggiornato": "2026-12-17"
 }
