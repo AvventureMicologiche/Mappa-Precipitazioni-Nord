@@ -41,6 +41,13 @@
   var CHIAVE = 'libroSchedaVista', GIORNI = 2;
   var vistaDaPoco = false;
   try { vistaDaPoco = Date.now() - (+localStorage.getItem(CHIAVE) || 0) < GIORNI * 864e5; } catch (e) {}
+  // ⚠️ LA BARRA DI NATALE (17/12/2026, scheda 157, sua scelta «A, come il Corriere»): fino al 20/12 al posto di questa
+  // scheda esce la barra rossa di barra-natale.js, nello stesso momento e nello stesso posto, una volta per visita
+  // (sessionStorage «barraNataleMappa»); chiusa la barra, al telefono il promemoria come prima. Se la barra è stata
+  // chiusa da meno di 24 ore, niente barra e niente scheda. Dopo il 20/12 barra-natale.js non c'è più (BarraNatale
+  // non esiste) e torna da sola la scheda. Da togliere dopo: questo ramo e le righe con BARRA qui sotto.
+  var BN = window.BarraNatale, BARRA = !!BN;
+  if (BARRA) { vistaDaPoco = !BN.attiva(); try { if (sessionStorage.getItem('barraNataleMappa')) vistaDaPoco = true; } catch (e) {} }
 
   // il turno della pillola al telefono: lo si rimette anche dopo, nel caso index.html lo riscriva più tardi
   var turno = vistaDaPoco && !forza
@@ -161,18 +168,32 @@
       s.visibility = box('#channel-logo') ? 'hidden' : ''; }   // computer: se si torna alla vista Italia c'è la vetrina, la scheda si fa da parte
   }
 
+  // la barra di Natale sulla mappa: dove starebbe la scheda (telefono sopra il tasto «ieri», computer sopra i crediti);
+  // al computer si fa da parte se si torna alla vista Italia, dove c'è la vetrina del libro
+  function postoBarra() {
+    var H = innerHeight, mapR = box('#map') || { bottom: H }, tq = box('#tq-btn'), leg = box('#legend-panel'), attr = box('.leaflet-control-attribution');
+    if (tel()) return { bottom: H - (tq ? tq.top : (leg ? leg.top : mapR.bottom)) + 12 };
+    return { bottom: H - (attr ? attr.top : mapR.bottom) + 12, nascosta: !!box('#channel-logo') };
+  }
+
   function parti() {
-    var mancano = 4, fatto = false, rotto = false;
+    var mancano = BARRA ? 2 : 4, fatto = false, rotto = false;
     function uno() { if (--mancano <= 0) entra(); }
     function carattere() { try { document.fonts.load('400 30px "Bebas Neue"').then(uno, uno); } catch (e) { uno(); } }
-    if (!document.getElementById('font-libro')) { var fl = document.createElement('link'); fl.id = 'font-libro'; fl.rel = 'stylesheet'; fl.onload = carattere; fl.onerror = uno;
-      fl.href = 'https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap'; document.head.appendChild(fl); } else carattere();
-    [COP, DORSO, FOTO].forEach(function (u) { var i = new Image(); i.onload = uno; i.onerror = function () { rotto = true; uno(); }; i.src = u; });
+    if (!BARRA) { if (!document.getElementById('font-libro')) { var fl = document.createElement('link'); fl.id = 'font-libro'; fl.rel = 'stylesheet'; fl.onload = carattere; fl.onerror = uno;
+      fl.href = 'https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap'; document.head.appendChild(fl); } else carattere(); }
+    (BARRA ? [COP, DORSO] : [COP, DORSO, FOTO]).forEach(function (u) { var i = new Image(); i.onload = uno; i.onerror = function () { rotto = true; uno(); }; i.src = u; });
     function entra() {
       if (fatto) return;
       if (rotto) { fatto = true; return; }                       // un'immagine non è arrivata: niente scheda
       if (!storico()) { setTimeout(entra, 1000); return; }      // aspetta che si torni allo storico
       fatto = true;
+      if (BARRA) {                                               // fino al 20/12: la barra al posto della scheda
+        try { sessionStorage.setItem('barraNataleMappa', '1'); } catch (e) {}
+        document.head.appendChild(css);                          // per il promemoria
+        BN.apri({ posto: postoBarra, chiusa: function () { if (tel()) setTimeout(promemoria, 650); } });
+        return;
+      }
       try { if (!forza) localStorage.setItem(CHIAVE, String(Date.now())); } catch (e) {}
       document.head.appendChild(css); costruisci(); colloca(); giroColloca = setInterval(colloca, 700);
       requestAnimationFrame(function () { requestAnimationFrame(function () { o && o.classList.add('ul-su'); }); });

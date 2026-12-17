@@ -2463,3 +2463,9 @@ chiazze grigie. Scene: prima quelle intere, perche' quella a meta' (orlo dell'or
 - Telefono: chiusa la scheda, nel posto dell'invito previsioni / pillola il PROMEMORIA «Se ci ripensi, siamo qui.» / «La mappa resta gratis lo stesso.», via alla prossima analisi. Lo script riscrive `window._turnoPillola`: giorno con scheda pillola sulle dispari dalla 3a, giorno senza scheda sulle dispari dalla 1a.
 - TOLTO il velo nero del `<head>` e lo script ha il percorso ASSOLUTO `/uscita-libro.js` (immagini comprese): su /previsioni/ dava 404 e nero fino a 8 s (check 146 bis).
 - GA4: libro_anteprima, libro_amazon_anteprima, libro_anteprima_chiusa, libro_promemoria, libro_amazon_promemoria. Da togliere finita la promo: il file e la riga <script> in fondo a index.html.
+
+## La barra di Natale del libro, come il Corriere (17/12/2026, scheda 157)
+
+- `barra-natale.js`: barra rossa fissa in fondo (giallo che gira, «Questo Natale, regala un giallo», titolo in Georgia, prezzo, «SU AMAZON», ×) fino al 20/12 23:59 (`FINE`), su TUTTE le pagine (riga `BARRA_NATALE` nella testata di `lib-testata.js`; pagine già fatte con `barra-natale-pagine.js`), sulla mappa (esce da `uscita-libro.js` al posto della scheda, ramo `BARRA`) e nella home (copia uguale in `home-page-sito`). Mockup `claudio\promo-libro\barra-natale\`, sua scelta «A».
+- Chiusa: 24 ore (`barraNataleChiusa`); mappa una volta per visita. Fino a `FINE` sparisce la striscia funghi (`.fg-giallo`); poi tutto torna da solo. GA4 barra_natale, barra_natale_amazon, barra_natale_chiusa col parametro `da`.
+- ⚠️ `PREZZO` è quello che lui legge su Amazon: 10,39 € il 17/12 (KDP dice 9,99). Dopo il 20/12 si toglie: `BARRA_NATALE = ''`, `barra-natale-pagine.js --togli`, la riga in `index.html`, il ramo `BARRA`, il file.
