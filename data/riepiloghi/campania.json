@@ -1,54 +1,54 @@
 {
  "regione": "campania",
- "generato": "2026-12-17T04:15:47.983Z",
+ "generato": "2026-12-18T04:16:05.646Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
-   "stazioni": 176,
-   "primo": "2026-12-16",
-   "ultimo": "2026-12-16",
+   "stazioni": 172,
+   "primo": "2026-12-17",
+   "ultimo": "2026-12-17",
    "top": [
     {
-     "n": "Castelluccio",
-     "mm": 6
+     "n": "Alfano",
+     "mm": 0.8
     },
     {
-     "n": "Cassano Irpino",
+     "n": "Ceraso-Isca Vivaio Forestale",
      "mm": 0.2
     },
     {
-     "n": "Melito Irpino",
+     "n": "Pietramelara",
      "mm": 0.2
     },
     {
-     "n": "Montella METEO",
+     "n": "S.Ambrogio",
      "mm": 0.2
     },
     {
-     "n": "Ofanto a Monticchio",
+     "n": "Serino",
      "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 21.2,
+   "media": 20.8,
    "giorni": 7,
    "stazioni": 175,
-   "primo": "2026-12-10",
-   "ultimo": "2026-12-16",
+   "primo": "2026-12-11",
+   "ultimo": "2026-12-17",
    "top": [
     {
      "n": "Pontelatone",
      "mm": 69.8
     },
     {
-     "n": "Campora",
-     "mm": 62.8
-    },
-    {
      "n": "Liberi",
      "mm": 60.7
+    },
+    {
+     "n": "Campora",
+     "mm": 60.2
     },
     {
      "n": "Caiazzo",
@@ -61,65 +61,66 @@
    ]
   },
   "20": {
-   "media": 29.4,
+   "media": 23.5,
    "giorni": 20,
    "stazioni": 176,
-   "primo": "2026-11-27",
-   "ultimo": "2026-12-16",
+   "primo": "2026-11-28",
+   "ultimo": "2026-12-17",
    "top": [
     {
-     "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 106.1
-    },
-    {
-     "n": "Gioi Cilento",
-     "mm": 93.2
-    },
-    {
-     "n": "Ceraso-Isca Vivaio Forestale",
-     "mm": 75.1
-    },
-    {
-     "n": "Casaletto Spartano-Melette Sorge",
-     "mm": 72.2
-    },
-    {
      "n": "Pontelatone",
-     "mm": 70
+     "mm": 69.8
+    },
+    {
+     "n": "Campora",
+     "mm": 65
+    },
+    {
+     "n": "Liberi",
+     "mm": 60.9
+    },
+    {
+     "n": "Senerchia",
+     "mm": 56.3
+    },
+    {
+     "n": "San Martino Valle Caudina",
+     "mm": 55.7
     }
    ]
   },
   "30": {
-   "media": 122.7,
+   "media": 120.5,
    "giorni": 30,
    "stazioni": 176,
-   "primo": "2026-11-17",
-   "ultimo": "2026-12-16",
+   "primo": "2026-11-18",
+   "ultimo": "2026-12-17",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 391.2
+     "mm": 389.4
     },
     {
      "n": "Cusano Mutri",
-     "mm": 300.8
-    },
-    {
-     "n": "Morcone",
-     "mm": 250
+     "mm": 290.2
     },
     {
      "n": "Mercogliano",
-     "mm": 247.3
+     "mm": 246.1
     },
     {
      "n": "Ponte Camerelle",
      "mm": 226.4
+    },
+    {
+     "n": "Morcone",
+     "mm": 225.8
     }
    ]
   }
  },
  "serie": [
+  0,
   0,
   0,
   4.1,
@@ -148,18 +149,17 @@
   0.6,
   1.7,
   8.6,
-  1.7,
-  2.3
+  1.7
  ],
- "serieDa": "2026-12-16",
+ "serieDa": "2026-12-17",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "m1": 0,
-   "m7": 21.7,
-   "m30": 160.7,
+   "m7": 21.5,
+   "m30": 158.1,
    "p1": false,
    "p7": true,
    "p30": true
@@ -167,21 +167,21 @@
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "m1": 0,
-   "m7": 38.7,
-   "m30": 131.9,
-   "p1": false,
+   "m7": 36.4,
+   "m30": 130.6,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "m1": 0,
    "m7": 42.3,
-   "m30": 139.2,
+   "m30": 137.8,
    "p1": false,
    "p7": true,
    "p30": true
@@ -189,10 +189,10 @@
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "m1": 0,
    "m7": 34.6,
-   "m30": 210.4,
+   "m30": 209.6,
    "p1": false,
    "p7": true,
    "p30": true

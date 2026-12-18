@@ -1,125 +1,126 @@
 {
  "regione": "friuli",
- "generato": "2026-12-17T04:15:47.982Z",
+ "generato": "2026-12-18T04:16:05.645Z",
  "periodi": {
   "1": {
-   "media": 0,
+   "media": 0.8,
    "giorni": 1,
-   "stazioni": 136,
-   "primo": "2026-12-16",
-   "ultimo": "2026-12-16",
+   "stazioni": 137,
+   "primo": "2026-12-17",
+   "ultimo": "2026-12-17",
    "top": [
     {
-     "n": "Sella Nevea",
-     "mm": 0.8
-    },
-    {
      "n": "Passo Predil",
-     "mm": 0.6
+     "mm": 20
     },
     {
      "n": "Fusine Alpe del Lago",
-     "mm": 0.4
+     "mm": 10
     },
     {
-     "n": "Barcis",
-     "mm": 0.2
+     "n": "Montemaggiore",
+     "mm": 3
     },
     {
-     "n": "Campone",
-     "mm": 0.2
+     "n": "Pulfero",
+     "mm": 2
+    },
+    {
+     "n": "San Volfango",
+     "mm": 2
     }
    ]
   },
   "7": {
-   "media": 0.3,
+   "media": 1.1,
    "giorni": 7,
-   "stazioni": 133,
-   "primo": "2026-12-10",
-   "ultimo": "2026-12-16",
+   "stazioni": 132,
+   "primo": "2026-12-11",
+   "ultimo": "2026-12-17",
    "top": [
     {
-     "n": "Val Ugovizza",
-     "mm": 6.7
-    },
-    {
      "n": "Passo Predil",
-     "mm": 3.8
+     "mm": 23.8
     },
     {
      "n": "Fusine Alpe del Lago",
-     "mm": 3.4
+     "mm": 13
     },
     {
-     "n": "Trieste Cattinara",
-     "mm": 2.4
+     "n": "Montemaggiore",
+     "mm": 3
     },
     {
-     "n": "Sella di Sompdogna",
-     "mm": 2.2
+     "n": "Gorizia - sede ARPA FVG",
+     "mm": 2.6
+    },
+    {
+     "n": "Gorizia Aeroporto",
+     "mm": 2.6
     }
    ]
   },
   "20": {
-   "media": 2,
+   "media": 1.8,
    "giorni": 20,
-   "stazioni": 134,
-   "primo": "2026-11-27",
-   "ultimo": "2026-12-16",
+   "stazioni": 133,
+   "primo": "2026-11-28",
+   "ultimo": "2026-12-17",
    "top": [
     {
      "n": "Malga Valine",
-     "mm": 34.6
+     "mm": 27
+    },
+    {
+     "n": "Passo Predil",
+     "mm": 24.4
     },
     {
      "n": "Val Ugovizza",
-     "mm": 18.8
+     "mm": 18.6
     },
     {
-     "n": "Doberdò",
-     "mm": 9.6
+     "n": "Fusine Alpe del Lago",
+     "mm": 16
     },
     {
      "n": "Passo Pramollo",
-     "mm": 8.2
-    },
-    {
-     "n": "Fossalon",
-     "mm": 8
+     "mm": 8.6
     }
    ]
   },
   "30": {
-   "media": 87.3,
+   "media": 82.8,
    "giorni": 30,
-   "stazioni": 134,
-   "primo": "2026-11-17",
-   "ultimo": "2026-12-16",
+   "stazioni": 135,
+   "primo": "2026-11-18",
+   "ultimo": "2026-12-17",
    "top": [
     {
      "n": "Fossalon",
-     "mm": 156
-    },
-    {
-     "n": "San Pelagio",
-     "mm": 152.4
-    },
-    {
-     "n": "Sgonico-Zgonik",
-     "mm": 150.1
-    },
-    {
-     "n": "Doberdò",
-     "mm": 148.2
+     "mm": 149
     },
     {
      "n": "Capriva del Friuli",
-     "mm": 147.6
+     "mm": 138.4
+    },
+    {
+     "n": "Doberdò",
+     "mm": 137.2
+    },
+    {
+     "n": "Montemaggiore",
+     "mm": 136.3
+    },
+    {
+     "n": "San Pelagio",
+     "mm": 135
     }
    ]
   }
  },
  "serie": [
+  0.8,
   0,
   0,
   0.1,
@@ -148,18 +149,17 @@
   0.2,
   0.4,
   21.3,
-  0.5,
-  4.7
+  0.5
  ],
- "serieDa": "2026-12-16",
+ "serieDa": "2026-12-17",
  "zone": [
   {
    "s": "val-d-aupa",
    "n": "Val d'Aupa",
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "m1": 0,
    "m7": 0.2,
-   "m30": 76.7,
+   "m30": 74.8,
    "p1": false,
    "p7": true,
    "p30": true
@@ -167,32 +167,32 @@
   {
    "s": "val-settimana",
    "n": "Val Settimana",
-   "ultimo": "2026-12-16",
-   "m1": 0,
-   "m7": 0.1,
-   "m30": 76.4,
-   "p1": false,
+   "ultimo": "2026-12-17",
+   "m1": 0.1,
+   "m7": 0.2,
+   "m30": 76.3,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-chiarso",
    "n": "Val Chiarsò",
-   "ultimo": "2026-12-16",
-   "m1": 0,
-   "m7": 0.1,
-   "m30": 34.4,
-   "p1": false,
+   "ultimo": "2026-12-17",
+   "m1": 0.3,
+   "m7": 0.4,
+   "m30": 33.3,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "carnia",
    "n": "Carnia",
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "m1": 0,
    "m7": 0.1,
-   "m30": 50.7,
+   "m30": 50.6,
    "p1": false,
    "p7": true,
    "p30": true
@@ -200,10 +200,10 @@
   {
    "s": "val-rio-del-lago",
    "n": "Val Rio del Lago",
-   "ultimo": "2026-12-16",
-   "m1": 0.3,
-   "m7": 2.1,
-   "m30": 54.8,
+   "ultimo": "2026-12-17",
+   "m1": 4.3,
+   "m7": 5.8,
+   "m30": 58.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -211,10 +211,10 @@
   {
    "s": "val-raccolana",
    "n": "Val Raccolana",
-   "ultimo": "2026-12-16",
-   "m1": 0.1,
-   "m7": 0.7,
-   "m30": 36,
+   "ultimo": "2026-12-17",
+   "m1": 0.2,
+   "m7": 0.6,
+   "m30": 28.4,
    "p1": true,
    "p7": true,
    "p30": true
@@ -222,18 +222,18 @@
   {
    "s": "val-resia",
    "n": "Val Resia",
-   "ultimo": "2026-12-16",
-   "m1": 0,
-   "m7": 0,
-   "m30": 52.2,
-   "p1": false,
-   "p7": false,
+   "ultimo": "2026-12-17",
+   "m1": 0.1,
+   "m7": 0.1,
+   "m30": 51.7,
+   "p1": true,
+   "p7": true,
    "p30": true
   },
   {
    "s": "val-pesarina",
    "n": "Val Pesarina",
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "m1": 0,
    "m7": 0,
    "m30": 33.6,
@@ -244,10 +244,10 @@
   {
    "s": "gran-monte",
    "n": "Gran Monte",
-   "ultimo": "2026-12-16",
-   "m1": 0.1,
-   "m7": 0.3,
-   "m30": 103.3,
+   "ultimo": "2026-12-17",
+   "m1": 0.6,
+   "m7": 0.8,
+   "m30": 95.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -255,10 +255,10 @@
   {
    "s": "valle-del-but",
    "n": "Valle del But",
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "m1": 0,
    "m7": 0.3,
-   "m30": 54.2,
+   "m30": 53.6,
    "p1": false,
    "p7": true,
    "p30": true

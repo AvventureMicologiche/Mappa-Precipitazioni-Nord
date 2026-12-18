@@ -1,16 +1,20 @@
 {
  "regione": "molise",
- "generato": "2026-12-17T04:15:47.983Z",
+ "generato": "2026-12-18T04:16:05.646Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
    "stazioni": 21,
-   "primo": "2026-12-16",
-   "ultimo": "2026-12-16",
+   "primo": "2026-12-17",
+   "ultimo": "2026-12-17",
    "top": [
     {
-     "n": "Trigno a Pescolanciano",
+     "n": "Isernia",
+     "mm": 0.2
+    },
+    {
+     "n": "Termoli",
      "mm": 0.2
     },
     {
@@ -24,10 +28,6 @@
     {
      "n": "Campochiaro",
      "mm": 0
-    },
-    {
-     "n": "Campochiaro Quirino",
-     "mm": 0
     }
    ]
   },
@@ -35,8 +35,8 @@
    "media": 8,
    "giorni": 7,
    "stazioni": 21,
-   "primo": "2026-12-10",
-   "ultimo": "2026-12-16",
+   "primo": "2026-12-11",
+   "ultimo": "2026-12-17",
    "top": [
     {
      "n": "Roccamandolfi",
@@ -61,15 +61,15 @@
    ]
   },
   "20": {
-   "media": 18.3,
+   "media": 18.2,
    "giorni": 20,
    "stazioni": 21,
-   "primo": "2026-11-27",
-   "ultimo": "2026-12-16",
+   "primo": "2026-11-28",
+   "ultimo": "2026-12-17",
    "top": [
     {
      "n": "Capracotta",
-     "mm": 54.4
+     "mm": 53.8
     },
     {
      "n": "Termoli",
@@ -85,41 +85,42 @@
     },
     {
      "n": "Roccamandolfi",
-     "mm": 24.8
+     "mm": 24.6
     }
    ]
   },
   "30": {
-   "media": 101.1,
+   "media": 99.7,
    "giorni": 30,
    "stazioni": 21,
-   "primo": "2026-11-17",
-   "ultimo": "2026-12-16",
+   "primo": "2026-11-18",
+   "ultimo": "2026-12-17",
    "top": [
     {
      "n": "Roccamandolfi",
-     "mm": 239.6
+     "mm": 231.8
     },
     {
      "n": "Ponte Venticinque Archi",
-     "mm": 182.5
+     "mm": 180.5
     },
     {
      "n": "Colli al Volturno",
-     "mm": 158.3
+     "mm": 156.5
     },
     {
      "n": "Campochiaro",
-     "mm": 152.2
+     "mm": 150.2
     },
     {
      "n": "Campochiaro Quirino",
-     "mm": 146.4
+     "mm": 144.4
     }
    ]
   }
  },
  "serie": [
+  0,
   0,
   0.1,
   1.5,
@@ -148,9 +149,8 @@
   0,
   0.3,
   12.2,
-  0.9,
-  1.4
+  0.9
  ],
- "serieDa": "2026-12-16",
+ "serieDa": "2026-12-17",
  "zone": []
 }
