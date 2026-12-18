@@ -41,7 +41,9 @@ metti('guida/index.html', {
 });
 metti('fonti.html', {
   ga: 'fonti', colonna: 'header.tB{--t-max:860px}',
-  extra: 'main > h1{font-size:28px;line-height:1.2;font-weight:700;color:#123252;margin:0 0 14px}',
-  togli: [['<header>\n  <a href="/" title="Torna alla mappa">← Mappa</a>\n  <h1>Fonti e licenze</h1>\n</header>\n<main>\n', '<main>\n<h1>Fonti e licenze</h1>\n']],
+  // ⚠️ (18/12/2026) Dal 1/11 il percorso («bric») sta fra <main> e il titolo e il suo stile dopo quello della testata:
+  // tutti e due si scrivono qui, se no lo script si ferma («non trovo <header>») e lo stile del percorso sparisce.
+  extra: 'main > h1{font-size:28px;line-height:1.2;font-weight:700;color:#123252;margin:0 0 14px}\n/* il percorso in cima (1/11/2026), come le altre pagine */\n.bric{font-size:12.5px;color:#667;margin:4px 0 6px}\n.bric a{color:#1b5db0;text-decoration:none}',
+  togli: [['<header>\n  <a href="/" title="Torna alla mappa">← Mappa</a>\n  <h1>Fonti e licenze</h1>\n</header>\n<main>\n', '<main>\n<div class="bric"><a href="/">Mappa pluviometrica</a> › Fonti e licenze</div>\n<h1>Fonti e licenze</h1>\n']],
   prima: '<main>',
 });
