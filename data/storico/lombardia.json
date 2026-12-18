@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-12-16",
+ "fine": "2026-12-17",
  "zone": [
   {
    "slug": "val-grigna",
@@ -1067,16 +1067,16 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-16",
+   "al": "2026-12-17",
    "intero": false,
-   "giorni": 16,
+   "giorni": 17,
    "stimati": 0,
    "stazioni": 252,
-   "media": 1.2,
-   "giorniPioggia": 0,
+   "media": 6.8,
+   "giorniPioggia": 1,
    "giornoPiovoso": {
-    "g": "2026-12-01",
-    "mm": 0.2
+    "g": "2026-12-17",
+    "mm": 5.6
    },
    "top": [
     {
@@ -1085,63 +1085,63 @@
      "mm": 20
     },
     {
-     "n": "Edolo Pantano d`Avio",
-     "p": "BS",
-     "mm": 14.2
+     "n": "Arcisate",
+     "p": "VA",
+     "mm": 15.6
     },
     {
-     "n": "Gerola Alta Pescegallo",
-     "p": "SO",
-     "mm": 11.6
+     "n": "Ispra JRC",
+     "p": "VA",
+     "mm": 15.6
     },
     {
-     "n": "Saviore dell'Adamello Valle UR01",
-     "p": "BS",
-     "mm": 10.4
+     "n": "Magenta cascina Mainaga",
+     "p": "MI",
+     "mm": 15.4
     },
     {
-     "n": "Val Masino Merdarola",
-     "p": "SO",
-     "mm": 10.2
+     "n": "Castronno",
+     "p": "VA",
+     "mm": 14.6
     }
    ],
    "province": {
-    "Sondrio": 2.2,
-    "Varese": 0.6,
-    "Lecco": 0.4,
-    "Lodi": 2,
-    "Brescia": 1,
-    "Bergamo": 0.5,
-    "Cremona": 2.1,
-    "Pavia": 2.1,
-    "Milano": 0.6,
-    "Como": 0.3,
-    "Monza": 1.4,
-    "Mantova": 1.8
+    "Sondrio": 3.4,
+    "Varese": 13.1,
+    "Lecco": 8.6,
+    "Lodi": 5.3,
+    "Brescia": 4.2,
+    "Bergamo": 7.4,
+    "Cremona": 5.1,
+    "Pavia": 9.2,
+    "Milano": 9,
+    "Como": 10.3,
+    "Monza": 10.6,
+    "Mantova": 3.9
    },
    "zone": {
-    "val-grigna": 0,
-    "valle-sabbia": 0.2,
-    "val-trompia": 0.7,
-    "val-brembana": 0.5,
-    "val-sedornia": 0.1,
-    "val-cavargna": 0.3,
-    "val-serina": 0,
-    "valmalenco": 0,
-    "valsassina": 0,
-    "monte-san-giorgio": 0.7,
-    "valle-dei-ratti": 0.2,
-    "val-paisco": 0.1,
-    "valle-san-giacomo": 0.1,
-    "val-veddasca": 0
+    "val-grigna": 5.4,
+    "valle-sabbia": 4.3,
+    "val-trompia": 5.5,
+    "val-brembana": 7.5,
+    "val-sedornia": 6.5,
+    "val-cavargna": 12.6,
+    "val-serina": 11.4,
+    "valmalenco": 2.2,
+    "valsassina": 7.5,
+    "monte-san-giorgio": 12.3,
+    "valle-dei-ratti": 5.1,
+    "val-paisco": 1.9,
+    "valle-san-giacomo": 5,
+    "val-veddasca": 11.4
    },
    "record": {
-    "n": "Saviore dell'Adamello Valle UR01",
-    "p": "BS",
-    "g": "2026-12-10",
-    "mm": 10.4,
-    "lat": 46.06848,
-    "lon": 10.4249
+    "n": "Saronno v.Santuario",
+    "p": "VA",
+    "g": "2026-12-17",
+    "mm": 14.6,
+    "lat": 45.62736,
+    "lon": 9.0264
    },
    "giorniMm": [
     [
@@ -1207,9 +1207,13 @@
     [
      16,
      0.1
+    ],
+    [
+     17,
+     5.6
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-17"
+ "aggiornato": "2026-12-18"
 }

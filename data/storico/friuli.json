@@ -2,7 +2,7 @@
  "regione": "friuli",
  "nome": "Friuli Venezia Giulia",
  "frontiera": "2026-06-26",
- "fine": "2026-12-16",
+ "fine": "2026-12-17",
  "zone": [
   {
    "slug": "val-d-aupa",
@@ -539,64 +539,64 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-16",
+   "al": "2026-12-17",
    "intero": false,
-   "giorni": 16,
+   "giorni": 17,
    "stimati": 0,
    "stazioni": 133,
-   "media": 0.8,
+   "media": 1.6,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-02",
-    "mm": 0.2
+    "g": "2026-12-17",
+    "mm": 0.8
    },
    "top": [
+    {
+     "n": "Passo Predil",
+     "p": null,
+     "mm": 24.4
+    },
     {
      "n": "Val Ugovizza",
      "p": null,
      "mm": 17.9
     },
     {
+     "n": "Fusine Alpe del Lago",
+     "p": null,
+     "mm": 15.6
+    },
+    {
      "n": "Malga Valine",
      "p": null,
-     "mm": 12.2
+     "mm": 12.8
     },
     {
      "n": "Passo Pramollo",
      "p": null,
-     "mm": 8.2
-    },
-    {
-     "n": "Malga Acomizza",
-     "p": null,
-     "mm": 6.6
-    },
-    {
-     "n": "Fusine Alpe del Lago",
-     "p": null,
-     "mm": 5.6
+     "mm": 8.6
     }
    ],
    "province": null,
    "zone": {
     "val-d-aupa": 0.2,
-    "val-settimana": 1.9,
-    "val-chiarso": 2.7,
+    "val-settimana": 2.1,
+    "val-chiarso": 3,
     "carnia": 0.3,
-    "val-rio-del-lago": 4.2,
-    "val-raccolana": 1.7,
-    "val-resia": 0,
+    "val-rio-del-lago": 8.5,
+    "val-raccolana": 1.9,
+    "val-resia": 0.1,
     "val-pesarina": 0,
-    "gran-monte": 1.3,
+    "gran-monte": 1.8,
     "valle-del-but": 0.3
    },
    "record": {
-    "n": "Malga Acomizza",
+    "n": "Passo Predil",
     "p": null,
-    "g": "2026-12-02",
-    "mm": 6.6,
-    "lat": 46.5482,
-    "lon": 13.5154
+    "g": "2026-12-17",
+    "mm": 20,
+    "lat": 46.4188,
+    "lon": 13.5738
    },
    "giorniMm": [
     [
@@ -662,9 +662,13 @@
     [
      16,
      0
+    ],
+    [
+     17,
+     0.8
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-17"
+ "aggiornato": "2026-12-18"
 }

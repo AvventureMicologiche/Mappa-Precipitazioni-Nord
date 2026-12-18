@@ -2,7 +2,7 @@
  "regione": "veneto",
  "nome": "Veneto",
  "frontiera": "2026-05-05",
- "fine": "2026-12-16",
+ "fine": "2026-12-17",
  "zone": [
   {
    "slug": "val-d-astico",
@@ -635,60 +635,60 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-16",
+   "al": "2026-12-17",
    "intero": false,
-   "giorni": 16,
+   "giorni": 17,
    "stimati": 0,
    "stazioni": 164,
-   "media": 0.9,
-   "giorniPioggia": 0,
+   "media": 2.1,
+   "giorniPioggia": 1,
    "giornoPiovoso": {
-    "g": "2026-12-04",
-    "mm": 0.2
+    "g": "2026-12-17",
+    "mm": 1.2
    },
    "top": [
     {
-     "n": "Crosara (Marostica)",
-     "p": "VI",
-     "mm": 10.4
-    },
-    {
      "n": "Passo Santa Caterina (Valdagno)",
      "p": "VI",
-     "mm": 10.1
+     "mm": 12.1
+    },
+    {
+     "n": "Crosara (Marostica)",
+     "p": "VI",
+     "mm": 11.8
     },
     {
      "n": "Valli del Pasubio",
      "p": "VI",
-     "mm": 10.1
+     "mm": 11.1
     },
     {
      "n": "Masi",
      "p": "PD",
-     "mm": 3.4
+     "mm": 6.6
     },
     {
-     "n": "Buttapietra",
-     "p": "VR",
-     "mm": 3.2
+     "n": "Trecenta",
+     "p": "RO",
+     "mm": 6.2
     }
    ],
    "province": {
-    "Treviso": 0.2,
-    "Rovigo": 1.6,
-    "Verona": 0.8,
-    "Vicenza": 1.4,
-    "Padova": 1.5,
-    "Belluno": 0.3,
-    "Venezia": 0.9
+    "Treviso": 1.5,
+    "Rovigo": 3.3,
+    "Verona": 2.8,
+    "Vicenza": 2.7,
+    "Padova": 3.6,
+    "Belluno": 0.4,
+    "Venezia": 2.2
    },
    "zone": {
-    "val-d-astico": 0,
-    "val-gallina": 0.2,
+    "val-d-astico": 1,
+    "val-gallina": 0.6,
     "comelico": 0,
-    "val-canale": 2.1,
-    "colli-asolani": 0,
-    "valbelluna": 0,
+    "val-canale": 3.5,
+    "colli-asolani": 0.6,
+    "valbelluna": 0.3,
     "valle-del-boite": 0
    },
    "record": {
@@ -763,9 +763,13 @@
     [
      16,
      0
+    ],
+    [
+     17,
+     1.2
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-17"
+ "aggiornato": "2026-12-18"
 }

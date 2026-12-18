@@ -2,7 +2,7 @@
  "regione": "altoadige",
  "nome": "Alto Adige",
  "frontiera": "2026-05-22",
- "fine": "2026-12-16",
+ "fine": "2026-12-17",
  "zone": [
   {
    "slug": "monte-di-mezzo",
@@ -524,12 +524,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-16",
+   "al": "2026-12-17",
    "intero": false,
-   "giorni": 16,
+   "giorni": 17,
    "stimati": 0,
    "stazioni": 58,
-   "media": 4,
+   "media": 4.2,
    "giorniPioggia": 1,
    "giornoPiovoso": {
     "g": "2026-12-11",
@@ -564,8 +564,8 @@
    ],
    "province": null,
    "zone": {
-    "monte-di-mezzo": 0.7,
-    "val-di-tires": 0.2
+    "monte-di-mezzo": 1.2,
+    "val-di-tires": 0.7
    },
    "record": {
     "n": "Fleres",
@@ -639,9 +639,13 @@
     [
      16,
      0
+    ],
+    [
+     17,
+     0.2
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-17"
+ "aggiornato": "2026-12-18"
 }

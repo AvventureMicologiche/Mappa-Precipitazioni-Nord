@@ -2,7 +2,7 @@
  "regione": "valledaosta",
  "nome": "Valle d'Aosta",
  "frontiera": "2026-07-16",
- "fine": "2026-12-16",
+ "fine": "2026-12-17",
  "zone": [
   {
    "slug": "vallone-di-san-grato",
@@ -432,50 +432,50 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-16",
+   "al": "2026-12-17",
    "intero": false,
-   "giorni": 16,
+   "giorni": 17,
    "stimati": 0,
    "stazioni": 62,
-   "media": 3.9,
-   "giorniPioggia": 1,
+   "media": 6.7,
+   "giorniPioggia": 2,
    "giornoPiovoso": {
-    "g": "2026-12-10",
-    "mm": 2.3
+    "g": "2026-12-17",
+    "mm": 2.9
    },
    "top": [
     {
      "n": "Bionaz - Place Moulin",
      "p": null,
-     "mm": 31.3
+     "mm": 31.4
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
      "p": null,
-     "mm": 26.6
+     "mm": 30.9
     },
     {
      "n": "Courmayeur - Ferrachet",
      "p": null,
-     "mm": 24.2
+     "mm": 25.2
     },
     {
      "n": "Morgex - Lavancher",
      "p": null,
-     "mm": 18.2
+     "mm": 18.6
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Crévacol",
      "p": null,
-     "mm": 14.6
+     "mm": 16.8
     }
    ],
    "province": null,
    "zone": {
-    "vallone-di-san-grato": 0.3,
-    "vallone-di-champdepraz": 0.1,
-    "valle-del-gran-san-bernardo": 3,
-    "valle-di-champorcher": 0
+    "vallone-di-san-grato": 6.8,
+    "vallone-di-champdepraz": 3.9,
+    "valle-del-gran-san-bernardo": 3.7,
+    "valle-di-champorcher": 7.1
    },
    "record": {
     "n": "Bionaz - Place Moulin",
@@ -549,9 +549,13 @@
     [
      16,
      0
+    ],
+    [
+     17,
+     2.9
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-17"
+ "aggiornato": "2026-12-18"
 }

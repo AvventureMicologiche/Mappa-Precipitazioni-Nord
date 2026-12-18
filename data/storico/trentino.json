@@ -2,7 +2,7 @@
  "regione": "trentino",
  "nome": "Trentino",
  "frontiera": "2026-05-16",
- "fine": "2026-12-16",
+ "fine": "2026-12-17",
  "zone": [
   {
    "slug": "valle-del-chiese",
@@ -568,22 +568,27 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-16",
+   "al": "2026-12-17",
    "intero": false,
-   "giorni": 16,
+   "giorni": 17,
    "stimati": 0,
    "stazioni": 106,
-   "media": 0.2,
+   "media": 0.8,
    "giorniPioggia": 0,
    "giornoPiovoso": {
-    "g": "2026-12-11",
-    "mm": 0.1
+    "g": "2026-12-17",
+    "mm": 0.6
    },
    "top": [
     {
      "n": "Pergine Valsugana",
      "p": null,
-     "mm": 6.2
+     "mm": 6.4
+    },
+    {
+     "n": "Storo",
+     "p": null,
+     "mm": 4
     },
     {
      "n": "Marmolada (Sas Del Mul)",
@@ -593,35 +598,30 @@
     {
      "n": "Vermiglio (Capanna Presena)",
      "p": null,
-     "mm": 2.2
+     "mm": 2.4
     },
     {
-     "n": "Ghiacciaio di Fradusta",
+     "n": "Zuclo (Malga Casinot)",
      "p": null,
-     "mm": 2
-    },
-    {
-     "n": "Passo Brocon",
-     "p": null,
-     "mm": 1.4
+     "mm": 2.4
     }
    ],
    "province": null,
    "zone": {
-    "valle-del-chiese": 0.1,
-    "altopiano-del-tesino": 0,
-    "val-terragnolo": 0,
-    "val-di-non": 0,
-    "giudicarie": 0,
-    "valle-dei-laghi": 0
+    "valle-del-chiese": 4,
+    "altopiano-del-tesino": 0.5,
+    "val-terragnolo": 1.1,
+    "val-di-non": 0.1,
+    "giudicarie": 0.8,
+    "valle-dei-laghi": 0.7
    },
    "record": {
-    "n": "Pergine Valsugana",
+    "n": "Storo",
     "p": null,
-    "g": "2026-12-11",
-    "mm": 3.4,
-    "lat": 46.06188027,
-    "lon": 11.24426731
+    "g": "2026-12-17",
+    "mm": 4,
+    "lat": 45.846767,
+    "lon": 10.562447
    },
    "giorniMm": [
     [
@@ -687,9 +687,13 @@
     [
      16,
      0
+    ],
+    [
+     17,
+     0.6
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-17"
+ "aggiornato": "2026-12-18"
 }

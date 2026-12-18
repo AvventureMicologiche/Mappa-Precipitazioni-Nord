@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-16",
+ "fine": "2026-12-17",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -675,73 +675,73 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-16",
+   "al": "2026-12-17",
    "intero": false,
-   "giorni": 16,
+   "giorni": 17,
    "stimati": 0,
    "stazioni": 281,
-   "media": 1.5,
-   "giorniPioggia": 0,
+   "media": 9,
+   "giorniPioggia": 1,
    "giornoPiovoso": {
-    "g": "2026-12-10",
-    "mm": 0.2
+    "g": "2026-12-17",
+    "mm": 7.4
    },
    "top": [
     {
+     "n": "FRACONALTO",
+     "p": "Alessandria",
+     "mm": 78.2
+    },
+    {
+     "n": "CAPANNE MARCAROLO",
+     "p": "Alessandria",
+     "mm": 66.7
+    },
+    {
      "n": "ALPE VEGLIA",
      "p": "Verbano-Cusio-Ossola",
-     "mm": 40.6
+     "mm": 41
     },
     {
-     "n": "COLLE BERCIA",
-     "p": "Torino",
-     "mm": 24.4
+     "n": "LAVAGNINA LAGO",
+     "p": "Alessandria",
+     "mm": 39.6
     },
     {
-     "n": "SAN SICARIO",
-     "p": "Torino",
-     "mm": 23.4
-    },
-    {
-     "n": "FORMAZZA",
-     "p": "Verbano-Cusio-Ossola",
-     "mm": 22.8
-    },
-    {
-     "n": "VINADIO S. BERNOLFO",
-     "p": "Cuneo",
-     "mm": 16.2
+     "n": "PONZONE BRIC BERTON",
+     "p": "Alessandria",
+     "mm": 34.8
     }
    ],
    "province": {
-    "Cuneo": 1.3,
-    "Torino": 1.7,
-    "Vercelli": 0.7,
-    "Verbano-Cusio-Ossola": 3.6,
-    "Alessandria": 1,
-    "Asti": 0.6,
-    "Novara": 0.7,
-    "Biella": 0.7
+    "Cuneo": 5.6,
+    "Torino": 5.3,
+    "Vercelli": 9.9,
+    "Verbano-Cusio-Ossola": 10.3,
+    "Alessandria": 23.8,
+    "Asti": 9.5,
+    "Novara": 13.8,
+    "Biella": 11.4
    },
    "zone": {
-    "val-d-ala": 1.3,
-    "valle-sessera": 1.7,
-    "valle-vermenagna": 0.2,
-    "valle-di-viu": 0.8,
-    "val-borbera": 0.9,
-    "valle-po": 0.1,
-    "val-mastallone": 0,
-    "val-loana": 0.2,
-    "valle-germanasca": 1,
-    "val-clarea": 0.1
+    "val-d-ala": 2.8,
+    "valle-sessera": 8.6,
+    "valle-vermenagna": 4,
+    "valle-di-viu": 2.9,
+    "val-borbera": 33.7,
+    "valle-po": 0.9,
+    "val-mastallone": 10.2,
+    "val-loana": 9.7,
+    "valle-germanasca": 3.5,
+    "val-clarea": 1.1
    },
    "record": {
-    "n": "ALPE VEGLIA",
-    "p": "Verbano-Cusio-Ossola",
-    "g": "2026-12-10",
-    "mm": 13.2,
-    "lat": 46.275,
-    "lon": 8.1414
+    "n": "FRACONALTO",
+    "p": "Alessandria",
+    "g": "2026-12-17",
+    "mm": 75.8,
+    "lat": 44.5919,
+    "lon": 8.8797
    },
    "giorniMm": [
     [
@@ -807,9 +807,13 @@
     [
      16,
      0.2
+    ],
+    [
+     17,
+     7.4
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-17"
+ "aggiornato": "2026-12-18"
 }

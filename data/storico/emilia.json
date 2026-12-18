@@ -2,7 +2,7 @@
  "regione": "emilia",
  "nome": "Emilia-Romagna",
  "frontiera": "2026-05-03",
- "fine": "2026-12-16",
+ "fine": "2026-12-17",
  "zone": [
   {
    "slug": "valle-del-carlone",
@@ -579,61 +579,61 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-16",
+   "al": "2026-12-17",
    "intero": false,
-   "giorni": 16,
+   "giorni": 17,
    "stimati": 0,
    "stazioni": 298,
-   "media": 0.7,
-   "giorniPioggia": 0,
+   "media": 4.1,
+   "giorniPioggia": 1,
    "giornoPiovoso": {
-    "g": "2026-12-11",
-    "mm": 0.1
+    "g": "2026-12-17",
+    "mm": 3.5
    },
    "top": [
     {
+     "n": "Lago Scaffaiolo",
+     "p": null,
+     "mm": 33.8
+    },
+    {
      "n": "Lago Ballano",
      "p": null,
-     "mm": 16.8
+     "mm": 31.8
+    },
+    {
+     "n": "Casoni di Santa Maria di Taro",
+     "p": null,
+     "mm": 25.6
+    },
+    {
+     "n": "Casalporino",
+     "p": null,
+     "mm": 22.2
     },
     {
      "n": "Lagdei",
      "p": null,
-     "mm": 9.2
-    },
-    {
-     "n": "Lago Scaffaiolo",
-     "p": null,
-     "mm": 8.2
-    },
-    {
-     "n": "Passo delle Radici",
-     "p": null,
-     "mm": 4.4
-    },
-    {
-     "n": "Dosso",
-     "p": null,
-     "mm": 3.2
+     "mm": 21.6
     }
    ],
    "province": null,
    "zone": {
-    "valle-del-carlone": 0.4,
-    "alta-val-d-enza": 3,
-    "val-trebbia": 1.1,
-    "val-nure": 0.2,
-    "val-di-taro": 0,
-    "romagna-toscana": 0.6,
-    "val-d-enza": 0.1
+    "valle-del-carlone": 7.9,
+    "alta-val-d-enza": 10.5,
+    "val-trebbia": 8.9,
+    "val-nure": 4.8,
+    "val-di-taro": 1.5,
+    "romagna-toscana": 0.7,
+    "val-d-enza": 6.5
    },
    "record": {
-    "n": "Lago Ballano",
+    "n": "Lago Scaffaiolo",
     "p": null,
-    "g": "2026-12-10",
-    "mm": 6.6,
-    "lat": 44.3695,
-    "lon": 10.1021
+    "g": "2026-12-17",
+    "mm": 25.6,
+    "lat": 44.1192,
+    "lon": 10.809
    },
    "giorniMm": [
     [
@@ -699,9 +699,13 @@
     [
      16,
      0
+    ],
+    [
+     17,
+     3.5
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-17"
+ "aggiornato": "2026-12-18"
 }

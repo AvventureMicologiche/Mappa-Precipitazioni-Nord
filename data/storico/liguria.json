@@ -2,7 +2,7 @@
  "regione": "liguria",
  "nome": "Liguria",
  "frontiera": "2026-05-15",
- "fine": "2026-12-16",
+ "fine": "2026-12-17",
  "zone": [
   {
    "slug": "valle-dei-campassi",
@@ -634,66 +634,66 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-16",
+   "al": "2026-12-17",
    "intero": false,
-   "giorni": 16,
+   "giorni": 17,
    "stimati": 0,
    "stazioni": 173,
-   "media": 1.4,
-   "giorniPioggia": 0,
+   "media": 22.8,
+   "giorniPioggia": 1,
    "giornoPiovoso": {
-    "g": "2026-12-11",
-    "mm": 0.5
+    "g": "2026-12-17",
+    "mm": 21.4
    },
    "top": [
     {
+     "n": "Fiorino",
+     "p": null,
+     "mm": 124
+    },
+    {
+     "n": "Madonna delle Grazie",
+     "p": null,
+     "mm": 117.8
+    },
+    {
+     "n": "Mele",
+     "p": null,
+     "mm": 111.4
+    },
+    {
      "n": "Monte Pennello",
      "p": null,
-     "mm": 9.2
+     "mm": 107
     },
     {
-     "n": "S. Margherita Vara",
+     "n": "Arenzano - Cambiaso",
      "p": null,
-     "mm": 5.6
-    },
-    {
-     "n": "Ricco' del Golfo",
-     "p": null,
-     "mm": 5.4
-    },
-    {
-     "n": "La Foce - Mte Viseggi",
-     "p": null,
-     "mm": 5
-    },
-    {
-     "n": "Padivarma",
-     "p": null,
-     "mm": 5
+     "mm": 100.8
     }
    ],
    "province": null,
    "zone": {
-    "valle-dei-campassi": 0.5,
-    "val-bormida": 1.2,
-    "val-varenna": 1.9,
-    "val-neva": 0.5,
-    "terra-brigasca": 0,
-    "riviera-di-levante": 2.9,
-    "val-bisagno": 1.4,
-    "val-cichero": 1.5,
-    "val-di-vara": 3,
-    "val-d-aveto": 1.8,
-    "val-varatella": 0.7,
-    "val-roia": 0.3
+    "valle-dei-campassi": 18.4,
+    "val-bormida": 22.6,
+    "val-varenna": 70.8,
+    "val-neva": 12,
+    "terra-brigasca": 2.9,
+    "riviera-di-levante": 25.1,
+    "val-bisagno": 29.7,
+    "val-cichero": 16.7,
+    "val-di-vara": 13.8,
+    "val-d-aveto": 13.4,
+    "val-varatella": 28.8,
+    "val-roia": 0.6
    },
    "record": {
-    "n": "Monte Pennello",
+    "n": "Fiorino",
     "p": null,
-    "g": "2026-12-16",
-    "mm": 7,
-    "lat": 44.4802,
-    "lon": 8.7987
+    "g": "2026-12-17",
+    "mm": 119.2,
+    "lat": 44.4649,
+    "lon": 8.7049
    },
    "giorniMm": [
     [
@@ -759,9 +759,13 @@
     [
      16,
      0.3
+    ],
+    [
+     17,
+     21.4
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-17"
+ "aggiornato": "2026-12-18"
 }
