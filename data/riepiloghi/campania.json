@@ -1,125 +1,126 @@
 {
  "regione": "campania",
- "generato": "2026-12-18T04:16:05.646Z",
+ "generato": "2026-12-19T04:15:50.974Z",
  "periodi": {
   "1": {
-   "media": 0,
+   "media": 3.6,
    "giorni": 1,
-   "stazioni": 172,
-   "primo": "2026-12-17",
-   "ultimo": "2026-12-17",
+   "stazioni": 168,
+   "primo": "2026-12-18",
+   "ultimo": "2026-12-18",
    "top": [
     {
-     "n": "Alfano",
-     "mm": 0.8
-    },
-    {
-     "n": "Ceraso-Isca Vivaio Forestale",
-     "mm": 0.2
+     "n": "Letino",
+     "mm": 60.1
     },
     {
      "n": "Pietramelara",
-     "mm": 0.2
+     "mm": 32.1
     },
     {
-     "n": "S.Ambrogio",
-     "mm": 0.2
+     "n": "Ailano",
+     "mm": 30.9
     },
     {
-     "n": "Serino",
-     "mm": 0.2
+     "n": "S.Castrese",
+     "mm": 28.2
+    },
+    {
+     "n": "Roccamonfina",
+     "mm": 24
     }
    ]
   },
   "7": {
-   "media": 20.8,
+   "media": 8,
    "giorni": 7,
    "stazioni": 175,
-   "primo": "2026-12-11",
-   "ultimo": "2026-12-17",
+   "primo": "2026-12-12",
+   "ultimo": "2026-12-18",
    "top": [
     {
+     "n": "Letino",
+     "mm": 63.3
+    },
+    {
      "n": "Pontelatone",
-     "mm": 69.8
+     "mm": 48.1
+    },
+    {
+     "n": "Pietramelara",
+     "mm": 47.7
     },
     {
      "n": "Liberi",
-     "mm": 60.7
+     "mm": 44.5
     },
     {
-     "n": "Campora",
-     "mm": 60.2
-    },
-    {
-     "n": "Caiazzo",
-     "mm": 55.3
-    },
-    {
-     "n": "San Martino Valle Caudina",
-     "mm": 51.9
+     "n": "S.Castrese",
+     "mm": 38.2
     }
    ]
   },
   "20": {
-   "media": 23.5,
+   "media": 26.5,
    "giorni": 20,
    "stazioni": 176,
-   "primo": "2026-11-28",
-   "ultimo": "2026-12-17",
+   "primo": "2026-11-29",
+   "ultimo": "2026-12-18",
    "top": [
     {
      "n": "Pontelatone",
-     "mm": 69.8
-    },
-    {
-     "n": "Campora",
-     "mm": 65
+     "mm": 87.7
     },
     {
      "n": "Liberi",
-     "mm": 60.9
+     "mm": 79.9
     },
     {
-     "n": "Senerchia",
-     "mm": 56.3
+     "n": "Letino",
+     "mm": 79.3
     },
     {
-     "n": "San Martino Valle Caudina",
-     "mm": 55.7
+     "n": "Pietramelara",
+     "mm": 74.7
+    },
+    {
+     "n": "S.Castrese",
+     "mm": 74.5
     }
    ]
   },
   "30": {
-   "media": 120.5,
+   "media": 122.2,
    "giorni": 30,
    "stazioni": 176,
-   "primo": "2026-11-18",
-   "ultimo": "2026-12-17",
+   "primo": "2026-11-19",
+   "ultimo": "2026-12-18",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 389.4
+     "mm": 383.5
     },
     {
      "n": "Cusano Mutri",
-     "mm": 290.2
+     "mm": 292.2
+    },
+    {
+     "n": "Letino",
+     "mm": 269.5
     },
     {
      "n": "Mercogliano",
-     "mm": 246.1
+     "mm": 248.2
     },
     {
-     "n": "Ponte Camerelle",
-     "mm": 226.4
-    },
-    {
-     "n": "Morcone",
-     "mm": 225.8
+     "n": "Tramonti",
+     "mm": 237.1
     }
    ]
   }
  },
  "serie": [
+  3.6,
   0,
   0,
   0,
@@ -148,29 +149,28 @@
   3.7,
   0.6,
   1.7,
-  8.6,
-  1.7
+  8.6
  ],
- "serieDa": "2026-12-17",
+ "serieDa": "2026-12-18",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-17",
-   "m1": 0,
-   "m7": 21.5,
-   "m30": 158.1,
-   "p1": false,
+   "ultimo": "2026-12-18",
+   "m1": 5.9,
+   "m7": 11.7,
+   "m30": 163,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-17",
+   "ultimo": "2026-12-18",
    "m1": 0,
-   "m7": 36.4,
-   "m30": 130.6,
+   "m7": 0.9,
+   "m30": 127.2,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,22 +178,22 @@
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-17",
-   "m1": 0,
-   "m7": 42.3,
-   "m30": 137.8,
-   "p1": false,
+   "ultimo": "2026-12-18",
+   "m1": 7.2,
+   "m7": 14.8,
+   "m30": 137.6,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-17",
-   "m1": 0,
-   "m7": 34.6,
-   "m30": 209.6,
-   "p1": false,
+   "ultimo": "2026-12-18",
+   "m1": 5.1,
+   "m7": 9.7,
+   "m30": 212.1,
+   "p1": true,
    "p7": true,
    "p30": true
   }

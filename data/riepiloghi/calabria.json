@@ -1,125 +1,126 @@
 {
  "regione": "calabria",
- "generato": "2026-12-18T04:16:05.646Z",
+ "generato": "2026-12-19T04:15:50.974Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
    "stazioni": 139,
-   "primo": "2026-12-17",
-   "ultimo": "2026-12-17",
+   "primo": "2026-12-18",
+   "ultimo": "2026-12-18",
    "top": [
     {
-     "n": "Bova Superiore",
-     "mm": 0.2
+     "n": "Cariati",
+     "mm": 0.6
+    },
+    {
+     "n": "Reggio Calabria - Catona",
+     "mm": 0.4
     },
     {
      "n": "Canolo Nuovo",
      "mm": 0.2
     },
     {
-     "n": "Cecita",
+     "n": "Cassari",
      "mm": 0.2
     },
     {
-     "n": "Mongiana P.",
-     "mm": 0.2
-    },
-    {
-     "n": "Nocelle-Arvo",
+     "n": "Fitterizzi Meteo",
      "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 15.3,
+   "media": 7.5,
    "giorni": 7,
    "stazioni": 139,
-   "primo": "2026-12-11",
-   "ultimo": "2026-12-17",
+   "primo": "2026-12-12",
+   "ultimo": "2026-12-18",
    "top": [
     {
-     "n": "Feroleto",
-     "mm": 63
-    },
-    {
-     "n": "Polistena",
-     "mm": 55.8
+     "n": "Gioia Tauro SS18",
+     "mm": 39.6
     },
     {
      "n": "Rizziconi",
-     "mm": 55.2
+     "mm": 37.6
     },
     {
-     "n": "Palmi",
-     "mm": 54
+     "n": "Feroleto",
+     "mm": 36.8
     },
     {
      "n": "Giffone",
-     "mm": 53.8
+     "mm": 33.2
+    },
+    {
+     "n": "Polistena",
+     "mm": 32.2
     }
    ]
   },
   "20": {
-   "media": 29.5,
+   "media": 20.7,
    "giorni": 20,
    "stazioni": 139,
-   "primo": "2026-11-28",
-   "ultimo": "2026-12-17",
+   "primo": "2026-11-29",
+   "ultimo": "2026-12-18",
    "top": [
     {
-     "n": "Rizziconi",
-     "mm": 97.6
-    },
-    {
-     "n": "Palmi",
-     "mm": 96
-    },
-    {
-     "n": "Ponte Vecchio",
-     "mm": 89.2
+     "n": "Longobucco",
+     "mm": 79
     },
     {
      "n": "Feroleto",
-     "mm": 85.2
+     "mm": 63.4
     },
     {
-     "n": "Longobucco",
-     "mm": 83.6
+     "n": "Palmi",
+     "mm": 59
+    },
+    {
+     "n": "Rizziconi",
+     "mm": 56.6
+    },
+    {
+     "n": "Polistena",
+     "mm": 56.4
     }
    ]
   },
   "30": {
-   "media": 59,
+   "media": 58.9,
    "giorni": 30,
    "stazioni": 139,
-   "primo": "2026-11-18",
-   "ultimo": "2026-12-17",
+   "primo": "2026-11-19",
+   "ultimo": "2026-12-18",
    "top": [
     {
      "n": "Montalto Uffugo",
-     "mm": 182.4
-    },
-    {
-     "n": "Mormanno",
-     "mm": 140.4
+     "mm": 182
     },
     {
      "n": "San Sosti",
-     "mm": 140.4
+     "mm": 140
+    },
+    {
+     "n": "Mormanno",
+     "mm": 139.6
     },
     {
      "n": "Rizziconi",
-     "mm": 137
+     "mm": 137.2
     },
     {
      "n": "Papasidero",
-     "mm": 132.6
+     "mm": 132
     }
    ]
   }
  },
  "serie": [
+  0,
   0,
   0,
   0.2,
@@ -148,17 +149,16 @@
   0.1,
   0.6,
   0.6,
-  1.5,
-  0.1
+  1.5
  ],
- "serieDa": "2026-12-17",
+ "serieDa": "2026-12-18",
  "zone": [
   {
    "s": "serre-calabresi",
    "n": "Serre calabresi",
-   "ultimo": "2026-12-17",
+   "ultimo": "2026-12-18",
    "m1": 0.1,
-   "m7": 34.6,
+   "m7": 18.3,
    "m30": 75.1,
    "p1": true,
    "p7": true,
@@ -167,11 +167,11 @@
   {
    "s": "sila-grande",
    "n": "Sila Grande",
-   "ultimo": "2026-12-17",
-   "m1": 0.1,
-   "m7": 10.1,
-   "m30": 68,
-   "p1": true,
+   "ultimo": "2026-12-18",
+   "m1": 0,
+   "m7": 3.6,
+   "m30": 67.8,
+   "p1": false,
    "p7": true,
    "p30": true
   }

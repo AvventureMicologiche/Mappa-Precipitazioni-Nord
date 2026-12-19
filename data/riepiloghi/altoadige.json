@@ -1,125 +1,126 @@
 {
  "regione": "altoadige",
- "generato": "2026-12-18T04:16:05.646Z",
+ "generato": "2026-12-19T04:15:50.973Z",
  "periodi": {
   "1": {
-   "media": 0.2,
+   "media": 10.4,
    "giorni": 1,
    "stazioni": 58,
-   "primo": "2026-12-17",
-   "ultimo": "2026-12-17",
+   "primo": "2026-12-18",
+   "ultimo": "2026-12-18",
    "top": [
     {
-     "n": "San Genesio",
-     "mm": 1.4
+     "n": "Salorno",
+     "mm": 25.3
     },
     {
      "n": "Ora",
-     "mm": 1.1
+     "mm": 23.8
     },
     {
-     "n": "Renon Siffian",
-     "mm": 0.9
+     "n": "Caldaro Pianizza di Sopra",
+     "mm": 21.7
     },
     {
-     "n": "Bressanone",
-     "mm": 0.8
+     "n": "San Martino in Passiria",
+     "mm": 20.4
     },
     {
-     "n": "Bronzolo",
-     "mm": 0.8
+     "n": "San Genesio",
+     "mm": 19.6
     }
    ]
   },
   "7": {
-   "media": 3.2,
+   "media": 11.5,
    "giorni": 7,
    "stazioni": 58,
-   "primo": "2026-12-11",
-   "ultimo": "2026-12-17",
+   "primo": "2026-12-12",
+   "ultimo": "2026-12-18",
    "top": [
     {
+     "n": "Salorno",
+     "mm": 25.8
+    },
+    {
+     "n": "Ora",
+     "mm": 24.9
+    },
+    {
+     "n": "Caldaro Pianizza di Sopra",
+     "mm": 22.3
+    },
+    {
      "n": "Fleres",
-     "mm": 31.4
+     "mm": 21.5
     },
     {
-     "n": "Riva di Tures",
-     "mm": 16.7
-    },
-    {
-     "n": "Vallelunga Grub",
-     "mm": 15.9
-    },
-    {
-     "n": "Predoi",
-     "mm": 14.6
-    },
-    {
-     "n": "Plan",
-     "mm": 12.9
+     "n": "San Genesio",
+     "mm": 21
     }
    ]
   },
   "20": {
-   "media": 4.2,
+   "media": 14.6,
    "giorni": 20,
    "stazioni": 58,
-   "primo": "2026-11-28",
-   "ultimo": "2026-12-17",
+   "primo": "2026-11-29",
+   "ultimo": "2026-12-18",
    "top": [
     {
      "n": "Fleres",
-     "mm": 34.2
+     "mm": 42.3
     },
     {
      "n": "Riva di Tures",
-     "mm": 26.2
-    },
-    {
-     "n": "Vallelunga Grub",
-     "mm": 25.9
+     "mm": 31.9
     },
     {
      "n": "Predoi",
-     "mm": 21.9
+     "mm": 30.6
     },
     {
-     "n": "Plan",
-     "mm": 15.8
+     "n": "Vallelunga Grub",
+     "mm": 26.3
+    },
+    {
+     "n": "Salorno",
+     "mm": 25.8
     }
    ]
   },
   "30": {
-   "media": 31.3,
+   "media": 41.7,
    "giorni": 30,
    "stazioni": 58,
-   "primo": "2026-11-18",
-   "ultimo": "2026-12-17",
+   "primo": "2026-11-19",
+   "ultimo": "2026-12-18",
    "top": [
     {
      "n": "Fleres",
-     "mm": 69
+     "mm": 76.8
     },
     {
      "n": "Plan",
-     "mm": 66.3
+     "mm": 74.2
     },
     {
-     "n": "Riva di Tures",
-     "mm": 43
-    },
-    {
-     "n": "Vallelunga Grub",
-     "mm": 42.4
+     "n": "Salorno",
+     "mm": 66.4
     },
     {
      "n": "Ora",
-     "mm": 42.3
+     "mm": 66.1
+    },
+    {
+     "n": "Caldaro Pianizza di Sopra",
+     "mm": 58.7
     }
    ]
   }
  },
  "serie": [
+  10.4,
   0.2,
   0,
   0.2,
@@ -148,18 +149,17 @@
   3.7,
   0.2,
   0,
-  8.3,
-  0.1
+  8.3
  ],
- "serieDa": "2026-12-17",
+ "serieDa": "2026-12-18",
  "zone": [
   {
    "s": "monte-di-mezzo",
    "n": "Monte di Mezzo",
-   "ultimo": "2026-12-17",
-   "m1": 0.5,
-   "m7": 0.5,
-   "m30": 35.6,
+   "ultimo": "2026-12-18",
+   "m1": 19.8,
+   "m7": 20.3,
+   "m30": 55.4,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "val-di-tires",
    "n": "Val di Tires",
-   "ultimo": "2026-12-17",
-   "m1": 0.4,
-   "m7": 0.7,
-   "m30": 28.9,
+   "ultimo": "2026-12-18",
+   "m1": 12.6,
+   "m7": 13.2,
+   "m30": 41.5,
    "p1": true,
    "p7": true,
    "p30": true
