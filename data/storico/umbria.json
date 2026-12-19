@@ -2,7 +2,7 @@
  "regione": "umbria",
  "nome": "Umbria",
  "frontiera": "2026-07-13",
- "fine": "2026-12-17",
+ "fine": "2026-12-18",
  "zone": [
   {
    "slug": "valtiberina",
@@ -423,57 +423,57 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-17",
+   "al": "2026-12-18",
    "intero": false,
-   "giorni": 17,
+   "giorni": 18,
    "stimati": 0,
-   "stazioni": 72,
-   "media": 6,
-   "giorniPioggia": 1,
+   "stazioni": 73,
+   "media": 25.7,
+   "giorniPioggia": 2,
    "giornoPiovoso": {
-    "g": "2026-12-11",
-    "mm": 3.3
+    "g": "2026-12-18",
+    "mm": 19.7
    },
    "top": [
     {
      "n": "Bocca Serriola",
      "p": null,
-     "mm": 81.5
+     "mm": 91.7
     },
     {
-     "n": "Ancaiano",
+     "n": "Avigliano Umbro",
      "p": null,
-     "mm": 17
-    },
-    {
-     "n": "Castagnacupa",
-     "p": null,
-     "mm": 13.4
+     "mm": 80.4
     },
     {
      "n": "Montemartano",
      "p": null,
-     "mm": 11.4
+     "mm": 70.6
     },
     {
-     "n": "Armenzano",
+     "n": "Massa Martana",
      "p": null,
-     "mm": 9
+     "mm": 67
+    },
+    {
+     "n": "Castagnacupa",
+     "p": null,
+     "mm": 66
     }
    ],
    "province": null,
    "zone": {
-    "valtiberina": 18.2,
-    "valnerina": 5.9,
-    "monti-amerini": 5.8
+    "valtiberina": 30.6,
+    "valnerina": 11,
+    "monti-amerini": 29.6
    },
    "record": {
-    "n": "Bocca Serriola",
+    "n": "Avigliano Umbro",
     "p": null,
-    "g": "2026-12-15",
-    "mm": 16.4,
-    "lat": 43.5159,
-    "lon": 12.356
+    "g": "2026-12-18",
+    "mm": 73,
+    "lat": 42.6775,
+    "lon": 12.4369
    },
    "giorniMm": [
     [
@@ -543,9 +543,13 @@
     [
      17,
      0.1
+    ],
+    [
+     18,
+     19.7
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-18"
+ "aggiornato": "2026-12-19"
 }

@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-12-17",
+ "fine": "2026-12-18",
  "zone": [
   {
    "slug": "val-grigna",
@@ -1067,81 +1067,81 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-17",
+   "al": "2026-12-18",
    "intero": false,
-   "giorni": 17,
+   "giorni": 18,
    "stimati": 0,
    "stazioni": 252,
-   "media": 7.2,
-   "giorniPioggia": 1,
+   "media": 31,
+   "giorniPioggia": 2,
    "giornoPiovoso": {
-    "g": "2026-12-17",
-    "mm": 5.9
+    "g": "2026-12-18",
+    "mm": 23.8
    },
    "top": [
     {
-     "n": "Valdisotto Val Pola RTU 004/5",
-     "p": "SO",
-     "mm": 20
+     "n": "Oltre il Colle Zambla",
+     "p": "BG",
+     "mm": 83.8
     },
     {
-     "n": "Arcisate",
+     "n": "Ardesio Valcanale",
+     "p": "BG",
+     "mm": 76.2
+    },
+    {
+     "n": "Gandellino Tezzi",
+     "p": "BG",
+     "mm": 67.8
+    },
+    {
+     "n": "Sormano rifugio Alpetto",
+     "p": "CO",
+     "mm": 66.4
+    },
+    {
+     "n": "Valganna Mondonico",
      "p": "VA",
-     "mm": 16.4
-    },
-    {
-     "n": "Ispra JRC",
-     "p": "VA",
-     "mm": 16
-    },
-    {
-     "n": "Magenta cascina Mainaga",
-     "p": "MI",
-     "mm": 15.6
-    },
-    {
-     "n": "Angera v.le Repubblica",
-     "p": "VA",
-     "mm": 15.2
+     "mm": 64.8
     }
    ],
    "province": {
-    "Sondrio": 3.4,
-    "Varese": 13.7,
-    "Lecco": 9.2,
-    "Lodi": 5.6,
-    "Brescia": 4.5,
-    "Bergamo": 7.9,
-    "Cremona": 5.5,
-    "Pavia": 9.4,
-    "Milano": 9.3,
-    "Como": 10.8,
-    "Monza": 11,
-    "Mantova": 4.3
+    "Sondrio": 13.1,
+    "Varese": 51,
+    "Lecco": 34.5,
+    "Lodi": 25,
+    "Brescia": 31.3,
+    "Bergamo": 39.9,
+    "Cremona": 27.1,
+    "Pavia": 23.7,
+    "Milano": 35.5,
+    "Como": 43.6,
+    "Monza": 43.1,
+    "Mantova": 22.6
    },
    "zone": {
-    "val-grigna": 5.5,
-    "valle-sabbia": 4.9,
-    "val-trompia": 6.2,
-    "val-brembana": 8.2,
-    "val-sedornia": 6.9,
-    "val-cavargna": 13.4,
-    "val-serina": 11.9,
-    "valmalenco": 2.3,
-    "valsassina": 7.9,
-    "monte-san-giorgio": 13.1,
-    "valle-dei-ratti": 5.1,
-    "val-paisco": 1.9,
-    "valle-san-giacomo": 5.4,
-    "val-veddasca": 11.8
+    "val-grigna": 31.6,
+    "valle-sabbia": 46.2,
+    "val-trompia": 37.1,
+    "val-brembana": 45.1,
+    "val-sedornia": 56.9,
+    "val-cavargna": 46.8,
+    "val-serina": 58.3,
+    "valmalenco": 18.6,
+    "valsassina": 34.6,
+    "monte-san-giorgio": 58.2,
+    "valle-dei-ratti": 21.4,
+    "val-paisco": 36.7,
+    "valle-san-giacomo": 32.1,
+    "val-veddasca": 29.7
    },
    "record": {
-    "n": "Arcisate",
-    "p": "VA",
-    "g": "2026-12-17",
-    "mm": 15,
-    "lat": 45.84611,
-    "lon": 8.89055
+    "n": "Oltre il Colle Zambla",
+    "p": "BG",
+    "g": "2026-12-18",
+    "mm": 69.4,
+    "lat": 45.89119,
+    "lon": 9.78894
    },
    "giorniMm": [
     [
@@ -1211,9 +1211,13 @@
     [
      17,
      5.9
+    ],
+    [
+     18,
+     23.8
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-18"
+ "aggiornato": "2026-12-19"
 }

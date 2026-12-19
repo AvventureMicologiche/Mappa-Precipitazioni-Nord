@@ -2,7 +2,7 @@
  "regione": "veneto",
  "nome": "Veneto",
  "frontiera": "2026-05-05",
- "fine": "2026-12-17",
+ "fine": "2026-12-18",
  "zone": [
   {
    "slug": "val-d-astico",
@@ -635,69 +635,69 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-17",
+   "al": "2026-12-18",
    "intero": false,
-   "giorni": 17,
+   "giorni": 18,
    "stimati": 0,
    "stazioni": 164,
-   "media": 2.1,
-   "giorniPioggia": 1,
+   "media": 29.1,
+   "giorniPioggia": 2,
    "giornoPiovoso": {
-    "g": "2026-12-17",
-    "mm": 1.2
+    "g": "2026-12-18",
+    "mm": 27.4
    },
    "top": [
     {
-     "n": "Passo Santa Caterina (Valdagno)",
-     "p": "VI",
-     "mm": 12.1
-    },
-    {
-     "n": "Crosara (Marostica)",
-     "p": "VI",
-     "mm": 11.8
-    },
-    {
      "n": "Valli del Pasubio",
      "p": "VI",
-     "mm": 11.1
+     "mm": 57.3
     },
     {
-     "n": "Masi",
-     "p": "PD",
-     "mm": 6.6
+     "n": "Cansiglio - Tramedere",
+     "p": "BL",
+     "mm": 53.6
     },
     {
-     "n": "Trecenta",
-     "p": "RO",
-     "mm": 6.2
+     "n": "Valpore (Seren del Grappa)",
+     "p": "BL",
+     "mm": 53.4
+    },
+    {
+     "n": "Treviso",
+     "p": "TV",
+     "mm": 52.2
+    },
+    {
+     "n": "Passo Santa Caterina (Valdagno)",
+     "p": "VI",
+     "mm": 50.1
     }
    ],
    "province": {
-    "Treviso": 1.5,
-    "Rovigo": 3.3,
-    "Verona": 2.7,
-    "Vicenza": 2.7,
-    "Padova": 3.6,
-    "Belluno": 0.4,
-    "Venezia": 2.2
+    "Treviso": 37.9,
+    "Rovigo": 15.9,
+    "Verona": 27.8,
+    "Vicenza": 37.6,
+    "Padova": 26.2,
+    "Belluno": 25.5,
+    "Venezia": 27.7
    },
    "zone": {
-    "val-d-astico": 1,
-    "val-gallina": 0.6,
-    "comelico": 0,
-    "val-canale": 3.5,
-    "colli-asolani": 0.6,
-    "valbelluna": 0.3,
-    "valle-del-boite": 0
+    "val-d-astico": 37.2,
+    "val-gallina": 38.3,
+    "comelico": 14.3,
+    "val-canale": 44.2,
+    "colli-asolani": 42.9,
+    "valbelluna": 44,
+    "valle-del-boite": 16.7
    },
    "record": {
-    "n": "Crosara (Marostica)",
-    "p": "VI",
-    "g": "2026-12-11",
-    "mm": 10.4,
-    "lat": 45.7744,
-    "lon": 11.6175
+    "n": "Cansiglio - Tramedere",
+    "p": "BL",
+    "g": "2026-12-18",
+    "mm": 53.2,
+    "lat": 46.0775,
+    "lon": 12.4148
    },
    "giorniMm": [
     [
@@ -767,9 +767,13 @@
     [
      17,
      1.2
+    ],
+    [
+     18,
+     27.4
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-18"
+ "aggiornato": "2026-12-19"
 }

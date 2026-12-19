@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-17",
+ "fine": "2026-12-18",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -640,86 +640,86 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-17",
+   "al": "2026-12-18",
    "intero": false,
-   "giorni": 17,
+   "giorni": 18,
    "stimati": 0,
    "stazioni": 374,
-   "media": 5.8,
-   "giorniPioggia": 2,
+   "media": 33.1,
+   "giorniPioggia": 3,
    "giornoPiovoso": {
-    "g": "2026-12-17",
-    "mm": 3.4
+    "g": "2026-12-18",
+    "mm": 27.2
    },
    "top": [
     {
+     "n": "Monte Oppio",
+     "p": "PT",
+     "mm": 118.1
+    },
+    {
+     "n": "Boscolungo",
+     "p": "PT",
+     "mm": 114.6
+    },
+    {
+     "n": "Miemo",
+     "p": "PI",
+     "mm": 100
+    },
+    {
+     "n": "Pracchia",
+     "p": "PT",
+     "mm": 94
+    },
+    {
      "n": "Fornovolasco",
      "p": "LU",
-     "mm": 24
-    },
-    {
-     "n": "Campagrina",
-     "p": "LU",
-     "mm": 20.6
-    },
-    {
-     "n": "Palagnana",
-     "p": "LU",
-     "mm": 19.6
-    },
-    {
-     "n": "Orto di Donna",
-     "p": "LU",
-     "mm": 19.2
-    },
-    {
-     "n": "Vallelunga",
-     "p": "LU",
-     "mm": 19
+     "mm": 88.3
     }
    ],
    "province": {
-    "Carrara-Massa": 8.1,
-    "Pisa": 5.9,
-    "Arezzo": 4,
-    "Siena": 4.6,
-    "Firenze": 2.6,
-    "Prato": 2,
-    "Pistoia": 6.8,
-    "Livorno": 6.8,
-    "Grosseto": 5,
-    "Lucca": 10.1
+    "Carrara-Massa": 59.4,
+    "Pisa": 27.6,
+    "Arezzo": 16.2,
+    "Siena": 16.5,
+    "Firenze": 26.7,
+    "Prato": 42.5,
+    "Pistoia": 60.9,
+    "Livorno": 17.3,
+    "Grosseto": 17.3,
+    "Lucca": 56.6
    },
    "zone": {
-    "val-di-magra": 4.8,
-    "lunigiana": 10.5,
-    "garfagnana": 9.9,
-    "stretti-di-giaredo": 9,
-    "mugello": 1,
-    "casentino": 3.4,
-    "calvana": 3.1,
-    "val-di-luce": 9.9,
-    "val-d-orcia": 5.4,
-    "valdinievole": 7.3,
-    "alpe-di-poti": 3.8,
-    "colline-metallifere": 6.8,
-    "alpi-apuane": 9.9,
-    "valdarno": 6.2,
-    "media-valle-del-serchio": 11.3,
-    "valdelsa": 5.8,
-    "candalla": 15.5,
-    "colline-metallifere-grossetane": 10.7,
-    "monte-pisano": 9.6,
-    "colline-livornesi": 5.8,
-    "val-di-merse": 5.6
+    "val-di-magra": 57.8,
+    "lunigiana": 56.2,
+    "garfagnana": 64.4,
+    "stretti-di-giaredo": 57.4,
+    "mugello": 31.1,
+    "casentino": 18.3,
+    "calvana": 53.5,
+    "val-di-luce": 77.1,
+    "val-d-orcia": 26.5,
+    "valdinievole": 68.7,
+    "alpe-di-poti": 14.1,
+    "colline-metallifere": 22.3,
+    "alpi-apuane": 53,
+    "valdarno": 18.6,
+    "media-valle-del-serchio": 57.5,
+    "valdelsa": 13.3,
+    "candalla": 68.1,
+    "colline-metallifere-grossetane": 19.9,
+    "monte-pisano": 70.7,
+    "colline-livornesi": 55.5,
+    "val-di-merse": 19.9
    },
    "record": {
-    "n": "Fornovolasco",
-    "p": "LU",
-    "g": "2026-12-17",
-    "mm": 16.2,
-    "lat": 44.029,
-    "lon": 10.361
+    "n": "Monte Oppio",
+    "p": "PT",
+    "g": "2026-12-18",
+    "mm": 106.9,
+    "lat": 44.042,
+    "lon": 10.833
    },
    "giorniMm": [
     [
@@ -789,9 +789,13 @@
     [
      17,
      3.4
+    ],
+    [
+     18,
+     27.2
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-18"
+ "aggiornato": "2026-12-19"
 }

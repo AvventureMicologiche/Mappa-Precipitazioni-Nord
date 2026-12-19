@@ -2,7 +2,7 @@
  "regione": "campania",
  "nome": "Campania",
  "frontiera": "2026-07-19",
- "fine": "2026-12-17",
+ "fine": "2026-12-18",
  "zone": [
   {
    "slug": "monti-lattari",
@@ -432,13 +432,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-17",
+   "al": "2026-12-18",
    "intero": false,
-   "giorni": 17,
+   "giorni": 18,
    "stimati": 0,
    "stazioni": 176,
-   "media": 22.6,
-   "giorniPioggia": 2,
+   "media": 26.1,
+   "giorniPioggia": 3,
    "giornoPiovoso": {
     "g": "2026-12-11",
     "mm": 16.5
@@ -447,43 +447,43 @@
     {
      "n": "Pontelatone",
      "p": null,
-     "mm": 69.8
-    },
-    {
-     "n": "Campora",
-     "p": null,
-     "mm": 65
+     "mm": 87.7
     },
     {
      "n": "Liberi",
      "p": null,
-     "mm": 60.9
+     "mm": 79.9
     },
     {
-     "n": "Caiazzo",
+     "n": "Letino",
      "p": null,
-     "mm": 55.3
+     "mm": 78.1
     },
     {
-     "n": "Senerchia",
+     "n": "Pietramelara",
      "p": null,
-     "mm": 54.5
+     "mm": 74.5
+    },
+    {
+     "n": "S.Castrese",
+     "p": null,
+     "mm": 74.5
     }
    ],
    "province": null,
    "zone": {
-    "monti-lattari": 22.5,
-    "cilento": 42,
-    "valle-caudina": 43.3,
-    "monti-del-partenio": 35.9
+    "monti-lattari": 28.4,
+    "cilento": 42.1,
+    "valle-caudina": 48.1,
+    "monti-del-partenio": 41
    },
    "record": {
-    "n": "Campora",
+    "n": "Letino",
     "p": null,
-    "g": "2026-12-11",
-    "mm": 59.8,
-    "lat": 40.2939,
-    "lon": 15.3051
+    "g": "2026-12-18",
+    "mm": 60.1,
+    "lat": 41.4539,
+    "lon": 14.2531
    },
    "giorniMm": [
     [
@@ -553,9 +553,13 @@
     [
      17,
      0
+    ],
+    [
+     18,
+     3.6
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-18"
+ "aggiornato": "2026-12-19"
 }

@@ -2,7 +2,7 @@
  "regione": "trentino",
  "nome": "Trentino",
  "frontiera": "2026-05-16",
- "fine": "2026-12-17",
+ "fine": "2026-12-18",
  "zone": [
   {
    "slug": "valle-del-chiese",
@@ -568,60 +568,60 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-17",
+   "al": "2026-12-18",
    "intero": false,
-   "giorni": 17,
+   "giorni": 18,
    "stimati": 0,
    "stazioni": 106,
-   "media": 0.8,
-   "giorniPioggia": 0,
+   "media": 21.6,
+   "giorniPioggia": 1,
    "giornoPiovoso": {
-    "g": "2026-12-17",
-    "mm": 0.6
+    "g": "2026-12-18",
+    "mm": 21
    },
    "top": [
     {
-     "n": "Pergine Valsugana",
+     "n": "Daone (Malga Bissina)",
      "p": null,
-     "mm": 6.4
+     "mm": 63
     },
     {
      "n": "Storo",
      "p": null,
-     "mm": 4
+     "mm": 41
     },
     {
-     "n": "Marmolada (Sas Del Mul)",
+     "n": "Daone (Pracul)",
      "p": null,
-     "mm": 3.8
+     "mm": 39.2
     },
     {
-     "n": "Vermiglio (Capanna Presena)",
+     "n": "Dro (Marocche)",
      "p": null,
-     "mm": 2.4
+     "mm": 38.6
     },
     {
-     "n": "Zuclo (Malga Casinot)",
+     "n": "Pieve Tesino (Malga Sorgazza)",
      "p": null,
-     "mm": 2.4
+     "mm": 38.6
     }
    ],
    "province": null,
    "zone": {
-    "valle-del-chiese": 4.2,
-    "altopiano-del-tesino": 0.5,
-    "val-terragnolo": 1.1,
-    "val-di-non": 0.1,
-    "giudicarie": 0.8,
-    "valle-dei-laghi": 0.7
+    "valle-del-chiese": 42.8,
+    "altopiano-del-tesino": 23.9,
+    "val-terragnolo": 23.1,
+    "val-di-non": 23.4,
+    "giudicarie": 30.7,
+    "valle-dei-laghi": 25.3
    },
    "record": {
-    "n": "Storo",
+    "n": "Daone (Malga Bissina)",
     "p": null,
-    "g": "2026-12-17",
-    "mm": 4,
-    "lat": 45.846767,
-    "lon": 10.562447
+    "g": "2026-12-18",
+    "mm": 62,
+    "lat": 46.052903,
+    "lon": 10.514122
    },
    "giorniMm": [
     [
@@ -691,9 +691,13 @@
     [
      17,
      0.6
+    ],
+    [
+     18,
+     21
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-18"
+ "aggiornato": "2026-12-19"
 }

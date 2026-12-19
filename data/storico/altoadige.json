@@ -2,7 +2,7 @@
  "regione": "altoadige",
  "nome": "Alto Adige",
  "frontiera": "2026-05-22",
- "fine": "2026-12-17",
+ "fine": "2026-12-18",
  "zone": [
   {
    "slug": "monte-di-mezzo",
@@ -524,56 +524,56 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-17",
+   "al": "2026-12-18",
    "intero": false,
-   "giorni": 17,
+   "giorni": 18,
    "stimati": 0,
    "stazioni": 58,
-   "media": 4.2,
-   "giorniPioggia": 1,
+   "media": 14.6,
+   "giorniPioggia": 2,
    "giornoPiovoso": {
-    "g": "2026-12-11",
-    "mm": 2.2
+    "g": "2026-12-18",
+    "mm": 10.4
    },
    "top": [
     {
      "n": "Fleres",
      "p": null,
-     "mm": 34.2
+     "mm": 42.3
     },
     {
      "n": "Riva di Tures",
      "p": null,
-     "mm": 26.2
-    },
-    {
-     "n": "Vallelunga Grub",
-     "p": null,
-     "mm": 25.9
+     "mm": 31.9
     },
     {
      "n": "Predoi",
      "p": null,
-     "mm": 21.9
+     "mm": 30.6
     },
     {
-     "n": "Plan",
+     "n": "Vallelunga Grub",
      "p": null,
-     "mm": 15.8
+     "mm": 26.3
+    },
+    {
+     "n": "Salorno",
+     "p": null,
+     "mm": 25.8
     }
    ],
    "province": null,
    "zone": {
-    "monte-di-mezzo": 1.2,
-    "val-di-tires": 0.7
+    "monte-di-mezzo": 21,
+    "val-di-tires": 13.2
    },
    "record": {
-    "n": "Fleres",
+    "n": "Salorno",
     "p": null,
-    "g": "2026-12-11",
-    "mm": 18,
-    "lat": 46.955726,
-    "lon": 11.379306
+    "g": "2026-12-18",
+    "mm": 25.3,
+    "lat": 46.236236,
+    "lon": 11.185487
    },
    "giorniMm": [
     [
@@ -643,9 +643,13 @@
     [
      17,
      0.2
+    ],
+    [
+     18,
+     10.4
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-18"
+ "aggiornato": "2026-12-19"
 }

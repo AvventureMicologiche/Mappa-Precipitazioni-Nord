@@ -2,7 +2,7 @@
  "regione": "lazio",
  "nome": "Lazio",
  "frontiera": "2026-07-06",
- "fine": "2026-12-17",
+ "fine": "2026-12-18",
  "zone": [
   {
    "slug": "piana-del-cavaliere",
@@ -459,61 +459,61 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-17",
+   "al": "2026-12-18",
    "intero": false,
-   "giorni": 17,
+   "giorni": 18,
    "stimati": 0,
    "stazioni": 207,
-   "media": 12.4,
-   "giorniPioggia": 2,
+   "media": 23.8,
+   "giorniPioggia": 3,
    "giornoPiovoso": {
-    "g": "2026-12-11",
-    "mm": 8.3
+    "g": "2026-12-18",
+    "mm": 11.4
    },
    "top": [
     {
-     "n": "Amatrice",
+     "n": "Supino",
      "p": null,
-     "mm": 59.2
+     "mm": 77.2
     },
     {
      "n": "Spigno Saturnia",
      "p": null,
-     "mm": 50.1
+     "mm": 75.7
     },
     {
      "n": "SS.Cosma e Damiano",
      "p": null,
-     "mm": 44.2
+     "mm": 63.2
     },
     {
-     "n": "Itri",
+     "n": "San Biagio Saracinisco",
      "p": null,
-     "mm": 29.5
+     "mm": 62.5
     },
     {
-     "n": "Supino",
+     "n": "Amatrice",
      "p": null,
-     "mm": 26.9
+     "mm": 62.5
     }
    ],
    "province": null,
    "zone": {
-    "piana-del-cavaliere": 17.3,
-    "monti-prenestini": 17.5,
-    "sabina": 15.1,
-    "vallonina": 10.5,
-    "monti-cantari": 16.8,
-    "monti-reatini": 16.5,
-    "monti-sabini": 14.2
+    "piana-del-cavaliere": 25.2,
+    "monti-prenestini": 28.5,
+    "sabina": 23.9,
+    "vallonina": 14.6,
+    "monti-cantari": 31.6,
+    "monti-reatini": 20.3,
+    "monti-sabini": 15.3
    },
    "record": {
-    "n": "Spigno Saturnia",
+    "n": "Tevere a Orte Scalo",
     "p": null,
-    "g": "2026-12-11",
-    "mm": 45.5,
-    "lat": 41.305,
-    "lon": 13.7286
+    "g": "2026-12-18",
+    "mm": 52.9,
+    "lat": 42.4406,
+    "lon": 12.4067
    },
    "giorniMm": [
     [
@@ -583,9 +583,13 @@
     [
      17,
      0.1
+    ],
+    [
+     18,
+     11.4
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-18"
+ "aggiornato": "2026-12-19"
 }

@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-17",
+ "fine": "2026-12-18",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -675,65 +675,65 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-17",
+   "al": "2026-12-18",
    "intero": false,
-   "giorni": 17,
+   "giorni": 18,
    "stimati": 0,
    "stazioni": 281,
-   "media": 9,
-   "giorniPioggia": 1,
+   "media": 25.3,
+   "giorniPioggia": 2,
    "giornoPiovoso": {
-    "g": "2026-12-17",
-    "mm": 7.4
+    "g": "2026-12-18",
+    "mm": 16.3
    },
    "top": [
     {
      "n": "FRACONALTO",
      "p": "Alessandria",
-     "mm": 78.2
+     "mm": 138.7
     },
     {
      "n": "CAPANNE MARCAROLO",
      "p": "Alessandria",
-     "mm": 66.7
+     "mm": 123.3
     },
     {
-     "n": "ALPE VEGLIA",
-     "p": "Verbano-Cusio-Ossola",
-     "mm": 41
+     "n": "PIANI DI CARREGA",
+     "p": "Alessandria",
+     "mm": 86.8
     },
     {
      "n": "LAVAGNINA LAGO",
      "p": "Alessandria",
-     "mm": 39.6
+     "mm": 83.2
     },
     {
-     "n": "PONZONE BRIC BERTON",
+     "n": "BRIC CASTELLARO",
      "p": "Alessandria",
-     "mm": 34.8
+     "mm": 75.8
     }
    ],
    "province": {
-    "Cuneo": 5.6,
-    "Torino": 5.3,
-    "Vercelli": 9.9,
-    "Verbano-Cusio-Ossola": 10.3,
-    "Alessandria": 23.8,
-    "Asti": 9.5,
-    "Novara": 13.8,
-    "Biella": 11.4
+    "Cuneo": 20,
+    "Torino": 12.4,
+    "Vercelli": 36,
+    "Verbano-Cusio-Ossola": 33.5,
+    "Alessandria": 51.8,
+    "Asti": 23.9,
+    "Novara": 48.9,
+    "Biella": 35.4
    },
    "zone": {
-    "val-d-ala": 2.8,
-    "valle-sessera": 8.6,
-    "valle-vermenagna": 4,
-    "valle-di-viu": 2.9,
-    "val-borbera": 33.7,
-    "valle-po": 0.9,
-    "val-mastallone": 10.2,
-    "val-loana": 9.7,
-    "valle-germanasca": 3.5,
-    "val-clarea": 1.1
+    "val-d-ala": 7.9,
+    "valle-sessera": 31.3,
+    "valle-vermenagna": 25.1,
+    "valle-di-viu": 11.5,
+    "val-borbera": 65.7,
+    "valle-po": 9.5,
+    "val-mastallone": 48.1,
+    "val-loana": 50.1,
+    "valle-germanasca": 9.5,
+    "val-clarea": 7.7
    },
    "record": {
     "n": "FRACONALTO",
@@ -810,10 +810,14 @@
     ],
     [
      17,
-     7.4
+     7.5
+    ],
+    [
+     18,
+     16.3
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-18"
+ "aggiornato": "2026-12-19"
 }
