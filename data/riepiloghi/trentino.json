@@ -1,126 +1,127 @@
 {
  "regione": "trentino",
- "generato": "2026-12-19T10:20:36.109Z",
+ "generato": "2026-12-20T04:15:58.457Z",
  "periodi": {
   "1": {
-   "media": 21,
+   "media": 13.5,
    "giorni": 1,
-   "stazioni": 105,
-   "primo": "2026-12-18",
-   "ultimo": "2026-12-18",
+   "stazioni": 106,
+   "primo": "2026-12-19",
+   "ultimo": "2026-12-19",
    "top": [
     {
-     "n": "Daone (Malga Bissina)",
-     "mm": 62
+     "n": "Val D'Ambiez",
+     "mm": 55
     },
     {
-     "n": "Daone (Pracul)",
-     "mm": 38.2
+     "n": "Passo Pian Delle Fugazze",
+     "mm": 29
     },
     {
-     "n": "Dro (Marocche)",
-     "mm": 37.6
+     "n": "Tremalzo",
+     "mm": 29
     },
     {
-     "n": "Pieve Di Bono",
-     "mm": 37.4
+     "n": "Paganella (Malga Terlago)",
+     "mm": 26.8
     },
     {
-     "n": "Pieve Tesino (Malga Sorgazza)",
-     "mm": 37
+     "n": "Castelfondo (Malga Castrin)",
+     "mm": 25.6
     }
    ]
   },
   "7": {
-   "media": 21.5,
+   "media": 34.9,
    "giorni": 7,
    "stazioni": 106,
-   "primo": "2026-12-12",
-   "ultimo": "2026-12-18",
+   "primo": "2026-12-13",
+   "ultimo": "2026-12-19",
    "top": [
     {
      "n": "Daone (Malga Bissina)",
-     "mm": 63
-    },
-    {
-     "n": "Storo",
-     "mm": 41
+     "mm": 82
     },
     {
      "n": "Daone (Pracul)",
-     "mm": 39.2
+     "mm": 64.8
     },
     {
-     "n": "Dro (Marocche)",
-     "mm": 38.6
+     "n": "Paganella (Malga Terlago)",
+     "mm": 64.6
+    },
+    {
+     "n": "Tremalzo",
+     "mm": 64.4
     },
     {
      "n": "Pieve Tesino (Malga Sorgazza)",
-     "mm": 38.6
+     "mm": 64
     }
    ]
   },
   "20": {
-   "media": 22,
+   "media": 35.4,
    "giorni": 20,
    "stazioni": 106,
-   "primo": "2026-11-29",
-   "ultimo": "2026-12-18",
+   "primo": "2026-11-30",
+   "ultimo": "2026-12-19",
    "top": [
     {
      "n": "Daone (Malga Bissina)",
-     "mm": 63
-    },
-    {
-     "n": "Storo",
-     "mm": 41
-    },
-    {
-     "n": "Dro (Marocche)",
-     "mm": 39.4
+     "mm": 82
     },
     {
      "n": "Daone (Pracul)",
-     "mm": 39.2
+     "mm": 64.8
+    },
+    {
+     "n": "Paganella (Malga Terlago)",
+     "mm": 64.6
+    },
+    {
+     "n": "Tremalzo",
+     "mm": 64.4
     },
     {
      "n": "Pieve Tesino (Malga Sorgazza)",
-     "mm": 38.6
+     "mm": 64
     }
    ]
   },
   "30": {
-   "media": 69.2,
+   "media": 70.5,
    "giorni": 30,
-   "stazioni": 104,
-   "primo": "2026-11-19",
-   "ultimo": "2026-12-18",
+   "stazioni": 105,
+   "primo": "2026-11-20",
+   "ultimo": "2026-12-19",
    "top": [
     {
      "n": "Daone (Malga Bissina)",
-     "mm": 126
-    },
-    {
-     "n": "Passo Pian Delle Fugazze",
-     "mm": 117.2
+     "mm": 131
     },
     {
      "n": "Paganella (Malga Terlago)",
-     "mm": 114.2
+     "mm": 129.8
+    },
+    {
+     "n": "Passo Pian Delle Fugazze",
+     "mm": 127.4
     },
     {
      "n": "Molveno",
-     "mm": 104.4
+     "mm": 119.6
     },
     {
-     "n": "Dos Del Sabion (Monte Grual)",
-     "mm": 100.2
+     "n": "Val D'Ambiez",
+     "mm": 115.2
     }
    ]
   }
  },
  "serie": [
-  21,
+  13.5,
+  20.8,
   0.6,
   0,
   0,
@@ -148,18 +149,17 @@
   0.5,
   7.6,
   0,
-  0.3,
-  12
+  0.3
  ],
- "serieDa": "2026-12-18",
+ "serieDa": "2026-12-19",
  "zone": [
   {
    "s": "valle-del-chiese",
    "n": "Valle del Chiese",
-   "ultimo": "2026-12-18",
-   "m1": 38.9,
-   "m7": 43,
-   "m30": 107,
+   "ultimo": "2026-12-19",
+   "m1": 26,
+   "m7": 69,
+   "m30": 120.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "altopiano-del-tesino",
    "n": "Altopiano del Tesino",
-   "ultimo": "2026-12-18",
-   "m1": 23.4,
-   "m7": 23.9,
-   "m30": 68.9,
+   "ultimo": "2026-12-19",
+   "m1": 17.6,
+   "m7": 41.5,
+   "m30": 73.7,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "val-terragnolo",
    "n": "Val Terragnolo",
-   "ultimo": "2026-12-18",
-   "m1": 22,
-   "m7": 23.1,
-   "m30": 72.5,
+   "ultimo": "2026-12-19",
+   "m1": 9.2,
+   "m7": 32.4,
+   "m30": 65.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -189,10 +189,10 @@
   {
    "s": "val-di-non",
    "n": "Val di Non",
-   "ultimo": "2026-12-18",
-   "m1": 23.3,
-   "m7": 23.4,
-   "m30": 61.8,
+   "ultimo": "2026-12-19",
+   "m1": 16.5,
+   "m7": 39.8,
+   "m30": 69.7,
    "p1": true,
    "p7": true,
    "p30": true
@@ -200,10 +200,10 @@
   {
    "s": "giudicarie",
    "n": "Giudicarie",
-   "ultimo": "2026-12-18",
-   "m1": 29.9,
-   "m7": 30.7,
-   "m30": 82.2,
+   "ultimo": "2026-12-19",
+   "m1": 20.3,
+   "m7": 51,
+   "m30": 93.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -211,10 +211,10 @@
   {
    "s": "valle-dei-laghi",
    "n": "Valle dei Laghi",
-   "ultimo": "2026-12-18",
-   "m1": 24.5,
-   "m7": 25.3,
-   "m30": 86.2,
+   "ultimo": "2026-12-19",
+   "m1": 15.8,
+   "m7": 41.1,
+   "m30": 88.4,
    "p1": true,
    "p7": true,
    "p30": true

@@ -1,125 +1,126 @@
 {
  "regione": "lazio",
- "generato": "2026-12-19T04:15:50.974Z",
+ "generato": "2026-12-20T04:15:58.457Z",
  "periodi": {
   "1": {
-   "media": 11.4,
+   "media": 27.4,
    "giorni": 1,
-   "stazioni": 208,
-   "primo": "2026-12-18",
-   "ultimo": "2026-12-18",
+   "stazioni": 209,
+   "primo": "2026-12-19",
+   "ultimo": "2026-12-19",
    "top": [
     {
-     "n": "Tevere a Orte Scalo",
-     "mm": 52.9
-    },
-    {
-     "n": "Corchiano",
-     "mm": 52.8
-    },
-    {
      "n": "Supino",
-     "mm": 50.3
+     "mm": 142.2
     },
     {
      "n": "San Biagio Saracinisco",
-     "mm": 49.7
+     "mm": 89.3
     },
     {
-     "n": "Mandrione",
-     "mm": 46.1
+     "n": "Licenza",
+     "mm": 87.1
+    },
+    {
+     "n": "Trevi nel Lazio",
+     "mm": 72.2
+    },
+    {
+     "n": "Sora",
+     "mm": 70
     }
    ]
   },
   "7": {
-   "media": 14.3,
+   "media": 41.7,
    "giorni": 7,
    "stazioni": 208,
-   "primo": "2026-12-12",
-   "ultimo": "2026-12-18",
+   "primo": "2026-12-13",
+   "ultimo": "2026-12-19",
    "top": [
     {
-     "n": "Corchiano",
-     "mm": 56
-    },
-    {
-     "n": "Tevere a Orte Scalo",
-     "mm": 54.7
-    },
-    {
      "n": "Supino",
-     "mm": 54.1
+     "mm": 196.3
     },
     {
      "n": "San Biagio Saracinisco",
-     "mm": 51.3
+     "mm": 140.4
     },
     {
-     "n": "Mandrione",
-     "mm": 46.7
+     "n": "Licenza",
+     "mm": 94.1
+    },
+    {
+     "n": "Tevere a Orte Scalo",
+     "mm": 93.7
+    },
+    {
+     "n": "Corchiano",
+     "mm": 91.2
     }
    ]
   },
   "20": {
-   "media": 23.8,
+   "media": 51.1,
    "giorni": 20,
    "stazioni": 207,
-   "primo": "2026-11-29",
-   "ultimo": "2026-12-18",
+   "primo": "2026-11-30",
+   "ultimo": "2026-12-19",
    "top": [
     {
      "n": "Supino",
-     "mm": 77.4
-    },
-    {
-     "n": "Spigno Saturnia",
-     "mm": 75.7
-    },
-    {
-     "n": "SS.Cosma e Damiano",
-     "mm": 63.2
-    },
-    {
-     "n": "Amatrice",
-     "mm": 62.7
+     "mm": 219.6
     },
     {
      "n": "San Biagio Saracinisco",
-     "mm": 62.5
+     "mm": 151.8
+    },
+    {
+     "n": "SS.Cosma e Damiano",
+     "mm": 123.4
+    },
+    {
+     "n": "Licenza",
+     "mm": 118.3
+    },
+    {
+     "n": "Spigno Saturnia",
+     "mm": 117.8
     }
    ]
   },
   "30": {
-   "media": 87.8,
+   "media": 96.6,
    "giorni": 30,
    "stazioni": 207,
-   "primo": "2026-11-19",
-   "ultimo": "2026-12-18",
+   "primo": "2026-11-20",
+   "ultimo": "2026-12-19",
    "top": [
     {
      "n": "Supino",
-     "mm": 296.7
+     "mm": 406.4
     },
     {
      "n": "San Biagio Saracinisco",
-     "mm": 280.9
-    },
-    {
-     "n": "Spigno Saturnia",
-     "mm": 263.1
+     "mm": 325.7
     },
     {
      "n": "Vallecorsa",
-     "mm": 247.8
+     "mm": 298.3
     },
     {
      "n": "Lenola",
-     "mm": 243.9
+     "mm": 263.8
+    },
+    {
+     "n": "S.Apollinare",
+     "mm": 243.7
     }
    ]
   }
  },
  "serie": [
+  27.4,
   11.4,
   0.1,
   0.1,
@@ -148,18 +149,17 @@
   2.8,
   5.4,
   0,
-  0.6,
-  18.5
+  0.6
  ],
- "serieDa": "2026-12-18",
+ "serieDa": "2026-12-19",
  "zone": [
   {
    "s": "piana-del-cavaliere",
    "n": "Piana del Cavaliere",
-   "ultimo": "2026-12-18",
-   "m1": 7.9,
-   "m7": 9.6,
-   "m30": 111.1,
+   "ultimo": "2026-12-19",
+   "m1": 44.2,
+   "m7": 53.8,
+   "m30": 116.8,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "monti-prenestini",
    "n": "Monti Prenestini",
-   "ultimo": "2026-12-18",
-   "m1": 11,
-   "m7": 12,
-   "m30": 91.6,
+   "ultimo": "2026-12-19",
+   "m1": 51,
+   "m7": 63,
+   "m30": 127.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "sabina",
    "n": "Sabina",
-   "ultimo": "2026-12-18",
-   "m1": 8.8,
-   "m7": 13.3,
-   "m30": 115.2,
+   "ultimo": "2026-12-19",
+   "m1": 35.3,
+   "m7": 48.7,
+   "m30": 119.3,
    "p1": true,
    "p7": true,
    "p30": true
@@ -189,10 +189,10 @@
   {
    "s": "vallonina",
    "n": "Vallonina",
-   "ultimo": "2026-12-18",
-   "m1": 4.1,
-   "m7": 6.5,
-   "m30": 130.7,
+   "ultimo": "2026-12-19",
+   "m1": 31.8,
+   "m7": 38,
+   "m30": 113.5,
    "p1": true,
    "p7": true,
    "p30": true
@@ -200,10 +200,10 @@
   {
    "s": "monti-cantari",
    "n": "Monti Cantari",
-   "ultimo": "2026-12-18",
-   "m1": 14.8,
-   "m7": 17,
-   "m30": 151.9,
+   "ultimo": "2026-12-19",
+   "m1": 66.6,
+   "m7": 83.5,
+   "m30": 169.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -211,10 +211,10 @@
   {
    "s": "monti-reatini",
    "n": "Monti Reatini",
-   "ultimo": "2026-12-18",
-   "m1": 3.8,
-   "m7": 8.4,
-   "m30": 154.2,
+   "ultimo": "2026-12-19",
+   "m1": 49.3,
+   "m7": 57.6,
+   "m30": 160.8,
    "p1": true,
    "p7": true,
    "p30": true
@@ -222,10 +222,10 @@
   {
    "s": "monti-sabini",
    "n": "Monti Sabini",
-   "ultimo": "2026-12-18",
-   "m1": 1.1,
-   "m7": 3,
-   "m30": 78.4,
+   "ultimo": "2026-12-19",
+   "m1": 24.3,
+   "m7": 27.3,
+   "m30": 83.1,
    "p1": true,
    "p7": true,
    "p30": true
