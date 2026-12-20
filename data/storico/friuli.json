@@ -2,7 +2,7 @@
  "regione": "friuli",
  "nome": "Friuli Venezia Giulia",
  "frontiera": "2026-06-26",
- "fine": "2026-12-18",
+ "fine": "2026-12-19",
  "zone": [
   {
    "slug": "val-d-aupa",
@@ -539,13 +539,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-18",
+   "al": "2026-12-19",
    "intero": false,
-   "giorni": 18,
+   "giorni": 19,
    "stimati": 0,
-   "stazioni": 133,
-   "media": 46.8,
-   "giorniPioggia": 1,
+   "stazioni": 132,
+   "media": 72.8,
+   "giorniPioggia": 2,
    "giornoPiovoso": {
     "g": "2026-12-18",
     "mm": 48.4
@@ -554,41 +554,41 @@
     {
      "n": "Musi",
      "p": null,
-     "mm": 170.3
+     "mm": 254.2
     },
     {
      "n": "Ponte Sambo",
      "p": null,
-     "mm": 148
+     "mm": 200.1
     },
     {
      "n": "Passo Predil",
      "p": null,
-     "mm": 127.2
+     "mm": 177.1
     },
     {
      "n": "Tricesimo",
      "p": null,
-     "mm": 100.1
+     "mm": 141.2
     },
     {
-     "n": "Montemaggiore",
+     "n": "Resia",
      "p": null,
-     "mm": 90.9
+     "mm": 138.7
     }
    ],
    "province": null,
    "zone": {
-    "val-d-aupa": 74.4,
-    "val-settimana": 59,
-    "val-chiarso": 18.9,
-    "carnia": 30.6,
-    "val-rio-del-lago": 58.4,
-    "val-raccolana": 37,
-    "val-resia": 51.3,
-    "val-pesarina": 24.8,
-    "gran-monte": 100.1,
-    "valle-del-but": 45.2
+    "val-d-aupa": 120.4,
+    "val-settimana": 95.9,
+    "val-chiarso": 48.6,
+    "carnia": 51.6,
+    "val-rio-del-lago": 83.5,
+    "val-raccolana": 47.2,
+    "val-resia": 123,
+    "val-pesarina": 39.1,
+    "gran-monte": 145.8,
+    "valle-del-but": 75.7
    },
    "record": {
     "n": "Musi",
@@ -670,9 +670,13 @@
     [
      18,
      48.4
+    ],
+    [
+     19,
+     26.9
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-19"
+ "aggiornato": "2026-12-20"
 }

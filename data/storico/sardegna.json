@@ -2,7 +2,7 @@
  "regione": "sardegna",
  "nome": "Sardegna",
  "frontiera": "2026-07-19",
- "fine": "2026-12-18",
+ "fine": "2026-12-19",
  "zone": [],
  "mesi": [
   {
@@ -390,53 +390,53 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-18",
+   "al": "2026-12-19",
    "intero": false,
-   "giorni": 18,
+   "giorni": 19,
    "stimati": 0,
    "stazioni": 92,
-   "media": 17.8,
-   "giorniPioggia": 2,
+   "media": 36.5,
+   "giorniPioggia": 3,
    "giornoPiovoso": {
-    "g": "2026-12-18",
-    "mm": 9.9
+    "g": "2026-12-19",
+    "mm": 18.7
    },
    "top": [
     {
      "n": "Monte Rasu",
      "p": null,
-     "mm": 59.6
+     "mm": 89.2
+    },
+    {
+     "n": "Abbasanta",
+     "p": null,
+     "mm": 84.4
     },
     {
      "n": "Macomer",
      "p": null,
-     "mm": 48.4
+     "mm": 83.6
     },
     {
-     "n": "Osidda",
+     "n": "Fonni",
      "p": null,
-     "mm": 46.8
+     "mm": 75.4
     },
     {
-     "n": "Badu Crabolu",
+     "n": "Montresta",
      "p": null,
-     "mm": 44.6
-    },
-    {
-     "n": "Sassari",
-     "p": null,
-     "mm": 44
+     "mm": 75.4
     }
    ],
    "province": null,
    "zone": {},
    "record": {
-    "n": "Sassari",
+    "n": "Samugheo",
     "p": null,
-    "g": "2026-12-18",
-    "mm": 41.6,
-    "lat": 40.7153,
-    "lon": 8.5944
+    "g": "2026-12-19",
+    "mm": 48.6,
+    "lat": 39.9506,
+    "lon": 8.9322
    },
    "giorniMm": [
     [
@@ -510,9 +510,13 @@
     [
      18,
      9.9
+    ],
+    [
+     19,
+     18.7
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-19"
+ "aggiornato": "2026-12-20"
 }

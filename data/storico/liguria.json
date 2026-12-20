@@ -2,7 +2,7 @@
  "regione": "liguria",
  "nome": "Liguria",
  "frontiera": "2026-05-15",
- "fine": "2026-12-18",
+ "fine": "2026-12-19",
  "zone": [
   {
    "slug": "valle-dei-campassi",
@@ -634,13 +634,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-18",
+   "al": "2026-12-19",
    "intero": false,
-   "giorni": 18,
+   "giorni": 19,
    "stimati": 0,
    "stazioni": 173,
-   "media": 65.7,
-   "giorniPioggia": 2,
+   "media": 95.3,
+   "giorniPioggia": 3,
    "giornoPiovoso": {
     "g": "2026-12-18",
     "mm": 43.1
@@ -649,43 +649,43 @@
     {
      "n": "Fiorino",
      "p": null,
-     "mm": 204.6
+     "mm": 239
     },
     {
      "n": "Mele",
      "p": null,
-     "mm": 191.6
-    },
-    {
-     "n": "Urbe - Vara Sup.",
-     "p": null,
-     "mm": 184
-    },
-    {
-     "n": "Madonna delle Grazie",
-     "p": null,
-     "mm": 182.8
+     "mm": 228.6
     },
     {
      "n": "Monte Pennello",
      "p": null,
-     "mm": 182.2
+     "mm": 224.6
+    },
+    {
+     "n": "Urbe - Vara Sup.",
+     "p": null,
+     "mm": 213.2
+    },
+    {
+     "n": "Passo del Turchino",
+     "p": null,
+     "mm": 212.8
     }
    ],
    "province": null,
    "zone": {
-    "valle-dei-campassi": 51.3,
-    "val-bormida": 60.2,
-    "val-varenna": 139.7,
-    "val-neva": 50.9,
-    "terra-brigasca": 48.7,
-    "riviera-di-levante": 56.1,
-    "val-bisagno": 69.1,
-    "val-cichero": 67.8,
-    "val-di-vara": 63.3,
-    "val-d-aveto": 49.3,
-    "val-varatella": 70.6,
-    "val-roia": 50.4
+    "valle-dei-campassi": 72,
+    "val-bormida": 79.8,
+    "val-varenna": 170.7,
+    "val-neva": 80.3,
+    "terra-brigasca": 84.9,
+    "riviera-di-levante": 96.5,
+    "val-bisagno": 133.1,
+    "val-cichero": 114.8,
+    "val-di-vara": 108.3,
+    "val-d-aveto": 71.5,
+    "val-varatella": 104.6,
+    "val-roia": 84
    },
    "record": {
     "n": "Fiorino",
@@ -767,9 +767,13 @@
     [
      18,
      43.1
+    ],
+    [
+     19,
+     30.5
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-19"
+ "aggiornato": "2026-12-20"
 }

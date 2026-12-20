@@ -2,7 +2,7 @@
  "regione": "trentino",
  "nome": "Trentino",
  "frontiera": "2026-05-16",
- "fine": "2026-12-18",
+ "fine": "2026-12-19",
  "zone": [
   {
    "slug": "valle-del-chiese",
@@ -568,52 +568,52 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-18",
+   "al": "2026-12-19",
    "intero": false,
-   "giorni": 18,
+   "giorni": 19,
    "stimati": 0,
    "stazioni": 106,
-   "media": 21.6,
-   "giorniPioggia": 1,
+   "media": 35.1,
+   "giorniPioggia": 2,
    "giornoPiovoso": {
     "g": "2026-12-18",
-    "mm": 21
+    "mm": 20.8
    },
    "top": [
     {
      "n": "Daone (Malga Bissina)",
      "p": null,
-     "mm": 63
-    },
-    {
-     "n": "Storo",
-     "p": null,
-     "mm": 41
+     "mm": 82
     },
     {
      "n": "Daone (Pracul)",
      "p": null,
-     "mm": 39.2
+     "mm": 64.8
     },
     {
-     "n": "Dro (Marocche)",
+     "n": "Paganella (Malga Terlago)",
      "p": null,
-     "mm": 38.6
+     "mm": 64.6
+    },
+    {
+     "n": "Tremalzo",
+     "p": null,
+     "mm": 64.4
     },
     {
      "n": "Pieve Tesino (Malga Sorgazza)",
      "p": null,
-     "mm": 38.6
+     "mm": 64
     }
    ],
    "province": null,
    "zone": {
-    "valle-del-chiese": 43,
-    "altopiano-del-tesino": 23.9,
-    "val-terragnolo": 23.1,
-    "val-di-non": 23.4,
-    "giudicarie": 30.7,
-    "valle-dei-laghi": 25.3
+    "valle-del-chiese": 69,
+    "altopiano-del-tesino": 41.5,
+    "val-terragnolo": 32.4,
+    "val-di-non": 39.8,
+    "giudicarie": 51,
+    "valle-dei-laghi": 41.1
    },
    "record": {
     "n": "Daone (Malga Bissina)",
@@ -694,10 +694,14 @@
     ],
     [
      18,
-     21
+     20.8
+    ],
+    [
+     19,
+     13.5
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-19"
+ "aggiornato": "2026-12-20"
 }

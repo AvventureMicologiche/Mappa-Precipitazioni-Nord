@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-18",
+ "fine": "2026-12-19",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -675,13 +675,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-18",
+   "al": "2026-12-19",
    "intero": false,
-   "giorni": 18,
+   "giorni": 19,
    "stimati": 0,
    "stazioni": 281,
-   "media": 25.3,
-   "giorniPioggia": 2,
+   "media": 34.7,
+   "giorniPioggia": 3,
    "giornoPiovoso": {
     "g": "2026-12-18",
     "mm": 16.3
@@ -690,58 +690,58 @@
     {
      "n": "FRACONALTO",
      "p": "Alessandria",
-     "mm": 138.7
+     "mm": 189.2
     },
     {
      "n": "CAPANNE MARCAROLO",
      "p": "Alessandria",
-     "mm": 123.3
+     "mm": 162.1
     },
     {
      "n": "PIANI DI CARREGA",
      "p": "Alessandria",
-     "mm": 86.8
+     "mm": 135.3
+    },
+    {
+     "n": "COLLE SAN BERNARDO",
+     "p": "Cuneo",
+     "mm": 128
     },
     {
      "n": "LAVAGNINA LAGO",
      "p": "Alessandria",
-     "mm": 83.2
-    },
-    {
-     "n": "BRIC CASTELLARO",
-     "p": "Alessandria",
-     "mm": 75.8
+     "mm": 108.4
     }
    ],
    "province": {
-    "Cuneo": 20,
-    "Torino": 12.4,
-    "Vercelli": 36,
-    "Verbano-Cusio-Ossola": 33.5,
-    "Alessandria": 51.8,
-    "Asti": 23.9,
-    "Novara": 48.9,
-    "Biella": 35.4
+    "Cuneo": 30.5,
+    "Torino": 16.2,
+    "Vercelli": 48,
+    "Verbano-Cusio-Ossola": 45.8,
+    "Alessandria": 69.2,
+    "Asti": 30.3,
+    "Novara": 69,
+    "Biella": 44.2
    },
    "zone": {
-    "val-d-ala": 7.9,
-    "valle-sessera": 31.3,
-    "valle-vermenagna": 25.1,
-    "valle-di-viu": 11.5,
-    "val-borbera": 65.7,
-    "valle-po": 9.5,
-    "val-mastallone": 48.1,
-    "val-loana": 50.1,
-    "valle-germanasca": 9.5,
-    "val-clarea": 7.7
+    "val-d-ala": 10.6,
+    "valle-sessera": 37.9,
+    "valle-vermenagna": 34.1,
+    "valle-di-viu": 13.7,
+    "val-borbera": 89.9,
+    "valle-po": 13.1,
+    "val-mastallone": 66.3,
+    "val-loana": 67.4,
+    "valle-germanasca": 11.7,
+    "val-clarea": 11
    },
    "record": {
-    "n": "FRACONALTO",
-    "p": "Alessandria",
-    "g": "2026-12-17",
-    "mm": 75.8,
-    "lat": 44.5919,
-    "lon": 8.8797
+    "n": "PIAGGIA",
+    "p": "Cuneo",
+    "g": "2026-12-19",
+    "mm": 84.4,
+    "lat": 44.0717,
+    "lon": 7.7314
    },
    "giorniMm": [
     [
@@ -815,9 +815,13 @@
     [
      18,
      16.3
+    ],
+    [
+     19,
+     9.4
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-19"
+ "aggiornato": "2026-12-20"
 }
