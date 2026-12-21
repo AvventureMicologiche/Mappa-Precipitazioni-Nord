@@ -2,7 +2,7 @@
  "regione": "emilia",
  "nome": "Emilia-Romagna",
  "frontiera": "2026-05-03",
- "fine": "2026-12-19",
+ "fine": "2026-12-20",
  "zone": [
   {
    "slug": "valle-del-carlone",
@@ -579,59 +579,59 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-19",
+   "al": "2026-12-20",
    "intero": false,
-   "giorni": 19,
+   "giorni": 20,
    "stimati": 0,
    "stazioni": 298,
-   "media": 32.7,
-   "giorniPioggia": 3,
+   "media": 57.8,
+   "giorniPioggia": 4,
    "giornoPiovoso": {
-    "g": "2026-12-18",
-    "mm": 18.7
+    "g": "2026-12-20",
+    "mm": 25.1
    },
    "top": [
     {
      "n": "Lago Scaffaiolo",
      "p": null,
-     "mm": 292.1
+     "mm": 501.1
     },
     {
      "n": "Lago Ballano",
      "p": null,
-     "mm": 197.4
+     "mm": 358.3
     },
     {
      "n": "Monteacuto delle Alpi",
      "p": null,
-     "mm": 176.9
-    },
-    {
-     "n": "Lagdei",
-     "p": null,
-     "mm": 170.6
+     "mm": 341.5
     },
     {
      "n": "Succiso",
      "p": null,
-     "mm": 165
+     "mm": 314
+    },
+    {
+     "n": "Tarsogno",
+     "p": null,
+     "mm": 289.3
     }
    ],
    "province": null,
    "zone": {
-    "valle-del-carlone": 35.9,
-    "alta-val-d-enza": 106.9,
-    "val-trebbia": 56.4,
-    "val-nure": 38.6,
-    "val-di-taro": 31.3,
-    "romagna-toscana": 23.1,
-    "val-d-enza": 81.6
+    "valle-del-carlone": 58.3,
+    "alta-val-d-enza": 190.2,
+    "val-trebbia": 125.6,
+    "val-nure": 67.6,
+    "val-di-taro": 72.7,
+    "romagna-toscana": 37.6,
+    "val-d-enza": 143.6
    },
    "record": {
     "n": "Lago Scaffaiolo",
     "p": null,
-    "g": "2026-12-19",
-    "mm": 139.6,
+    "g": "2026-12-20",
+    "mm": 209,
     "lat": 44.1192,
     "lon": 10.809
    },
@@ -710,10 +710,14 @@
     ],
     [
      19,
-     10.2
+     10.4
+    ],
+    [
+     20,
+     25.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-20"
+ "aggiornato": "2026-12-21"
 }

@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-12-19",
+ "fine": "2026-12-20",
  "zone": [
   {
    "slug": "val-grigna",
@@ -1067,81 +1067,81 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-19",
+   "al": "2026-12-20",
    "intero": false,
-   "giorni": 19,
+   "giorni": 20,
    "stimati": 0,
    "stazioni": 252,
-   "media": 47.3,
-   "giorniPioggia": 3,
+   "media": 72,
+   "giorniPioggia": 4,
    "giornoPiovoso": {
-    "g": "2026-12-18",
-    "mm": 24.1
+    "g": "2026-12-20",
+    "mm": 25.1
    },
    "top": [
     {
-     "n": "Oltre il Colle Zambla",
-     "p": "BG",
-     "mm": 137.8
-    },
-    {
      "n": "Ardesio Valcanale",
      "p": "BG",
-     "mm": 126
+     "mm": 190.2
     },
     {
-     "n": "Valganna Mondonico",
-     "p": "VA",
-     "mm": 109.2
+     "n": "Oltre il Colle Zambla",
+     "p": "BG",
+     "mm": 184.4
+    },
+    {
+     "n": "Gargnano",
+     "p": "BS",
+     "mm": 168.4
     },
     {
      "n": "Sormano rifugio Alpetto",
      "p": "CO",
-     "mm": 106.4
+     "mm": 157
     },
     {
      "n": "Gandellino Tezzi",
      "p": "BG",
-     "mm": 103.6
+     "mm": 154.6
     }
    ],
    "province": {
-    "Sondrio": 20.1,
-    "Varese": 78.2,
-    "Lecco": 58.5,
-    "Lodi": 32.2,
-    "Brescia": 46.1,
-    "Bergamo": 63.2,
-    "Cremona": 32.5,
-    "Pavia": 32.3,
-    "Milano": 55.7,
-    "Como": 71.5,
-    "Monza": 69.5,
-    "Mantova": 24.9
+    "Sondrio": 36.5,
+    "Varese": 101,
+    "Lecco": 92.7,
+    "Lodi": 48,
+    "Brescia": 83.7,
+    "Bergamo": 93.2,
+    "Cremona": 48.3,
+    "Pavia": 48.9,
+    "Milano": 68.7,
+    "Como": 101.7,
+    "Monza": 87.1,
+    "Mantova": 45
    },
    "zone": {
-    "val-grigna": 49.3,
-    "valle-sabbia": 68.5,
-    "val-trompia": 57.1,
-    "val-brembana": 74.6,
-    "val-sedornia": 87.9,
-    "val-cavargna": 69.5,
-    "val-serina": 93.4,
-    "valmalenco": 31,
-    "valsassina": 60.2,
-    "monte-san-giorgio": 94.2,
-    "valle-dei-ratti": 31.5,
-    "val-paisco": 61.8,
-    "valle-san-giacomo": 50.3,
-    "val-veddasca": 44.9
+    "val-grigna": 83.3,
+    "valle-sabbia": 111.9,
+    "val-trompia": 92.7,
+    "val-brembana": 115,
+    "val-sedornia": 132.3,
+    "val-cavargna": 107.4,
+    "val-serina": 126.7,
+    "valmalenco": 57.6,
+    "valsassina": 99.5,
+    "monte-san-giorgio": 124.5,
+    "valle-dei-ratti": 53.8,
+    "val-paisco": 109.9,
+    "valle-san-giacomo": 85.7,
+    "val-veddasca": 95.6
    },
    "record": {
-    "n": "Oltre il Colle Zambla",
-    "p": "BG",
-    "g": "2026-12-18",
-    "mm": 70.8,
-    "lat": 45.89119,
-    "lon": 9.78894
+    "n": "Gargnano",
+    "p": "BS",
+    "g": "2026-12-20",
+    "mm": 93.4,
+    "lat": 45.72996,
+    "lon": 10.61741
    },
    "giorniMm": [
     [
@@ -1219,9 +1219,13 @@
     [
      19,
      16.2
+    ],
+    [
+     20,
+     25.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-20"
+ "aggiornato": "2026-12-21"
 }

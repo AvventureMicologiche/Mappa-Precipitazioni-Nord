@@ -2,7 +2,7 @@
  "regione": "friuli",
  "nome": "Friuli Venezia Giulia",
  "frontiera": "2026-06-26",
- "fine": "2026-12-19",
+ "fine": "2026-12-20",
  "zone": [
   {
    "slug": "val-d-aupa",
@@ -539,64 +539,64 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-19",
+   "al": "2026-12-20",
    "intero": false,
-   "giorni": 19,
+   "giorni": 20,
    "stimati": 0,
-   "stazioni": 132,
-   "media": 72.8,
-   "giorniPioggia": 2,
+   "stazioni": 133,
+   "media": 155.7,
+   "giorniPioggia": 3,
    "giornoPiovoso": {
-    "g": "2026-12-18",
-    "mm": 48.4
+    "g": "2026-12-20",
+    "mm": 86.3
    },
    "top": [
     {
      "n": "Musi",
      "p": null,
-     "mm": 254.2
+     "mm": 472.2
     },
     {
-     "n": "Ponte Sambo",
+     "n": "Alesso",
      "p": null,
-     "mm": 200.1
-    },
-    {
-     "n": "Passo Predil",
-     "p": null,
-     "mm": 177.1
-    },
-    {
-     "n": "Tricesimo",
-     "p": null,
-     "mm": 141.2
+     "mm": 425.8
     },
     {
      "n": "Resia",
      "p": null,
-     "mm": 138.7
+     "mm": 398.6
+    },
+    {
+     "n": "Chievolis",
+     "p": null,
+     "mm": 373.3
+    },
+    {
+     "n": "Ca' Selva Invaso",
+     "p": null,
+     "mm": 357.6
     }
    ],
    "province": null,
    "zone": {
-    "val-d-aupa": 120.4,
-    "val-settimana": 95.9,
-    "val-chiarso": 48.6,
-    "carnia": 51.6,
-    "val-rio-del-lago": 83.5,
-    "val-raccolana": 47.2,
-    "val-resia": 123,
-    "val-pesarina": 39.1,
-    "gran-monte": 145.8,
-    "valle-del-but": 75.7
+    "val-d-aupa": 294.4,
+    "val-settimana": 279.8,
+    "val-chiarso": 150.8,
+    "carnia": 177.4,
+    "val-rio-del-lago": 181.8,
+    "val-raccolana": 119.8,
+    "val-resia": 275.3,
+    "val-pesarina": 139.8,
+    "gran-monte": 284.8,
+    "valle-del-but": 243.1
    },
    "record": {
-    "n": "Musi",
+    "n": "Alesso",
     "p": null,
-    "g": "2026-12-18",
-    "mm": 169.5,
-    "lat": 46.3127,
-    "lon": 13.2747
+    "g": "2026-12-20",
+    "mm": 294.1,
+    "lat": 46.3092,
+    "lon": 13.0557
    },
    "giorniMm": [
     [
@@ -674,9 +674,13 @@
     [
      19,
      26.9
+    ],
+    [
+     20,
+     86.3
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-20"
+ "aggiornato": "2026-12-21"
 }

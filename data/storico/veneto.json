@@ -2,7 +2,7 @@
  "regione": "veneto",
  "nome": "Veneto",
  "frontiera": "2026-05-05",
- "fine": "2026-12-19",
+ "fine": "2026-12-20",
  "zone": [
   {
    "slug": "val-d-astico",
@@ -635,69 +635,69 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-19",
+   "al": "2026-12-20",
    "intero": false,
-   "giorni": 19,
+   "giorni": 20,
    "stimati": 0,
    "stazioni": 164,
-   "media": 41.1,
-   "giorniPioggia": 3,
+   "media": 82.1,
+   "giorniPioggia": 4,
    "giornoPiovoso": {
-    "g": "2026-12-18",
-    "mm": 27.4
+    "g": "2026-12-20",
+    "mm": 41.8
    },
    "top": [
     {
+     "n": "Cansiglio - Tramedere",
+     "p": "BL",
+     "mm": 208
+    },
+    {
      "n": "Valpore (Seren del Grappa)",
      "p": "BL",
-     "mm": 98
+     "mm": 192.2
+    },
+    {
+     "n": "Sant'Antonio Tortal",
+     "p": "BL",
+     "mm": 186.4
+    },
+    {
+     "n": "Soffranco",
+     "p": "BL",
+     "mm": 178.2
     },
     {
      "n": "Valli del Pasubio",
      "p": "VI",
-     "mm": 90.5
-    },
-    {
-     "n": "Cansiglio - Tramedere",
-     "p": "BL",
-     "mm": 83
-    },
-    {
-     "n": "Contra' Doppio (Posina)",
-     "p": "VI",
-     "mm": 77.4
-    },
-    {
-     "n": "Rifugio la Guardia (Recoaro Terme)",
-     "p": "VI",
-     "mm": 76.8
+     "mm": 173.6
     }
    ],
    "province": {
-    "Treviso": 54.6,
-    "Rovigo": 20,
-    "Verona": 34,
-    "Vicenza": 57.8,
-    "Padova": 31.6,
-    "Belluno": 39.9,
-    "Venezia": 35.7
+    "Treviso": 99.9,
+    "Rovigo": 35.5,
+    "Verona": 63.8,
+    "Vicenza": 107.8,
+    "Padova": 53.5,
+    "Belluno": 102.4,
+    "Venezia": 62.9
    },
    "zone": {
-    "val-d-astico": 65.4,
-    "val-gallina": 57.8,
-    "comelico": 20.1,
-    "val-canale": 74.9,
-    "colli-asolani": 77.8,
-    "valbelluna": 70.8,
-    "valle-del-boite": 22.6
+    "val-d-astico": 150.3,
+    "val-gallina": 137.8,
+    "comelico": 64.5,
+    "val-canale": 159.4,
+    "colli-asolani": 154.3,
+    "valbelluna": 159.3,
+    "valle-del-boite": 74.1
    },
    "record": {
-    "n": "Cansiglio - Tramedere",
+    "n": "Soffranco",
     "p": "BL",
-    "g": "2026-12-18",
-    "mm": 53.2,
-    "lat": 46.0775,
-    "lon": 12.4148
+    "g": "2026-12-20",
+    "mm": 129.8,
+    "lat": 46.2782,
+    "lon": 12.2428
    },
    "giorniMm": [
     [
@@ -775,9 +775,13 @@
     [
      19,
      12.2
+    ],
+    [
+     20,
+     41.8
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-20"
+ "aggiornato": "2026-12-21"
 }

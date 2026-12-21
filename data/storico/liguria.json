@@ -2,7 +2,7 @@
  "regione": "liguria",
  "nome": "Liguria",
  "frontiera": "2026-05-15",
- "fine": "2026-12-19",
+ "fine": "2026-12-20",
  "zone": [
   {
    "slug": "valle-dei-campassi",
@@ -634,13 +634,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-19",
+   "al": "2026-12-20",
    "intero": false,
-   "giorni": 19,
+   "giorni": 20,
    "stimati": 0,
    "stazioni": 173,
-   "media": 95.3,
-   "giorniPioggia": 3,
+   "media": 133.1,
+   "giorniPioggia": 4,
    "giornoPiovoso": {
     "g": "2026-12-18",
     "mm": 43.1
@@ -649,51 +649,51 @@
     {
      "n": "Fiorino",
      "p": null,
-     "mm": 239
-    },
-    {
-     "n": "Mele",
-     "p": null,
-     "mm": 228.6
+     "mm": 268.8
     },
     {
      "n": "Monte Pennello",
      "p": null,
-     "mm": 224.6
+     "mm": 262.4
+    },
+    {
+     "n": "Mele",
+     "p": null,
+     "mm": 255.8
     },
     {
      "n": "Urbe - Vara Sup.",
      "p": null,
-     "mm": 213.2
+     "mm": 253.4
     },
     {
-     "n": "Passo del Turchino",
+     "n": "Prai",
      "p": null,
-     "mm": 212.8
+     "mm": 240
     }
    ],
    "province": null,
    "zone": {
-    "valle-dei-campassi": 72.2,
-    "val-bormida": 79.8,
-    "val-varenna": 170.7,
-    "val-neva": 80.3,
-    "terra-brigasca": 84.9,
-    "riviera-di-levante": 96.5,
-    "val-bisagno": 133.1,
-    "val-cichero": 114.8,
-    "val-di-vara": 108.3,
-    "val-d-aveto": 71.5,
-    "val-varatella": 104.6,
-    "val-roia": 84
+    "valle-dei-campassi": 110.2,
+    "val-bormida": 103.7,
+    "val-varenna": 205.3,
+    "val-neva": 106.4,
+    "terra-brigasca": 119.2,
+    "riviera-di-levante": 120.8,
+    "val-bisagno": 164.5,
+    "val-cichero": 180,
+    "val-di-vara": 212.1,
+    "val-d-aveto": 149.7,
+    "val-varatella": 132.9,
+    "val-roia": 117.4
    },
    "record": {
-    "n": "Fiorino",
+    "n": "Cabanne",
     "p": null,
-    "g": "2026-12-17",
-    "mm": 119.2,
-    "lat": 44.4649,
-    "lon": 8.7049
+    "g": "2026-12-20",
+    "mm": 127.2,
+    "lat": 44.4952,
+    "lon": 9.3465
    },
    "giorniMm": [
     [
@@ -771,9 +771,13 @@
     [
      19,
      30.5
+    ],
+    [
+     20,
+     38.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-20"
+ "aggiornato": "2026-12-21"
 }

@@ -2,7 +2,7 @@
  "regione": "altoadige",
  "nome": "Alto Adige",
  "frontiera": "2026-05-22",
- "fine": "2026-12-19",
+ "fine": "2026-12-20",
  "zone": [
   {
    "slug": "monte-di-mezzo",
@@ -524,54 +524,54 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-19",
+   "al": "2026-12-20",
    "intero": false,
-   "giorni": 19,
+   "giorni": 20,
    "stimati": 0,
    "stazioni": 58,
-   "media": 21,
-   "giorniPioggia": 3,
+   "media": 59.1,
+   "giorniPioggia": 4,
    "giornoPiovoso": {
-    "g": "2026-12-18",
-    "mm": 10.4
+    "g": "2026-12-20",
+    "mm": 38.1
    },
    "top": [
     {
+     "n": "Salorno",
+     "p": null,
+     "mm": 105
+    },
+    {
      "n": "Fleres",
      "p": null,
-     "mm": 48.8
+     "mm": 94.4
     },
     {
      "n": "Plata in Passiria",
      "p": null,
-     "mm": 45.8
+     "mm": 92.6
     },
     {
-     "n": "Salorno",
+     "n": "Predoi",
      "p": null,
-     "mm": 43.6
+     "mm": 90.3
     },
     {
      "n": "S. Martino in Passiria",
      "p": null,
-     "mm": 41
-    },
-    {
-     "n": "Caldaro Pianizza di Sopra",
-     "p": null,
-     "mm": 39.2
+     "mm": 88.3
     }
    ],
    "province": null,
    "zone": {
-    "monte-di-mezzo": 33.4,
-    "val-di-tires": 18.7
+    "monte-di-mezzo": 81,
+    "val-di-tires": 56
    },
    "record": {
     "n": "Salorno",
     "p": null,
-    "g": "2026-12-18",
-    "mm": 25.3,
+    "g": "2026-12-20",
+    "mm": 61.4,
     "lat": 46.236236,
     "lon": 11.185487
    },
@@ -651,9 +651,13 @@
     [
      19,
      6.4
+    ],
+    [
+     20,
+     38.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-20"
+ "aggiornato": "2026-12-21"
 }

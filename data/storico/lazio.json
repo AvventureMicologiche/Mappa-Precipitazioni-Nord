@@ -2,7 +2,7 @@
  "regione": "lazio",
  "nome": "Lazio",
  "frontiera": "2026-07-06",
- "fine": "2026-12-19",
+ "fine": "2026-12-20",
  "zone": [
   {
    "slug": "piana-del-cavaliere",
@@ -459,59 +459,59 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-19",
+   "al": "2026-12-20",
    "intero": false,
-   "giorni": 19,
+   "giorni": 20,
    "stimati": 0,
    "stazioni": 207,
-   "media": 51,
-   "giorniPioggia": 4,
+   "media": 82.8,
+   "giorniPioggia": 5,
    "giornoPiovoso": {
-    "g": "2026-12-19",
-    "mm": 27.4
+    "g": "2026-12-20",
+    "mm": 32.1
    },
    "top": [
     {
      "n": "Supino",
      "p": null,
-     "mm": 219.4
+     "mm": 399.9
     },
     {
      "n": "San Biagio Saracinisco",
      "p": null,
-     "mm": 151.8
+     "mm": 258.7
     },
     {
-     "n": "SS.Cosma e Damiano",
+     "n": "Valle del Rio",
      "p": null,
-     "mm": 123.4
+     "mm": 200.8
     },
     {
-     "n": "Licenza",
+     "n": "Vallecorsa",
      "p": null,
-     "mm": 118.3
+     "mm": 192
     },
     {
-     "n": "Spigno Saturnia",
+     "n": "Filettino",
      "p": null,
-     "mm": 117.8
+     "mm": 191.4
     }
    ],
    "province": null,
    "zone": {
-    "piana-del-cavaliere": 69.4,
-    "monti-prenestini": 79.5,
-    "sabina": 59.2,
-    "vallonina": 46.5,
-    "monti-cantari": 98.2,
-    "monti-reatini": 69.6,
-    "monti-sabini": 39.7
+    "piana-del-cavaliere": 130,
+    "monti-prenestini": 138.6,
+    "sabina": 111.1,
+    "vallonina": 87.1,
+    "monti-cantari": 171,
+    "monti-reatini": 122.9,
+    "monti-sabini": 71.1
    },
    "record": {
     "n": "Supino",
     "p": null,
-    "g": "2026-12-19",
-    "mm": 142.2,
+    "g": "2026-12-20",
+    "mm": 180.5,
     "lat": 41.61,
     "lon": 13.1694
    },
@@ -591,9 +591,13 @@
     [
      19,
      27.4
+    ],
+    [
+     20,
+     32.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-20"
+ "aggiornato": "2026-12-21"
 }

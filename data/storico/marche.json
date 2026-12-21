@@ -2,7 +2,7 @@
  "regione": "marche",
  "nome": "Marche",
  "frontiera": "2026-07-13",
- "fine": "2026-12-19",
+ "fine": "2026-12-20",
  "zone": [
   {
    "slug": "montefeltro",
@@ -423,49 +423,49 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-19",
+   "al": "2026-12-20",
    "intero": false,
-   "giorni": 19,
+   "giorni": 20,
    "stimati": 0,
    "stazioni": 111,
-   "media": 17.2,
-   "giorniPioggia": 3,
+   "media": 23.8,
+   "giorniPioggia": 4,
    "giornoPiovoso": {
     "g": "2026-12-19",
     "mm": 11.1
    },
    "top": [
     {
-     "n": "Sorti",
-     "p": null,
-     "mm": 72.7
-    },
-    {
      "n": "Montecavallo",
      "p": null,
-     "mm": 71
+     "mm": 101.6
+    },
+    {
+     "n": "Sorti",
+     "p": null,
+     "mm": 97.1
     },
     {
      "n": "Spindoli",
      "p": null,
-     "mm": 62.6
+     "mm": 78.6
     },
     {
      "n": "Sefro",
      "p": null,
-     "mm": 58.6
+     "mm": 78.2
     },
     {
      "n": "Monte Petrano",
      "p": null,
-     "mm": 56
+     "mm": 70.8
     }
    ],
    "province": null,
    "zone": {
-    "montefeltro": 28.3,
-    "val-di-bove": 28.7,
-    "monti-sibillini": 16.9
+    "montefeltro": 43.8,
+    "val-di-bove": 52.9,
+    "monti-sibillini": 35.1
    },
    "record": {
     "n": "Spindoli",
@@ -551,9 +551,13 @@
     [
      19,
      11.1
+    ],
+    [
+     20,
+     6.6
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-20"
+ "aggiornato": "2026-12-21"
 }
