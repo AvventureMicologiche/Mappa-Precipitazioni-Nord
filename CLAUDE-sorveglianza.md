@@ -614,7 +614,7 @@ guardata su un iPhone» (`/?r=lombardia,puglia,sicilia&da=2026-10-01&a=2026-10-2
 - ⚠️ La voce si TOGLIE, non si mette a 0: la terza porta di `check-stazioni-ferme.js` conta ogni chiave scritta. I giorni
   in cui la rete intera è una stima ICON-2I non contano contro la stazione. Doppioni e gemelle stanno in `MAI_DA_SOLE`.
 
-## Cinque escluse dalla mail del 21/12 (21/12/2026, scheda 159)
+## Cinque escluse e tre rientrate a mano dalla mail del 21/12 (21/12/2026, scheda 159)
 
 - La terza porta del lunedì 21/12 le ha trovate sorde nei giorni di pioggia del 18-20/12, suo «Sì, tutte e cinque»:
   Crema v.XI febbraio (`LOMB_ESCLUSE`), S. Stefano d'Aveto SSTAV (`LIGURIA_ESCLUSE`), Espalion (`FRANCIA_ESCLUSE`),
@@ -622,3 +622,6 @@ guardata su un iPhone» (`/?r=lombardia,puglia,sicilia&da=2026-10-01&a=2026-10-2
   sopra i 3 gradi: guasti, non neve. Il perché di ognuna sta nel commento accanto alla voce.
 - ⚠️ La chiave `lazio` di `MH_ESCLUSE` era rimasta vuota la mattina stessa (La Storta rientrata da sola): le due nuove
   vanno dopo il commento del rientro, nella stessa graffa. Verifica: le tre letture vedono tutte e cinque.
+- Rientrate a mano, suo «Sì, rimettile»: Osini, Trinità Diga R2 e Carlantino (`MH_ESCLUSE`), in riga coi vicini in tutti
+  i giorni di pioggia da novembre. ⚠️ Il controllo del lunedì non le prendeva solo perché in 4 settimane i giorni di
+  pioggia erano 3 o 4 su 5: col tempo secco del Sud un ripasso a mano sui 60 giorni serve ancora.
