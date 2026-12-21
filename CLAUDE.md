@@ -201,6 +201,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - La pagina del video di ogni mese, /italia/storico/<mese>/video/ (7/12, 152): Google indicizza solo lì il video
 - Lo storico rifatto: le mappe dei mesi, il calendario, la prova del titolo (4/12, 148): su main dopo la misura dell'11/12
 - La cartina delle pagine piogge tiene già il suo spazio (12/12, 155): niente salto all'apertura
+- La modalità evento non cambia più il titolo (21/12, 159): riquadro sì, titolo no
 
 ### `CLAUDE-previsioni.md`: le previsioni meteo
 

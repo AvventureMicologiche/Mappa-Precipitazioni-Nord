@@ -349,43 +349,18 @@ function descrCotta(r, j, N) {
   return null;
 }
 
-/* ── LA MODALITA' EVENTO: titolo, descrizione e frase sotto la scritta grande (13/11/2026, scheda 132) ──
+/* ── LA MODALITA' EVENTO: la frase sotto la scritta grande (13/11/2026, scheda 132) ──
    Quando il riepilogo ha il campo `evento` (genera-riepiloghi.js, soglia e durata stanno li') e oggi e' dentro la sua
-   durata, la pagina parla del nubifragio: le parole sono quelle che la gente cerca il giorno dopo («maltempo», «quanta
-   pioggia è caduta», i millimetri in 24 ore e in un'ora, i nomi dei posti), prese da Search Console e dai suggerimenti
-   di Google del 13/11 (proposte-132 nel banco). «Pluviometria <regione>» resta in testa al titolo: porta quasi meta'
-   delle apparizioni. Finito l'evento tutto torna come prima da solo. Approvato da lui sui mockup del 13/11. */
-const perCorto = e => {   // «9-12 novembre», «30 ottobre-2 novembre», «12 novembre»
-  const a = e.dal.split('-'), b = e.al.split('-');
-  if (e.dal === e.al) return lungoIso(e.al);
-  return a[1] === b[1] ? `${+a[2]}-${lungoIso(e.al)}` : `${lungoIso(e.dal)}-${lungoIso(e.al)}`;
-};
+   durata, la pagina parla del nubifragio: questa frase, il riquadro «Maltempo, dal … al …» con la tabella giorno per
+   giorno, il radar subito sotto e la foto dei giorni dell'evento. Finito l'evento tutto torna come prima da solo.
+   ⚠️ TITOLO, DESCRIZIONE E SCRITTA GRANDE NON CAMBIANO PIU' (21/12/2026, scheda 159, suo «Sì, solo il titolo»). Dal 13/11
+   li cambiava anche loro (titoloEvento, descrEvento, h1Evento: nella storia di git). Misurato su Liguria 9-12/11 e Friuli
+   18-20/12: il traffico arriva MENTRE piove («quanto ha piovuto oggi»), con la pagina normale (Friuli 20/12: 13 persone,
+   16 clic, contro 1 al giorno); l'evento si accende la mattina dopo il giorno della soglia, a pioggia finita, e Google
+   rilegge la pagina dopo uno-tre giorni (Friuli: ultima lettura il 21/12 alle 0:37, prima del cambio). Il titolo evento
+   arrivava nei risultati a evento finito, e poteva restarci dopo il ritorno normale. Lui: «che senso ha… quando li
+   mostra è troppo tardi e l'evento è finito». Chi arriva trova lo stesso il riassunto nella pagina. */
 const numC = v => { const s = virgola(v); return s.endsWith(',0') ? s.slice(0, -2) : s; };   // «318», «388,2»
-function titoloEvento(r, e) {
-  const nome = r.nomeTitolo || r.nome, per = perCorto(e);
-  return [`Pluviometria ${nome}: quanta pioggia è caduta col maltempo, ${per}`, `Pluviometria ${nome}: quanta pioggia è caduta, ${per}`,
-          `Pluviometria ${nome}: maltempo del ${per}`].find(t => t.length <= 75) || `Pluviometria ${nome}: quanta pioggia è caduta`;
-}
-function h1Evento(r, EV) {
-  return TITOLO_IERI.has(r.k) ? `Maltempo ${r.prep} ${r.nome}: quanta pioggia è caduta ${EV.et}`
-    : `Pluviometria ${r.nomeTitolo || r.nome}: quanta pioggia è caduta col maltempo, ${EV.et}`;
-}
-function descrEvento(r, e, EV) {
-  const t0 = e.top[0], mx = e.max24, pu = e.punta, nn = x => x.nb || x.n;
-  const gg = e.giorni.length > 1 ? `in ${e.giorni.length} giorni ` : '';
-  const quattro = `${numC(t0.mm)} mm ${gg}${aDi(nn(t0))}`;
-  const ventiquattro = !mx ? null : nn(mx) === nn(t0) ? `di cui ${numC(mx.mm)} mm in 24 ore ${ilData(mx.g)}` : `${numC(mx.mm)} mm in 24 ore ${aDi(nn(mx))}`;
-  const ora = pu ? `${numC(pu.mm)} mm in un'ora ${aDi(nn(pu))}` : null;
-  const forme = [
-    // il numero della RETE, come sottotitolo e titolo (18/11/2026, check-139): `e.stazioni` sono i pluviometri con tutti i
-    // giorni dell'evento, giusto per la media del riquadro ma non qui (Toscana 14/11: «368» qui, «oltre 370» sotto)
-    [quattro, ventiquattro, ora].filter(Boolean).join(', ') + `. I millimetri di ${r.staz} pluviometri.`,
-    [quattro, ventiquattro, ora].filter(Boolean).join(', ') + '.',
-    [quattro, ventiquattro].filter(Boolean).join(', ') + '.',
-    quattro + '.',
-  ].map(t => `Maltempo ${EV.et}: ${t}`);
-  return forme.find(t => t.length <= 158) || forme[forme.length - 1];
-}
 const GIORNI_P = ['Un giorno', 'Due giorni', 'Tre giorni', 'Quattro giorni', 'Cinque giorni', 'Sei giorni', 'Sette giorni', 'Otto giorni', 'Nove giorni', 'Dieci giorni'];
 function sottoEvento(r, e, EV) {
   const mx = e.max24, pu = e.punta, nn = x => x.nb || x.n;
@@ -752,7 +727,7 @@ function pagina(r, radice){
   // tutti e due «dove ha piovuto», tiene il nostro. Quindi nelle regioni col titolo «mappa» l'h1
   // comincia con «Pluviometria <regione>» come il titolo; Lazio, Umbria e Liguria (TITOLO_IERI)
   // restano «Dove ha piovuto in ...» e fanno da confronto. og:title non cambia.
-  const h1 = EV ? h1Evento(r, EV) : TITOLO_IERI.has(r.k) ? titolo : `Pluviometria ${nomeCorto}: dove ha piovuto`;
+  const h1 = TITOLO_IERI.has(r.k) ? titolo : `Pluviometria ${nomeCorto}: dove ha piovuto`;   // anche in evento (21/12/2026)
   // ⚠️ 13/9/2026: «PLUVIOMETRIA» IN TESTA. Search Console, 28 giorni: la gente
   // cerca «pluviometria toscana» (1.527 viste, nono posto, 0,6% di clic),
   // «pluviometria emilia romagna», «dati pluviometrici basilicata», e il
@@ -782,8 +757,8 @@ function pagina(r, radice){
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${attr(EV ? titoloEvento(r, EV) : TITOLO_IERI.has(r.k) ? ((N && titoloCotto(r, rip, N)) || titoloTag) : titoloMappa(r, N ? reteDi(rip) : r.staz))}</title>
-<meta name="description" content="${attr(EV ? descrEvento(r, RIEV, EV) : TITOLO_IERI.has(r.k) ? ((N && descrCotta(r, rip, N)) || descr) : descrMappa(r, rip, N, N ? reteDi(rip) : r.staz))}">
+<title>${attr(TITOLO_IERI.has(r.k) ? ((N && titoloCotto(r, rip, N)) || titoloTag) : titoloMappa(r, N ? reteDi(rip) : r.staz))}</title>
+<meta name="description" content="${attr(TITOLO_IERI.has(r.k) ? ((N && descrCotta(r, rip, N)) || descr) : descrMappa(r, rip, N, N ? reteDi(rip) : r.staz))}">
 <link rel="canonical" href="${SITO}/${r.k}/">
 ${briciolaJson(BRICIOLA)}
 <meta property="og:title" content="${titolo}: ieri e negli ultimi giorni">

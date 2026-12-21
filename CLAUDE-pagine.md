@@ -1575,3 +1575,12 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
 - ⚠️ **La trappola.** NON dentro `STRISCIA_CSS`: `stileDelModello` lo toglie dalle pagine modello cercandone il testo
   identico, e cambiandolo il blocco uscirebbe doppio nelle pagine funghi. Se cambiano le altezze della cartina
   (300 / 440) o il bottone giallo, i due numeri si rimisurano con `claudio\proposte-155\attrezzi\misura-striscia.js`.
+
+## La modalità evento non cambia più il titolo (21/12/2026, scheda 159)
+
+- **Cosa cambia.** In evento la pagina regione tiene titolo, descrizione e scritta grande di sempre; restano la frase
+  sotto la scritta grande, il riquadro «Maltempo, dal … al …» con la tabella, il radar e la foto dei giorni. Suo «Sì, solo
+  il titolo», dopo i numeri di Liguria e Friuli: il traffico arriva mentre piove, il titolo evento arrivava su Google a
+  evento finito.
+- **Dove.** `genera-pagine-regione.js`: tolte `titoloEvento`, `descrEvento` e `h1Evento`, resta `sottoEvento`. Il perché
+  lungo sta nel commento ⚠️ sopra `sottoEvento`. Soglia, durata e mail non cambiano.
