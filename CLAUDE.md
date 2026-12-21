@@ -151,12 +151,13 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - ⚠️ «Piogge per funghi» stagionale (20/11, 139): da dicembre a febbraio il tasto non c'è
 - L'anteprima del libro e il velo nero (27/11, 143): da togliere finita la promo
 - L'anteprima del libro diventa una scheda piccola (29/11, Promo libro): promemoria, turno pillola, niente velo
-- ⚠️ Via Esri (28/11, 143 bis): foto nostra fino al 13, Mapbox nel satellite dei boschi dallo zoom 14
+- ⚠️ Via Esri (28/11, 143 bis): foto nostra fino al 13, Mapbox nel satellite dei boschi dallo zoom 14 (spento il 21/12)
 - Il bottone «Radar pioggia» nelle Previsioni (28/11, 144 bis): riquadro, e scheda al telefono
 - Il bordo scuro sul mare dallo zoom 11 al 13 (28/11, 145 bis): tessere 11-13 ripulite
 - I buchi di Sentinel-2 sui ghiacciai dallo zoom 11 al 13 (28/11, 145 bis): scena serena
 - La pillola del telefono solo col libro (29/11, 146 ter): niente video al telefono
 - La barra di Natale del libro, come il Corriere (17/12, 157): tutte le pagine, mappa e home, fino al 25/12
+- Mapbox spento (21/12, 160): il conto demo non riparte
 
 ### `CLAUDE-pagine.md`: le pagine del sito (regioni, zone, funghi, SEO)
 

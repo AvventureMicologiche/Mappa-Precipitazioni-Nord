@@ -2405,7 +2405,7 @@ Fino al 16/11/2026 stava nella scheda del progetto in testa al `CLAUDE.md`.
 - `index.html`: `FOTO_VICINA`, `DaVicino` (nessuna tessera sotto il minZoom fra 10,5 e 10,75), `FotoVicina`,
   `window._fotoVicina(pane, pronta)`. Pioggia: `daVicino()` al posto di `esri()`. Previsioni: tolti `esri()`, il fondo
   «verde» e `vicinoL`, `satL` = nostra + FotoVicina. Crediti «Foto: NASA, ESA WorldCover».
-- Satellite dei boschi: nostra fino al 13, poi Mapbox Static Tiles (`styles/v1/mapbox/satellite-v9/tiles/512/...`) col
+- ⚠️ Mapbox SPENTO il 21/12/2026 (nota «Mapbox spento» in fondo). Satellite dei boschi: nostra fino al 13, poi Mapbox Static Tiles (`styles/v1/mapbox/satellite-v9/tiles/512/...`) col
   token di default del conto avventuremicologiche, SENZA carta: 200 mila richieste al mese gratis, oltre il conto si
   sospende, niente addebiti. ⚠️ La Raster Tiles API risponde sempre 429 a un conto senza carta. Crediti obbligatori
   «© Mapbox © Maxar Improve this map» e il logo (`creditoMapbox()`, `.mapbox-logo`; al telefono in basso a destra sopra
@@ -2469,3 +2469,9 @@ chiazze grigie. Scene: prima quelle intere, perche' quella a meta' (orlo dell'or
 - `barra-natale.js`: barra rossa fissa in fondo (giallo che gira, «Questo Natale, regala un giallo», titolo in Georgia, prezzo, «SU AMAZON», ×) fino al 25/12 23:59 (`FINE`; era il 20, spostata il 19/12 dalla 158), su TUTTE le pagine (riga `BARRA_NATALE` nella testata di `lib-testata.js`; pagine già fatte con `barra-natale-pagine.js`), sulla mappa (esce da `uscita-libro.js` al posto della scheda, ramo `BARRA`) e nella home (copia uguale in `home-page-sito`). Mockup `claudio\promo-libro\barra-natale\`, sua scelta «A».
 - Chiusa: 24 ore (`barraNataleChiusa`); mappa una volta per visita. Fino a `FINE` sparisce la striscia funghi (`.fg-giallo`); poi tutto torna da solo. GA4 barra_natale, barra_natale_amazon, barra_natale_chiusa col parametro `da`.
 - ⚠️ `PREZZO` è quello che lui legge su Amazon: 10,39 € il 17/12 (KDP dice 9,99). ⚠️ La data sta in più posti, si cambiano insieme: `barra-natale.js` (due copie uguali), `uscita-libro.js` e `index.html` di mappa e home, `fungo-del-mese.js`, `natale.fino` di `data/vetrina.json` (online già col push). Dopo il 25/12 si toglie: `BARRA_NATALE = ''`, `barra-natale-pagine.js --togli`, la riga in `index.html`, il ramo `BARRA`, il file.
+
+## Mapbox spento (21/12/2026, scheda 160)
+
+- Il conto Mapbox senza carta era in «demo access»: tetto molto più basso dei 200.000 al mese (quelli sono dei conti con la carta) e, raggiunto, NON riparte il mese dopo, solo con la carta. Il 21/12 mail «usage limit reached», ogni tessera 401 «Invalid Token», scritta «Foto da vicino al momento non disponibile» a chi ingrandiva il satellite.
+- `MAPBOX_TOKEN=''` in `index.html` (come nel repo di test): niente richieste, niente scritta né logo; nel satellite dei boschi dallo zoom 14 resta la nostra del 13 ingrandita. Il codice di Mapbox (`MAPBOX_SAT`, `creditoMapbox`, `.mapbox-logo`) resta lì, fermo. Tolta la riga Mapbox da `fonti.html` e «da vicino, di Mapbox» dalla guida.
+- ⚠️ Un'alternativa per la foto da vicino deve essere gratis e permettere l'uso commerciale (suo, 21/12). Mai più un servizio senza tetto di spesa chiaro.

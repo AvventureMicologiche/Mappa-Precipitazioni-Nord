@@ -16735,7 +16735,11 @@ body:not(.bq-on) .bq-ist i{background:#a9bcae}
      Senza token (repo di test) niente Mapbox. Crediti e logo come li vuole Mapbox (letti dal suo stile satellite-v9).
      Fino al 27/11/2026 qui c'era Esri World Imagery a ogni zoom (SAT_FOTO, credenziale «Satellite mappa precipitazioni»,
      il 74% delle tessere Esri), con un ?satfine=1 di prova per i suoi mosaici agli zoom 12-13. */
-  var MAPBOX_TOKEN='pk.eyJ1IjoiYXZ2ZW50dXJlbWljb2xvZ2ljaGUiLCJhIjoiY213ejhsbGNoMDE2aDJ4czM4MGpqaXNtdSJ9.kcrO8GtNVcQ4jo3YfWWE0Q';
+  /* ⚠️ MAPBOX SPENTO il 21/12/2026 (scheda 160, suo «Sì, spegnilo»): il conto senza carta era in «demo access», con
+     un tetto molto piu' basso dei 200.000 e che, raggiunto, NON riparte il mese dopo (solo con la carta). Ogni tessera
+     rispondeva 401 e chi ingrandiva il satellite vedeva «Foto da vicino al momento non disponibile». Token vuoto =
+     niente Mapbox, come nel repo di test: dal 14 resta la nostra del 13 ingrandita. Un'alternativa si cerca a parte. */
+  var MAPBOX_TOKEN='';
   /* ⚠️ STATIC TILES API, NON RASTER TILES (27/11/2026). Col conto senza carta la Raster Tiles API (v4/mapbox.satellite,
      750.000 gratis al mese) risponde SEMPRE 429 «Too Many Requests» (X-Rate-Limit-Limit -1), anche alla prima tessera;
      la Static Tiles API dello stile satellite-v9 (la stessa foto, senza nomi) risponde 200. Il suo gratis e' piu' piccolo:
