@@ -613,3 +613,12 @@ guardata su un iPhone» (`/?r=lombardia,puglia,sicilia&da=2026-10-01&a=2026-10-2
   col giro del mattino dopo. Le esclusioni restano a mano. Il primo: S.Severo, il 9/12.
 - ⚠️ La voce si TOGLIE, non si mette a 0: la terza porta di `check-stazioni-ferme.js` conta ogni chiave scritta. I giorni
   in cui la rete intera è una stima ICON-2I non contano contro la stazione. Doppioni e gemelle stanno in `MAI_DA_SOLE`.
+
+## Cinque escluse dalla mail del 21/12 (21/12/2026, scheda 159)
+
+- La terza porta del lunedì 21/12 le ha trovate sorde nei giorni di pioggia del 18-20/12, suo «Sì, tutte e cinque»:
+  Crema v.XI febbraio (`LOMB_ESCLUSE`), S. Stefano d'Aveto SSTAV (`LIGURIA_ESCLUSE`), Espalion (`FRANCIA_ESCLUSE`),
+  Campodimele e Cimino (`MH_ESCLUSE.lazio`). Tutte e cinque in riga coi vicini fino a fine novembre, poi zero, massime
+  sopra i 3 gradi: guasti, non neve. Il perché di ognuna sta nel commento accanto alla voce.
+- ⚠️ La chiave `lazio` di `MH_ESCLUSE` era rimasta vuota la mattina stessa (La Storta rientrata da sola): le due nuove
+  vanno dopo il commento del rientro, nella stessa graffa. Verifica: le tre letture vedono tutte e cinque.
