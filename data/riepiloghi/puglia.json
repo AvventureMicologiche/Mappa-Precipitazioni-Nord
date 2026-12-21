@@ -1,42 +1,42 @@
 {
  "regione": "puglia",
- "generato": "2026-12-20T05:31:31.245Z",
+ "generato": "2026-12-21T04:15:44.446Z",
  "periodi": {
   "1": {
-   "media": 0.6,
+   "media": 0.1,
    "giorni": 1,
-   "stazioni": 131,
-   "primo": "2026-12-19",
-   "ultimo": "2026-12-19",
+   "stazioni": 128,
+   "primo": "2026-12-20",
+   "ultimo": "2026-12-20",
    "top": [
     {
-     "n": "Orto di Zolfo",
-     "mm": 13
+     "n": "Faeto",
+     "mm": 3
     },
     {
-     "n": "Alberona",
-     "mm": 12
+     "n": "Orto di Zolfo",
+     "mm": 2.6
+    },
+    {
+     "n": "Ostuni",
+     "mm": 1.6
+    },
+    {
+     "n": "Volturara Appula",
+     "mm": 1.2
     },
     {
      "n": "Biccari",
-     "mm": 8
-    },
-    {
-     "n": "Faeto",
-     "mm": 7
-    },
-    {
-     "n": "Celenza Valfortore",
-     "mm": 6.9
+     "mm": 0.8
     }
    ]
   },
   "7": {
-   "media": 1.9,
+   "media": 2,
    "giorni": 7,
-   "stazioni": 131,
-   "primo": "2026-12-13",
-   "ultimo": "2026-12-19",
+   "stazioni": 130,
+   "primo": "2026-12-14",
+   "ultimo": "2026-12-20",
    "top": [
     {
      "n": "Torrente Saccione SP142",
@@ -44,19 +44,19 @@
     },
     {
      "n": "Orto di Zolfo",
-     "mm": 15
+     "mm": 17.6
     },
     {
      "n": "Alberona",
-     "mm": 12.6
+     "mm": 13.2
+    },
+    {
+     "n": "Faeto",
+     "mm": 12.8
     },
     {
      "n": "Celenza Valfortore",
-     "mm": 11.4
-    },
-    {
-     "n": "Casalnuovo Monterotaro",
-     "mm": 10.6
+     "mm": 12.2
     }
    ],
    "stime": {
@@ -65,11 +65,11 @@
    }
   },
   "20": {
-   "media": 11.5,
+   "media": 10.8,
    "giorni": 20,
    "stazioni": 131,
-   "primo": "2026-11-30",
-   "ultimo": "2026-12-19",
+   "primo": "2026-12-01",
+   "ultimo": "2026-12-20",
    "top": [
     {
      "n": "Carpino",
@@ -88,8 +88,8 @@
      "mm": 39.2
     },
     {
-     "n": "Torrente Saccione SP142",
-     "mm": 33.5
+     "n": "Vico del Gargano",
+     "mm": 33.2
     }
    ],
    "stime": {
@@ -98,11 +98,11 @@
    }
   },
   "30": {
-   "media": 35.1,
+   "media": 35.2,
    "giorni": 30,
    "stazioni": 131,
-   "primo": "2026-11-20",
-   "ultimo": "2026-12-19",
+   "primo": "2026-11-21",
+   "ultimo": "2026-12-20",
    "top": [
     {
      "n": "Carpino",
@@ -122,7 +122,7 @@
     },
     {
      "n": "Faeto",
-     "mm": 94.9
+     "mm": 97.9
     }
    ],
    "stime": {
@@ -132,6 +132,7 @@
   }
  },
  "serie": [
+  0.1,
   0.6,
   0,
   0,
@@ -160,9 +161,8 @@
   0,
   2.4,
   0.3,
-  0,
   0
  ],
- "serieDa": "2026-12-19",
+ "serieDa": "2026-12-20",
  "zone": []
 }
