@@ -1,15 +1,7 @@
 {
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-21",
   "finestra": 45,
   "ferme": [
-    {
-      "chiave": "francia-corsica/20033015",
-      "nome": "Bastia",
-      "regione": "francia-corsica",
-      "perc": 0,
-      "porta": "totale",
-      "dal": "2026-10-19"
-    },
     {
       "chiave": "lombardia/7043",
       "nome": "Ponti sul Mincio v.San Martino",
@@ -19,52 +11,92 @@
       "dal": "2026-09-14"
     },
     {
-      "chiave": "toscana/TOS11000058",
-      "nome": "Castiglione d'Orcia",
-      "regione": "toscana",
-      "perc": 4.5,
-      "porta": "totale",
-      "dal": "2026-11-16"
+      "chiave": "francia-corsica/20033015",
+      "nome": "Bastia",
+      "regione": "francia-corsica",
+      "perc": 0,
+      "porta": "zero",
+      "dal": "2026-10-19"
+    },
+    {
+      "chiave": "francia-occitania/12096001",
+      "nome": "Espalion",
+      "regione": "francia-occitania",
+      "perc": 0,
+      "porta": "bagnati",
+      "dal": "2026-12-21"
+    },
+    {
+      "chiave": "liguria/SSTAV",
+      "nome": "S. Stefano d'Aveto",
+      "regione": "liguria",
+      "perc": 0,
+      "porta": "bagnati",
+      "dal": "2026-12-21"
+    },
+    {
+      "chiave": "lombardia/9329",
+      "nome": "Crema v.XI febbraio",
+      "regione": "lombardia",
+      "perc": 0,
+      "porta": "bagnati",
+      "dal": "2026-12-21"
+    },
+    {
+      "chiave": "meteohub-lazio/41.38972_13.52528",
+      "nome": "Campodimele",
+      "regione": "meteohub-lazio",
+      "perc": 0,
+      "porta": "bagnati",
+      "dal": "2026-12-21"
+    },
+    {
+      "chiave": "meteohub-lazio/42.42361_12.20333",
+      "nome": "Cimino",
+      "regione": "meteohub-lazio",
+      "perc": 0,
+      "porta": "bagnati",
+      "dal": "2026-12-21"
+    },
+    {
+      "chiave": "lombardia/2336",
+      "nome": "Cavenago d'Adda",
+      "regione": "lombardia",
+      "perc": 0.4,
+      "porta": "bagnati",
+      "dal": "2026-12-21"
     },
     {
       "chiave": "francia-loira/72172003",
       "nome": "Le Luart",
       "regione": "francia-loira",
-      "perc": 4.9,
+      "perc": 3.8,
       "porta": "totale",
       "dal": "2026-11-09"
     },
     {
-      "chiave": "francia-grandest/10419001",
-      "nome": "Villemoyenne",
-      "regione": "francia-grandest",
-      "perc": 14.8,
-      "porta": "totale",
-      "dal": "2026-11-09"
+      "chiave": "lombardia/14741",
+      "nome": "Rho Scalo Fiorenza - Prato",
+      "regione": "lombardia",
+      "perc": 5.8,
+      "porta": "bagnati",
+      "dal": "2026-12-21"
     },
     {
-      "chiave": "toscana/TOS03002531",
-      "nome": "Roccastrada",
+      "chiave": "ticino/meteo_auto_641",
+      "nome": "Piora, CBA",
+      "regione": "ticino",
+      "perc": 10,
+      "porta": "totale",
+      "dal": "2026-12-21"
+    },
+    {
+      "chiave": "toscana/TOS11000058",
+      "nome": "Castiglione d'Orcia",
       "regione": "toscana",
-      "perc": 2.2,
-      "porta": "bagnati",
-      "dal": "2026-11-30"
-    },
-    {
-      "chiave": "liguria/SMARG",
-      "nome": "S. Margherita Ligure",
-      "regione": "liguria",
-      "perc": 2.8,
-      "porta": "bagnati",
-      "dal": "2026-11-30"
-    },
-    {
-      "chiave": "francia-occitania/12189001",
-      "nome": "Pradinas",
-      "regione": "francia-occitania",
-      "perc": 0,
-      "porta": "bagnati",
-      "dal": "2026-11-23"
+      "perc": 11.2,
+      "porta": "totale",
+      "dal": "2026-11-16"
     },
     {
       "chiave": "meteohub-sicilia/37.90806_15.14528",
