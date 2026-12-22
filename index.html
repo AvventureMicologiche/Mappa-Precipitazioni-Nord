@@ -3090,7 +3090,7 @@ try{ (function(){ var q=new URLSearchParams(location.search).get('fotovicina');
   if(q&&/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?\//.test(q)) FOTO_VICINA=q.replace(/\/?$/,'/'); })(); }catch(e){}
 var FOTO_VUOTA='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
 /* ⚠️ LA FOTO DA VICINO NON CHIEDE TESSERE SOTTO IL SUO ZOOM (7/11/2026, scheda 126, suo «facciamo la A»; nata per Esri,
-   si chiamava EsriDaVicino fino al 27/11/2026: la usano ora la foto nostra da vicino e Mapbox nel satellite). Leaflet sceglie lo
+   si chiamava EsriDaVicino fino al 27/11/2026: la usano ora la foto nostra da vicino ed Esri nel satellite, dal 22/12). Leaflet sceglie lo
    zoom delle tessere ARROTONDANDO (GridLayer._setView: Math.round) e le butta col valore vero (_pruneTiles: zoom sotto
    minZoom → _removeAllTiles): con lo zoom a quarti, a 10,5 e 10,75 le tessere Esri del minZoom 11 si chiedevano (e si
    pagavano) e sparivano subito, e in mappa restava la foto nostra. Misurato sul sito vero (analisi-esri-126.js, tessere
@@ -3263,9 +3263,11 @@ window._fotoNostra=function(pane,quandoNonArriva,piu){
    Leaflet ferma rotellina e tasto + al tetto, e se la mappa e' piu' vicina (uscendo dai boschi) la riporta al tetto.
    ⚠️ SATELLITE AL 15 dal 22/12/2026 (scheda 160, suo «Sì, tetto al 15»): spento Mapbox il 21/12, dal 14 resta la
    nostra foto del 13 ingrandita; al 15 si legge ancora, oltre e' solo sgranata. sat-on si guarda PRIMA di modo-boschi
-   (il satellite sta dentro i boschi); la cartina dei boschi resta al 19. Da riportare su con un'alternativa a Mapbox. */
+   (il satellite sta dentro i boschi); la cartina dei boschi resta al 19.
+   ⚠️ ESRI DA VICINO dal 22/12/2026 (suo «Sì, rimettiamolo»): col satellite il tetto torna al 19 SOLO con sat-vicino,
+   che il modulo del satellite mette quando c'e' la chiave Esri e toglie se Esri smette di rispondere (allora 15). */
 (function(){
-  function tetto(){ var b=document.body.classList; return b.contains('sat-on')?15:b.contains('modo-boschi')?19:b.contains('modo-prev')?14:13; }
+  function tetto(){ var b=document.body.classList; return b.contains('sat-on')?(b.contains('sat-vicino')?19:15):b.contains('modo-boschi')?19:b.contains('modo-prev')?14:13; }
   function giusto(){ var z=tetto(); if(map.options.maxZoom!==z) map.setMaxZoom(z); }
   function avvia(){ giusto(); try{ new MutationObserver(giusto).observe(document.body,{attributes:true,attributeFilter:['class']}); }catch(e){} }
   if(document.body) avvia(); else document.addEventListener('DOMContentLoaded',avvia);
@@ -13638,8 +13640,6 @@ body.foto-on #map-spinner{background:transparent}
   padding:9px 16px;border-radius:20px;box-shadow:0 2px 10px rgba(0,0,0,.35);text-align:center;pointer-events:none;
   opacity:0;transition:opacity .3s}
 #foto-avviso.on{opacity:1}
-/* il logo di Mapbox sul satellite dallo zoom 14 (27/11/2026, scheda 143 bis): lo vuole Mapbox; disegno ufficiale, quello di mapbox-gl */
-.mapbox-logo{display:block;width:88px;height:23px;background:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' fill-rule='evenodd' viewBox='0 0 88 23'%3E%3Cdefs%3E%3Cpath id='logo' d='M11.5 2.25c5.105 0 9.25 4.145 9.25 9.25s-4.145 9.25-9.25 9.25-9.25-4.145-9.25-9.25 4.145-9.25 9.25-9.25zM6.997 15.983c-.051-.338-.828-5.802 2.233-8.873a4.395 4.395 0 013.13-1.28c1.27 0 2.49.51 3.39 1.42.91.9 1.42 2.12 1.42 3.39 0 1.18-.449 2.301-1.28 3.13C12.72 16.93 7 16 7 16l-.003-.017zM15.3 10.5l-2 .8-.8 2-.8-2-2-.8 2-.8.8-2 .8 2 2 .8z'/%3E%3Cpath id='text' d='M50.63 8c.13 0 .23.1.23.23V9c.7-.76 1.7-1.18 2.73-1.18 2.17 0 3.95 1.85 3.95 4.17s-1.77 4.19-3.94 4.19c-1.04 0-2.03-.43-2.74-1.18v3.77c0 .13-.1.23-.23.23h-1.4c-.13 0-.23-.1-.23-.23V8.23c0-.12.1-.23.23-.23h1.4zm-3.86.01c.01 0 .01 0 .01-.01.13 0 .22.1.22.22v7.55c0 .12-.1.23-.23.23h-1.4c-.13 0-.23-.1-.23-.23V15c-.7.76-1.69 1.19-2.73 1.19-2.17 0-3.94-1.87-3.94-4.19 0-2.32 1.77-4.19 3.94-4.19 1.03 0 2.02.43 2.73 1.18v-.75c0-.12.1-.23.23-.23h1.4zm26.375-.19a4.24 4.24 0 00-4.16 3.29c-.13.59-.13 1.19 0 1.77a4.233 4.233 0 004.17 3.3c2.35 0 4.26-1.87 4.26-4.19 0-2.32-1.9-4.17-4.27-4.17zM60.63 5c.13 0 .23.1.23.23v3.76c.7-.76 1.7-1.18 2.73-1.18 1.88 0 3.45 1.4 3.84 3.28.13.59.13 1.2 0 1.8-.39 1.88-1.96 3.29-3.84 3.29-1.03 0-2.02-.43-2.73-1.18v.77c0 .12-.1.23-.23.23h-1.4c-.13 0-.23-.1-.23-.23V5.23c0-.12.1-.23.23-.23h1.4zm-34 11h-1.4c-.13 0-.23-.11-.23-.23V8.22c.01-.13.1-.22.23-.22h1.4c.13 0 .22.11.23.22v.68c.5-.68 1.3-1.09 2.16-1.1h.03c1.09 0 2.09.6 2.6 1.55.45-.95 1.4-1.55 2.44-1.56 1.62 0 2.93 1.25 2.9 2.78l.03 5.2c0 .13-.1.23-.23.23h-1.41c-.13 0-.23-.11-.23-.23v-4.59c0-.98-.74-1.71-1.62-1.71-.8 0-1.46.7-1.59 1.62l.01 4.68c0 .13-.11.23-.23.23h-1.41c-.13 0-.23-.11-.23-.23v-4.59c0-.98-.74-1.71-1.62-1.71-.85 0-1.54.79-1.6 1.8v4.5c0 .13-.1.23-.23.23zm53.615 0h-1.61c-.04 0-.08-.01-.12-.03-.09-.06-.13-.19-.06-.28l2.43-3.71-2.39-3.65a.213.213 0 01-.03-.12c0-.12.09-.21.21-.21h1.61c.13 0 .24.06.3.17l1.41 2.37 1.4-2.37a.34.34 0 01.3-.17h1.6c.04 0 .08.01.12.03.09.06.13.19.06.28l-2.37 3.65 2.43 3.7c0 .05.01.09.01.13 0 .12-.09.21-.21.21h-1.61c-.13 0-.24-.06-.3-.17l-1.44-2.42-1.44 2.42a.34.34 0 01-.3.17zm-7.12-1.49c-1.33 0-2.42-1.12-2.42-2.51 0-1.39 1.08-2.52 2.42-2.52 1.33 0 2.42 1.12 2.42 2.51 0 1.39-1.08 2.51-2.42 2.52zm-19.865 0c-1.32 0-2.39-1.11-2.42-2.48v-.07c.02-1.38 1.09-2.49 2.4-2.49 1.32 0 2.41 1.12 2.41 2.51 0 1.39-1.07 2.52-2.39 2.53zm-8.11-2.48c-.01 1.37-1.09 2.47-2.41 2.47s-2.42-1.12-2.42-2.51c0-1.39 1.08-2.52 2.4-2.52 1.33 0 2.39 1.11 2.41 2.48l.02.08zm18.12 2.47c-1.32 0-2.39-1.11-2.41-2.48v-.06c.02-1.38 1.09-2.48 2.41-2.48s2.42 1.12 2.42 2.51c0 1.39-1.09 2.51-2.42 2.51z'/%3E%3C/defs%3E%3Cmask id='clip'%3E%3Crect x='0' y='0' width='100%25' height='100%25' fill='white'/%3E%3Cuse xlink:href='%23logo'/%3E%3Cuse xlink:href='%23text'/%3E%3C/mask%3E%3Cg id='outline' opacity='0.3' stroke='%23000' stroke-width='3'%3E%3Ccircle mask='url(%23clip)' cx='11.5' cy='11.5' r='9.25'/%3E%3Cuse xlink:href='%23text' mask='url(%23clip)'/%3E%3C/g%3E%3Cg id='fill' opacity='0.9' fill='%23fff'%3E%3Cuse xlink:href='%23logo'/%3E%3Cuse xlink:href='%23text'/%3E%3C/g%3E%3C/svg%3E") no-repeat;background-size:88px 23px;cursor:pointer}
 @media(min-width:901px){#map .leaflet-control-attribution{max-width:34vw;white-space:normal;text-align:right;line-height:1.35;font-size:10.5px}}
 @media(max-width:900px){#sat-btn{bottom:auto;top:52px;right:8px;width:54px;height:54px}#sat-btn span{font-size:10px;padding-bottom:3px}}
 .bo-sat{display:none;align-items:center;gap:7px;margin:0 0 6px;font-size:11.5px;color:#1b3f6e}
@@ -16705,7 +16705,7 @@ body:not(.bq-on) .bq-ist i{background:#a9bcae}
    meta' e' brutto»). Le ortofoto delle Regioni sono migliori in alcune zone
    ma finiscono ai confini: a ogni zoom la foto deve coprire tutta la mappa.
    Fino al 27/11/2026 era Esri World Imagery dappertutto; ora la foto nostra
-   fino al 13 e Mapbox Satellite dal 14 (vedi VIA ESRI qui sotto): fonti
+   fino al 13 e dal 14 Mapbox (27/11-21/12), poi Esri dal 22/12 (vedi qui sotto): fonti
    diverse per ZOOM, mai per zona.
    Cosa cambia con la foto accesa:
    - la pioggia passa da 0,70 a 0,80 di opacita' (scelto da lui il 28/9):
@@ -16741,21 +16741,28 @@ body:not(.bq-on) .bq-ist i{background:#a9bcae}
   /* ⚠️ MAPBOX SPENTO il 21/12/2026 (scheda 160, suo «Sì, spegnilo»): il conto senza carta era in «demo access», con
      un tetto molto piu' basso dei 200.000 e che, raggiunto, NON riparte il mese dopo (solo con la carta). Ogni tessera
      rispondeva 401 e chi ingrandiva il satellite vedeva «Foto da vicino al momento non disponibile». Token vuoto =
-     niente Mapbox, come nel repo di test: dal 14 resta la nostra del 13 ingrandita. Un'alternativa si cerca a parte. */
-  var MAPBOX_TOKEN='';
-  /* ⚠️ STATIC TILES API, NON RASTER TILES (27/11/2026). Col conto senza carta la Raster Tiles API (v4/mapbox.satellite,
-     750.000 gratis al mese) risponde SEMPRE 429 «Too Many Requests» (X-Rate-Limit-Limit -1), anche alla prima tessera;
-     la Static Tiles API dello stile satellite-v9 (la stessa foto, senza nomi) risponde 200. Il suo gratis e' piu' piccolo:
-     200.000 richieste al mese (oltre, 0,50 $ ogni 1.000: senza carta, sospensione). Tessere 512 px JPEG (~75 KB) a
-     zoomOffset -1; la @2x da 1024 px pesa il triplo e non serve */
-  var MAPBOX_SAT='https://api.mapbox.com/styles/v1/mapbox/satellite-v9/tiles/512/{z}/{x}/{y}?access_token='+MAPBOX_TOKEN;
+     niente Mapbox: dal 14 restava la nostra del 13 ingrandita. Il suo codice e' stato tolto il 22/12 (qui sotto). */
+  /* ⚠️ ESRI DI NUOVO, SOLO DA VICINO (22/12/2026, scheda 160, suo «Sì, rimettiamolo»): nessun'altra foto gratis e
+     commerciale per l'Italia dal 14 (claudio\analisi-mapbox-160\ALTERNATIVE.md). Esri World Imagery SOLO dallo zoom 14
+     al 19, tessere piene da 256 px (nitide; a un quarto era sfocata); fino al 13 resta la foto nostra. Chiave
+     ESRI_SAT_CHIAVE del conto ArcGIS Location Platform «avventuremicologiche», ristretta al dominio. Uso commerciale
+     permesso (location.arcgis.com/help/licensing-and-attribution, letto il 22/12). Pay-as-you-go SPENTO nel conto: oltre
+     il gratis Esri smette di servire e non addebita (help/billing). Gratis 2 M tessere al mese; dal 25/2/2027 50 $ di
+     credito, ~333 mila tessere (mail Esri del 23/11). Fino al 28/11 Esri dava la foto a ogni zoom: 600-800 mila al mese.
+     Chiave vuota (repo di test) = niente Esri: dal 14 la nostra ingrandita e il tetto al 15. Al quarto errore DI FILA
+     Esri si toglie per la visita, una scritta lo dice e il tetto torna al 15 (classe sat-vicino, modulo IL TETTO DI ZOOM).
+     ⚠️ Prove sul sito vero: prove-veloci e collaudo-lib bloccano arcgis, ESRI=1 per lasciarlo passare (consuma). */
+  var ESRI_SAT_CHIAVE='';
+  var ESRI_SAT='https://ibasemaps-api.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}?token='+ESRI_SAT_CHIAVE;
   // i nomi sono nostri (29/9, sua scelta: «stonano i nomi di Esri»): si cita solo la foto
   var CREDITI='Foto: NASA, <a href="/fonti.html#satellite" target="_blank" rel="noopener">ESA WorldCover</a>; nomi esteri &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>';   // ODbL
-  var CREDITI_MAPBOX='da vicino <a href="https://www.mapbox.com/about/maps" target="_blank" rel="noopener">&copy; Mapbox</a> <a href="https://www.maxar.com/" target="_blank" rel="noopener">&copy; Maxar</a> <a class="mapbox-improve-map" href="https://www.mapbox.com/contribute/" target="_blank" rel="noopener">Improve this map</a>';
+  /* Esri vuole «Powered by Esri» col link e i fornitori della foto: il copyrightText del servizio World_Imagery (letto il
+     22/12), developers.arcgis.com/documentation/esri-and-data-attribution */
+  var CREDITI_ESRI='da vicino <a href="https://www.esri.com" target="_blank" rel="noopener">Powered by Esri</a> | Esri, Vantor, Earthstar Geographics, and the GIS User Community';
   // l'anteprima del tasto: una tessera della foto nostra (prima era una di Esri)
   function anteSat(){ return (window._fotoUrl||'').replace('{z}/{x}/{y}','8/135/93'); }
   var ANTE_MAPPA='https://a.tile.openstreetmap.org/8/135/93.png';
-  var on=false, strati=null, btn=null, osmPronto=false, mapbox=null, mapboxRotto=false, logo=null, crMapbox=false;
+  var on=false, strati=null, btn=null, osmPronto=false, esri=null, esriRotto=false, crEsri=false;
   /* La cartina OSM sotto la foto non si vede: si toglie, cosi' non si scarica.
      Ma solo dopo il suo primo «load», che quandoMappaDisegnata aspetta. */
   function osmVia(){
@@ -16780,33 +16787,30 @@ body:not(.bq-on) .bq-ist i{background:#a9bcae}
     /* SE LA FOTO NON ARRIVA (31/10/2026, suo: «non possiamo mettere una scritta che dice satellite al momento
        offline?»): si torna alla cartina dei boschi e una scritta lo dice per 5 secondi; il tasto «Satellite» resta, si
        puo' riprovare. Dal 27/11/2026: la foto nostra al terzo errore senza nessuna tessera arrivata (jsDelivr giu'),
-       Mapbox al quarto errore DI FILA (una tessera arrivata azzera: conto sospeso o token sbagliato), e allora si toglie
-       solo lui, per la visita, e da vicino resta la nostra ingrandita. I nomi NON sono foto: li scriviamo noi a ogni
-       zoom (modulo «NOMI NOSTRI» in fondo) */
+       Esri da vicino (dal 22/12; prima Mapbox) al quarto errore DI FILA (una tessera arrivata azzera: gratis finito o
+       chiave scaduta), e allora si toglie solo lui, per la visita: da vicino resta la nostra ingrandita e il tetto torna
+       al 15. I nomi NON sono foto: li scriviamo noi a ogni zoom (modulo «NOMI NOSTRI» in fondo) */
     strati=[window._fotoNostra('sat-foto',function(){ if(on){ spegni(false); avviso('Foto dal satellite al momento non disponibile'); } })];
     window._fotoVicina('sat-foto',function(l){ strati.push(l); if(on&&!mp.hasLayer(l)) l.addTo(mp); });
-    if(MAPBOX_TOKEN){
+    if(ESRI_SAT_CHIAVE){
       // DaVicino: niente richieste a 13,5-13,75, dove Leaflet arrotonda al 14 ma lo strato non si vede ancora
-      mapbox=new window._DaVicino(MAPBOX_SAT,{pane:'sat-foto',minZoom:14,maxZoom:19,maxNativeZoom:19,tileSize:512,zoomOffset:-1,crossOrigin:'anonymous',zIndex:3});
+      esri=new window._DaVicino(ESRI_SAT,{pane:'sat-foto',minZoom:14,maxZoom:19,maxNativeZoom:19,crossOrigin:'anonymous',zIndex:3});
       var ko=0;
-      mapbox.on('tileload',function(){ ko=0; });
-      mapbox.on('tileerror',function(){ ko++; if(on&&ko>=4&&!mapboxRotto){ mapboxRotto=true; mp.removeLayer(mapbox); creditoMapbox(); avviso('Foto da vicino al momento non disponibile'); } });
-      strati.push(mapbox);
-      mp.on('zoomend',creditoMapbox);
+      esri.on('tileload',function(){ ko=0; });
+      esri.on('tileerror',function(){ ko++; if(on&&ko>=4&&!esriRotto){ esriRotto=true; mp.removeLayer(esri); document.body.classList.remove('sat-vicino'); creditoEsri(); avviso('Foto da vicino al momento non disponibile'); } });
+      strati.push(esri);
+      mp.on('zoomend',creditoEsri);
+      // sat-vicino PRIMA di sat-on (accendi chiama crea prima): il tetto passa subito dal 13 al 19, senza fermarsi al 15
+      document.body.classList.add('sat-vicino');
     }
   }
-  /* I CREDITI E IL LOGO DI MAPBOX solo quando la sua foto si vede (dallo zoom 14), come per Esri dal 31/10/2026 (suo:
-     «le previsioni hai lasciato esri?» guardando una vista tutta nostra). Mapbox vuole il suo logo sulla mappa: un
-     controllo di Leaflet in basso a sinistra, col disegno ufficiale (quello di mapbox-gl). */
-  function creditoMapbox(){
+  /* I CREDITI DI ESRI solo quando la sua foto si vede (dallo zoom 14), come dal 31/10/2026 (suo: «le previsioni hai
+     lasciato esri?» guardando una vista tutta nostra). */
+  function creditoEsri(){
     var mp=m(); if(!mp) return;
-    var si=!!(on&&mapbox&&!mapboxRotto&&mp.hasLayer(mapbox)&&mp.getZoom()>=14);
-    if(si&&!logo){ logo=L.control({position:'bottomleft'});
-      logo.onAdd=function(){ var a=L.DomUtil.create('a','mapbox-logo'); a.href='https://www.mapbox.com/'; a.target='_blank'; a.rel='noopener';
-        a.setAttribute('aria-label','Mapbox'); a.title='Mapbox'; return a; }; }
-    if(si===crMapbox) return; crMapbox=si;
-    if(mp.attributionControl){ if(si) mp.attributionControl.addAttribution(CREDITI_MAPBOX); else mp.attributionControl.removeAttribution(CREDITI_MAPBOX); }
-    if(si) logo.addTo(mp); else if(logo) logo.remove();
+    var si=!!(on&&esri&&!esriRotto&&mp.hasLayer(esri)&&mp.getZoom()>=14);
+    if(si===crEsri) return; crEsri=si;
+    if(mp.attributionControl){ if(si) mp.attributionControl.addAttribution(CREDITI_ESRI); else mp.attributionControl.removeAttribution(CREDITI_ESRI); }
   }
   function avviso(testo){
     var el=document.getElementById('map'); if(!el) return;
@@ -16829,10 +16833,10 @@ body:not(.bq-on) .bq-ist i{background:#a9bcae}
   function accendi(salva){
     var mp=m(); if(!mp) return;
     if(!strati) crea();
-    strati.forEach(function(s){ if(s===mapbox&&mapboxRotto) return; if(!mp.hasLayer(s)) s.addTo(mp); });
+    strati.forEach(function(s){ if(s===esri&&esriRotto) return; if(!mp.hasLayer(s)) s.addTo(mp); });
     if(mp.attributionControl) mp.attributionControl.addAttribution(CREDITI);
     on=true; window._satOn=true; document.body.classList.add('sat-on');
-    creditoMapbox();
+    creditoEsri();
     osmVia();
     if(window._boschiSat) window._boschiSat();
     setTimeout(posiziona,50);
@@ -16845,7 +16849,7 @@ body:not(.bq-on) .bq-ist i{background:#a9bcae}
     if(strati) strati.forEach(function(s){ if(mp.hasLayer(s)) mp.removeLayer(s); });
     if(mp.attributionControl) mp.attributionControl.removeAttribution(CREDITI);
     on=false; window._satOn=false; document.body.classList.remove('sat-on');
-    creditoMapbox();
+    creditoEsri();
     osmTorna();
     if(window._boschiSat) window._boschiSat();
     setTimeout(posiziona,50);
@@ -20582,11 +20586,6 @@ html:root body:not(.modo-prev) #vic-riga{padding-left:0 !important;padding-right
     background:rgba(255,255,255,.92);box-shadow:0 1px 4px rgba(0,0,0,.18);color:#1b3f6e;font:600 11px system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;cursor:pointer}
   #cr-i b{font:italic 700 14px Georgia,'Times New Roman',serif;line-height:1}
   #map.cr-chiusi #cr-i{display:inline-flex}
-  /* il logo di Mapbox (satellite dallo zoom 14, 27/11/2026, scheda 143 bis): a sinistra stanno i crediti e la «i», e il
-     riquadro in basso lo copriva; qui a destra, alla loro stessa altezza sopra il riquadro. E' l'unico controllo di
-     quell'angolo */
-  #map .leaflet-bottom.leaflet-left{left:auto;right:0;bottom:var(--cr-giu,0px)}
-  #map .leaflet-bottom.leaflet-left .leaflet-control{margin:0 8px 10px 0}
 }
 </style>
 <script>

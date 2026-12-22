@@ -157,7 +157,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - I buchi di Sentinel-2 sui ghiacciai dallo zoom 11 al 13 (28/11, 145 bis): scena serena
 - La pillola del telefono solo col libro (29/11, 146 ter): niente video al telefono
 - La barra di Natale del libro, come il Corriere (17/12, 157): tutte le pagine, mappa e home, fino al 25/12
-- Mapbox spento (21/12, 160): il conto demo non riparte; satellite al 15
+- Mapbox spento (21/12, 160): il conto demo non riparte; satellite al 15, poi Esri di nuovo solo dal 14 (22/12)
 
 ### `CLAUDE-pagine.md`: le pagine del sito (regioni, zone, funghi, SEO)
 
