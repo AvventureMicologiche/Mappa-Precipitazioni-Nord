@@ -1574,7 +1574,9 @@
       "stazioniViste": 0,
       "stazioniAttese": 178,
       "rilevato": "2026-12-21",
-      "stato": "aperto"
+      "stato": "coperto-icon",
+      "copertoIl": "2026-12-22",
+      "stazioniCoperte": 179
     },
     {
       "rete": "molise",
@@ -1585,7 +1587,27 @@
       "stazioniAttese": 25,
       "rilevato": "2026-12-21",
       "stato": "aperto"
+    },
+    {
+      "rete": "puglia",
+      "data": "2026-12-21",
+      "tipo": "mancante",
+      "lieve": false,
+      "stazioniViste": 0,
+      "stazioniAttese": 131,
+      "rilevato": "2026-12-22",
+      "stato": "aperto"
+    },
+    {
+      "rete": "basilicata",
+      "data": "2026-12-21",
+      "tipo": "parziale",
+      "lieve": true,
+      "stazioniViste": 50,
+      "stazioniAttese": 62,
+      "rilevato": "2026-12-22",
+      "stato": "aperto"
     }
   ],
-  "aggiornato": "2026-12-21T05:15:51.994Z"
+  "aggiornato": "2026-12-22T05:27:13.952Z"
 }
