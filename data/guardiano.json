@@ -1,12 +1,6 @@
 {
   "giri": [
     {
-      "quando": "2026-12-10T07:30:41.788Z",
-      "inRitardo": [],
-      "lanciati": [],
-      "mancanti": []
-    },
-    {
       "quando": "2026-12-10T23:37:02.112Z",
       "inRitardo": [
         "emilia",
@@ -1979,8 +1973,27 @@
           "buco": 1
         }
       ]
+    },
+    {
+      "quando": "2026-12-22T07:30:44.075Z",
+      "inRitardo": [
+        "slovenia"
+      ],
+      "lanciati": [],
+      "mancanti": [
+        {
+          "dir": "slovenia",
+          "giorno": "2026-12-20",
+          "buco": 2
+        },
+        {
+          "dir": "meteohub-puglia",
+          "giorno": "2026-12-21",
+          "buco": 1
+        }
+      ]
     }
   ],
-  "aggiornato": "2026-12-22T07:00:48.694Z",
-  "riassunto": "32 giri con qualcosa ri-lanciato su 120 · 42 con qualche giorno mancante · 5 con un buco di 2+ giorni"
+  "aggiornato": "2026-12-22T07:30:44.075Z",
+  "riassunto": "33 giri con qualcosa ri-lanciato su 120 · 43 con qualche giorno mancante · 6 con un buco di 2+ giorni"
 }
