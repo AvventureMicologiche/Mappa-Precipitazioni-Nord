@@ -1587,6 +1587,8 @@ Groenlandia est a Cipro. Gli zoom 4-8 sono solo Blue Marble: puliti.
 
 ## Il tetto di zoom: pioggia 13, previsioni 14, boschi e satellite 19 (3/11/2026, scheda 116)
 
+⚠️ Dal 22/12/2026 il satellite si ferma al 15 (nota «Mapbox spento» in fondo); la cartina dei boschi resta al 19.
+
 - Suo: «e' necessario uno zoom cosi' elevato sulla pagina meteo e piogge? non vorrei che il consumo di Esri sia
   esagerato; se uno vuole il satellite per vedere zoom elevati lo abbiamo, lo guarda li'». Fino ad allora pioggia e
   previsioni arrivavano al 19 (la singola casa), ma la pioggia viene da pluviometri a chilometri l'uno dall'altro: oltre
@@ -2475,3 +2477,4 @@ chiazze grigie. Scene: prima quelle intere, perche' quella a meta' (orlo dell'or
 - Il conto Mapbox senza carta era in «demo access»: tetto molto più basso dei 200.000 al mese (quelli sono dei conti con la carta) e, raggiunto, NON riparte il mese dopo, solo con la carta. Il 21/12 mail «usage limit reached», ogni tessera 401 «Invalid Token», scritta «Foto da vicino al momento non disponibile» a chi ingrandiva il satellite.
 - `MAPBOX_TOKEN=''` in `index.html` (come nel repo di test): niente richieste, niente scritta né logo; nel satellite dei boschi dallo zoom 14 resta la nostra del 13 ingrandita. Il codice di Mapbox (`MAPBOX_SAT`, `creditoMapbox`, `.mapbox-logo`) resta lì, fermo. Tolta la riga Mapbox da `fonti.html` e «da vicino, di Mapbox» dalla guida.
 - ⚠️ Un'alternativa per la foto da vicino deve essere gratis e permettere l'uso commerciale (suo, 21/12). Mai più un servizio senza tetto di spesa chiaro.
+- 22/12, suo «Sì, tetto al 15»: nel modulo «IL TETTO DI ZOOM» `tetto()` dà 15 con `sat-on` (guardato PRIMA di `modo-boschi`), la cartina dei boschi resta al 19. Accendendo il satellite più vicino del 15 Leaflet riporta la mappa al 15. Con un'alternativa a Mapbox si riporta su.
