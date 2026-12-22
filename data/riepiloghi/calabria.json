@@ -1,125 +1,126 @@
 {
  "regione": "calabria",
- "generato": "2026-12-21T04:15:44.446Z",
+ "generato": "2026-12-22T04:16:10.534Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 9.6,
    "giorni": 1,
    "stazioni": 139,
-   "primo": "2026-12-20",
-   "ultimo": "2026-12-20",
+   "primo": "2026-12-21",
+   "ultimo": "2026-12-21",
    "top": [
     {
-     "n": "Cariati",
-     "mm": 12.6
+     "n": "Cetraro Superiore",
+     "mm": 33.2
     },
     {
-     "n": "Mormanno",
-     "mm": 1.2
+     "n": "Amantea",
+     "mm": 29.2
     },
     {
-     "n": "Laino Borgo",
-     "mm": 1
+     "n": "Papasidero",
+     "mm": 27.8
     },
     {
-     "n": "Altilia",
-     "mm": 0.6
+     "n": "Montalto Uffugo",
+     "mm": 27.6
     },
     {
-     "n": "Belsito",
-     "mm": 0.6
+     "n": "Paola",
+     "mm": 27.4
     }
    ]
   },
   "7": {
-   "media": 1.1,
+   "media": 10,
    "giorni": 7,
    "stazioni": 139,
-   "primo": "2026-12-14",
-   "ultimo": "2026-12-20",
+   "primo": "2026-12-15",
+   "ultimo": "2026-12-21",
    "top": [
     {
-     "n": "Cariati",
-     "mm": 13.2
+     "n": "Cetraro Superiore",
+     "mm": 33.2
     },
     {
-     "n": "Reggio Calabria - Catona",
-     "mm": 11
+     "n": "Amantea",
+     "mm": 29.4
     },
     {
-     "n": "Cirò Marina",
-     "mm": 10
+     "n": "Papasidero",
+     "mm": 28.2
     },
     {
-     "n": "Reggio Calabria",
-     "mm": 9.4
+     "n": "Montalto Uffugo",
+     "mm": 27.6
     },
     {
-     "n": "Scilla - Piano delle Aquile",
-     "mm": 9.4
+     "n": "Paola",
+     "mm": 27.4
     }
    ]
   },
   "20": {
-   "media": 20,
+   "media": 28.3,
    "giorni": 20,
    "stazioni": 139,
-   "primo": "2026-12-01",
-   "ultimo": "2026-12-20",
+   "primo": "2026-12-02",
+   "ultimo": "2026-12-21",
    "top": [
     {
-     "n": "Longobucco",
-     "mm": 67.4
-    },
-    {
-     "n": "Feroleto",
-     "mm": 63.4
+     "n": "Montalto Uffugo",
+     "mm": 82.6
     },
     {
      "n": "Palmi",
-     "mm": 57.6
+     "mm": 74
     },
     {
-     "n": "Polistena",
-     "mm": 56.4
+     "n": "Papasidero",
+     "mm": 72
     },
     {
      "n": "Rizziconi",
-     "mm": 56.4
+     "mm": 71
+    },
+    {
+     "n": "Feroleto",
+     "mm": 70.4
     }
    ]
   },
   "30": {
-   "media": 57,
+   "media": 66,
    "giorni": 30,
    "stazioni": 139,
-   "primo": "2026-11-21",
-   "ultimo": "2026-12-20",
+   "primo": "2026-11-22",
+   "ultimo": "2026-12-21",
    "top": [
     {
      "n": "Montalto Uffugo",
-     "mm": 173.6
+     "mm": 196.4
     },
     {
      "n": "Rizziconi",
-     "mm": 136.6
-    },
-    {
-     "n": "Palmi",
-     "mm": 129
-    },
-    {
-     "n": "Mormanno",
-     "mm": 128.4
+     "mm": 149.8
     },
     {
      "n": "Papasidero",
-     "mm": 123.4
+     "mm": 148.8
+    },
+    {
+     "n": "Palmi",
+     "mm": 145.8
+    },
+    {
+     "n": "Mormanno",
+     "mm": 145.4
     }
    ]
   }
  },
  "serie": [
+  9.6,
   0.1,
   0,
   0,
@@ -148,29 +149,28 @@
   0.8,
   1.1,
   6.4,
-  0.1,
-  0.6
+  0.1
  ],
- "serieDa": "2026-12-20",
+ "serieDa": "2026-12-21",
  "zone": [
   {
    "s": "serre-calabresi",
    "n": "Serre calabresi",
-   "ultimo": "2026-12-20",
-   "m1": 0,
-   "m7": 0.4,
-   "m30": 73.2,
-   "p1": false,
+   "ultimo": "2026-12-21",
+   "m1": 15.2,
+   "m7": 15.4,
+   "m30": 87.9,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "sila-grande",
    "n": "Sila Grande",
-   "ultimo": "2026-12-20",
-   "m1": 0.1,
-   "m7": 0.5,
-   "m30": 54.6,
+   "ultimo": "2026-12-21",
+   "m1": 9.5,
+   "m7": 9.9,
+   "m30": 62.6,
    "p1": true,
    "p7": true,
    "p30": true

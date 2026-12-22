@@ -1,125 +1,127 @@
 {
  "regione": "campania",
- "generato": "2026-12-21T04:15:44.446Z",
+ "generato": "2026-12-22T04:16:10.534Z",
  "periodi": {
   "1": {
-   "media": 0.2,
+   "media": 37.6,
    "giorni": 1,
-   "stazioni": 169,
-   "primo": "2026-12-19",
-   "ultimo": "2026-12-19",
+   "stazioni": 164,
+   "primo": "2026-12-21",
+   "ultimo": "2026-12-21",
    "top": [
     {
-     "n": "Teora",
-     "mm": 20.2
+     "n": "Tramonti",
+     "mm": 102.3
     },
     {
-     "n": "S.Angelo dei Lombardi",
-     "mm": 4.6
+     "n": "Cava Casa Riceri",
+     "mm": 88.9
     },
     {
-     "n": "Andretta",
-     "mm": 1.8
+     "n": "Casaletto Spartano-Melette Sorge",
+     "mm": 84.4
     },
     {
-     "n": "Bisaccia",
-     "mm": 0.4
+     "n": "Cava dei Tirreni",
+     "mm": 83.8
     },
     {
-     "n": "Diga Osento",
-     "mm": 0.2
+     "n": "Ponte Camerelle",
+     "mm": 82.5
     }
    ]
   },
   "7": {
-   "media": 8,
-   "giorni": 7,
-   "stazioni": 174,
-   "primo": "2026-12-13",
-   "ultimo": "2026-12-19",
+   "media": 39.6,
+   "giorni": 6,
+   "stazioni": 172,
+   "primo": "2026-12-15",
+   "ultimo": "2026-12-21",
    "top": [
     {
+     "n": "Tramonti",
+     "mm": 118.5
+    },
+    {
      "n": "Letino",
-     "mm": 63.3
+     "mm": 89.9
     },
     {
-     "n": "Pontelatone",
-     "mm": 47.9
+     "n": "Cava Casa Riceri",
+     "mm": 89.3
     },
     {
-     "n": "Pietramelara",
-     "mm": 47.5
+     "n": "Casaletto Spartano-Melette Sorge",
+     "mm": 85.4
     },
     {
-     "n": "Liberi",
-     "mm": 44.3
-    },
-    {
-     "n": "S.Castrese",
-     "mm": 38
+     "n": "Cava dei Tirreni",
+     "mm": 83.8
     }
    ]
   },
   "20": {
-   "media": 26.3,
-   "giorni": 20,
-   "stazioni": 176,
-   "primo": "2026-11-30",
-   "ultimo": "2026-12-19",
+   "media": 61,
+   "giorni": 19,
+   "stazioni": 175,
+   "primo": "2026-12-02",
+   "ultimo": "2026-12-21",
    "top": [
     {
-     "n": "Pontelatone",
-     "mm": 87.7
+     "n": "Tramonti",
+     "mm": 140.5
     },
     {
      "n": "Liberi",
-     "mm": 79.9
+     "mm": 131.8
     },
     {
-     "n": "Letino",
-     "mm": 78.1
+     "n": "Casaletto Spartano-Melette Sorge",
+     "mm": 130.8
     },
     {
-     "n": "Pietramelara",
-     "mm": 74.7
+     "n": "San Martino Valle Caudina",
+     "mm": 126.7
     },
     {
-     "n": "S.Castrese",
-     "mm": 74.5
+     "n": "Agerola METEO",
+     "mm": 125.6
     }
    ]
   },
   "30": {
-   "media": 114,
-   "giorni": 30,
-   "stazioni": 176,
-   "primo": "2026-11-20",
-   "ultimo": "2026-12-19",
+   "media": 147.3,
+   "giorni": 29,
+   "stazioni": 175,
+   "primo": "2026-11-22",
+   "ultimo": "2026-12-21",
    "top": [
     {
      "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 323.3
-    },
-    {
-     "n": "Cusano Mutri",
-     "mm": 240.7
-    },
-    {
-     "n": "Letino",
-     "mm": 227.6
-    },
-    {
-     "n": "Mercogliano",
-     "mm": 227.4
+     "mm": 330.2
     },
     {
      "n": "Tramonti",
-     "mm": 223.2
+     "mm": 322.1
+    },
+    {
+     "n": "Ponte Camerelle",
+     "mm": 291.3
+    },
+    {
+     "n": "Cusano Mutri",
+     "mm": 282.7
+    },
+    {
+     "n": "Solofra",
+     "mm": 276.4
     }
    ]
   }
  },
  "serie": [
+  37.6,
+  null,
   0.2,
   3.6,
   0,
@@ -147,53 +149,51 @@
   35.9,
   0.1,
   6.6,
-  3.7,
-  0.6,
-  1.7
+  3.7
  ],
- "serieDa": "2026-12-19",
+ "serieDa": "2026-12-21",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-19",
-   "m1": 0,
-   "m7": 11.7,
-   "m30": 161.8,
-   "p1": false,
+   "ultimo": "2026-12-21",
+   "m1": 58.3,
+   "m7": 52.6,
+   "m30": 204.3,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-19",
-   "m1": 0,
-   "m7": 0.6,
-   "m30": 120.2,
-   "p1": false,
+   "ultimo": "2026-12-21",
+   "m1": 37.6,
+   "m7": 37.7,
+   "m30": 152.4,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-19",
-   "m1": 0,
-   "m7": 14.8,
-   "m30": 132.3,
-   "p1": false,
+   "ultimo": "2026-12-21",
+   "m1": 55.9,
+   "m7": 60.7,
+   "m30": 181.9,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-19",
-   "m1": 0,
-   "m7": 9.7,
-   "m30": 189.4,
-   "p1": false,
+   "ultimo": "2026-12-21",
+   "m1": 38.8,
+   "m7": 44,
+   "m30": 218.8,
+   "p1": true,
    "p7": true,
    "p30": true
   }
