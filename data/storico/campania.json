@@ -2,7 +2,7 @@
  "regione": "campania",
  "nome": "Campania",
  "frontiera": "2026-07-19",
- "fine": "2026-12-19",
+ "fine": "2026-12-21",
  "zone": [
   {
    "slug": "monti-lattari",
@@ -432,58 +432,58 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-19",
+   "al": "2026-12-21",
    "intero": false,
-   "giorni": 19,
+   "giorni": 20,
    "stimati": 0,
    "stazioni": 175,
-   "media": 26.3,
-   "giorniPioggia": 3,
+   "media": 61.6,
+   "giorniPioggia": 4,
    "giornoPiovoso": {
-    "g": "2026-12-11",
-    "mm": 16.5
+    "g": "2026-12-21",
+    "mm": 37.6
    },
    "top": [
     {
-     "n": "Pontelatone",
+     "n": "Tramonti",
      "p": null,
-     "mm": 87.7
+     "mm": 140.5
     },
     {
      "n": "Liberi",
      "p": null,
-     "mm": 79.9
+     "mm": 131.8
     },
     {
-     "n": "Letino",
+     "n": "Casaletto Spartano-Melette Sorge",
      "p": null,
-     "mm": 78.1
+     "mm": 131.4
     },
     {
-     "n": "Pietramelara",
+     "n": "S.Martino Valle Caudina",
      "p": null,
-     "mm": 74.5
+     "mm": 128.3
     },
     {
-     "n": "S.Castrese",
+     "n": "Agerola METEO",
      "p": null,
-     "mm": 74.5
+     "mm": 125.6
     }
    ],
    "province": null,
    "zone": {
-    "monti-lattari": 28.4,
-    "cilento": 42.1,
-    "valle-caudina": 48.1,
-    "monti-del-partenio": 41
+    "monti-lattari": 75,
+    "cilento": 79.6,
+    "valle-caudina": 104,
+    "monti-del-partenio": 79.8
    },
    "record": {
-    "n": "Letino",
+    "n": "Tramonti",
     "p": null,
-    "g": "2026-12-18",
-    "mm": 60.1,
-    "lat": 41.4539,
-    "lon": 14.2531
+    "g": "2026-12-21",
+    "mm": 102.3,
+    "lat": 40.6964,
+    "lon": 14.6456
    },
    "giorniMm": [
     [
@@ -561,9 +561,13 @@
     [
      19,
      0.2
+    ],
+    [
+     21,
+     37.6
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-20"
+ "aggiornato": "2026-12-22"
 }

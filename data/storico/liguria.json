@@ -2,7 +2,7 @@
  "regione": "liguria",
  "nome": "Liguria",
  "frontiera": "2026-05-15",
- "fine": "2026-12-20",
+ "fine": "2026-12-21",
  "zone": [
   {
    "slug": "valle-dei-campassi",
@@ -634,13 +634,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-20",
+   "al": "2026-12-21",
    "intero": false,
-   "giorni": 20,
+   "giorni": 21,
    "stimati": 0,
    "stazioni": 172,
-   "media": 133.9,
-   "giorniPioggia": 4,
+   "media": 137.1,
+   "giorniPioggia": 5,
    "giornoPiovoso": {
     "g": "2026-12-18",
     "mm": 43.4
@@ -654,7 +654,7 @@
     {
      "n": "Monte Pennello",
      "p": null,
-     "mm": 262.4
+     "mm": 263
     },
     {
      "n": "Mele",
@@ -664,28 +664,28 @@
     {
      "n": "Urbe - Vara Sup.",
      "p": null,
-     "mm": 253.4
+     "mm": 254.6
     },
     {
-     "n": "Prai",
+     "n": "Cuccarello",
      "p": null,
-     "mm": 240
+     "mm": 244.4
     }
    ],
    "province": null,
    "zone": {
-    "valle-dei-campassi": 110.2,
-    "val-bormida": 103.7,
-    "val-varenna": 205.3,
-    "val-neva": 106.4,
-    "terra-brigasca": 119.2,
-    "riviera-di-levante": 120.8,
-    "val-bisagno": 164.5,
-    "val-cichero": 180,
-    "val-di-vara": 212.1,
-    "val-d-aveto": 199.5,
+    "valle-dei-campassi": 115.8,
+    "val-bormida": 103.8,
+    "val-varenna": 206.3,
+    "val-neva": 107.3,
+    "terra-brigasca": 119.4,
+    "riviera-di-levante": 130.1,
+    "val-bisagno": 168,
+    "val-cichero": 184.9,
+    "val-di-vara": 221.1,
+    "val-d-aveto": 206.6,
     "val-varatella": 132.9,
-    "val-roia": 117.4
+    "val-roia": 117.5
    },
    "record": {
     "n": "Cabanne",
@@ -775,9 +775,13 @@
     [
      20,
      38.3
+    ],
+    [
+     21,
+     3.2
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-21"
+ "aggiornato": "2026-12-22"
 }

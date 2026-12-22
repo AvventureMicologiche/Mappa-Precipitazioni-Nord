@@ -2,7 +2,7 @@
  "regione": "marche",
  "nome": "Marche",
  "frontiera": "2026-07-13",
- "fine": "2026-12-20",
+ "fine": "2026-12-21",
  "zone": [
   {
    "slug": "montefeltro",
@@ -423,57 +423,57 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-20",
+   "al": "2026-12-21",
    "intero": false,
-   "giorni": 20,
+   "giorni": 21,
    "stimati": 0,
    "stazioni": 111,
-   "media": 23.8,
-   "giorniPioggia": 4,
+   "media": 28.8,
+   "giorniPioggia": 5,
    "giornoPiovoso": {
     "g": "2026-12-19",
     "mm": 11.1
    },
    "top": [
     {
+     "n": "Fonte Avellana",
+     "p": null,
+     "mm": 126.8
+    },
+    {
      "n": "Montecavallo",
+     "p": null,
+     "mm": 103.8
+    },
+    {
+     "n": "Monte Petrano",
      "p": null,
      "mm": 101.6
     },
     {
      "n": "Sorti",
      "p": null,
-     "mm": 97.1
+     "mm": 98.9
     },
     {
-     "n": "Spindoli",
+     "n": "Cantiano",
      "p": null,
-     "mm": 78.6
-    },
-    {
-     "n": "Sefro",
-     "p": null,
-     "mm": 78.2
-    },
-    {
-     "n": "Monte Petrano",
-     "p": null,
-     "mm": 70.8
+     "mm": 92.8
     }
    ],
    "province": null,
    "zone": {
-    "montefeltro": 43.8,
-    "val-di-bove": 52.9,
-    "monti-sibillini": 35.1
+    "montefeltro": 52.6,
+    "val-di-bove": 53.9,
+    "monti-sibillini": 35.4
    },
    "record": {
-    "n": "Spindoli",
+    "n": "Fonte Avellana",
     "p": null,
-    "g": "2026-12-19",
-    "mm": 41.6,
-    "lat": 43.1941,
-    "lon": 12.9004
+    "g": "2026-12-21",
+    "mm": 59.6,
+    "lat": 43.4711,
+    "lon": 12.7264
    },
    "giorniMm": [
     [
@@ -555,9 +555,13 @@
     [
      20,
      6.6
+    ],
+    [
+     21,
+     5
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-21"
+ "aggiornato": "2026-12-22"
 }

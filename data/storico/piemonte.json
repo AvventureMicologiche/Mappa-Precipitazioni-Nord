@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-20",
+ "fine": "2026-12-21",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -675,12 +675,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-20",
+   "al": "2026-12-21",
    "intero": false,
-   "giorni": 20,
+   "giorni": 21,
    "stimati": 0,
    "stazioni": 281,
-   "media": 44.8,
+   "media": 45.5,
    "giorniPioggia": 4,
    "giornoPiovoso": {
     "g": "2026-12-18",
@@ -690,17 +690,17 @@
     {
      "n": "FRACONALTO",
      "p": "Alessandria",
-     "mm": 256.6
+     "mm": 258.2
     },
     {
      "n": "PIANI DI CARREGA",
      "p": "Alessandria",
-     "mm": 211.2
+     "mm": 220.6
     },
     {
      "n": "CAPANNE MARCAROLO",
      "p": "Alessandria",
-     "mm": 195.5
+     "mm": 197.3
     },
     {
      "n": "COLLE SAN BERNARDO",
@@ -710,30 +710,30 @@
     {
      "n": "ROCCAFORTE LIGURE",
      "p": "Alessandria",
-     "mm": 140.6
+     "mm": 143.8
     }
    ],
    "province": {
-    "Cuneo": 39.5,
-    "Torino": 20.5,
-    "Vercelli": 58,
-    "Verbano-Cusio-Ossola": 63.7,
-    "Alessandria": 93.2,
-    "Asti": 37.2,
-    "Novara": 78.7,
-    "Biella": 50.4
+    "Cuneo": 40.2,
+    "Torino": 20.9,
+    "Vercelli": 58.5,
+    "Verbano-Cusio-Ossola": 65.1,
+    "Alessandria": 94.6,
+    "Asti": 37,
+    "Novara": 80.3,
+    "Biella": 52.8
    },
    "zone": {
-    "val-d-ala": 15.9,
-    "valle-sessera": 47.5,
-    "valle-vermenagna": 45.9,
+    "val-d-ala": 16.7,
+    "valle-sessera": 54,
+    "valle-vermenagna": 47.2,
     "valle-di-viu": 20,
-    "val-borbera": 127.4,
-    "valle-po": 16.1,
-    "val-mastallone": 84.3,
-    "val-loana": 91.1,
-    "valle-germanasca": 17.5,
-    "val-clarea": 21.3
+    "val-borbera": 129.2,
+    "valle-po": 16.9,
+    "val-mastallone": 86.2,
+    "val-loana": 92,
+    "valle-germanasca": 18.5,
+    "val-clarea": 24.2
    },
    "record": {
     "n": "PIAGGIA",
@@ -823,9 +823,13 @@
     [
      20,
      10
+    ],
+    [
+     21,
+     0.8
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-21"
+ "aggiornato": "2026-12-22"
 }

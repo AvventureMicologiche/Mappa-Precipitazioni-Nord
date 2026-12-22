@@ -2,7 +2,7 @@
  "regione": "veneto",
  "nome": "Veneto",
  "frontiera": "2026-05-05",
- "fine": "2026-12-20",
+ "fine": "2026-12-21",
  "zone": [
   {
    "slug": "val-d-astico",
@@ -635,61 +635,61 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-20",
+   "al": "2026-12-21",
    "intero": false,
-   "giorni": 20,
+   "giorni": 21,
    "stimati": 0,
    "stazioni": 164,
-   "media": 82.1,
-   "giorniPioggia": 4,
+   "media": 90.9,
+   "giorniPioggia": 5,
    "giornoPiovoso": {
     "g": "2026-12-20",
     "mm": 41.8
    },
    "top": [
     {
+     "n": "Valli del Pasubio",
+     "p": "VI",
+     "mm": 237.7
+    },
+    {
      "n": "Cansiglio - Tramedere",
      "p": "BL",
-     "mm": 208
+     "mm": 228
+    },
+    {
+     "n": "Rifugio la Guardia (Recoaro Terme)",
+     "p": "VI",
+     "mm": 217.3
     },
     {
      "n": "Valpore (Seren del Grappa)",
      "p": "BL",
-     "mm": 192.2
+     "mm": 210.2
     },
     {
-     "n": "Sant'Antonio Tortal",
-     "p": "BL",
-     "mm": 186.4
-    },
-    {
-     "n": "Soffranco",
-     "p": "BL",
-     "mm": 178.2
-    },
-    {
-     "n": "Valli del Pasubio",
+     "n": "Turcati (Recoaro Terme)",
      "p": "VI",
-     "mm": 173.6
+     "mm": 199.8
     }
    ],
    "province": {
-    "Treviso": 99.9,
-    "Rovigo": 35.5,
-    "Verona": 63.8,
-    "Vicenza": 107.8,
-    "Padova": 53.5,
-    "Belluno": 102.4,
-    "Venezia": 62.9
+    "Treviso": 107.6,
+    "Rovigo": 36.2,
+    "Verona": 75.2,
+    "Vicenza": 126.3,
+    "Padova": 55.3,
+    "Belluno": 112.2,
+    "Venezia": 66.3
    },
    "zone": {
-    "val-d-astico": 150.3,
-    "val-gallina": 137.8,
-    "comelico": 64.5,
-    "val-canale": 159.4,
-    "colli-asolani": 154.3,
-    "valbelluna": 159.3,
-    "valle-del-boite": 74.1
+    "val-d-astico": 173,
+    "val-gallina": 153.1,
+    "comelico": 67,
+    "val-canale": 209.3,
+    "colli-asolani": 164.9,
+    "valbelluna": 168.4,
+    "valle-del-boite": 87.7
    },
    "record": {
     "n": "Soffranco",
@@ -779,9 +779,13 @@
     [
      20,
      41.8
+    ],
+    [
+     21,
+     8.3
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-21"
+ "aggiornato": "2026-12-22"
 }
