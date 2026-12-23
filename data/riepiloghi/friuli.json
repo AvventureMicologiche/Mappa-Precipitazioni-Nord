@@ -1,75 +1,46 @@
 {
  "regione": "friuli",
- "generato": "2026-12-22T04:16:10.533Z",
+ "generato": "2026-12-23T04:15:47.519Z",
  "periodi": {
   "1": {
-   "media": 9.9,
+   "media": 1.2,
    "giorni": 1,
-   "stazioni": 124,
-   "primo": "2026-12-21",
-   "ultimo": "2026-12-21",
+   "stazioni": 125,
+   "primo": "2026-12-22",
+   "ultimo": "2026-12-22",
    "top": [
     {
-     "n": "Andreis",
-     "mm": 24
+     "n": "Capriva del Friuli",
+     "mm": 6.4
     },
     {
-     "n": "Barcis",
-     "mm": 23.4
+     "n": "Casera Podestine",
+     "mm": 5.8
     },
     {
-     "n": "Tramonti Invaso",
-     "mm": 23
+     "n": "Montemaggiore",
+     "mm": 5.8
     },
     {
-     "n": "Pala Barzana",
-     "mm": 22.6
+     "n": "Palmanova",
+     "mm": 5.8
     },
     {
-     "n": "Claut Tre Pini",
-     "mm": 22
+     "n": "S.Andrat del Cormor",
+     "mm": 5.6
     }
    ]
   },
   "7": {
-   "media": 171.2,
+   "media": 173.2,
    "giorni": 7,
-   "stazioni": 123,
-   "primo": "2026-12-15",
-   "ultimo": "2026-12-21",
+   "stazioni": 122,
+   "primo": "2026-12-16",
+   "ultimo": "2026-12-22",
    "top": [
     {
      "n": "Musi",
-     "mm": 481
-    },
-    {
-     "n": "Alesso",
-     "mm": 440
-    },
-    {
-     "n": "Resia",
-     "mm": 407.6
-    },
-    {
-     "n": "Chievolis",
-     "mm": 390.5
-    },
-    {
-     "n": "Ca' Selva Invaso",
-     "mm": 378.2
-    }
-   ]
-  },
-  "20": {
-   "media": 164.6,
-   "giorni": 20,
-   "stazioni": 133,
-   "primo": "2026-12-02",
-   "ultimo": "2026-12-21",
-   "top": [
-    {
-     "n": "Musi",
-     "mm": 481.2
+     "mm": 481.8
     },
     {
      "n": "Alesso",
@@ -77,49 +48,79 @@
     },
     {
      "n": "Resia",
-     "mm": 407.6
+     "mm": 407.8
     },
     {
      "n": "Chievolis",
-     "mm": 390.5
+     "mm": 390.7
     },
     {
      "n": "Ca' Selva Invaso",
-     "mm": 378.2
+     "mm": 378.4
+    }
+   ]
+  },
+  "20": {
+   "media": 170.6,
+   "giorni": 20,
+   "stazioni": 130,
+   "primo": "2026-12-03",
+   "ultimo": "2026-12-22",
+   "top": [
+    {
+     "n": "Musi",
+     "mm": 482
+    },
+    {
+     "n": "Alesso",
+     "mm": 441
+    },
+    {
+     "n": "Resia",
+     "mm": 407.8
+    },
+    {
+     "n": "Chievolis",
+     "mm": 390.7
+    },
+    {
+     "n": "Ca' Selva Invaso",
+     "mm": 378.4
     }
    ]
   },
   "30": {
-   "media": 225,
+   "media": 214.3,
    "giorni": 30,
    "stazioni": 132,
-   "primo": "2026-11-22",
-   "ultimo": "2026-12-21",
+   "primo": "2026-11-23",
+   "ultimo": "2026-12-22",
    "top": [
     {
      "n": "Musi",
-     "mm": 545.2
+     "mm": 531.8
     },
     {
      "n": "Alesso",
-     "mm": 514.6
+     "mm": 503.8
     },
     {
      "n": "Chievolis",
-     "mm": 454
+     "mm": 445.8
     },
     {
      "n": "Resia",
-     "mm": 451
+     "mm": 441.8
     },
     {
      "n": "Ca' Selva Invaso",
-     "mm": 442.8
+     "mm": 434.4
     }
    ]
   }
  },
  "serie": [
+  1.2,
   9.9,
   86.3,
   26.9,
@@ -148,18 +149,17 @@
   32.7,
   14.2,
   0.7,
-  0.1,
-  11.6
+  0.1
  ],
- "serieDa": "2026-12-21",
+ "serieDa": "2026-12-22",
  "zone": [
   {
    "s": "val-d-aupa",
    "n": "Val d'Aupa",
-   "ultimo": "2026-12-21",
-   "m1": 11.1,
-   "m7": 305.4,
-   "m30": 357.8,
+   "ultimo": "2026-12-22",
+   "m1": 0.2,
+   "m7": 305.5,
+   "m30": 347.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "val-settimana",
    "n": "Val Settimana",
-   "ultimo": "2026-12-21",
-   "m1": 15.7,
-   "m7": 293.5,
-   "m30": 355.5,
+   "ultimo": "2026-12-22",
+   "m1": 2.1,
+   "m7": 295.6,
+   "m30": 350,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "val-chiarso",
    "n": "Val Chiarsò",
-   "ultimo": "2026-12-21",
-   "m1": 7.9,
-   "m7": 167.6,
-   "m30": 187.4,
+   "ultimo": "2026-12-22",
+   "m1": 0.6,
+   "m7": 167.9,
+   "m30": 181,
    "p1": true,
    "p7": true,
    "p30": true
@@ -189,10 +189,10 @@
   {
    "s": "carnia",
    "n": "Carnia",
-   "ultimo": "2026-12-21",
-   "m1": 10.6,
-   "m7": 186.5,
-   "m30": 215.9,
+   "ultimo": "2026-12-22",
+   "m1": 0.3,
+   "m7": 186.8,
+   "m30": 211.4,
    "p1": true,
    "p7": true,
    "p30": true
@@ -200,10 +200,10 @@
   {
    "s": "val-rio-del-lago",
    "n": "Val Rio del Lago",
-   "ultimo": "2026-12-21",
-   "m1": 6.7,
-   "m7": 214.2,
-   "m30": 214.4,
+   "ultimo": "2026-12-22",
+   "m1": 0.8,
+   "m7": 214.9,
+   "m30": 207.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -211,10 +211,10 @@
   {
    "s": "val-raccolana",
    "n": "Val Raccolana",
-   "ultimo": "2026-12-21",
-   "m1": 3.3,
-   "m7": 146.8,
-   "m30": 166.1,
+   "ultimo": "2026-12-22",
+   "m1": 0.2,
+   "m7": 146.7,
+   "m30": 162.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -222,10 +222,10 @@
   {
    "s": "val-resia",
    "n": "Val Resia",
-   "ultimo": "2026-12-21",
-   "m1": 7.1,
-   "m7": 353.5,
-   "m30": 318.2,
+   "ultimo": "2026-12-22",
+   "m1": 0.3,
+   "m7": 353.7,
+   "m30": 308.4,
    "p1": true,
    "p7": true,
    "p30": true
@@ -233,21 +233,21 @@
   {
    "s": "val-pesarina",
    "n": "Val Pesarina",
-   "ultimo": "2026-12-21",
-   "m1": 7.6,
+   "ultimo": "2026-12-22",
+   "m1": 0,
    "m7": 147.4,
-   "m30": 169.2,
-   "p1": true,
+   "m30": 167.1,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "gran-monte",
    "n": "Gran Monte",
-   "ultimo": "2026-12-21",
-   "m1": 7.8,
-   "m7": 398.1,
-   "m30": 351.6,
+   "ultimo": "2026-12-22",
+   "m1": 0.7,
+   "m7": 399.1,
+   "m30": 338.3,
    "p1": true,
    "p7": true,
    "p30": true
@@ -255,10 +255,10 @@
   {
    "s": "valle-del-but",
    "n": "Valle del But",
-   "ultimo": "2026-12-21",
-   "m1": 9.5,
-   "m7": 252.3,
-   "m30": 283.6,
+   "ultimo": "2026-12-22",
+   "m1": 0.8,
+   "m7": 253.1,
+   "m30": 278,
    "p1": true,
    "p7": true,
    "p30": true

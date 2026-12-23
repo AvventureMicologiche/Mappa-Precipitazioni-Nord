@@ -1,125 +1,126 @@
 {
  "regione": "calabria",
- "generato": "2026-12-22T04:16:10.534Z",
+ "generato": "2026-12-23T04:15:47.521Z",
  "periodi": {
   "1": {
-   "media": 9.6,
+   "media": 6.4,
    "giorni": 1,
    "stazioni": 139,
-   "primo": "2026-12-21",
-   "ultimo": "2026-12-21",
+   "primo": "2026-12-22",
+   "ultimo": "2026-12-22",
    "top": [
     {
-     "n": "Cetraro Superiore",
-     "mm": 33.2
+     "n": "Cenadi - Serralta",
+     "mm": 24.4
     },
     {
-     "n": "Amantea",
-     "mm": 29.2
+     "n": "Belvedere Marittimo",
+     "mm": 23
+    },
+    {
+     "n": "Sinopoli",
+     "mm": 22
     },
     {
      "n": "Papasidero",
-     "mm": 27.8
+     "mm": 21.4
     },
     {
-     "n": "Montalto Uffugo",
-     "mm": 27.6
-    },
-    {
-     "n": "Paola",
-     "mm": 27.4
+     "n": "Cetraro Superiore",
+     "mm": 20.8
     }
    ]
   },
   "7": {
-   "media": 10,
+   "media": 16.2,
    "giorni": 7,
    "stazioni": 139,
-   "primo": "2026-12-15",
-   "ultimo": "2026-12-21",
+   "primo": "2026-12-16",
+   "ultimo": "2026-12-22",
    "top": [
     {
      "n": "Cetraro Superiore",
-     "mm": 33.2
-    },
-    {
-     "n": "Amantea",
-     "mm": 29.4
+     "mm": 54
     },
     {
      "n": "Papasidero",
-     "mm": 28.2
+     "mm": 49.6
     },
     {
      "n": "Montalto Uffugo",
-     "mm": 27.6
+     "mm": 48.4
+    },
+    {
+     "n": "Mormanno",
+     "mm": 46.6
     },
     {
      "n": "Paola",
-     "mm": 27.4
+     "mm": 46.4
     }
    ]
   },
   "20": {
-   "media": 28.3,
+   "media": 34.6,
    "giorni": 20,
    "stazioni": 139,
-   "primo": "2026-12-02",
-   "ultimo": "2026-12-21",
+   "primo": "2026-12-03",
+   "ultimo": "2026-12-22",
    "top": [
     {
      "n": "Montalto Uffugo",
-     "mm": 82.6
-    },
-    {
-     "n": "Palmi",
-     "mm": 74
+     "mm": 103.4
     },
     {
      "n": "Papasidero",
-     "mm": 72
+     "mm": 93.4
     },
     {
-     "n": "Rizziconi",
-     "mm": 71
+     "n": "Cetraro Superiore",
+     "mm": 88.4
     },
     {
-     "n": "Feroleto",
-     "mm": 70.4
+     "n": "Belvedere Marittimo",
+     "mm": 86.8
+    },
+    {
+     "n": "Cenadi - Serralta",
+     "mm": 86.8
     }
    ]
   },
   "30": {
-   "media": 66,
+   "media": 72.2,
    "giorni": 30,
    "stazioni": 139,
-   "primo": "2026-11-22",
-   "ultimo": "2026-12-21",
+   "primo": "2026-11-23",
+   "ultimo": "2026-12-22",
    "top": [
     {
      "n": "Montalto Uffugo",
-     "mm": 196.4
-    },
-    {
-     "n": "Rizziconi",
-     "mm": 149.8
+     "mm": 217.2
     },
     {
      "n": "Papasidero",
-     "mm": 148.8
+     "mm": 168
     },
     {
-     "n": "Palmi",
-     "mm": 145.8
+     "n": "Rizziconi",
+     "mm": 165
     },
     {
      "n": "Mormanno",
-     "mm": 145.4
+     "mm": 164.2
+    },
+    {
+     "n": "Palmi",
+     "mm": 154.4
     }
    ]
   }
  },
  "serie": [
+  6.4,
   9.6,
   0.1,
   0,
@@ -148,18 +149,17 @@
   14.4,
   0.8,
   1.1,
-  6.4,
-  0.1
+  6.4
  ],
- "serieDa": "2026-12-21",
+ "serieDa": "2026-12-22",
  "zone": [
   {
    "s": "serre-calabresi",
    "n": "Serre calabresi",
-   "ultimo": "2026-12-21",
-   "m1": 15.2,
-   "m7": 15.4,
-   "m30": 87.9,
+   "ultimo": "2026-12-22",
+   "m1": 8,
+   "m7": 23.3,
+   "m30": 95.7,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "sila-grande",
    "n": "Sila Grande",
-   "ultimo": "2026-12-21",
-   "m1": 9.5,
-   "m7": 9.9,
-   "m30": 62.6,
+   "ultimo": "2026-12-22",
+   "m1": 4.9,
+   "m7": 14.6,
+   "m30": 67.4,
    "p1": true,
    "p7": true,
    "p30": true
