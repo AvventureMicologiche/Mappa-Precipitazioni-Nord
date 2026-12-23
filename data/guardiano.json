@@ -1,22 +1,6 @@
 {
   "giri": [
     {
-      "quando": "2026-12-12T03:20:04.967Z",
-      "inRitardo": [
-        "liguria"
-      ],
-      "lanciati": [
-        "liguria.yml"
-      ],
-      "mancanti": [
-        {
-          "dir": "liguria",
-          "giorno": "2026-12-11",
-          "buco": 1
-        }
-      ]
-    },
-    {
       "quando": "2026-12-12T05:00:49.087Z",
       "inRitardo": [],
       "lanciati": [
@@ -1729,8 +1713,20 @@
           "buco": 1
         }
       ]
+    },
+    {
+      "quando": "2026-12-23T17:14:22.272Z",
+      "inRitardo": [],
+      "lanciati": [],
+      "mancanti": [
+        {
+          "dir": "meteohub-sardegna",
+          "giorno": "2026-12-22",
+          "buco": 1
+        }
+      ]
     }
   ],
-  "aggiornato": "2026-12-23T16:02:00.585Z",
-  "riassunto": "33 giri con qualcosa ri-lanciato su 120 · 50 con qualche giorno mancante · 6 con un buco di 2+ giorni"
+  "aggiornato": "2026-12-23T17:14:22.272Z",
+  "riassunto": "32 giri con qualcosa ri-lanciato su 120 · 50 con qualche giorno mancante · 6 con un buco di 2+ giorni"
 }
