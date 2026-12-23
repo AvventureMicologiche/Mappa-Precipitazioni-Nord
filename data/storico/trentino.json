@@ -2,7 +2,7 @@
  "regione": "trentino",
  "nome": "Trentino",
  "frontiera": "2026-05-16",
- "fine": "2026-12-21",
+ "fine": "2026-12-22",
  "zone": [
   {
    "slug": "valle-del-chiese",
@@ -568,12 +568,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-21",
+   "al": "2026-12-22",
    "intero": false,
-   "giorni": 21,
+   "giorni": 22,
    "stimati": 0,
    "stazioni": 106,
-   "media": 96.8,
+   "media": 97.5,
    "giorniPioggia": 4,
    "giornoPiovoso": {
     "g": "2026-12-20",
@@ -583,12 +583,12 @@
     {
      "n": "Passo Pian Delle Fugazze",
      "p": null,
-     "mm": 200
+     "mm": 200.2
     },
     {
      "n": "Dro (Marocche)",
      "p": null,
-     "mm": 187.2
+     "mm": 187.4
     },
     {
      "n": "Paganella (Malga Terlago)",
@@ -609,8 +609,8 @@
    "province": null,
    "zone": {
     "valle-del-chiese": 157.9,
-    "altopiano-del-tesino": 104,
-    "val-terragnolo": 97.8,
+    "altopiano-del-tesino": 106.1,
+    "val-terragnolo": 98.1,
     "val-di-non": 95.3,
     "giudicarie": 113.2,
     "valle-dei-laghi": 150.6
@@ -707,9 +707,13 @@
     [
      21,
      14.5
+    ],
+    [
+     22,
+     0.8
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-22"
+ "aggiornato": "2026-12-23"
 }

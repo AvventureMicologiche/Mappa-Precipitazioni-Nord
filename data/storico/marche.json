@@ -2,7 +2,7 @@
  "regione": "marche",
  "nome": "Marche",
  "frontiera": "2026-07-13",
- "fine": "2026-12-21",
+ "fine": "2026-12-22",
  "zone": [
   {
    "slug": "montefeltro",
@@ -423,12 +423,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-21",
+   "al": "2026-12-22",
    "intero": false,
-   "giorni": 21,
+   "giorni": 22,
    "stimati": 0,
    "stazioni": 111,
-   "media": 28.8,
+   "media": 29.2,
    "giorniPioggia": 5,
    "giornoPiovoso": {
     "g": "2026-12-19",
@@ -438,33 +438,33 @@
     {
      "n": "Fonte Avellana",
      "p": null,
-     "mm": 126.8
+     "mm": 128
     },
     {
      "n": "Montecavallo",
      "p": null,
-     "mm": 103.8
+     "mm": 105
     },
     {
      "n": "Monte Petrano",
      "p": null,
-     "mm": 101.6
+     "mm": 102.4
     },
     {
      "n": "Sorti",
      "p": null,
-     "mm": 98.9
+     "mm": 99.3
     },
     {
      "n": "Cantiano",
      "p": null,
-     "mm": 92.8
+     "mm": 93.2
     }
    ],
    "province": null,
    "zone": {
-    "montefeltro": 52.6,
-    "val-di-bove": 53.9,
+    "montefeltro": 53.2,
+    "val-di-bove": 54.9,
     "monti-sibillini": 35.4
    },
    "record": {
@@ -559,9 +559,13 @@
     [
      21,
      5
+    ],
+    [
+     22,
+     0.4
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-22"
+ "aggiornato": "2026-12-23"
 }

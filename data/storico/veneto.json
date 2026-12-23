@@ -2,7 +2,7 @@
  "regione": "veneto",
  "nome": "Veneto",
  "frontiera": "2026-05-05",
- "fine": "2026-12-21",
+ "fine": "2026-12-22",
  "zone": [
   {
    "slug": "val-d-astico",
@@ -635,12 +635,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-21",
+   "al": "2026-12-22",
    "intero": false,
-   "giorni": 21,
+   "giorni": 22,
    "stimati": 0,
    "stazioni": 164,
-   "media": 90.9,
+   "media": 91.3,
    "giorniPioggia": 5,
    "giornoPiovoso": {
     "g": "2026-12-20",
@@ -650,7 +650,7 @@
     {
      "n": "Valli del Pasubio",
      "p": "VI",
-     "mm": 237.7
+     "mm": 239.1
     },
     {
      "n": "Cansiglio - Tramedere",
@@ -665,30 +665,30 @@
     {
      "n": "Valpore (Seren del Grappa)",
      "p": "BL",
-     "mm": 210.2
+     "mm": 211.6
     },
     {
-     "n": "Turcati (Recoaro Terme)",
-     "p": "VI",
-     "mm": 199.8
+     "n": "Sant'Antonio Tortal",
+     "p": "BL",
+     "mm": 202.2
     }
    ],
    "province": {
-    "Treviso": 107.5,
-    "Rovigo": 36.2,
-    "Verona": 75.2,
-    "Vicenza": 126.3,
-    "Padova": 55.3,
-    "Belluno": 112.2,
-    "Venezia": 66.3
+    "Treviso": 108,
+    "Rovigo": 36.6,
+    "Verona": 75.6,
+    "Vicenza": 126.8,
+    "Padova": 55.5,
+    "Belluno": 112.5,
+    "Venezia": 66.8
    },
    "zone": {
-    "val-d-astico": 173,
-    "val-gallina": 153.1,
+    "val-d-astico": 173.4,
+    "val-gallina": 175,
     "comelico": 67,
-    "val-canale": 209.4,
-    "colli-asolani": 164.9,
-    "valbelluna": 168.4,
+    "val-canale": 210.1,
+    "colli-asolani": 165.7,
+    "valbelluna": 169.6,
     "valle-del-boite": 87.7
    },
    "record": {
@@ -782,10 +782,14 @@
     ],
     [
      21,
-     8.3
+     8.4
+    ],
+    [
+     22,
+     0.4
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-22"
+ "aggiornato": "2026-12-23"
 }

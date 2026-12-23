@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-21",
+ "fine": "2026-12-22",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -675,12 +675,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-21",
+   "al": "2026-12-22",
    "intero": false,
-   "giorni": 21,
+   "giorni": 22,
    "stimati": 0,
    "stazioni": 281,
-   "media": 45.5,
+   "media": 45.8,
    "giorniPioggia": 4,
    "giornoPiovoso": {
     "g": "2026-12-18",
@@ -690,17 +690,17 @@
     {
      "n": "FRACONALTO",
      "p": "Alessandria",
-     "mm": 258.2
+     "mm": 258.4
     },
     {
      "n": "PIANI DI CARREGA",
      "p": "Alessandria",
-     "mm": 220.6
+     "mm": 221
     },
     {
      "n": "CAPANNE MARCAROLO",
      "p": "Alessandria",
-     "mm": 197.3
+     "mm": 197.9
     },
     {
      "n": "COLLE SAN BERNARDO",
@@ -714,26 +714,26 @@
     }
    ],
    "province": {
-    "Cuneo": 40.2,
-    "Torino": 20.9,
-    "Vercelli": 58.5,
-    "Verbano-Cusio-Ossola": 65.1,
-    "Alessandria": 94.6,
-    "Asti": 37,
+    "Cuneo": 40.6,
+    "Torino": 21,
+    "Vercelli": 58.6,
+    "Verbano-Cusio-Ossola": 65.5,
+    "Alessandria": 94.9,
+    "Asti": 37.4,
     "Novara": 80.3,
-    "Biella": 52.8
+    "Biella": 53.4
    },
    "zone": {
-    "val-d-ala": 16.7,
-    "valle-sessera": 54,
-    "valle-vermenagna": 47.2,
+    "val-d-ala": 16.8,
+    "valle-sessera": 55.3,
+    "valle-vermenagna": 47.8,
     "valle-di-viu": 20,
-    "val-borbera": 129.2,
-    "valle-po": 16.9,
-    "val-mastallone": 86.2,
-    "val-loana": 92,
-    "valle-germanasca": 18.5,
-    "val-clarea": 24.2
+    "val-borbera": 129.3,
+    "valle-po": 17.1,
+    "val-mastallone": 86.6,
+    "val-loana": 92.3,
+    "valle-germanasca": 18.6,
+    "val-clarea": 24.6
    },
    "record": {
     "n": "PIAGGIA",
@@ -827,9 +827,13 @@
     [
      21,
      0.8
+    ],
+    [
+     22,
+     0.3
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-22"
+ "aggiornato": "2026-12-23"
 }

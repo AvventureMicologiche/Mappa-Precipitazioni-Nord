@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-12-21",
+ "fine": "2026-12-22",
  "zone": [
   {
    "slug": "val-grigna",
@@ -1067,12 +1067,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-21",
+   "al": "2026-12-22",
    "intero": false,
-   "giorni": 21,
+   "giorni": 22,
    "stimati": 0,
    "stazioni": 251,
-   "media": 80.1,
+   "media": 80.5,
    "giorniPioggia": 5,
    "giornoPiovoso": {
     "g": "2026-12-20",
@@ -1082,12 +1082,12 @@
     {
      "n": "Ardesio Valcanale",
      "p": "BG",
-     "mm": 203.8
+     "mm": 207.2
     },
     {
      "n": "Oltre il Colle Zambla",
      "p": "BG",
-     "mm": 199.2
+     "mm": 199.4
     },
     {
      "n": "Gargnano",
@@ -1097,7 +1097,7 @@
     {
      "n": "Sormano rifugio Alpetto",
      "p": "CO",
-     "mm": 174.2
+     "mm": 174.4
     },
     {
      "n": "Gandellino Tezzi",
@@ -1106,34 +1106,34 @@
     }
    ],
    "province": {
-    "Sondrio": 41.9,
-    "Varese": 105.2,
-    "Lecco": 105.4,
-    "Lodi": 52.2,
-    "Brescia": 96.6,
-    "Bergamo": 103.4,
-    "Cremona": 56.8,
-    "Pavia": 52.9,
-    "Milano": 71.7,
-    "Como": 112.2,
-    "Monza": 90.1,
-    "Mantova": 50.2
+    "Sondrio": 42.5,
+    "Varese": 105.4,
+    "Lecco": 106.1,
+    "Lodi": 52.4,
+    "Brescia": 96.9,
+    "Bergamo": 103.6,
+    "Cremona": 56.9,
+    "Pavia": 53,
+    "Milano": 71.8,
+    "Como": 112.3,
+    "Monza": 90.2,
+    "Mantova": 50.6
    },
    "zone": {
     "val-grigna": 101.1,
-    "valle-sabbia": 129.2,
+    "valle-sabbia": 129.3,
     "val-trompia": 110.4,
-    "val-brembana": 125.5,
+    "val-brembana": 125.7,
     "val-sedornia": 145.7,
-    "val-cavargna": 118.1,
+    "val-cavargna": 118.4,
     "val-serina": 139,
-    "valmalenco": 64.9,
-    "valsassina": 117.9,
-    "monte-san-giorgio": 132.1,
-    "valle-dei-ratti": 65.1,
-    "val-paisco": 127.5,
+    "valmalenco": 65.4,
+    "valsassina": 118.4,
+    "monte-san-giorgio": 132.3,
+    "valle-dei-ratti": 65.2,
+    "val-paisco": 128.4,
     "valle-san-giacomo": 95.3,
-    "val-veddasca": 102
+    "val-veddasca": 103.1
    },
    "record": {
     "n": "Gargnano",
@@ -1227,9 +1227,13 @@
     [
      21,
      7.6
+    ],
+    [
+     22,
+     0.3
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-22"
+ "aggiornato": "2026-12-23"
 }
