@@ -1596,7 +1596,9 @@
       "stazioniViste": 0,
       "stazioniAttese": 131,
       "rilevato": "2026-12-22",
-      "stato": "aperto"
+      "stato": "coperto-icon",
+      "copertoIl": "2026-12-23",
+      "stazioniCoperte": 132
     },
     {
       "rete": "basilicata",
@@ -1607,7 +1609,17 @@
       "stazioniAttese": 62,
       "rilevato": "2026-12-22",
       "stato": "aperto"
+    },
+    {
+      "rete": "sardegna",
+      "data": "2026-12-22",
+      "tipo": "mancante",
+      "lieve": false,
+      "stazioniViste": 0,
+      "stazioniAttese": 93,
+      "rilevato": "2026-12-23",
+      "stato": "aperto"
     }
   ],
-  "aggiornato": "2026-12-22T05:27:13.952Z"
+  "aggiornato": "2026-12-23T05:26:45.482Z"
 }
