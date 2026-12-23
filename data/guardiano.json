@@ -1,12 +1,6 @@
 {
   "giri": [
     {
-      "quando": "2026-12-11T07:00:46.349Z",
-      "inRitardo": [],
-      "lanciati": [],
-      "mancanti": []
-    },
-    {
       "quando": "2026-12-11T07:30:42.878Z",
       "inRitardo": [],
       "lanciati": [],
@@ -1818,8 +1812,27 @@
           "buco": 1
         }
       ]
+    },
+    {
+      "quando": "2026-12-23T06:30:44.859Z",
+      "inRitardo": [],
+      "lanciati": [
+        "riepiloghi.yml"
+      ],
+      "mancanti": [
+        {
+          "dir": "slovenia",
+          "giorno": "2026-12-21",
+          "buco": 1
+        },
+        {
+          "dir": "meteohub-sardegna",
+          "giorno": "2026-12-22",
+          "buco": 1
+        }
+      ]
     }
   ],
-  "aggiornato": "2026-12-23T06:00:45.474Z",
-  "riassunto": "33 giri con qualcosa ri-lanciato su 120 · 47 con qualche giorno mancante · 6 con un buco di 2+ giorni"
+  "aggiornato": "2026-12-23T06:30:44.859Z",
+  "riassunto": "33 giri con qualcosa ri-lanciato su 120 · 48 con qualche giorno mancante · 6 con un buco di 2+ giorni"
 }
