@@ -5,7 +5,7 @@
  * stesso posto (dentro <header class="tB">, prima di </header>), in tutte le pagine che hanno la testata, cosi' un
  * giro dei generatori non cambia niente. Rilanciarlo non la raddoppia.
  *   node .github/scripts/barra-natale-pagine.js          mette la riga
- *   node .github/scripts/barra-natale-pagine.js --togli  la toglie (dopo il 31/12, insieme a BARRA_NATALE = '')
+ *   node .github/scripts/barra-natale-pagine.js --togli  la toglie (dopo il 31/1/2027, insieme a BARRA_NATALE = '')
  * Rispetta i fini riga di ogni file (guida e fonti sono CRLF).
  */
 const fs = require('fs'), path = require('path');

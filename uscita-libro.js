@@ -46,11 +46,18 @@
   // (sessionStorage «barraNataleMappa»); chiusa la barra, al telefono il promemoria come prima. Se la barra è stata
   // chiusa da meno di 24 ore, niente barra e niente scheda. Dopo il 31/12 barra-natale.js non c'è più (BarraNatale
   // non esiste) e torna da sola la scheda. Da togliere dopo: questo ramo e le righe con BARRA qui sotto.
-  var BN = window.BarraNatale, BARRA = !!BN;
+  // ⚠️ DAL 24/12/2026 LA BARRA È QUELLA DEL KINDLE (stesso file, BN.kindle), fino al 31/1/2027: stesso posto e stessi tempi.
+  var BN = window.BarraNatale, BARRA = !!BN, KINDLE = BARRA && !!BN.kindle;
   if (BARRA) { vistaDaPoco = !BN.attiva(); try { if (sessionStorage.getItem('barraNataleMappa')) vistaDaPoco = true; } catch (e) {} }
 
   // il turno della pillola al telefono: lo si rimette anche dopo, nel caso index.html lo riscriva più tardi
-  var turno = vistaDaPoco && !forza
+  // ⚠️ COL KINDLE «MENO PILLOLA» (suo, 24/12): una analisi su tre la pillola, due su tre il tasto delle Previsioni.
+  // Visita con la barra: pillola alla 3a, 6a, 9a; le altre visite: alla 1a, 4a, 7a. Prima era metà e metà (qui sotto).
+  var turno = KINDLE
+    ? (vistaDaPoco && !forza
+      ? function () { var n = window._analisiN || 0; return tel() && n % 3 === 1; }
+      : function () { var n = window._analisiN || 0; return tel() && n >= 3 && n % 3 === 0; })
+    : vistaDaPoco && !forza
     ? function () { var n = window._analisiN || 0; return tel() && n % 2 === 1; }                 // giorno senza scheda
     : function () { var n = window._analisiN || 0; return tel() && n >= 3 && n % 2 === 1; };     // giorno con la scheda
   function metti() { window._turnoPillola = turno; }
@@ -65,7 +72,7 @@
   // ⚠️ NATALE (7/12/2026, Promo libro 2): fino al 31/12 la scheda e il promemoria sono rossi con la neve e i campanelli,
   // come la striscia di Natale; dicono «Idea regalo per chi va a funghi» e le 2 valutazioni a 5 stelle (vere: 5,0 su 2 il 6/12).
   // Dopo il 31/12 torna da sola la scheda blu con la recensione. Niente neve sotto il testo: si leggeva male (suo 7/12).
-  var NATALE = Date.now() < Date.parse('2026-12-31T23:59:59+01:00');
+  var NATALE = !KINDLE && Date.now() < Date.parse('2026-12-31T23:59:59+01:00');   // col Kindle (24/12) il Natale finisce
   if (NATALE) { OCC = 'Idea regalo per chi va a funghi'; TIT = 'A funghi con delitto'; REC = 'Un gruppo micologico. Vent’anni di amicizia, troppi segreti e una cena finita male.'; VER = 'Se ami i funghi e i gialli, non&nbsp;perdertelo.'; BTN = 'REGALALO · SU AMAZON'; }
   function conta(n) { try { if (typeof gtag === 'function') gtag('event', n); } catch (e) {} }
   function storico() { var b = document.body.classList; return !b.contains('modo-boschi') && !b.contains('modo-radar') && !b.contains('modo-prev') && !b.contains('sat-on'); }
@@ -145,8 +152,9 @@
   }
   function promemoria() {
     var lp = document.getElementById('legend-panel'); if (!lp || document.getElementById('ul-prom')) return;
-    var a = document.createElement('a'); a.id = 'ul-prom'; a.href = AMAZON; a.target = '_blank'; a.rel = 'noopener';
-    a.innerHTML = '<img src="' + COP + '" alt=""><span class="ul-pt">' + (NATALE ? 'Un regalo per chi va a funghi?<small>Il nostro giallo, su Amazon.</small>' : 'Se ci ripensi, siamo qui.<small>La mappa resta gratis lo stesso.</small>') + '</span><span class="ul-pf">›</span>';
+    // col Kindle (24/12) il promemoria dice l'eBook e porta all'eBook: un link solo, quindi nomina il formato (niente sbagli)
+    var a = document.createElement('a'); a.id = 'ul-prom'; a.href = KINDLE ? BN.eBook : AMAZON; a.target = '_blank'; a.rel = 'noopener';
+    a.innerHTML = '<img src="' + COP + '" alt=""><span class="ul-pt">' + (KINDLE ? 'Ora anche su Kindle<small>L’eBook a 2,99 €, su Amazon.</small>' : NATALE ? 'Un regalo per chi va a funghi?<small>Il nostro giallo, su Amazon.</small>' : 'Se ci ripensi, siamo qui.<small>La mappa resta gratis lo stesso.</small>') + '</span><span class="ul-pf">›</span>';
     if (NATALE) a.className = 'ul-nat';
     a.addEventListener('click', function () { conta('libro_amazon_promemoria'); });
     var inv = lp.querySelector('.inv-prev'), pill = document.getElementById('channel-pill');
@@ -188,7 +196,7 @@
       if (rotto) { fatto = true; return; }                       // un'immagine non è arrivata: niente scheda
       if (!storico()) { setTimeout(entra, 1000); return; }      // aspetta che si torni allo storico
       fatto = true;
-      if (BARRA) {                                               // fino al 31/12: la barra al posto della scheda
+      if (BARRA) {                                               // fino al 31/1 (Kindle): la barra al posto della scheda
         try { sessionStorage.setItem('barraNataleMappa', '1'); } catch (e) {}
         document.head.appendChild(css);                          // per il promemoria
         BN.apri({ posto: postoBarra, chiusa: function () { if (tel()) setTimeout(promemoria, 650); } });

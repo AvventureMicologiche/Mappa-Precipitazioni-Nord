@@ -158,6 +158,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - La pillola del telefono solo col libro (29/11, 146 ter): niente video al telefono
 - La barra di Natale del libro, come il Corriere (17/12, 157): tutte le pagine, mappa e home, fino al 31/12 (dal 24/12, in attesa dell'eBook)
 - Mapbox spento (21/12, 160): il conto demo non riparte; satellite al 15, poi Esri di nuovo solo dal 14 (22/12)
+- Il Kindle: due tasti e test A/B in barra, vetrina e pillola (24/12, 161): fino al 31/1/2027, meno pillola al telefono
 
 ### `CLAUDE-pagine.md`: le pagine del sito (regioni, zone, funghi, SEO)
 

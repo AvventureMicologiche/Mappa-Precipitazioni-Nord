@@ -1266,6 +1266,27 @@ body.in-scatto #hint-cerca-slot,body.in-scatto #map-hint-panel .mh-o{display:non
 /* min(24px,5vw) dal 28/11/2026 (scheda 144): «Questo progetto è gratuito» a 24 px non entra in una riga al telefono */
 #channel-pill.cp-libro .cp-tg{display:block;white-space:nowrap;font-size:min(24px,5vw);line-height:1.08;letter-spacing:-.01em;}
 #channel-pill.cp-libro .cp-t small{font-size:15px;margin-top:1px;}
+/* ⚠️ KINDLE: DUE TASTI, UNO PER FORMATO (24/12/2026, scheda 161, suo «Due tasti subito», mockup approvato in
+   claudio\promo-libro\kindle\). Con "tasti" nella vetrina del libro: al posto del tasto unico, giallo «eBook Kindle 2,99 €»
+   e bianco «Cartaceo 10,39 €», larghi uguali; nella pillola del telefono una riga sotto con «EBOOK 2,99 €» e
+   «CARTACEO 10,39 €». Vetrina e pillola restano un <a> verso l'eBook: il tasto del cartaceo è uno <span> col suo link
+   (vedi «KINDLE» in costruisci). La pillola cresce di 36 px (61 → 97): per questo «meno pillola» (uscita-libro.js). */
+#channel-logo .v-due{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;margin-top:12px;}
+#channel-logo .v-t{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px 0 9px;border-radius:8px;line-height:1;white-space:nowrap;text-shadow:none;}
+#channel-logo .v-t .f{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;}
+#channel-logo .v-t .p{font:700 30px/1 Georgia,"Times New Roman",serif;letter-spacing:-.02em;margin-top:4px;}
+#channel-logo .v-tk{background:linear-gradient(#F7C93A,#E3A812);color:#1a1a1a;border:1px solid #C99A0C;box-shadow:0 4px 0 #A87A06;}
+#channel-logo .v-tc{background:#fff;color:#15325a;border:1px solid #c9d5e3;box-shadow:0 4px 0 #9fb2c8;cursor:pointer;}
+#channel-logo .v-t:active{transform:translateY(2px);}
+@media(max-width:600px){
+  #channel-pill.cp-due:not(.prevetrina){display:block;}
+  #channel-pill.cp-due .cp-alto{display:flex;align-items:center;gap:9px;}
+  #channel-pill.cp-due .cp-riga2{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px;}
+  #channel-pill.cp-due .cp-riga2>span{display:flex;align-items:baseline;justify-content:center;gap:6px;padding:7px 0 8px;border-radius:8px;font-size:11px;font-weight:800;letter-spacing:.06em;line-height:1;white-space:nowrap;}
+  #channel-pill.cp-due .cp-riga2 b{font-size:15px;letter-spacing:0;}
+  #channel-pill.cp-due .cp-riga2 .k{background:#f7c93a;color:#111;}
+  #channel-pill.cp-due .cp-riga2 .c{background:#fff;color:#15325a;}
+}
 /* ⚠️ NATALE (7/12/2026, Promo libro 2, mockup approvato il 1/12 in promo-libro/natale/): rosso, neve, campanelli, alberello.
    Si accende SOLO se data/vetrina.json ha "natale" dentro la vetrina del libro e la data e' prima di natale.fino (31/12):
    poi torna da sola la vetrina blu di sempre, senza pubblicare niente. Classi v-natale (PC) e cp-natale (telefono). */
@@ -13195,6 +13216,33 @@ function loadDefaultMarkers(){
     // e accende le classi v-natale / cp-natale (CSS «NATALE»). Dopo quella data torna da sola la vetrina di sempre.
     var natale=libro && V.natale && Date.now() < Date.parse(V.natale.fino||'2026-12-31T23:59:59+01:00');
     if(natale) for(var kn in V.natale) if(kn!=='fino') V[kn]=V.natale[kn];
+    // ⚠️ KINDLE (24/12/2026, scheda 161): "ab" dentro la vetrina del libro ha i testi A e B del test; la lettera è quella
+    // della visita (kindleTesto, la STESSA funzione di barra-natale.js: a ogni visita si cambia, suo 24/12). "tasti" = i
+    // due tasti eBook / cartaceo (CSS «KINDLE»); "libretto":false toglie il libro 3D dall'angolo della foto (suo 24/12).
+    // GA4: click_youtube con pulsante vetrina-desktop-a-ebook / -a-carta / vetrina-mobile-b-ebook…; kindle_visita_a / _b
+    // una volta per visita (la manda chi pesca la lettera, qui o nella barra).
+    function kindleTesto(){
+      var f=(location.search.match(/[?&]t=([ab])/)||[])[1]; if(f) return f;
+      try{
+        var t=sessionStorage.getItem('kindleTesto'); if(t==='a'||t==='b') return t;
+        var u=localStorage.getItem('kindleUltimo');
+        t= u==='a' ? 'b' : u==='b' ? 'a' : (Math.random()<.5 ? 'a' : 'b');
+        sessionStorage.setItem('kindleTesto',t); localStorage.setItem('kindleUltimo',t);
+        try{ gtag('event','kindle_visita_'+t); }catch(x){}
+        return t;
+      }catch(e){ return Math.random()<.5 ? 'a' : 'b'; }
+    }
+    var LET= libro && V.ab ? kindleTesto() : '', SUF= LET ? '-'+LET : '';
+    if(LET && V.ab[LET]) for(var ka in V.ab[LET]) V[ka]=V.ab[LET][ka];
+    // il tasto del cartaceo dentro la vetrina o la pillola (che sono <a> verso l'eBook): il suo link e il suo evento
+    function tastoCarta(el, dove){
+      if(!el) return;
+      var vai=function(e){ e.preventDefault(); e.stopPropagation();
+        try{ gtag('event','click_youtube',{pulsante:dove+SUF+'-carta',video:V.id,vetrina:QUALE}); }catch(x){}
+        window.open(V.tasti.carta.link,'_blank','noopener'); };
+      el.addEventListener('click',vai);
+      el.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' ') vai(e); });
+    }
     function libro3d(h){ var T=Math.max(3,Math.round(h*0.625*0.088));
       return '<div class="lb" style="height:'+h+'px"><div class="l3">'
         +'<div class="lr" style="transform:translateZ('+(-T/2)+'px)"></div>'
@@ -13240,13 +13288,18 @@ function loadDefaultMarkers(){
         +'<div class="v-btn">'+V.bottone+'</div>';
       if(libro){   // il libro: niente riga del canale, titolo grande su due righe (vedi il CSS)
         // con "foto" (28/11/2026): la foto a sinistra e il libro piccolo nell'angolo («LA FOTO NELLA VETRINA DEL LIBRO»)
-        var copL= V.foto ? '<div class="v-cop v-foto"><img src="'+urlCopertina(V.foto)+'" alt="">'+libro3d(92)+'</div>'
+        var copL= V.foto ? '<div class="v-cop v-foto"><img src="'+urlCopertina(V.foto)+'" alt="">'+(V.libretto===false?'':libro3d(92))+'</div>'
                          : '<div class="v-cop">'+libro3d(176)+'</div>';
+        var tk=V.tasti;   // KINDLE: i due tasti al posto del tasto unico
         box.innerHTML='<div class="v-alto">'+copL
           +'<div class="v-dx"><div class="v-occhio">'+V.occhiello+'</div>'
           +'<div class="v-gancio"'+(V.ganciopx?' style="font-size:'+V.ganciopx+'px"':'')+'><b>'+V.gancio1+'</b>'+(V.gancio2?'<b>'+V.gancio2+'</b>':'')+'</div>'
-          +'</div></div><div class="v-btn">'+V.bottone+'</div>';
+          +'</div></div>'
+          +(tk ? '<div class="v-due"><span class="v-t v-tk"><span class="f">'+tk.ebook.testo+'</span><span class="p">'+tk.ebook.prezzo+'</span></span>'
+               +'<span class="v-t v-tc" role="link" tabindex="0"><span class="f">'+tk.carta.testo+'</span><span class="p">'+tk.carta.prezzo+'</span></span></div>'
+               : '<div class="v-btn">'+V.bottone+'</div>');
         box.title='Il nostro libro';
+        if(tk){ box.href=tk.ebook.link; box.setAttribute('onclick',tracc('vetrina-desktop'+SUF+'-ebook')); tastoCarta(box.querySelector('.v-tc'),'vetrina-desktop'); }
       }
       else copertinaRipiego(box.querySelector('.v-cop'), V.copertina);
     }
@@ -13280,6 +13333,16 @@ function loadDefaultMarkers(){
         }
         pill.href=V.link;
         pill.setAttribute('onclick',tracc('vetrina-mobile'));
+        if(libro && V.tasti){   // KINDLE: sopra il libro e i testi, sotto la riga dei due tasti (CSS «KINDLE»)
+          var tkP=V.tasti, alto=document.createElement('span'); alto.className='cp-alto';
+          var lbP=pill.querySelector('.cp-lb'); if(lbP) alto.appendChild(lbP); alto.appendChild(t);
+          if(ic) ic.remove();
+          var rigaP=document.createElement('span'); rigaP.className='cp-riga2';
+          rigaP.innerHTML='<span class="k">'+tkP.ebook.corto+' <b>'+tkP.ebook.prezzo+'</b></span><span class="c" role="link" tabindex="0">'+tkP.carta.corto+' <b>'+tkP.carta.prezzo+'</b></span>';
+          pill.insertBefore(alto,pill.firstChild); pill.appendChild(rigaP); pill.classList.add('cp-due');
+          pill.href=tkP.ebook.link; pill.setAttribute('onclick',tracc('vetrina-mobile'+SUF+'-ebook'));
+          tastoCarta(rigaP.querySelector('.c'),'vetrina-mobile');
+        }
       }
     } else if(pill){
       // ⚠️ CON PIU' DESTINAZIONI LA PILLOLA NON PUO' RESTARE UN <a>: un <a>
@@ -20812,7 +20875,7 @@ html:root body:not(.modo-prev) #vic-riga{padding-left:0 !important;padding-right
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',avvia); else avvia();
 })();
 </script>
-<script src="/barra-natale.js" defer></script><!-- 17/12/2026, scheda 157: la barra di Natale del libro, fino al 31/12; da togliere dopo -->
+<script src="/barra-natale.js" defer></script><!-- 17/12/2026, scheda 157: la barra del libro; dal 24/12 (scheda 161) quella del Kindle, fino al 31/1/2027; da togliere dopo -->
 <script src="/uscita-libro.js" defer></script>
 </body>
 </html>
