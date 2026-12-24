@@ -79,8 +79,8 @@ const TESTATA_CSS_FUNGHI = `header.tB{--t-max:860px}@media (max-width:640px){hea
 const YT_ICONA ='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>';
 
 // ⚠️ LA BARRA DI NATALE DEL LIBRO (17/12/2026, scheda 157): la riga dello script sta DENTRO la testata, in tutte le
-// pagine; barra-natale.js non fa piu' niente dopo il 25/12. Le pagine gia' fatte la prendono (e la perdono) con
-// barra-natale-pagine.js, che scrive la stessa riga nello stesso posto. Dopo il 25/12: BARRA_NATALE = '' e
+// pagine; barra-natale.js non fa piu' niente dopo il 31/12. Le pagine gia' fatte la prendono (e la perdono) con
+// barra-natale-pagine.js, che scrive la stessa riga nello stesso posto. Dopo il 31/12: BARRA_NATALE = '' e
 // «node .github/scripts/barra-natale-pagine.js --togli».
 const BARRA_NATALE = '\n  <script src="/barra-natale.js" defer></script>';
 

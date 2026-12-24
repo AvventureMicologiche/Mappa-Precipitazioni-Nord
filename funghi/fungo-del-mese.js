@@ -172,9 +172,9 @@
    generici). Si spegne da sola dopo FINE_LIBRO. Con la × si chiude e non torna per 7 giorni (localStorage fgLibroChiusa). GA4: libro_amazon_funghi, libro_striscia_chiusa. */
 (function () {
   var AMAZON = 'https://www.amazon.it/dp/B0HSZ41P8S', FINE_LIBRO = Date.parse('2027-03-31T23:59:59+02:00');
-  // ⚠️ NATALE (7/12/2026, Promo libro 2, mockup approvato il 1/12 in promo-libro/natale/): fino al 25/12 la striscia e' rossa
+  // ⚠️ NATALE (7/12/2026, Promo libro 2, mockup approvato il 1/12 in promo-libro/natale/): fino al 31/12 la striscia e' rossa
   // con neve, alberello e campanelli e dice «Idea regalo per chi va a funghi». Dopo torna da sola quella gialla di sempre.
-  var NATALE = Date.now() < Date.parse('2026-12-25T23:59:59+01:00');
+  var NATALE = Date.now() < Date.parse('2026-12-31T23:59:59+01:00');
   if (Date.now() > FINE_LIBRO || window.self !== window.top) return;
   var testa = document.querySelector('header.tB');   // SOPRA la testata, in cima alla pagina (sua scelta, 28/11)
   if (!testa || document.querySelector('.fg-striscia')) return;

@@ -41,10 +41,10 @@
   var CHIAVE = 'libroSchedaVista', GIORNI = 2;
   var vistaDaPoco = false;
   try { vistaDaPoco = Date.now() - (+localStorage.getItem(CHIAVE) || 0) < GIORNI * 864e5; } catch (e) {}
-  // ⚠️ LA BARRA DI NATALE (17/12/2026, scheda 157, sua scelta «A, come il Corriere»): fino al 25/12 al posto di questa
+  // ⚠️ LA BARRA DI NATALE (17/12/2026, scheda 157, sua scelta «A, come il Corriere»): fino al 31/12 al posto di questa
   // scheda esce la barra rossa di barra-natale.js, nello stesso momento e nello stesso posto, una volta per visita
   // (sessionStorage «barraNataleMappa»); chiusa la barra, al telefono il promemoria come prima. Se la barra è stata
-  // chiusa da meno di 24 ore, niente barra e niente scheda. Dopo il 25/12 barra-natale.js non c'è più (BarraNatale
+  // chiusa da meno di 24 ore, niente barra e niente scheda. Dopo il 31/12 barra-natale.js non c'è più (BarraNatale
   // non esiste) e torna da sola la scheda. Da togliere dopo: questo ramo e le righe con BARRA qui sotto.
   var BN = window.BarraNatale, BARRA = !!BN;
   if (BARRA) { vistaDaPoco = !BN.attiva(); try { if (sessionStorage.getItem('barraNataleMappa')) vistaDaPoco = true; } catch (e) {} }
@@ -62,10 +62,10 @@
   var REC = '«Libro bellissimo. Punto di vista particolare e narrativa molto coinvolgente. Complimenti!!!»';
   var VER = 'Recensione su Amazon · acquisto verificato';
   var BTN = 'SCOPRILO SU AMAZON';
-  // ⚠️ NATALE (7/12/2026, Promo libro 2): fino al 25/12 la scheda e il promemoria sono rossi con la neve e i campanelli,
+  // ⚠️ NATALE (7/12/2026, Promo libro 2): fino al 31/12 la scheda e il promemoria sono rossi con la neve e i campanelli,
   // come la striscia di Natale; dicono «Idea regalo per chi va a funghi» e le 2 valutazioni a 5 stelle (vere: 5,0 su 2 il 6/12).
-  // Dopo il 25/12 torna da sola la scheda blu con la recensione. Niente neve sotto il testo: si leggeva male (suo 7/12).
-  var NATALE = Date.now() < Date.parse('2026-12-25T23:59:59+01:00');
+  // Dopo il 31/12 torna da sola la scheda blu con la recensione. Niente neve sotto il testo: si leggeva male (suo 7/12).
+  var NATALE = Date.now() < Date.parse('2026-12-31T23:59:59+01:00');
   if (NATALE) { OCC = 'Idea regalo per chi va a funghi'; TIT = 'A funghi con delitto'; REC = 'Un gruppo micologico. Vent’anni di amicizia, troppi segreti e una cena finita male.'; VER = 'Se ami i funghi e i gialli, non&nbsp;perdertelo.'; BTN = 'REGALALO · SU AMAZON'; }
   function conta(n) { try { if (typeof gtag === 'function') gtag('event', n); } catch (e) {} }
   function storico() { var b = document.body.classList; return !b.contains('modo-boschi') && !b.contains('modo-radar') && !b.contains('modo-prev') && !b.contains('sat-on'); }
@@ -188,7 +188,7 @@
       if (rotto) { fatto = true; return; }                       // un'immagine non è arrivata: niente scheda
       if (!storico()) { setTimeout(entra, 1000); return; }      // aspetta che si torni allo storico
       fatto = true;
-      if (BARRA) {                                               // fino al 25/12: la barra al posto della scheda
+      if (BARRA) {                                               // fino al 31/12: la barra al posto della scheda
         try { sessionStorage.setItem('barraNataleMappa', '1'); } catch (e) {}
         document.head.appendChild(css);                          // per il promemoria
         BN.apri({ posto: postoBarra, chiusa: function () { if (tel()) setTimeout(promemoria, 650); } });

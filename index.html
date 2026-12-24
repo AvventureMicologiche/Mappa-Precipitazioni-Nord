@@ -1267,7 +1267,7 @@ body.in-scatto #hint-cerca-slot,body.in-scatto #map-hint-panel .mh-o{display:non
 #channel-pill.cp-libro .cp-tg{display:block;white-space:nowrap;font-size:min(24px,5vw);line-height:1.08;letter-spacing:-.01em;}
 #channel-pill.cp-libro .cp-t small{font-size:15px;margin-top:1px;}
 /* ⚠️ NATALE (7/12/2026, Promo libro 2, mockup approvato il 1/12 in promo-libro/natale/): rosso, neve, campanelli, alberello.
-   Si accende SOLO se data/vetrina.json ha "natale" dentro la vetrina del libro e la data e' prima di natale.fino (25/12):
+   Si accende SOLO se data/vetrina.json ha "natale" dentro la vetrina del libro e la data e' prima di natale.fino (31/12):
    poi torna da sola la vetrina blu di sempre, senza pubblicare niente. Classi v-natale (PC) e cp-natale (telefono). */
 :root{
  --n-rosso:linear-gradient(#8f0d19,#8f0d19);
@@ -13193,7 +13193,7 @@ function loadDefaultMarkers(){
     var libro=V.tipo==='libro';
     // ⚠️ NATALE (7/12/2026): "natale" dentro la vetrina del libro in data/vetrina.json sostituisce i testi fino a natale.fino
     // e accende le classi v-natale / cp-natale (CSS «NATALE»). Dopo quella data torna da sola la vetrina di sempre.
-    var natale=libro && V.natale && Date.now() < Date.parse(V.natale.fino||'2026-12-25T23:59:59+01:00');
+    var natale=libro && V.natale && Date.now() < Date.parse(V.natale.fino||'2026-12-31T23:59:59+01:00');
     if(natale) for(var kn in V.natale) if(kn!=='fino') V[kn]=V.natale[kn];
     function libro3d(h){ var T=Math.max(3,Math.round(h*0.625*0.088));
       return '<div class="lb" style="height:'+h+'px"><div class="l3">'
@@ -20812,7 +20812,7 @@ html:root body:not(.modo-prev) #vic-riga{padding-left:0 !important;padding-right
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',avvia); else avvia();
 })();
 </script>
-<script src="/barra-natale.js" defer></script><!-- 17/12/2026, scheda 157: la barra di Natale del libro, fino al 25/12; da togliere dopo -->
+<script src="/barra-natale.js" defer></script><!-- 17/12/2026, scheda 157: la barra di Natale del libro, fino al 31/12; da togliere dopo -->
 <script src="/uscita-libro.js" defer></script>
 </body>
 </html>
