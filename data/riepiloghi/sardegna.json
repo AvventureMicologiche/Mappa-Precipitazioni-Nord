@@ -1,46 +1,17 @@
 {
  "regione": "sardegna",
- "generato": "2026-12-24T04:15:47.155Z",
+ "generato": "2026-12-24T05:31:18.539Z",
  "periodi": {
-  "1": {
-   "media": 4.8,
-   "giorni": 1,
-   "stazioni": 93,
-   "primo": "2026-12-21",
-   "ultimo": "2026-12-21",
-   "top": [
-    {
-     "n": "Tempio",
-     "mm": 25.6
-    },
-    {
-     "n": "Paduledda",
-     "mm": 20.6
-    },
-    {
-     "n": "San Michele",
-     "mm": 18.4
-    },
-    {
-     "n": "Aglientu",
-     "mm": 16.4
-    },
-    {
-     "n": "Is Cannoneris",
-     "mm": 14.4
-    }
-   ]
-  },
   "7": {
-   "media": 40.1,
+   "media": 42.1,
    "giorni": 7,
    "stazioni": 93,
-   "primo": "2026-12-15",
-   "ultimo": "2026-12-21",
+   "primo": "2026-12-16",
+   "ultimo": "2026-12-22",
    "top": [
     {
      "n": "Macomer",
-     "mm": 103.4
+     "mm": 103.2
     },
     {
      "n": "Abbasanta",
@@ -52,20 +23,24 @@
     },
     {
      "n": "Montresta",
-     "mm": 90
+     "mm": 89.8
     },
     {
      "n": "Sedilo",
      "mm": 83
     }
-   ]
+   ],
+   "stime": {
+    "dal": "2026-12-22",
+    "al": "2026-12-22"
+   }
   },
   "20": {
-   "media": 47.6,
+   "media": 49.2,
    "giorni": 20,
    "stazioni": 93,
-   "primo": "2026-12-02",
-   "ultimo": "2026-12-21",
+   "primo": "2026-12-03",
+   "ultimo": "2026-12-22",
    "top": [
     {
      "n": "Macomer",
@@ -73,53 +48,62 @@
     },
     {
      "n": "Monte Rasu",
-     "mm": 109.8
+     "mm": 109.4
     },
     {
      "n": "Abbasanta",
-     "mm": 104
+     "mm": 103.8
     },
     {
      "n": "Montresta",
-     "mm": 99.2
+     "mm": 99
     },
     {
-     "n": "Tempio",
-     "mm": 96
+     "n": "San Michele",
+     "mm": 98.1
     }
-   ]
+   ],
+   "stime": {
+    "dal": "2026-12-22",
+    "al": "2026-12-22"
+   }
   },
   "30": {
-   "media": 67.7,
+   "media": 69.6,
    "giorni": 30,
    "stazioni": 93,
-   "primo": "2026-11-22",
-   "ultimo": "2026-12-21",
+   "primo": "2026-11-23",
+   "ultimo": "2026-12-22",
    "top": [
     {
      "n": "San Michele",
-     "mm": 141.6
+     "mm": 150.3
     },
     {
      "n": "Monte Rasu",
-     "mm": 136.4
+     "mm": 136.2
     },
     {
      "n": "Macomer",
-     "mm": 135.6
+     "mm": 135.4
     },
     {
-     "n": "Tempio",
-     "mm": 122.6
+     "n": "Iglesias",
+     "mm": 121.6
     },
     {
      "n": "Montresta",
-     "mm": 121.6
+     "mm": 121.2
     }
-   ]
+   ],
+   "stime": {
+    "dal": "2026-12-22",
+    "al": "2026-12-22"
+   }
   }
  },
  "serie": [
+  2,
   4.8,
   6.6,
   18.7,
@@ -148,9 +132,8 @@
   4.6,
   12.5,
   0,
-  0,
-  0.1
+  0
  ],
- "serieDa": "2026-12-21",
+ "serieDa": "2026-12-22",
  "zone": []
 }
