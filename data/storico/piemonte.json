@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-22",
+ "fine": "2026-12-23",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -675,12 +675,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-22",
+   "al": "2026-12-23",
    "intero": false,
-   "giorni": 22,
+   "giorni": 23,
    "stimati": 0,
    "stazioni": 281,
-   "media": 45.8,
+   "media": 46.1,
    "giorniPioggia": 4,
    "giornoPiovoso": {
     "g": "2026-12-18",
@@ -710,30 +710,30 @@
     {
      "n": "ROCCAFORTE LIGURE",
      "p": "Alessandria",
-     "mm": 143.8
+     "mm": 144
     }
    ],
    "province": {
-    "Cuneo": 40.6,
-    "Torino": 21,
-    "Vercelli": 58.6,
-    "Verbano-Cusio-Ossola": 65.5,
-    "Alessandria": 94.9,
-    "Asti": 37.4,
-    "Novara": 80.3,
-    "Biella": 53.4
+    "Cuneo": 41.1,
+    "Torino": 21.2,
+    "Vercelli": 58.7,
+    "Verbano-Cusio-Ossola": 65.9,
+    "Alessandria": 95,
+    "Asti": 37.5,
+    "Novara": 80.4,
+    "Biella": 54.4
    },
    "zone": {
-    "val-d-ala": 16.8,
-    "valle-sessera": 55.3,
-    "valle-vermenagna": 47.8,
+    "val-d-ala": 17.3,
+    "valle-sessera": 58.1,
+    "valle-vermenagna": 48.5,
     "valle-di-viu": 20,
     "val-borbera": 129.3,
-    "valle-po": 17.1,
+    "valle-po": 17.5,
     "val-mastallone": 86.6,
-    "val-loana": 92.3,
-    "valle-germanasca": 18.6,
-    "val-clarea": 24.6
+    "val-loana": 92.4,
+    "valle-germanasca": 19,
+    "val-clarea": 25.1
    },
    "record": {
     "n": "PIAGGIA",
@@ -831,9 +831,13 @@
     [
      22,
      0.3
+    ],
+    [
+     23,
+     0.3
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-23"
+ "aggiornato": "2026-12-24"
 }
