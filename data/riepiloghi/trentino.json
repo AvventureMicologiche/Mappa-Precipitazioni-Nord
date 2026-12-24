@@ -1,42 +1,42 @@
 {
  "regione": "trentino",
- "generato": "2026-12-23T04:15:47.519Z",
+ "generato": "2026-12-24T04:15:47.154Z",
  "periodi": {
   "1": {
-   "media": 0.8,
+   "media": 0.4,
    "giorni": 1,
-   "stazioni": 103,
-   "primo": "2026-12-22",
-   "ultimo": "2026-12-22",
+   "stazioni": 102,
+   "primo": "2026-12-23",
+   "ultimo": "2026-12-23",
    "top": [
     {
+     "n": "Castelfondo (Malga Castrin)",
+     "mm": 24.6
+    },
+    {
      "n": "Val D'Ambiez",
-     "mm": 11.2
+     "mm": 12
     },
     {
-     "n": "Daone (Malga Bissina)",
-     "mm": 6.2
-    },
-    {
-     "n": "Val Genova (Malga Caret)",
-     "mm": 5.6
+     "n": "Monte Ruioch (Rifugio Tonini)",
+     "mm": 3.4
     },
     {
      "n": "Pian Palù (Malga Giumella)",
-     "mm": 5.2
+     "mm": 1.6
     },
     {
-     "n": "Passo Valles",
-     "mm": 4.8
+     "n": "Rovereto (Malga Zugna)",
+     "mm": 1
     }
    ]
   },
   "7": {
-   "media": 100,
+   "media": 100.4,
    "giorni": 7,
    "stazioni": 103,
-   "primo": "2026-12-16",
-   "ultimo": "2026-12-22",
+   "primo": "2026-12-17",
+   "ultimo": "2026-12-23",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
@@ -61,11 +61,11 @@
    ]
   },
   "20": {
-   "media": 97.5,
+   "media": 97.8,
    "giorni": 20,
    "stazioni": 106,
-   "primo": "2026-12-03",
-   "ultimo": "2026-12-22",
+   "primo": "2026-12-04",
+   "ultimo": "2026-12-23",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
@@ -90,11 +90,11 @@
    ]
   },
   "30": {
-   "media": 127,
+   "media": 126.9,
    "giorni": 30,
    "stazioni": 104,
-   "primo": "2026-11-23",
-   "ultimo": "2026-12-22",
+   "primo": "2026-11-24",
+   "ultimo": "2026-12-23",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
@@ -120,7 +120,8 @@
   }
  },
  "serie": [
-  0.8,
+  0.4,
+  0.7,
   14.5,
   49.6,
   13.5,
@@ -148,48 +149,47 @@
   1,
   20.3,
   5.5,
-  0.1,
-  0.5
+  0.1
  ],
- "serieDa": "2026-12-22",
+ "serieDa": "2026-12-23",
  "zone": [
   {
    "s": "valle-del-chiese",
    "n": "Valle del Chiese",
-   "ultimo": "2026-12-22",
-   "m1": 0,
+   "ultimo": "2026-12-23",
+   "m1": 0.1,
    "m7": 157.9,
    "m30": 193.8,
-   "p1": false,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "altopiano-del-tesino",
    "n": "Altopiano del Tesino",
-   "ultimo": "2026-12-22",
-   "m1": 2.1,
+   "ultimo": "2026-12-23",
+   "m1": 0,
    "m7": 106.1,
    "m30": 130.9,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-terragnolo",
    "n": "Val Terragnolo",
-   "ultimo": "2026-12-22",
-   "m1": 0.3,
+   "ultimo": "2026-12-23",
+   "m1": 0,
    "m7": 98.1,
    "m30": 123.2,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-di-non",
    "n": "Val di Non",
-   "ultimo": "2026-12-22",
+   "ultimo": "2026-12-23",
    "m1": 0,
    "m7": 95.3,
    "m30": 120.1,
@@ -200,10 +200,10 @@
   {
    "s": "giudicarie",
    "n": "Giudicarie",
-   "ultimo": "2026-12-22",
+   "ultimo": "2026-12-23",
    "m1": 0,
    "m7": 113.2,
-   "m30": 147.4,
+   "m30": 145.5,
    "p1": false,
    "p7": true,
    "p30": true
@@ -211,7 +211,7 @@
   {
    "s": "valle-dei-laghi",
    "n": "Valle dei Laghi",
-   "ultimo": "2026-12-22",
+   "ultimo": "2026-12-23",
    "m1": 0,
    "m7": 150.6,
    "m30": 186.2,

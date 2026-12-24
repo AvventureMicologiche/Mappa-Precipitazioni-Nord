@@ -1,46 +1,46 @@
 {
  "regione": "marche",
- "generato": "2026-12-23T04:15:47.520Z",
+ "generato": "2026-12-24T04:15:47.154Z",
  "periodi": {
   "1": {
-   "media": 0.4,
+   "media": 1.6,
    "giorni": 1,
-   "stazioni": 111,
-   "primo": "2026-12-22",
-   "ultimo": "2026-12-22",
+   "stazioni": 110,
+   "primo": "2026-12-23",
+   "ultimo": "2026-12-23",
    "top": [
     {
-     "n": "Fermo",
-     "mm": 3.8
+     "n": "Svarchi",
+     "mm": 11
     },
     {
-     "n": "Endesa",
-     "mm": 3.2
+     "n": "Appignano",
+     "mm": 8.6
     },
     {
-     "n": "Foce Tesino",
-     "mm": 3.2
+     "n": "Loreto",
+     "mm": 7.4
     },
     {
-     "n": "Monte Nerone",
-     "mm": 2.9
+     "n": "San Giovanni",
+     "mm": 7.1
     },
     {
-     "n": "Biscubio",
-     "mm": 2.6
+     "n": "Baraccola",
+     "mm": 6.8
     }
    ]
   },
   "7": {
-   "media": 27.1,
+   "media": 28.6,
    "giorni": 7,
-   "stazioni": 110,
-   "primo": "2026-12-16",
-   "ultimo": "2026-12-22",
+   "stazioni": 111,
+   "primo": "2026-12-17",
+   "ultimo": "2026-12-23",
    "top": [
     {
      "n": "Fonte Avellana",
-     "mm": 126.4
+     "mm": 129.6
     },
     {
      "n": "Montecavallo",
@@ -48,11 +48,11 @@
     },
     {
      "n": "Monte Petrano",
-     "mm": 98.8
+     "mm": 99.4
     },
     {
      "n": "Sorti",
-     "mm": 92.3
+     "mm": 92.9
     },
     {
      "n": "Cantiano",
@@ -61,15 +61,15 @@
    ]
   },
   "20": {
-   "media": 29.2,
+   "media": 30.7,
    "giorni": 20,
    "stazioni": 111,
-   "primo": "2026-12-03",
-   "ultimo": "2026-12-22",
+   "primo": "2026-12-04",
+   "ultimo": "2026-12-23",
    "top": [
     {
      "n": "Fonte Avellana",
-     "mm": 128
+     "mm": 131.2
     },
     {
      "n": "Montecavallo",
@@ -77,11 +77,11 @@
     },
     {
      "n": "Monte Petrano",
-     "mm": 102.4
+     "mm": 103
     },
     {
      "n": "Sorti",
-     "mm": 99.3
+     "mm": 99.7
     },
     {
      "n": "Cantiano",
@@ -90,36 +90,37 @@
    ]
   },
   "30": {
-   "media": 65.7,
+   "media": 65.8,
    "giorni": 30,
    "stazioni": 111,
-   "primo": "2026-11-23",
-   "ultimo": "2026-12-22",
+   "primo": "2026-11-24",
+   "ultimo": "2026-12-23",
    "top": [
     {
      "n": "Fonte Avellana",
-     "mm": 201.8
+     "mm": 205
     },
     {
      "n": "Campodiegoli",
-     "mm": 175.8
-    },
-    {
-     "n": "Spindoli",
-     "mm": 159.4
-    },
-    {
-     "n": "Montecavallo",
-     "mm": 157
+     "mm": 168.9
     },
     {
      "n": "Monte Petrano",
-     "mm": 156.4
+     "mm": 156.8
+    },
+    {
+     "n": "Spindoli",
+     "mm": 152.8
+    },
+    {
+     "n": "Montecavallo",
+     "mm": 152
     }
    ]
   }
  },
  "serie": [
+  1.6,
   0.4,
   5,
   6.6,
@@ -148,18 +149,17 @@
   6.1,
   12.5,
   12.1,
-  0.1,
-  1.6
+  0.1
  ],
- "serieDa": "2026-12-22",
+ "serieDa": "2026-12-23",
  "zone": [
   {
    "s": "montefeltro",
    "n": "Montefeltro",
-   "ultimo": "2026-12-22",
-   "m1": 0.6,
-   "m7": 52.7,
-   "m30": 81.7,
+   "ultimo": "2026-12-23",
+   "m1": 0.2,
+   "m7": 52.8,
+   "m30": 81.8,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "val-di-bove",
    "n": "Val di Bove",
-   "ultimo": "2026-12-22",
-   "m1": 1,
-   "m7": 51.4,
-   "m30": 91.6,
+   "ultimo": "2026-12-23",
+   "m1": 2.1,
+   "m7": 53.4,
+   "m30": 87.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,11 +178,11 @@
   {
    "s": "monti-sibillini",
    "n": "Monti Sibillini",
-   "ultimo": "2026-12-22",
-   "m1": 0,
-   "m7": 28.9,
-   "m30": 56.5,
-   "p1": false,
+   "ultimo": "2026-12-23",
+   "m1": 0.5,
+   "m7": 29.3,
+   "m30": 52.9,
+   "p1": true,
    "p7": true,
    "p30": true
   }

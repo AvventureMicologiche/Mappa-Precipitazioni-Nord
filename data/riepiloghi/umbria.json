@@ -1,42 +1,42 @@
 {
  "regione": "umbria",
- "generato": "2026-12-23T04:15:47.520Z",
+ "generato": "2026-12-24T04:15:47.154Z",
  "periodi": {
   "1": {
-   "media": 0.6,
+   "media": 0.2,
    "giorni": 1,
-   "stazioni": 75,
-   "primo": "2026-12-22",
-   "ultimo": "2026-12-22",
+   "stazioni": 74,
+   "primo": "2026-12-23",
+   "ultimo": "2026-12-23",
    "top": [
     {
      "n": "Bocca Serriola",
-     "mm": 12.2
-    },
-    {
-     "n": "San Benedetto Vecchio",
-     "mm": 5
-    },
-    {
-     "n": "Nocera Umbra",
-     "mm": 4.4
-    },
-    {
-     "n": "Carestello Meteo",
-     "mm": 2.4
+     "mm": 2.7
     },
     {
      "n": "Monte Cucco",
-     "mm": 2.2
+     "mm": 1.2
+    },
+    {
+     "n": "Campogrande",
+     "mm": 0.4
+    },
+    {
+     "n": "Orvieto",
+     "mm": 0.4
+    },
+    {
+     "n": "S.Biagio della Valle",
+     "mm": 0.4
     }
    ]
   },
   "7": {
-   "media": 66.1,
+   "media": 65.3,
    "giorni": 7,
-   "stazioni": 72,
-   "primo": "2026-12-16",
-   "ultimo": "2026-12-22",
+   "stazioni": 74,
+   "primo": "2026-12-17",
+   "ultimo": "2026-12-23",
    "top": [
     {
      "n": "Castagnacupa",
@@ -44,11 +44,11 @@
     },
     {
      "n": "Avigliano Umbro",
-     "mm": 127.6
+     "mm": 127.8
     },
     {
      "n": "S.Gemini",
-     "mm": 118.4
+     "mm": 118.2
     },
     {
      "n": "Montemartano",
@@ -56,16 +56,16 @@
     },
     {
      "n": "Spoleto",
-     "mm": 112.4
+     "mm": 112.2
     }
    ]
   },
   "20": {
-   "media": 71.1,
+   "media": 71.2,
    "giorni": 20,
    "stazioni": 73,
-   "primo": "2026-12-03",
-   "ultimo": "2026-12-22",
+   "primo": "2026-12-04",
+   "ultimo": "2026-12-23",
    "top": [
     {
      "n": "Castagnacupa",
@@ -73,11 +73,11 @@
     },
     {
      "n": "Bocca Serriola",
-     "mm": 140.4
+     "mm": 143.1
     },
     {
      "n": "Avigliano Umbro",
-     "mm": 135
+     "mm": 135.2
     },
     {
      "n": "Montemartano",
@@ -90,36 +90,37 @@
    ]
   },
   "30": {
-   "media": 109.4,
+   "media": 108.9,
    "giorni": 30,
    "stazioni": 73,
-   "primo": "2026-11-23",
-   "ultimo": "2026-12-22",
+   "primo": "2026-11-24",
+   "ultimo": "2026-12-23",
    "top": [
     {
      "n": "Castagnacupa",
-     "mm": 237.6
+     "mm": 236.4
     },
     {
      "n": "Armenzano",
-     "mm": 188
+     "mm": 187.4
     },
     {
      "n": "Bocca Serriola",
-     "mm": 183.9
+     "mm": 186.6
     },
     {
      "n": "Avigliano Umbro",
-     "mm": 167.4
+     "mm": 166.4
     },
     {
-     "n": "Monte Cucco",
-     "mm": 166.4
+     "n": "Montemartano",
+     "mm": 166.2
     }
    ]
   }
  },
  "serie": [
+  0.2,
   0.6,
   10.6,
   11.5,
@@ -148,18 +149,17 @@
   7.2,
   8.5,
   19.8,
-  0.3,
-  0.7
+  0.3
  ],
- "serieDa": "2026-12-22",
+ "serieDa": "2026-12-23",
  "zone": [
   {
    "s": "valtiberina",
    "n": "Valtiberina",
-   "ultimo": "2026-12-22",
-   "m1": 5.5,
-   "m7": 76,
-   "m30": 131.5,
+   "ultimo": "2026-12-23",
+   "m1": 0.6,
+   "m7": 74.5,
+   "m30": 132.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "valnerina",
    "n": "Valnerina",
-   "ultimo": "2026-12-22",
-   "m1": 0.3,
-   "m7": 51,
-   "m30": 82.7,
+   "ultimo": "2026-12-23",
+   "m1": 0.2,
+   "m7": 51.1,
+   "m30": 82.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "monti-amerini",
    "n": "Monti Amerini",
-   "ultimo": "2026-12-22",
-   "m1": 0.3,
+   "ultimo": "2026-12-23",
+   "m1": 0.1,
    "m7": 78.4,
-   "m30": 121.8,
+   "m30": 121.6,
    "p1": true,
    "p7": true,
    "p30": true
