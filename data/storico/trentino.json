@@ -2,7 +2,7 @@
  "regione": "trentino",
  "nome": "Trentino",
  "frontiera": "2026-05-16",
- "fine": "2026-12-23",
+ "fine": "2026-12-24",
  "zone": [
   {
    "slug": "valle-del-chiese",
@@ -568,13 +568,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-23",
+   "al": "2026-12-24",
    "intero": false,
-   "giorni": 23,
+   "giorni": 24,
    "stimati": 0,
    "stazioni": 106,
-   "media": 97.9,
-   "giorniPioggia": 4,
+   "media": 99.8,
+   "giorniPioggia": 5,
    "giornoPiovoso": {
     "g": "2026-12-20",
     "mm": 49.6
@@ -609,9 +609,9 @@
    "province": null,
    "zone": {
     "valle-del-chiese": 157.9,
-    "altopiano-del-tesino": 106.1,
+    "altopiano-del-tesino": 106.7,
     "val-terragnolo": 98.1,
-    "val-di-non": 95.3,
+    "val-di-non": 96,
     "giudicarie": 113.2,
     "valle-dei-laghi": 150.6
    },
@@ -715,9 +715,13 @@
     [
      23,
      0.4
+    ],
+    [
+     24,
+     2
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-24"
+ "aggiornato": "2026-12-25"
 }

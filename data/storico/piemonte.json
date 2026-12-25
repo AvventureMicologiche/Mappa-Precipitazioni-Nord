@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-23",
+ "fine": "2026-12-24",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -675,13 +675,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-23",
+   "al": "2026-12-24",
    "intero": false,
-   "giorni": 23,
+   "giorni": 24,
    "stimati": 0,
    "stazioni": 281,
-   "media": 46.1,
-   "giorniPioggia": 4,
+   "media": 47.8,
+   "giorniPioggia": 5,
    "giornoPiovoso": {
     "g": "2026-12-18",
     "mm": 16.3
@@ -714,26 +714,26 @@
     }
    ],
    "province": {
-    "Cuneo": 41.1,
-    "Torino": 21.2,
-    "Vercelli": 58.7,
-    "Verbano-Cusio-Ossola": 65.9,
+    "Cuneo": 43.1,
+    "Torino": 22.5,
+    "Vercelli": 60.2,
+    "Verbano-Cusio-Ossola": 70.3,
     "Alessandria": 95,
-    "Asti": 37.5,
-    "Novara": 80.4,
-    "Biella": 54.4
+    "Asti": 37.6,
+    "Novara": 80.5,
+    "Biella": 58.3
    },
    "zone": {
-    "val-d-ala": 17.3,
-    "valle-sessera": 58.1,
-    "valle-vermenagna": 48.5,
+    "val-d-ala": 20.1,
+    "valle-sessera": 68.8,
+    "valle-vermenagna": 50.3,
     "valle-di-viu": 20,
-    "val-borbera": 129.3,
-    "valle-po": 17.5,
+    "val-borbera": 129.4,
+    "valle-po": 17.9,
     "val-mastallone": 86.6,
     "val-loana": 92.4,
-    "valle-germanasca": 19,
-    "val-clarea": 25.1
+    "valle-germanasca": 19.8,
+    "val-clarea": 25.8
    },
    "record": {
     "n": "PIAGGIA",
@@ -835,9 +835,13 @@
     [
      23,
      0.3
+    ],
+    [
+     24,
+     1.7
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-24"
+ "aggiornato": "2026-12-25"
 }

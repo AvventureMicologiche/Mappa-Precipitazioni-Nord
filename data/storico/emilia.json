@@ -2,7 +2,7 @@
  "regione": "emilia",
  "nome": "Emilia-Romagna",
  "frontiera": "2026-05-03",
- "fine": "2026-12-23",
+ "fine": "2026-12-24",
  "zone": [
   {
    "slug": "valle-del-carlone",
@@ -579,12 +579,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-23",
+   "al": "2026-12-24",
    "intero": false,
-   "giorni": 23,
+   "giorni": 24,
    "stimati": 0,
    "stazioni": 299,
-   "media": 61.7,
+   "media": 61.8,
    "giorniPioggia": 5,
    "giornoPiovoso": {
     "g": "2026-12-20",
@@ -594,7 +594,7 @@
     {
      "n": "Lago Scaffaiolo",
      "p": null,
-     "mm": 502.3
+     "mm": 510.3
     },
     {
      "n": "Lago Ballano",
@@ -619,13 +619,13 @@
    ],
    "province": null,
    "zone": {
-    "valle-del-carlone": 61.7,
+    "valle-del-carlone": 61.8,
     "alta-val-d-enza": 200.5,
-    "val-trebbia": 136.5,
-    "val-nure": 69.8,
+    "val-trebbia": 136.7,
+    "val-nure": 69.9,
     "val-di-taro": 75.4,
     "romagna-toscana": 46.8,
-    "val-d-enza": 152.4
+    "val-d-enza": 152.5
    },
    "record": {
     "n": "Lago Scaffaiolo",
@@ -727,9 +727,13 @@
     [
      23,
      0.1
+    ],
+    [
+     24,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-24"
+ "aggiornato": "2026-12-25"
 }

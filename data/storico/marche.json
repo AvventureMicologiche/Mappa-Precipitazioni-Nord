@@ -2,7 +2,7 @@
  "regione": "marche",
  "nome": "Marche",
  "frontiera": "2026-07-13",
- "fine": "2026-12-23",
+ "fine": "2026-12-24",
  "zone": [
   {
    "slug": "montefeltro",
@@ -423,9 +423,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-23",
+   "al": "2026-12-24",
    "intero": false,
-   "giorni": 23,
+   "giorni": 24,
    "stimati": 0,
    "stazioni": 111,
    "media": 30.8,
@@ -464,7 +464,7 @@
    "province": null,
    "zone": {
     "montefeltro": 53.4,
-    "val-di-bove": 57,
+    "val-di-bove": 57.1,
     "monti-sibillini": 35.9
    },
    "record": {
@@ -567,9 +567,13 @@
     [
      23,
      1.6
+    ],
+    [
+     24,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-24"
+ "aggiornato": "2026-12-25"
 }

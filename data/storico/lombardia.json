@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-12-23",
+ "fine": "2026-12-24",
  "zone": [
   {
    "slug": "val-grigna",
@@ -1067,13 +1067,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-23",
+   "al": "2026-12-24",
    "intero": false,
-   "giorni": 23,
+   "giorni": 24,
    "stimati": 0,
    "stazioni": 251,
-   "media": 80.8,
-   "giorniPioggia": 5,
+   "media": 82,
+   "giorniPioggia": 6,
    "giornoPiovoso": {
     "g": "2026-12-20",
     "mm": 25.4
@@ -1090,6 +1090,11 @@
      "mm": 199.4
     },
     {
+     "n": "Abbadia Lariana Torrioni di Rialba",
+     "p": "LC",
+     "mm": 192.7
+    },
+    {
      "n": "Gargnano",
      "p": "BS",
      "mm": 182.6
@@ -1098,41 +1103,36 @@
      "n": "Sormano rifugio Alpetto",
      "p": "CO",
      "mm": 174.4
-    },
-    {
-     "n": "Abbadia Lariana Torrioni di Rialba",
-     "p": "LC",
-     "mm": 170.4
     }
    ],
    "province": {
-    "Sondrio": 43,
-    "Varese": 105.5,
-    "Lecco": 107.8,
-    "Lodi": 53.1,
-    "Brescia": 97.1,
-    "Bergamo": 104,
-    "Cremona": 56.9,
+    "Sondrio": 46.5,
+    "Varese": 105.7,
+    "Lecco": 110.4,
+    "Lodi": 52.5,
+    "Brescia": 97.3,
+    "Bergamo": 105.1,
+    "Cremona": 57,
     "Pavia": 53.2,
     "Milano": 71.8,
-    "Como": 112.3,
-    "Monza": 90.3,
-    "Mantova": 50.6
+    "Como": 112.4,
+    "Monza": 90.4,
+    "Mantova": 50.8
    },
    "zone": {
     "val-grigna": 101.1,
-    "valle-sabbia": 129.3,
-    "val-trompia": 110.5,
-    "val-brembana": 125.7,
+    "valle-sabbia": 129.4,
+    "val-trompia": 110.7,
+    "val-brembana": 125.8,
     "val-sedornia": 145.7,
-    "val-cavargna": 118.4,
+    "val-cavargna": 118.5,
     "val-serina": 139,
-    "valmalenco": 66.2,
+    "valmalenco": 71.4,
     "valsassina": 119,
     "monte-san-giorgio": 132.3,
     "valle-dei-ratti": 65.2,
-    "val-paisco": 129.9,
-    "valle-san-giacomo": 95.4,
+    "val-paisco": 130.1,
+    "valle-san-giacomo": 95.5,
     "val-veddasca": 103.1
    },
    "record": {
@@ -1234,10 +1234,14 @@
     ],
     [
      23,
-     0.4
+     0.3
+    ],
+    [
+     24,
+     1.2
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-24"
+ "aggiornato": "2026-12-25"
 }

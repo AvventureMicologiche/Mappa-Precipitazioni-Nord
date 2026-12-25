@@ -2,7 +2,7 @@
  "regione": "lazio",
  "nome": "Lazio",
  "frontiera": "2026-07-06",
- "fine": "2026-12-23",
+ "fine": "2026-12-24",
  "zone": [
   {
    "slug": "piana-del-cavaliere",
@@ -459,9 +459,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-23",
+   "al": "2026-12-24",
    "intero": false,
-   "giorni": 23,
+   "giorni": 24,
    "stimati": 0,
    "stazioni": 206,
    "media": 90.8,
@@ -474,7 +474,7 @@
     {
      "n": "Supino",
      "p": null,
-     "mm": 419.6
+     "mm": 419.8
     },
     {
      "n": "San Biagio Saracinisco",
@@ -499,12 +499,12 @@
    ],
    "province": null,
    "zone": {
-    "piana-del-cavaliere": 141.5,
+    "piana-del-cavaliere": 141.6,
     "monti-prenestini": 153.5,
     "sabina": 118.3,
     "vallonina": 91.3,
-    "monti-cantari": 188.1,
-    "monti-reatini": 134.3,
+    "monti-cantari": 188.2,
+    "monti-reatini": 134.4,
     "monti-sabini": 74.6
    },
    "record": {
@@ -607,9 +607,13 @@
     [
      23,
      0.1
+    ],
+    [
+     24,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-24"
+ "aggiornato": "2026-12-25"
 }

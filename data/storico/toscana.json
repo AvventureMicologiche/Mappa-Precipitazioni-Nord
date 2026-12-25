@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-23",
+ "fine": "2026-12-24",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -640,12 +640,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-23",
+   "al": "2026-12-24",
    "intero": false,
-   "giorni": 23,
+   "giorni": 24,
    "stimati": 0,
    "stazioni": 376,
-   "media": 108.3,
+   "media": 108.4,
    "giorniPioggia": 7,
    "giornoPiovoso": {
     "g": "2026-12-20",
@@ -670,7 +670,7 @@
     {
      "n": "Fornovolasco",
      "p": "LU",
-     "mm": 291.1
+     "mm": 291.3
     },
     {
      "n": "Campagrina",
@@ -680,29 +680,29 @@
    ],
    "province": {
     "Carrara-Massa": 173,
-    "Pisa": 88.3,
-    "Arezzo": 72.1,
-    "Siena": 63.4,
+    "Pisa": 88.4,
+    "Arezzo": 72.2,
+    "Siena": 63.5,
     "Firenze": 90.6,
     "Prato": 164.3,
     "Pistoia": 213.7,
     "Livorno": 64.7,
     "Grosseto": 53.5,
-    "Lucca": 165.9
+    "Lucca": 166.3
    },
    "zone": {
     "val-di-magra": 172.3,
     "lunigiana": 149,
-    "garfagnana": 183.7,
+    "garfagnana": 184.2,
     "stretti-di-giaredo": 186.9,
-    "mugello": 113.8,
-    "casentino": 100.5,
-    "calvana": 194.8,
-    "val-di-luce": 260.7,
+    "mugello": 113.9,
+    "casentino": 100.6,
+    "calvana": 194.9,
+    "val-di-luce": 261,
     "val-d-orcia": 96.5,
     "valdinievole": 214,
     "alpe-di-poti": 58,
-    "colline-metallifere": 83.3,
+    "colline-metallifere": 83.4,
     "alpi-apuane": 151.1,
     "valdarno": 78.7,
     "media-valle-del-serchio": 170.7,
@@ -813,9 +813,13 @@
     [
      23,
      0.1
+    ],
+    [
+     24,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-24"
+ "aggiornato": "2026-12-25"
 }
