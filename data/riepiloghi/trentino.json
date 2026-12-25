@@ -1,71 +1,71 @@
 {
  "regione": "trentino",
- "generato": "2026-12-24T04:15:47.154Z",
+ "generato": "2026-12-25T04:15:51.733Z",
  "periodi": {
   "1": {
-   "media": 0.4,
+   "media": 2,
    "giorni": 1,
-   "stazioni": 102,
-   "primo": "2026-12-23",
-   "ultimo": "2026-12-23",
+   "stazioni": 104,
+   "primo": "2026-12-24",
+   "ultimo": "2026-12-24",
    "top": [
     {
-     "n": "Castelfondo (Malga Castrin)",
-     "mm": 24.6
+     "n": "Val Genova (Malga Caret)",
+     "mm": 31.4
     },
     {
-     "n": "Val D'Ambiez",
-     "mm": 12
+     "n": "Zuclo (Malga Casinot)",
+     "mm": 14.8
     },
     {
-     "n": "Monte Ruioch (Rifugio Tonini)",
-     "mm": 3.4
+     "n": "Canazei (Ciampac)",
+     "mm": 14.6
+    },
+    {
+     "n": "Bresimo (Malga Bordolona)",
+     "mm": 14
     },
     {
      "n": "Pian Palù (Malga Giumella)",
-     "mm": 1.6
-    },
-    {
-     "n": "Rovereto (Malga Zugna)",
-     "mm": 1
+     "mm": 14
     }
    ]
   },
   "7": {
-   "media": 100.4,
+   "media": 101.7,
    "giorni": 7,
    "stazioni": 103,
-   "primo": "2026-12-17",
-   "ultimo": "2026-12-23",
+   "primo": "2026-12-18",
+   "ultimo": "2026-12-24",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
-     "mm": 199.8
+     "mm": 198.6
     },
     {
      "n": "Dro (Marocche)",
-     "mm": 187.4
+     "mm": 186.4
     },
     {
      "n": "Paganella (Malga Terlago)",
-     "mm": 180.2
+     "mm": 179.2
     },
     {
      "n": "Monte Bondone (Viote)",
-     "mm": 174.8
+     "mm": 174.2
     },
     {
      "n": "Tremalzo",
-     "mm": 170.2
+     "mm": 168.4
     }
    ]
   },
   "20": {
-   "media": 97.8,
+   "media": 99.8,
    "giorni": 20,
    "stazioni": 106,
-   "primo": "2026-12-04",
-   "ultimo": "2026-12-23",
+   "primo": "2026-12-05",
+   "ultimo": "2026-12-24",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
@@ -90,15 +90,15 @@
    ]
   },
   "30": {
-   "media": 126.9,
+   "media": 127.6,
    "giorni": 30,
-   "stazioni": 104,
-   "primo": "2026-11-24",
-   "ultimo": "2026-12-23",
+   "stazioni": 105,
+   "primo": "2026-11-25",
+   "ultimo": "2026-12-24",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
-     "mm": 252.4
+     "mm": 252.2
     },
     {
      "n": "Paganella (Malga Terlago)",
@@ -120,6 +120,7 @@
   }
  },
  "serie": [
+  2,
   0.4,
   0.7,
   14.5,
@@ -148,39 +149,38 @@
   0.4,
   1,
   20.3,
-  5.5,
-  0.1
+  5.5
  ],
- "serieDa": "2026-12-23",
+ "serieDa": "2026-12-24",
  "zone": [
   {
    "s": "valle-del-chiese",
    "n": "Valle del Chiese",
-   "ultimo": "2026-12-23",
-   "m1": 0.1,
-   "m7": 157.9,
+   "ultimo": "2026-12-24",
+   "m1": 0,
+   "m7": 153.8,
    "m30": 193.8,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "altopiano-del-tesino",
    "n": "Altopiano del Tesino",
-   "ultimo": "2026-12-23",
-   "m1": 0,
-   "m7": 106.1,
-   "m30": 130.9,
-   "p1": false,
+   "ultimo": "2026-12-24",
+   "m1": 0.6,
+   "m7": 106.2,
+   "m30": 131.5,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-terragnolo",
    "n": "Val Terragnolo",
-   "ultimo": "2026-12-23",
+   "ultimo": "2026-12-24",
    "m1": 0,
-   "m7": 98.1,
+   "m7": 97,
    "m30": 123.2,
    "p1": false,
    "p7": true,
@@ -189,20 +189,20 @@
   {
    "s": "val-di-non",
    "n": "Val di Non",
-   "ultimo": "2026-12-23",
-   "m1": 0,
-   "m7": 95.3,
-   "m30": 120.1,
-   "p1": false,
+   "ultimo": "2026-12-24",
+   "m1": 0.7,
+   "m7": 95.9,
+   "m30": 120.8,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "giudicarie",
    "n": "Giudicarie",
-   "ultimo": "2026-12-23",
+   "ultimo": "2026-12-24",
    "m1": 0,
-   "m7": 113.2,
+   "m7": 112.4,
    "m30": 145.5,
    "p1": false,
    "p7": true,
@@ -211,9 +211,9 @@
   {
    "s": "valle-dei-laghi",
    "n": "Valle dei Laghi",
-   "ultimo": "2026-12-23",
+   "ultimo": "2026-12-24",
    "m1": 0,
-   "m7": 150.6,
+   "m7": 149.9,
    "m30": 186.2,
    "p1": false,
    "p7": true,

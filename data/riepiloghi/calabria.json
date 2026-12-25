@@ -1,42 +1,42 @@
 {
  "regione": "calabria",
- "generato": "2026-12-24T04:15:47.155Z",
+ "generato": "2026-12-25T04:15:51.734Z",
  "periodi": {
   "1": {
-   "media": 6.2,
+   "media": 0.1,
    "giorni": 1,
-   "stazioni": 139,
-   "primo": "2026-12-23",
-   "ultimo": "2026-12-23",
+   "stazioni": 138,
+   "primo": "2026-12-24",
+   "ultimo": "2026-12-24",
    "top": [
     {
-     "n": "Punta Stilo",
-     "mm": 47.8
+     "n": "Monte Curcio-Camigl.",
+     "mm": 3
     },
     {
-     "n": "Salica",
-     "mm": 39.2
+     "n": "Cecita",
+     "mm": 2
     },
     {
-     "n": "S.Caterina dello Ionio",
-     "mm": 38.4
+     "n": "Nocelle-Arvo",
+     "mm": 1.6
     },
     {
-     "n": "Stignano",
-     "mm": 33.4
+     "n": "Pagliarelle",
+     "mm": 1.2
     },
     {
-     "n": "Acri",
-     "mm": 30.4
+     "n": "Gambarie",
+     "mm": 1
     }
    ]
   },
   "7": {
-   "media": 22.3,
+   "media": 22.5,
    "giorni": 7,
    "stazioni": 139,
-   "primo": "2026-12-17",
-   "ultimo": "2026-12-23",
+   "primo": "2026-12-18",
+   "ultimo": "2026-12-24",
    "top": [
     {
      "n": "Cetraro Superiore",
@@ -61,11 +61,11 @@
    ]
   },
   "20": {
-   "media": 40.7,
+   "media": 40.8,
    "giorni": 20,
    "stazioni": 139,
-   "primo": "2026-12-04",
-   "ultimo": "2026-12-23",
+   "primo": "2026-12-05",
+   "ultimo": "2026-12-24",
    "top": [
     {
      "n": "Montalto Uffugo",
@@ -85,24 +85,24 @@
     },
     {
      "n": "Rizziconi",
-     "mm": 90.2
+     "mm": 90.4
     }
    ]
   },
   "30": {
-   "media": 72,
+   "media": 71,
    "giorni": 30,
    "stazioni": 139,
-   "primo": "2026-11-24",
-   "ultimo": "2026-12-23",
+   "primo": "2026-11-25",
+   "ultimo": "2026-12-24",
    "top": [
     {
      "n": "Montalto Uffugo",
-     "mm": 185.6
+     "mm": 184
     },
     {
      "n": "Rizziconi",
-     "mm": 159.6
+     "mm": 159.8
     },
     {
      "n": "Palmi",
@@ -114,12 +114,13 @@
     },
     {
      "n": "Sinopoli",
-     "mm": 144.6
+     "mm": 145
     }
    ]
   }
  },
  "serie": [
+  0.1,
   6.2,
   6.4,
   9.6,
@@ -148,29 +149,28 @@
   8.8,
   3.8,
   14.4,
-  0.8,
-  1.1
+  0.8
  ],
- "serieDa": "2026-12-23",
+ "serieDa": "2026-12-24",
  "zone": [
   {
    "s": "serre-calabresi",
    "n": "Serre calabresi",
-   "ultimo": "2026-12-23",
-   "m1": 8.3,
+   "ultimo": "2026-12-24",
+   "m1": 0,
    "m7": 31.6,
-   "m30": 97.7,
-   "p1": true,
+   "m30": 92.8,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "sila-grande",
    "n": "Sila Grande",
-   "ultimo": "2026-12-23",
-   "m1": 4.7,
-   "m7": 19.3,
-   "m30": 54,
+   "ultimo": "2026-12-24",
+   "m1": 1.5,
+   "m7": 20.7,
+   "m30": 55.4,
    "p1": true,
    "p7": true,
    "p30": true
