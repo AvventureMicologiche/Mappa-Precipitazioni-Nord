@@ -204,6 +204,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - Lo storico rifatto: le mappe dei mesi, il calendario, la prova del titolo (4/12, 148): su main dopo la misura dell'11/12
 - La cartina delle pagine piogge tiene già il suo spazio (12/12, 155): niente salto all'apertura
 - La modalità evento non cambia più il titolo (21/12, 159): riquadro sì, titolo no
+- La modalità evento tolta del tutto (26/12, 162): pagine, foto e mail
 
 ### `CLAUDE-previsioni.md`: le previsioni meteo
 

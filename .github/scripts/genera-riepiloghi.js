@@ -335,100 +335,14 @@ function esclusiDallaMappa(r, fuori) {
    ⚠️ Dal 4/12/2026 (scheda 148 quinquies, sua scelta «la 2») la regola sta in lib-confine.js, comune allo storico, e
    toglie anche chi sta dentro UN'ALTRA regione a piu' di 300 m dal confine (Novegigola in Liguria, Lago Paduli in
    Emilia: con i soli 2 km restavano). I giorni vanno dal piu' nuovo: conta la posizione piu' recente. */
-const { CONFINI, dentro, fuoriConfine: fuoriConfineLib } = require('./lib-confine.js');
+const { fuoriConfine: fuoriConfineLib } = require('./lib-confine.js');
 const fuoriConfineConta = {};
 const fuoriConfine = (r, fuori) => fuoriConfineLib(r, giorni, fuori, fuoriConfineConta);
-/* ── LA MODALITA' EVENTO (13/11/2026, scheda 132, sua idea dopo i nubifragi della tempesta del 9-12/11) ──────────
-   Niente pagine nuove per i nubifragi: quando in una regione piove forte su piu' pluviometri, la sua pagina cambia da
-   sola per qualche giorno (titolo, scritta grande, riquadro in cima, tabella giorno per giorno, foto della mappa sui
-   giorni dell'evento) e poi torna normale. Qui si decide SE c'e' un evento e se ne scrivono i numeri nel riepilogo
-   (campo `evento`): la pagina li disegna con numeriRegione, il giro delle anteprime ne scatta la foto, avviso-evento.js
-   manda la mail. Una regola sola per tutti e tre.
-   - SOGLIA: almeno 8 pluviometri della regione oltre i 200 mm in 48 ore (la pioggia di un giorno piu' quella del giorno
-     prima, pluviometro per pluviometro). Sua scelta del 13/11 sulle soglie contate su tutto il 2026 con la regola della
-     pagina (solo i pluviometri dentro la regione o a meno di 2 km dal confine, `fuori`): «5 oltre 100 mm in un giorno»,
-     la prima, scattava 23 volte in un anno in tutta Italia («100 sono pochi, troppo pochi»); questa 7 volte, solo gli
-     eventi grossi: Lombardia 21/8, Liguria 21/8, 21/10 e 12/11, Friuli 21-22/10, Emilia 12/11, Toscana 11-12/11. Con 10
-     (la sua prima scelta) la Liguria si fermava a 9 il 12/11 e restava fuori dal nubifragio della Spezia: il primo conto
-     prendeva anche la Lunigiana. Sulle 48 ore e non su un giorno: La Spezia ha preso oltre 100 mm l'11 e di nuovo il 12.
-     Conti: proposte-132\attrezzi\soglie-48ore-confine.js nel banco.
-   - DURATA: dalla mattina dopo il primo giorno oltre soglia a TRE mattine dopo l'ultimo (`fino`, compreso): chi cerca
-     «quanta pioggia è caduta» lo fa nei due-tre giorni dopo. Un giorno nuovo oltre soglia la allunga.
-   - I GIORNI DELL'EVENTO: dal primo all'ultimo giorno consecutivo con almeno 5 pluviometri oltre i 30 mm attorno
-     all'ultimo giorno oltre soglia (la tempesta del 9-12/11: il 9 era gia' pioggia vera, anche se sotto i 100 mm).
-   - Solo pluviometri veri (soloVere: niente stime), con la pioggia in TUTTI i giorni dell'evento; classifica E media
-     solo con chi sta DENTRO il confine (sua scelta del 13/11: nella pagina Liguria in modalita' evento solo comuni liguri,
-     la Lunigiana fuori). La soglia invece conta i pluviometri della pagina (`fuori`: dentro o a meno di 2 km). */
-const EV = { sogliaMm: 200, sogliaN: 8, codaMm: 30, codaN: 5, dopo: 3, maxGiorni: 10, top: 10 };   // soglia sulle 48 ore
-const giorniFra = (a, b) => Math.round((Date.parse(a + 'T12:00:00Z') - Date.parse(b + 'T12:00:00Z')) / 864e5);
-function eventoRegione(r, da, fuori) {
-  if (da === null) return null;
-  const cache = {};
-  const del = i => {
-    const g = giorni[i]; if (!g) return null;
-    if (cache[g]) return cache[g];
-    const m = new Map();
-    for (const dir of r.dirs) {
-      const staz = soloVere(leggi(dir, g)); if (!staz) continue;
-      for (const s of staz) {
-        if (s.mm == null) continue; const id = dir + ':' + s.id; if (fuori.has(id)) continue;
-        m.set(id, { mm: s.mm, n: s.n, p: s.p, lat: s.lat, lon: s.lon, punta: Array.isArray(s.i) && s.i[1] != null ? s.i[1] : null });
-      }
-    }
-    return (cache[g] = m);
-  };
-  const oltre = (i, mm) => { const m = del(i); if (!m) return 0; let n = 0; for (const v of m.values()) if (v.mm >= mm) n++; return n; };
-  // i pluviometri oltre la soglia in 48 ore: il giorno i piu' quello prima (giorni[i + 1]), stesso pluviometro
-  const oltre48 = i => { const a = del(i), b = del(i + 1); if (!a || !b) return 0; let n = 0;
-    for (const [id, v] of a) { const w = b.get(id); if (w && v.mm + w.mm >= EV.sogliaMm) n++; } return n; };
-  // l'ultimo giorno oltre soglia, fra l'ultimo giorno completo e quelli che tengono ancora accesa la pagina oggi
-  let s0 = -1;
-  for (let i = da; i < giorni.length && giorniFra(oggi, giorni[i]) <= EV.dopo; i++) if (oltre48(i) >= EV.sogliaN) { s0 = i; break; }
-  if (s0 < 0) return null;
-  let iDal = s0, iAl = s0;   // giorni e' dal piu' recente: iDal e' l'indice piu' alto
-  while (iDal + 1 < giorni.length && iDal - iAl + 1 < EV.maxGiorni && oltre(iDal + 1, EV.codaMm) >= EV.codaN) iDal++;
-  while (iAl - 1 >= da && iDal - iAl + 1 < EV.maxGiorni && oltre(iAl - 1, EV.codaMm) >= EV.codaN) iAl--;
-  /* ⚠️ NIENTE GIORNO ASCIUTTO IN CODA (18/11/2026, check-139). La soglia guarda 48 ore, quindi il giorno DOPO un nubifragio
-     di un giorno solo la passa anche se e' asciutto (0 + 250 >= 200): diventava s0, entrava nell'evento senza il controllo
-     dei 5 pluviometri oltre 30 mm che vale per gli altri giorni («due giorni di maltempo» con una colonna di zeri) e la
-     pagina restava accesa un giorno in piu'. Ora in coda (i piu' recenti) restano solo i giorni bagnati come gli altri, e
-     `fino` parte dall'ultimo giorno rimasto che passa la soglia (s1). */
-  while (iAl < iDal && oltre(iAl, EV.codaMm) < EV.codaN) iAl++;
-  let s1 = iAl; while (s1 < iDal && oltre48(s1) < EV.sogliaN) s1++;
-  const gg = giorni.slice(iAl, iDal + 1).reverse();   // in ordine di calendario
-  const idx = gg.map(g => giorni.indexOf(g));
-  const soglia = idx.filter(i => oltre48(i) >= EV.sogliaN).map(i => giorni[i]);
-  // i pluviometri con la pioggia in tutti i giorni dell'evento
-  const tot = new Map();
-  idx.forEach((i, k) => { for (const [id, v] of del(i)) {
-    const t = tot.get(id) || { n: v.n, p: v.p, lat: v.lat, lon: v.lon, g: new Array(gg.length).fill(null), punta: null };
-    t.g[k] = v.mm; if (v.punta != null && (!t.punta || v.punta > t.punta.mm)) t.punta = { g: gg[k], mm: v.punta };
-    tot.set(id, t);
-  } });
-  const pieni = [...tot.entries()].filter(([, t]) => t.g.every(x => x != null)).map(([id, t]) => Object.assign(t, { id, tot: t.g.reduce((a, b) => a + b, 0) }));
-  if (!pieni.length) return null;
-  const anelli = CONFINI[r.k];
-  const casa = anelli && anelli.length ? pieni.filter(t => typeof t.lat === 'number' && dentro(anelli, t.lon, t.lat)) : pieni;
-  const prov = {}; for (const t of casa) if (t.p) prov[t.id] = t.p;
-  const et = etichette(prov), bello = require('./lib-nomi.js').bello;
-  // «Sarzana», non «Sarzana (Sarzana)»: la Liguria mette il comune in `p`, e a volte e' il nome stesso del pluviometro
-  const nome = t => { const nb = bello(t.n), n = et(t.id, nb); return n === nb || n === nb + ' (' + nb + ')' ? { n: nb } : { n, nb }; };
-  const top = casa.slice().sort((a, b) => Math.round(b.tot * 10) - Math.round(a.tot * 10) || pariMerito(a.n, b.n, a.id, b.id)).slice(0, EV.top)
-    .map(t => Object.assign(nome(t), { mm: Math.round(t.tot * 10) / 10, g: t.g.map(x => Math.round(x * 10) / 10) }));
-  let max24 = null, punta = null;
-  for (const t of casa) {
-    t.g.forEach((v, k) => { if (!max24 || v > max24.mm) max24 = Object.assign(nome(t), { g: gg[k], mm: Math.round(v * 10) / 10 }); });
-    if (t.punta && (!punta || t.punta.mm > punta.mm)) punta = Object.assign(nome(t), t.punta);
-  }
-  const fino = new Date(Date.parse(giorni[s1] + 'T12:00:00Z') + EV.dopo * 864e5).toISOString().slice(0, 10);
-  return {
-    dal: gg[0], al: gg[gg.length - 1], fino, soglia, giorni: gg,
-    // la media coi pluviometri DENTRO il confine, come la classifica (13/11/2026, suo: in Liguria «fissiamo» anche la
-    // media, che contava ancora la Lunigiana). Senza confine (estere) tutti.
-    stazioni: casa.length, media: Math.round(casa.reduce((a, t) => a + t.tot, 0) / Math.max(1, casa.length) * 10) / 10,
-    oltre100: idx.map(i => oltre(i, 100)), top, max24, ...(punta ? { punta } : {}),
-  };
-}
+/* ⚠️ LA MODALITA' EVENTO E' TOLTA (26/12/2026, scheda 162, suo «Sì, tutto»). Dal 13/11 qui eventoRegione cercava i
+   nubifragi (8 pluviometri oltre i 200 mm in 48 ore) e scriveva il campo `evento` nel riepilogo: la pagina regione ne
+   faceva il riquadro «Maltempo», genera-anteprime.js la foto, avviso-evento.js la mail. Misurata due volte (Liguria
+   9-12/11, Friuli 18-20/12): il traffico arriva MENTRE piove, a pagina normale; in evento le impressioni scendevano e
+   il CTR restava uguale. Tolta con tutti i suoi pezzi; il codice vecchio sta nella storia di git. */
 
 for (const r of REGIONI) {
   const fuori = fuoriConfine(r, esclusiDallaMappa(r, gemelleDaScartare(r.dirs, giorni)));
@@ -451,9 +365,6 @@ for (const r of REGIONI) {
   const serie = giorni.slice(da, da + GIORNI_SERIE).map(g => mediaGiorno(r, g, fuori));
   // serieDa (17/10/2026): la data di serie[0], scritta e non dedotta da periodi['1']
   perRegione[r.k] = { periodi, serie, serieDa: giorni[da] };
-  // la modalita' evento (13/11/2026, vedi eventoRegione): il campo c'e' solo quando la pagina deve cambiare
-  const ev = eventoRegione(r, da, fuori);
-  if (ev) { perRegione[r.k].evento = ev; console.log(`  EVENTO ${r.k}: ${ev.dal} -> ${ev.al}, fino al ${ev.fino}, media ${ev.media} mm su ${ev.stazioni}, primo ${ev.top[0] && ev.top[0].n} ${ev.top[0] && ev.top[0].mm}`); }
 }
 
 // ── LE ZONE: i riepiloghi delle pagine «dove ha piovuto» di zona (13/9/2026) ──
@@ -600,7 +511,7 @@ for (const r of REGIONI) {
   if (!x) continue;
   const dest = path.join(USCITA, r.k + '.json');
   const testo = JSON.stringify({ regione: r.k, generato: new Date().toISOString(),
-    periodi: x.periodi, serie: x.serie, serieDa: x.serieDa, zone: zonePer[r.k] || [], ...(x.evento ? { evento: x.evento } : {}) }, null, 1) + '\n';
+    periodi: x.periodi, serie: x.serie, serieDa: x.serieDa, zone: zonePer[r.k] || [] }, null, 1) + '\n';
   const prima = fs.existsSync(dest) ? fs.readFileSync(dest, 'utf8') : '';
   // Il campo `generato` cambia a ogni giro: se il resto e' identico non si
   // riscrive, cosi' un run in piu' non produce un commit di sole date.

@@ -349,33 +349,17 @@ function descrCotta(r, j, N) {
   return null;
 }
 
-/* ── LA MODALITA' EVENTO: la frase sotto la scritta grande (13/11/2026, scheda 132) ──
-   Quando il riepilogo ha il campo `evento` (genera-riepiloghi.js, soglia e durata stanno li') e oggi e' dentro la sua
-   durata, la pagina parla del nubifragio: questa frase, il riquadro «Maltempo, dal … al …» con la tabella giorno per
-   giorno, il radar subito sotto e la foto dei giorni dell'evento. Finito l'evento tutto torna come prima da solo.
-   ⚠️ TITOLO, DESCRIZIONE E SCRITTA GRANDE NON CAMBIANO PIU' (21/12/2026, scheda 159, suo «Sì, solo il titolo»). Dal 13/11
-   li cambiava anche loro (titoloEvento, descrEvento, h1Evento: nella storia di git). Misurato su Liguria 9-12/11 e Friuli
-   18-20/12: il traffico arriva MENTRE piove («quanto ha piovuto oggi»), con la pagina normale (Friuli 20/12: 13 persone,
-   16 clic, contro 1 al giorno); l'evento si accende la mattina dopo il giorno della soglia, a pioggia finita, e Google
-   rilegge la pagina dopo uno-tre giorni (Friuli: ultima lettura il 21/12 alle 0:37, prima del cambio). Il titolo evento
-   arrivava nei risultati a evento finito, e poteva restarci dopo il ritorno normale. Lui: «che senso ha… quando li
-   mostra è troppo tardi e l'evento è finito». Chi arriva trova lo stesso il riassunto nella pagina. */
-const numC = v => { const s = virgola(v); return s.endsWith(',0') ? s.slice(0, -2) : s; };   // «318», «388,2»
-const GIORNI_P = ['Un giorno', 'Due giorni', 'Tre giorni', 'Quattro giorni', 'Cinque giorni', 'Sei giorni', 'Sette giorni', 'Otto giorni', 'Nove giorni', 'Dieci giorni'];
-function sottoEvento(r, e, EV) {
-  const mx = e.max24, pu = e.punta, nn = x => x.nb || x.n;
-  const pezzi = [mx ? `${numC(mx.mm)} mm in 24 ore ${aDi(nn(mx))} ${ilData(mx.g)}` : null,
-    pu ? `${numC(pu.mm)} mm in un'ora ${aDi(nn(pu))} ${mx && mx.g === pu.g ? 'lo stesso giorno' : ilData(pu.g)}` : null].filter(Boolean);
-  return `<b>${GIORNI_P[e.giorni.length - 1] || e.giorni.length + ' giorni'} di maltempo</b>, ${EV.et}${pezzi.length ? ': ' + pezzi.join(', ') : ''}. ` +
-    `I millimetri misurati a terra da ${r.staz} pluviometri ${diEnte(r.agenzia)}.`;
-}
+/* ⚠️ LA MODALITA' EVENTO E' TOLTA (26/12/2026, scheda 162, suo «Sì, tutto»): niente piu' frase «Tre giorni di
+   maltempo», riquadro «Maltempo, dal … al …», tabella giorno per giorno, radar spostato in su e foto dei giorni
+   dell'evento. Il perche' sta in genera-riepiloghi.js, dove si cercavano i nubifragi; il codice vecchio nella storia
+   di git. */
 
 /* ── IL RIQUADRO DEL RADAR SULLE PAGINE REGIONE (13/11/2026, scheda 132, sua scelta sul mockup) ──
    Suo: «mettiamo il radar anche nelle regioni». Le citta' hanno il radar in cima e la pioggia caduta in una casella
    sotto; la regione aveva solo un tasto verso /<regione>/adesso/. Le due pagine restano DUE (prendono ricerche diverse:
    «pluviometro liguria» qui, «allerta meteo liguria» sulla pagina radar), qui va il loro specchio: «Sta piovendo adesso
    in <regione>?» con l'ultimo fotogramma del radar FERMO, il tasto alla diretta e i radar delle citta'. Sta dopo «Che
-   tempo farà»; in modalita' evento sale subito sotto il riquadro della pioggia caduta.
+   tempo farà».
    ⚠️ LEGGERO: niente Leaflet ne' radar finche' il riquadro non arriva vicino allo schermo (IntersectionObserver, come le
    pagine meteo); poi UNA richiesta all'elenco dei fotogrammi di LibreWXR e le tessere di un fotogramma solo (niente
    movimento: quello sta nella pagina radar). Fondo: la foto nostra (jsDelivr) fino allo zoom 10, nessuna tessera Esri.
@@ -398,16 +382,6 @@ a.rd-vai{display:block;text-align:center;background:linear-gradient(#ffd54a,#f5b
 .rd-box .nome-paese{white-space:nowrap;pointer-events:none}
 .rd-box .nome-paese span{position:absolute;left:0;top:0;transform:translate(-50%,-100%);margin-top:-5px;color:#fff;font-weight:600;font-size:12px;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.15;text-shadow:0 0 3px rgba(0,0,0,.85),0 1px 2px rgba(0,0,0,.6)}
 .rd-box .leaflet-control-attribution{font-size:10px}
-`;
-// la tabella dell'evento (out.evento di numeriRegione)
-const EVENTO_CSS = `
-.ev-tab{margin:22px 0}
-.ev-scorri{overflow-x:auto}
-.ev-tab table{width:100%;border-collapse:collapse;font-size:15px}
-.ev-tab th{text-align:left;border-bottom:2px solid var(--bordo);padding:6px 4px;font-size:14px}
-.ev-tab td{padding:6px 4px;border-bottom:1px solid #eef1f6}
-.ev-tab .n{text-align:right;white-space:nowrap}
-.ev-tab td.f{font-weight:700}
 `;
 // la foto nostra della mappa, letta da index.html come in genera-pagine-meteo-zona.js
 const FOTO_MAPPA = (() => {
@@ -695,8 +669,6 @@ function pagina(r, radice){
   const rip = radice && COTTE.includes(r.k) ? riepilogoFresco(radice, r.k) : null;
   if (radice) r = { ...r, staz: stazDi(r, radice) };   // il numero dei pluviometri dal riepilogo, vedi stazDi
   const N = rip ? numeriRegione(rip, oggiItalia(), r.k, SITO) : null;
-  // la modalita' evento (13/11/2026): N.ev c'e' solo se il riepilogo ha un evento ancora acceso oggi
-  const EV = N && N.ev ? N.ev : null, RIEV = EV ? rip.evento : null;
   // il valore cotto se c'e', se no quello del guscio
   const cotto = (fn, guscio) => N ? fn() : guscio;
   // ⚠️ TITOLO E DESCRIZIONE rifatti il 23/8/2026 sui dati di Search Console, e
@@ -727,7 +699,7 @@ function pagina(r, radice){
   // tutti e due «dove ha piovuto», tiene il nostro. Quindi nelle regioni col titolo «mappa» l'h1
   // comincia con «Pluviometria <regione>» come il titolo; Lazio, Umbria e Liguria (TITOLO_IERI)
   // restano «Dove ha piovuto in ...» e fanno da confronto. og:title non cambia.
-  const h1 = TITOLO_IERI.has(r.k) ? titolo : `Pluviometria ${nomeCorto}: dove ha piovuto`;   // anche in evento (21/12/2026)
+  const h1 = TITOLO_IERI.has(r.k) ? titolo : `Pluviometria ${nomeCorto}: dove ha piovuto`;
   // ⚠️ 13/9/2026: «PLUVIOMETRIA» IN TESTA. Search Console, 28 giorni: la gente
   // cerca «pluviometria toscana» (1.527 viste, nono posto, 0,6% di clic),
   // «pluviometria emilia romagna», «dati pluviometrici basilicata», e il
@@ -787,14 +759,14 @@ ${briciolaJson(BRICIOLA)}
 ${STILE_BASE}
 ${STILE_NUOVO}
 ${STILE_IERI}
-${RILIEVO}${QUIZ_REGIONI[r.k] ? QUIZ_CSS : ''}${IERI_GRANDE}${METEO_CSS}${STRISCIA_CSS}${STRISCIA_ATTESA_CSS}${valli ? MZ.MV_CSS : ''}${BRIC_CSS}${TESTATA_CSS}${EVENTO_CSS}${RADAR_CSS}</style>
+${RILIEVO}${QUIZ_REGIONI[r.k] ? QUIZ_CSS : ''}${IERI_GRANDE}${METEO_CSS}${STRISCIA_CSS}${STRISCIA_ATTESA_CSS}${valli ? MZ.MV_CSS : ''}${BRIC_CSS}${TESTATA_CSS}${RADAR_CSS}</style>
 </head>
 <body>
 ${testata({ sito: SITO, canale: CANALE, reg: r.k, ga: 'pagina-' + r.k, attiva: 'storico' })}
 <main>
 ${briciolaHtml(BRICIOLA)}
 <h1>${h1}</h1>
-<p class="sotto">${EV ? sottoEvento(r, RIEV, EV) : `<b>Pluviometria ${gen}</b>: i dati di ${r.staz} pluviometri ${diEnte(r.agenzia)}, ieri e nell'ultimo mese, ${r.geo}.`}</p>
+<p class="sotto"><b>Pluviometria ${gen}</b>: i dati di ${r.staz} pluviometri ${diEnte(r.agenzia)}, ieri e nell'ultimo mese, ${r.geo}.</p>
 
 <!-- ⚠️ 25/9/2026: LO SCHEMA «PRIMA I DATI», lo stesso delle pagine funghi del
      24/9 (deciso da lui guardando Santo Stefano d'Aveto): in cima la risposta
@@ -802,11 +774,10 @@ ${briciolaHtml(BRICIOLA)}
      le mappe. Le spiegazioni stanno in fondo, in piccolo. -->
 <div id="attesa"${N ? ' style="display:none"></div>' : '>Sto leggendo i pluviometri…</div>'}
 <div id="verdetto">${cotto(() => N.verdetto, '')}</div>
-<div id="evento">${EV ? N.evento : ''}</div>${EV ? radarHtml(r) : ''}
 <!-- 19/10/2026: al posto della striscia blu «Che tempo farà», il blocco meteo (lib-meteo-regione.js):
      la casella per il proprio paese, che apre la mappa delle previsioni, e le città principali. -->
 ${meteoHtml(r, null, null, null, valli)}
-${EV ? '' : radarHtml(r)}
+${radarHtml(r)}
 
 <h2 id="h-grafico">La pioggia degli ultimi 30 giorni</h2>
 <div id="grafico">${cotto(() => N.grafico, '')}</div>
@@ -973,16 +944,6 @@ ${radarHtml(r) ? CREDITI_RADAR : ''}  <a href="${SITO}/fonti">tutte le fonti e l
     var N=numeriRegione(j, iso(new Date()), K, SITO);
     Object.keys(N.tasti).forEach(function(id){ var el=document.getElementById(id); if(el) el.href=N.tasti[id]; });
     document.getElementById('verdetto').innerHTML=N.verdetto;
-    // la modalita' evento (13/11/2026): la tabella giorno per giorno, e la foto grande sui giorni dell'evento solo
-    // se lo scatto c'e' ed e' di quei giorni (il giro delle anteprime parte dopo la pagina: fino ad allora resta la
-    // foto dei 20 giorni con la sua scritta)
-    var evx=document.getElementById('evento'); if(evx) evx.innerHTML=N.evento||'';
-    if(N.ev){ fetch('${ANTEPRIME}/'+K+'-evento.json').then(function(r){ return r.ok?r.json():null; }).catch(function(){ return null; }).then(function(g){
-      if(!g||g.da!==N.ev.dal||g.a!==N.ev.al) return;
-      var im=document.getElementById('img-mappa'), br=document.getElementById('breve-img');
-      if(im){ im.src='${ANTEPRIME}/'+K+'-evento.jpg?v='+encodeURIComponent(String(g.generato||'').slice(0,13)); im.alt='La mappa delle piogge del maltempo, '+N.ev.et; }
-      if(br) br.textContent='La pioggia del maltempo '+${JSON.stringify(r.prep + ' ' + r.nome)}+', '+N.ev.et+', pluviometro per pluviometro.';
-    }); }
     document.getElementById('grafico').innerHTML=N.grafico;
     ['7','20','30'].forEach(function(k){
       var x=N.periodi[k];

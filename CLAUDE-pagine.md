@@ -1584,3 +1584,13 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
   evento finito.
 - **Dove.** `genera-pagine-regione.js`: tolte `titoloEvento`, `descrEvento` e `h1Evento`, resta `sottoEvento`. Il perché
   lungo sta nel commento ⚠️ sopra `sottoEvento`. Soglia, durata e mail non cambiano.
+
+## La modalità evento tolta del tutto (26/12/2026, scheda 162)
+
+- **Cosa cambia.** Niente più modalità evento: né frase «… di maltempo», né riquadro «Maltempo» con la tabella, né foto
+  dei giorni, né mail. Suo «Sì, tutto», dopo la misura finale del Friuli: in due eventi nessun traffico in più.
+- **Dove.** Tolti `eventoRegione` (`genera-riepiloghi.js`, il campo `evento` non si scrive più), il ramo `ev` di
+  `numeriRegione`, `sottoEvento` ed `EVENTO_CSS`, `scattaEvento`, `avviso-evento.js` e `data/eventi-avvisati.json`, i
+  passi «Avviso maltempo» e «Manda la mail del maltempo» di `pagine-regione.yml`, la copia `*-evento` di `anteprime.yml`.
+- ⚠️ **Resta, spento:** il ramo `data-ev-*` di `lib-striscia.js`, scritto in ~1.125 pagine. Toglierlo cambierebbe la
+  data di ~860 pagine che non cambiano: si toglie la prossima volta che si tocca quel file.
