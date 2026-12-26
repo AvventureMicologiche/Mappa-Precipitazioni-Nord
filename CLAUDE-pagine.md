@@ -1594,3 +1594,12 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
   passi «Avviso maltempo» e «Manda la mail del maltempo» di `pagine-regione.yml`, la copia `*-evento` di `anteprime.yml`.
 - ⚠️ **Resta, spento:** il ramo `data-ev-*` di `lib-striscia.js`, scritto in ~1.125 pagine. Toglierlo cambierebbe la
   data di ~860 pagine che non cambiano: si toglie la prossima volta che si tocca quel file.
+
+## Il sottotitolo della testata letto bene da Google (26/12/2026, scheda 163)
+
+- **Cosa cambia.** Sotto i link al sito Google mostrava «…Avventure Micologichedi Avventure Micologiche · Iscriviti…»:
+  le frasi del PC e del telefono erano attaccate. Ora «di Avventure Micologiche» è comune, la parte prima sta in `.t-pc`.
+  A vista uguale: 18 pagine su 7 schermi, telefono identico al byte, PC solo sfumature di due lettere.
+- **Dove.** `testata()` di `lib-testata.js` e lo stesso pezzo in 1.588 pagine. Le regole `.t-tel` del CSS restano, senza effetto.
+- ⚠️ Le 1.130 pagine con la data dall'impronta (funghi, mappa forestale, guida, fonti) prendono nella sitemap la data
+  del primo giro dopo il push, come dopo la testata del 28/10.

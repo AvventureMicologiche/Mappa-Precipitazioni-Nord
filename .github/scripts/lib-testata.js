@@ -84,6 +84,11 @@ const YT_ICONA ='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a
 // «node .github/scripts/barra-natale-pagine.js --togli».
 const BARRA_NATALE = '\n  <script src="/barra-natale.js" defer></script>';
 
+// ⚠️ IL SOTTOTITOLO (26/12/2026, scheda 163): «di Avventure Micologiche» e' COMUNE a PC e telefono, la parte prima sta
+// in .t-pc (nascosta al telefono). Fino al 26/12 erano due frasi intere attaccate (.t-pc e .t-tel) e Google, che legge
+// anche quella nascosta, mostrava «…Avventure Micologichedi Avventure Micologiche · Iscriviti…» sotto i link al sito.
+// Le regole .t-tel del CSS restano senza effetto. Le pagine hanno la testata scritta dentro: se cambia, lo stesso
+// pezzo va sostituito in tutte (1.588, guida e fonti comprese).
 // sito, canale; reg: la regione della pagina (le voci aprono la mappa li'), vuota = tutta Italia; ga: il prefisso degli
 // eventi della pagina; attiva: 'storico' | 'previsioni' | '' (la voce gialla)
 function testata({ sito, canale, reg, ga, attiva }) {
@@ -96,7 +101,7 @@ function testata({ sito, canale, reg, ga, attiva }) {
     + `<a href="${sito}/guida/">Guida</a>`
     + `<span class="t-dx"><a href="https://avventuremicologiche.it/#noi">Chi siamo</a><a href="https://avventuremicologiche.it/#piede">Contatti</a></span></div></nav>
   <div class="t-banda"><div class="t-in">
-    <a class="t-marchio" href="${sito}/"><span class="t-goccia">🌧️</span><span><b>Mappa Pluviometrica</b><small><span class="t-pc">Previsioni, radar e pioggia misurata<span class="t-it"> in tutta Italia</span> · un progetto di Avventure Micologiche</span><span class="t-tel">di Avventure Micologiche</span></small></span></a>
+    <a class="t-marchio" href="${sito}/"><span class="t-goccia">🌧️</span><span><b>Mappa Pluviometrica</b><small><span class="t-pc">Previsioni, radar e pioggia misurata<span class="t-it"> in tutta Italia</span> · un progetto </span>di Avventure Micologiche</small></span></a>
     <a class="t-ytp" href="${canale}${canale.includes('?') ? '' : '?sub_confirmation=1'}" target="_blank" rel="noopener" onclick="try{gtag('event','click_youtube',{pulsante:'${ga}'})}catch(e){}">${YT_ICONA}<span>Iscriviti</span></a>
   </div></div>${BARRA_NATALE}
 </header>
