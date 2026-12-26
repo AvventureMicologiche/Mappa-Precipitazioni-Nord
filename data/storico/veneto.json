@@ -2,7 +2,7 @@
  "regione": "veneto",
  "nome": "Veneto",
  "frontiera": "2026-05-05",
- "fine": "2026-12-24",
+ "fine": "2026-12-25",
  "zone": [
   {
    "slug": "val-d-astico",
@@ -635,12 +635,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-24",
+   "al": "2026-12-25",
    "intero": false,
-   "giorni": 24,
+   "giorni": 25,
    "stimati": 0,
    "stazioni": 164,
-   "media": 92.1,
+   "media": 92.2,
    "giorniPioggia": 5,
    "giornoPiovoso": {
     "g": "2026-12-20",
@@ -679,17 +679,17 @@
     "Verona": 75.8,
     "Vicenza": 126.9,
     "Padova": 55.7,
-    "Belluno": 115,
-    "Venezia": 67
+    "Belluno": 115.4,
+    "Venezia": 67.1
    },
    "zone": {
     "val-d-astico": 173.4,
     "val-gallina": 175.1,
-    "comelico": 70.9,
+    "comelico": 71.2,
     "val-canale": 210.3,
     "colli-asolani": 165.7,
     "valbelluna": 169.6,
-    "valle-del-boite": 92.2
+    "valle-del-boite": 92.4
    },
    "record": {
     "n": "Soffranco",
@@ -795,9 +795,13 @@
     [
      24,
      0.7
+    ],
+    [
+     25,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-25"
+ "aggiornato": "2026-12-26"
 }

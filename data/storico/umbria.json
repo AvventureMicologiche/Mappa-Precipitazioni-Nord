@@ -2,7 +2,7 @@
  "regione": "umbria",
  "nome": "Umbria",
  "frontiera": "2026-07-13",
- "fine": "2026-12-24",
+ "fine": "2026-12-25",
  "zone": [
   {
    "slug": "valtiberina",
@@ -423,12 +423,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-24",
+   "al": "2026-12-25",
    "intero": false,
-   "giorni": 24,
+   "giorni": 25,
    "stimati": 0,
    "stazioni": 73,
-   "media": 71.6,
+   "media": 71.9,
    "giorniPioggia": 5,
    "giornoPiovoso": {
     "g": "2026-12-19",
@@ -443,7 +443,7 @@
     {
      "n": "Bocca Serriola",
      "p": null,
-     "mm": 154.5
+     "mm": 165.4
     },
     {
      "n": "Avigliano Umbro",
@@ -463,8 +463,8 @@
    ],
    "province": null,
    "zone": {
-    "valtiberina": 94.3,
-    "valnerina": 57,
+    "valtiberina": 96.5,
+    "valnerina": 57.5,
     "monti-amerini": 84.2
    },
    "record": {
@@ -571,9 +571,13 @@
     [
      24,
      0.2
+    ],
+    [
+     25,
+     0.3
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-25"
+ "aggiornato": "2026-12-26"
 }

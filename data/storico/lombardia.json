@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-12-24",
+ "fine": "2026-12-25",
  "zone": [
   {
    "slug": "val-grigna",
@@ -1067,18 +1067,23 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-24",
+   "al": "2026-12-25",
    "intero": false,
-   "giorni": 24,
+   "giorni": 25,
    "stimati": 0,
    "stazioni": 251,
-   "media": 82,
-   "giorniPioggia": 6,
+   "media": 84,
+   "giorniPioggia": 7,
    "giornoPiovoso": {
     "g": "2026-12-20",
     "mm": 25.4
    },
    "top": [
+    {
+     "n": "Abbadia Lariana Torrioni di Rialba",
+     "p": "LC",
+     "mm": 213.5
+    },
     {
      "n": "Ardesio Valcanale",
      "p": "BG",
@@ -1088,11 +1093,6 @@
      "n": "Oltre il Colle Zambla",
      "p": "BG",
      "mm": 199.4
-    },
-    {
-     "n": "Abbadia Lariana Torrioni di Rialba",
-     "p": "LC",
-     "mm": 192.7
     },
     {
      "n": "Gargnano",
@@ -1106,18 +1106,18 @@
     }
    ],
    "province": {
-    "Sondrio": 46.6,
+    "Sondrio": 53.1,
     "Varese": 105.7,
-    "Lecco": 110.4,
-    "Lodi": 52.5,
-    "Brescia": 97.3,
-    "Bergamo": 105.1,
-    "Cremona": 57,
-    "Pavia": 53.2,
+    "Lecco": 112,
+    "Lodi": 52.6,
+    "Brescia": 98.1,
+    "Bergamo": 106.7,
+    "Cremona": 57.1,
+    "Pavia": 53.3,
     "Milano": 71.8,
     "Como": 112.4,
     "Monza": 90.4,
-    "Mantova": 50.8
+    "Mantova": 50.9
    },
    "zone": {
     "val-grigna": 101.1,
@@ -1127,12 +1127,12 @@
     "val-sedornia": 145.7,
     "val-cavargna": 118.5,
     "val-serina": 139,
-    "valmalenco": 71.5,
+    "valmalenco": 71.7,
     "valsassina": 119,
     "monte-san-giorgio": 132.3,
     "valle-dei-ratti": 65.2,
     "val-paisco": 130.1,
-    "valle-san-giacomo": 95.5,
+    "valle-san-giacomo": 95.8,
     "val-veddasca": 103.1
    },
    "record": {
@@ -1239,9 +1239,13 @@
     [
      24,
      1.2
+    ],
+    [
+     25,
+     1.9
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-25"
+ "aggiornato": "2026-12-26"
 }

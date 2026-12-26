@@ -2,7 +2,7 @@
  "regione": "calabria",
  "nome": "Calabria",
  "frontiera": "2026-07-19",
- "fine": "2026-12-24",
+ "fine": "2026-12-25",
  "zone": [
   {
    "slug": "serre-calabresi",
@@ -414,13 +414,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-24",
+   "al": "2026-12-25",
    "intero": false,
-   "giorni": 24,
+   "giorni": 25,
    "stimati": 0,
    "stazioni": 139,
-   "media": 42.3,
-   "giorniPioggia": 7,
+   "media": 44.9,
+   "giorniPioggia": 8,
    "giornoPiovoso": {
     "g": "2026-12-21",
     "mm": 9.6
@@ -429,7 +429,7 @@
     {
      "n": "Longobucco",
      "p": null,
-     "mm": 107.6
+     "mm": 115.2
     },
     {
      "n": "Montalto Uffugo",
@@ -437,25 +437,25 @@
      "mm": 105.8
     },
     {
-     "n": "Papasidero",
-     "p": null,
-     "mm": 93.4
-    },
-    {
      "n": "Canolo Nuovo",
      "p": null,
-     "mm": 93.2
+     "mm": 105.6
     },
     {
      "n": "Rizziconi",
      "p": null,
-     "mm": 90.4
+     "mm": 96
+    },
+    {
+     "n": "Papasidero",
+     "p": null,
+     "mm": 94.2
     }
    ],
    "province": null,
    "zone": {
-    "serre-calabresi": 66.8,
-    "sila-grande": 39.7
+    "serre-calabresi": 70.2,
+    "sila-grande": 41.3
    },
    "record": {
     "n": "Punta Stilo",
@@ -561,9 +561,13 @@
     [
      24,
      0.1
+    ],
+    [
+     25,
+     2.6
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-25"
+ "aggiornato": "2026-12-26"
 }

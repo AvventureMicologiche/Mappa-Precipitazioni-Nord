@@ -2,7 +2,7 @@
  "regione": "liguria",
  "nome": "Liguria",
  "frontiera": "2026-05-15",
- "fine": "2026-12-24",
+ "fine": "2026-12-25",
  "zone": [
   {
    "slug": "valle-dei-campassi",
@@ -634,9 +634,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-24",
+   "al": "2026-12-25",
    "intero": false,
-   "giorni": 24,
+   "giorni": 25,
    "stimati": 0,
    "stazioni": 172,
    "media": 138.6,
@@ -675,15 +675,15 @@
    "province": null,
    "zone": {
     "valle-dei-campassi": 116.4,
-    "val-bormida": 105.2,
-    "val-varenna": 210.8,
+    "val-bormida": 105.3,
+    "val-varenna": 210.9,
     "val-neva": 108.5,
     "terra-brigasca": 119.4,
     "riviera-di-levante": 130.6,
     "val-bisagno": 168.3,
     "val-cichero": 185.6,
     "val-di-vara": 222.7,
-    "val-d-aveto": 209.2,
+    "val-d-aveto": 209.3,
     "val-varatella": 133.6,
     "val-roia": 117.5
    },
@@ -791,9 +791,13 @@
     [
      24,
      0.1
+    ],
+    [
+     25,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-25"
+ "aggiornato": "2026-12-26"
 }
