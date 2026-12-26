@@ -252,6 +252,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - /previsioni/ con un testo e i link alle pagine meteo (30/11, 148)
 - La prova B tolta (10/12, 154): le 20 valli tornano gusci
 - Il gruppo E delle pagine meteo di zona (10/12, 154): le ultime 38 valli, sitemap sua
+- La pioggia caduta nel titolo di metà città «adesso» (26/12, 163): prova con confronto
 
 ### `CLAUDE-sorveglianza.md`: la sorveglianza automatica e i check
 

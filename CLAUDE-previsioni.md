@@ -1467,3 +1467,11 @@ due versioni nel banco (`mockup-vista-italia-zoom\`, scatti veri, PC e telefono)
   finti scritti nella prova (`?zona=` i 7 giorni dei paesi, `?lat=` le ore), tutto il resto di esterno bloccato. 38 su
   38 al telefono e al PC; al telefono da 4 a 10 etichette sulla cartina.
 - Misura: due settimane dopo l'uscita, gruppo per gruppo (vedi la nota qui sopra).
+
+## La pioggia caduta nel titolo di metà città «adesso» (26/12/2026, scheda 163)
+
+- **Cosa cambia.** In 56 città su 113 titolo e descrizione dicono anche la pioggia caduta: «Radar meteo Palermo: sta
+  piovendo adesso? E quanta ne è caduta», «…i millimetri caduti ieri, in 7 e in 30 giorni nei pluviometri più vicini».
+  Le altre 56 sono il confronto, Milano resta fuori. Idea della GA4 6, suo «Sì, su metà città». Misura ~27/1/2027.
+- **Dove.** `PROVA_PAROLE` e `inProva` in `genera-pagine-adesso.js`, usati da `titoloCitta` e `descrCitta`.
+- ⚠️ L'elenco è fisso e il generatore si ferma se un nome non c'è. Le due metà sono divise alla pari (numeri nel commento).

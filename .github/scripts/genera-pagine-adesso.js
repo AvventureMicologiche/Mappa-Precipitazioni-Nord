@@ -677,12 +677,40 @@ ${navAltre('regione')}
 `;
 }
 
+/* ⚠️ LA PROVA DELLE PAROLE: LA PIOGGIA CADUTA NEL TITOLO (26/12/2026, scheda 163, suo «Sì, su metà città»). Idea della
+   GA4 6: le «adesso» sono la vetrina più grande (Search Console 28/11-25/12: città 70.379 volte, CTR 0,4%, posizione 9,1),
+   ma si clicca dove c'è un dato solo nostro (storico 10,4%, pioggia caduta 2,7%) e poco sul radar, che hanno tutti.
+   Nelle 56 città qui sotto il titolo e la descrizione dicono anche la pioggia caduta misurata (la tabella dei
+   pluviometri c'è in tutte e 113); le altre 56 restano come sono e fanno da CONFRONTO. Milano (8.888 volte, un quarto da
+   sola) resta com'è e fuori dal conto. Metà divise alla pari: per regione (±1) e per volte a coppie (prova 30.630 volte,
+   CTR 0,42%, pos 9,1; confronto 30.861, 0,45%, 9,2; 17 e 17 a zero clic). «Radar meteo <città>» resta in testa: è
+   quella che clicca («radar meteo milano» 2,7%). Le 21 regioni no: la loro pagina non ha i numeri.
+   MISURA ~27/1/2027: 28 giorni dopo contro i 28 prima, prova contro confronto; poi lui sceglie se estendere o togliere.
+   Elenco FISSO (non si ricalcola): una città nuova non entra nella prova. */
+const PROVA_PAROLE = new Set([
+  'abruzzo/chieti', 'abruzzo/teramo', 'altoadige/bolzano', 'basilicata/matera', 'calabria/catanzaro',
+  'calabria/reggio-di-calabria', 'campania/avellino', 'campania/napoli', 'emilia/bologna', 'emilia/cesena',
+  'emilia/parma', 'emilia/reggio-nell-emilia', 'emilia/rimini', 'friuli/pordenone', 'friuli/trieste',
+  'lazio/frosinone', 'lazio/latina', 'lazio/viterbo', 'liguria/genova', 'liguria/imperia', 'lombardia/como',
+  'lombardia/lodi', 'lombardia/monza', 'lombardia/pavia', 'lombardia/varese', 'marche/fermo', 'marche/pesaro',
+  'marche/urbino', 'molise/isernia', 'piemonte/asti', 'piemonte/biella', 'piemonte/cuneo', 'piemonte/vercelli',
+  'puglia/andria', 'puglia/brindisi', 'puglia/foggia', 'puglia/lecce', 'sardegna/cagliari', 'sardegna/nuoro',
+  'sardegna/olbia', 'sardegna/tempio-pausania', 'sicilia/agrigento', 'sicilia/caltanissetta', 'sicilia/messina',
+  'sicilia/palermo', 'sicilia/trapani', 'toscana/arezzo', 'toscana/grosseto', 'toscana/pisa', 'toscana/pistoia',
+  'toscana/prato', 'umbria/perugia', 'veneto/belluno', 'veneto/padova', 'veneto/treviso', 'veneto/vicenza',
+]);
+const inProva = c => PROVA_PAROLE.has(c.reg + '/' + c.slug);
+
 /* ── LA PAGINA DI UNA CITTA' (4/11/2026, scheda 118 bis): vedi CITTA_ADESSO qui sopra ── */
 function titoloCitta(c) {
+  if (inProva(c)) return [`Radar meteo ${c.n}: sta piovendo adesso? E quanta ne è caduta`, `Radar meteo ${c.n}: sta piovendo? E quanta ne è caduta`,
+    `Radar meteo ${c.n}: piove? Quanta pioggia è caduta`, `Radar meteo ${c.n}: sta piovendo adesso?`].find(t => t.length <= 62);
   return [`Radar meteo ${c.n}: sta piovendo adesso? In diretta`, `Radar meteo ${c.n}: sta piovendo adesso?`, `Radar meteo ${c.n}: piove adesso?`].find(t => t.length <= 62);
 }
 function descrCitta(c) {
   const a = aCitta(c.n);
+  if (inProva(c)) return [`Sta piovendo ${a}? Il radar in diretta e i millimetri caduti ieri, in 7 e in 30 giorni nei pluviometri più vicini, misurati a terra.`,
+    `Sta piovendo ${a}? Il radar in diretta e i millimetri caduti ieri, in 7 e in 30 giorni nei pluviometri vicini.`].find(t => t.length <= 158);
   return [`Sta piovendo ${a}? Radar meteo in diretta su ${c.n} e dintorni: la pioggia di adesso, le ultime 2 ore, la previsione e i pluviometri vicini.`,
           `Sta piovendo ${a}? Radar meteo in diretta, la pioggia delle ultime 2 ore, la previsione e i pluviometri vicini.`,
           `Sta piovendo ${a}? Il radar meteo in diretta e i pluviometri vicini.`].find(t => t.length <= 158);
@@ -873,6 +901,9 @@ const TUTTE_CITTA = () => LISTA.flatMap(r => cittaAdesso(r.k).map(c => [r, c]));
 if (require.main === module) {
   const senza = LISTA.filter(r => !GEN2[r.k]).map(r => r.k);
   if (senza.length) { console.error('⚠️ manca il genitivo per: ' + senza.join(', ')); process.exit(1); }
+  // la prova delle parole (26/12/2026): un nome scritto male uscirebbe dalla prova senza che nessuno se ne accorga
+  const ids = new Set(TUTTE_CITTA().map(([r, c]) => r.k + '/' + c.slug)), fuori = [...PROVA_PAROLE].filter(x => !ids.has(x));
+  if (fuori.length) { console.error('⚠️ PROVA_PAROLE: città che non ci sono: ' + fuori.join(', ')); process.exit(1); }
   // SOLO=liguria: una pagina sola, per i campioni (sitemap non toccata, 28/10/2026). SOLO=citta (4/11/2026): solo le
   // pagine delle citta', coi numeri nuovi, e la sitemap: e' il giro del mattino (pagine-regione.yml). SOLO=citta:genova:
   // una citta' sola, sitemap non toccata
