@@ -455,14 +455,6 @@ header.tB.mk-aperto .t-marchio,header.tB.mk-aperto .t-ytp,header.tB.mk-aperto .m
 @media (max-width:389px){.tB .t-marchio{gap:8px}.tB .t-goccia{font-size:23px}.tB .t-marchio b{font-size:16px;white-space:nowrap}
   .tB .t-banda .t-in{gap:8px}.tB .t-ytp{padding:7px 9px}.tB .mk-lente ~ .t-ytp span{display:none}}
 
-.ev-tab{margin:22px 0}
-.ev-scorri{overflow-x:auto}
-.ev-tab table{width:100%;border-collapse:collapse;font-size:15px}
-.ev-tab th{text-align:left;border-bottom:2px solid var(--bordo);padding:6px 4px;font-size:14px}
-.ev-tab td{padding:6px 4px;border-bottom:1px solid #eef1f6}
-.ev-tab .n{text-align:right;white-space:nowrap}
-.ev-tab td.f{font-weight:700}
-
 .rd-box{border:1px solid var(--bordo);border-radius:14px;overflow:hidden;margin:22px 0;background:#fff}
 .rd-testa{background:#10294a;color:#fff;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .rd-testa b{font-size:16px;letter-spacing:.3px;text-transform:uppercase}
@@ -502,7 +494,6 @@ a.rd-vai{display:block;text-align:center;background:linear-gradient(#ffd54a,#f5b
      le mappe. Le spiegazioni stanno in fondo, in piccolo. -->
 <div id="attesa" style="display:none"></div>
 <div id="verdetto"><div class="verdetto"><div class="si">Ieri, 25 dicembre</div><div class="gr"><small style="margin:0 .3em 0 0">meno di</small>0,1 mm<small>di media</small></div><div class="top">Dove ha piovuto di più: <b>Monte Romecchio (LU)</b> 1,4 mm, <b>Passo Radici (LU)</b> 1,2 mm.</div><div class="dett">Media di 375 pluviometri.</div><div class="capo-btns"><a class="ieri-btn" href="https://precipitazioni.avventuremicologiche.it/?r=toscana&amp;da=2026-12-25&amp;a=2026-12-25&amp;s=p" onclick="try{gtag('event','apri_mappa',{da:'pagina-toscana-ieri-box'})}catch(e){}"><b>Apri la mappa di ieri</b><i>→</i><small>la pioggia in tutte le località</small></a></div><div class="mk-porte"><a href="https://precipitazioni.avventuremicologiche.it/previsioni/?r=toscana" onclick="try{gtag('event','apri_mappa',{da:'pagina-toscana-porta-previsioni'})}catch(e){}"><span>☀️</span>Previsioni</a><a href="https://precipitazioni.avventuremicologiche.it/toscana/adesso/" onclick="try{gtag('event','apri_mappa',{da:'pagina-toscana-porta-radar'})}catch(e){}"><span>📡</span>Radar piogge</a><a href="https://precipitazioni.avventuremicologiche.it/?r=toscana&amp;boschi=1" onclick="try{gtag('event','apri_mappa',{da:'pagina-toscana-porta-boschi'})}catch(e){}"><span>🌲</span>Mappa boschi</a><a href="https://precipitazioni.avventuremicologiche.it/?r=toscana&amp;boschi=1&amp;sat=1" onclick="try{gtag('event','apri_mappa',{da:'pagina-toscana-porta-satellite'})}catch(e){}"><span>🛰️</span>Boschi + satellite</a></div></div></div>
-<div id="evento"></div>
 <!-- 19/10/2026: al posto della striscia blu «Che tempo farà», il blocco meteo (lib-meteo-regione.js):
      la casella per il proprio paese, che apre la mappa delle previsioni, e le città principali. -->
 <section class="mk-meteo" id="meteo">
@@ -746,17 +737,6 @@ temperatura, vento e umidità.</p>
   if (st) avviso = '<div class="avviso-stime">⚠️ ' + (st.dal === st.al ? (gst === 1 || gst === 8 || gst === 11 ? 'L’' : 'Il ') + lungo(st.al) + ' i pluviometri non hanno trasmesso: quel giorno è una stima del modello, non una misura.'
     : dalAl(st.dal, st.al) + ' i pluviometri non hanno trasmesso: quei giorni sono stime del modello, non misure.') + '</div>';
 
-  /* ── LA MODALITA' EVENTO (13/11/2026, scheda 132): se il riepilogo dice che c'e' un nubifragio in corso o appena
-     finito (campo `evento`, lo scrive genera-riepiloghi.js con la sua soglia), il riquadro in cima parla dei giorni
-     dell'evento invece che di ieri, sotto arriva la tabella giorno per giorno (out.evento) e la foto grande della mappa
-     porta a quei giorni. Fino a `fino` compreso, poi la pagina torna com'era da sola. ── */
-  var ev = j.evento && j.evento.fino && oggi <= j.evento.fino && j.evento.top && j.evento.top.length && j.evento.giorni && j.evento.giorni.length ? j.evento : null;
-  function ilGiorno(s) { var g = +String(s).split('-')[2]; return (g === 1 || g === 8 || g === 11 ? 'l’' : 'il ') + lungo(s); }
-  function evPeriodo(e) { return e.dal === e.al ? ilGiorno(e.al) : dalAl(e.dal, e.al).replace(/^D/, 'd'); }
-  function numC(n) { var s = num(n); return s.slice(-2) === ',0' ? s.slice(0, -2) : s; }   // «318», «388,2»
-  function evForte(e) { var k = 0; for (var i = 1; i < e.oltre100.length; i++) if (e.oltre100[i] >= e.oltre100[k]) k = i; return { g: e.giorni[k], n: e.oltre100[k] }; }
-  if (ev) out.ev = { dal: ev.dal, al: ev.al, fino: ev.fino, et: evPeriodo(ev), giorni: ev.giorni.length };
-
   // ── IERI, in cima: la risposta alla domanda del titolo ──
   var d = p['1'];
   if (!d || !d.giorni) out.verdetto = avviso;
@@ -770,18 +750,7 @@ temperatura, vento e umidità.</p>
       + '<div class="top">' + dett + '</div>'
       + '<div class="dett">' + (d.stazioni === 1 ? 'Un pluviometro solo.' : 'Media di ' + d.stazioni + ' pluviometri.') + '</div>'
       + (t === 'Ieri' ? '' : '<div class="dett">I dati di ieri non sono ancora arrivati da tutte le reti: questa è l’ultima giornata intera.</div>');
-    var attrEv = '';
-    if (ev) {
-      // in modalita' evento: i giorni dell'evento, la media, i tre piu' bagnati e il giorno piu' forte. Il bottone
-      // «Apri la mappa di ieri» resta (lib-striscia.js ne fa la cartina dell'evento, coi data-ev qui sotto)
-      var fo = evForte(ev);
-      testa = '<div class="si">Maltempo, ' + evPeriodo(ev) + '</div>'
-        + '<div class="gr">' + mm(ev.media) + ' mm<small>' + (ev.giorni.length > 1 ? 'di media in ' + ev.giorni.length + ' giorni' : 'di media') + '</small></div>'
-        + '<div class="top">Dove ha piovuto di più: ' + ev.top.slice(0, 3).map(function (s) { return '<b>' + esc(s.n) + '</b> ' + numC(s.mm) + ' mm'; }).join(', ') + '.</div>'
-        + '<div class="dett">Media di ' + ev.stazioni + ' pluviometri.' + (fo.n > 0 ? ' Il giorno più forte è stato ' + ilGiorno(fo.g) + ': ' + fo.n + (fo.n === 1 ? ' pluviometro oltre' : ' pluviometri oltre') + ' i 100 mm in 24 ore.' : '') + '</div>';
-      attrEv = ' data-ev-da="' + ev.dal + '" data-ev-a="' + ev.al + '" data-ev-et="' + esc(evPeriodo(ev)) + '"';
-    }
-    out.verdetto = avviso + '<div class="verdetto"' + attrEv + '>' + testa
+    out.verdetto = avviso + '<div class="verdetto">' + testa
       // 11/10/2026, sua scelta B fra quattro: bottone pieno a tutta larghezza,
       // titolo e sottotitolo su due righe volute (la frase lunga andava a capo
       // e non sembrava piu' un bottone). Forma dei banner della home.
@@ -856,23 +825,6 @@ temperatura, vento e umidità.</p>
     out.zone[z.s] = { val: z.m7, html: zmm(z.m7, z.p7) + ' mm' + (z.m1 != null ? '<small>' + giornoZ + ' ' + (Math.round(z.m1 * 10) === 0 && z.p1 ? 'meno di 0,1' : mm(z.m1)) + '</small>' : '') };
   });
 
-  // ── La tabella dell'evento, giorno per giorno (13/11/2026, scheda 132), e la foto grande sui suoi giorni ──
-  out.evento = '';
-  if (ev) {
-    out.tasti['lnk-img'] = link(ev.dal, ev.al);
-    var fe = evForte(ev), testaG = ev.giorni.map(function (g, i) {
-      var q = String(g).split('-'), prima = i ? String(ev.giorni[i - 1]).split('-') : q;
-      return '<th class="n">' + (+q[2]) + (i && q[1] !== prima[1] ? '/' + (+q[1]) : '') + '</th>'; }).join('');
-    out.evento = '<section class="ev-tab"><h2>Quanta pioggia è caduta col maltempo, giorno per giorno</h2>'
-      + '<div class="ev-scorri"><table><thead><tr><th>Pluviometro</th>' + testaG + '<th class="n">totale</th></tr></thead><tbody>'
-      + ev.top.map(function (s) { return '<tr><td>' + esc(s.n) + '</td>' + s.g.map(function (v) { return '<td class="n">' + mm(v) + '</td>'; }).join('')
-        + '<td class="n f">' + numC(s.mm) + '</td></tr>'; }).join('')
-      + '</tbody></table></div><p class="nota">Millimetri giorno per giorno, ' + evPeriodo(ev) + '.'
-      + (fe.n > 0 ? ' ' + (ilGiorno(fe.g).charAt(0).toUpperCase() + ilGiorno(fe.g).slice(1)) + ' ' + fe.n + (fe.n === 1 ? ' pluviometro ha passato' : ' pluviometri hanno passato') + ' i 100 mm in 24 ore' : '')
-      + (ev.punta ? (fe.n > 0 ? '; la' : ' La') + ' pioggia più forte in un’ora è stata ' + numC(ev.punta.mm) + ' mm ' + (/^[aA]/.test(ev.punta.nb || ev.punta.n) ? 'ad ' : 'a ') + esc(ev.punta.nb || ev.punta.n) + ', ' + ilGiorno(ev.punta.g) : '')
-      + (fe.n > 0 || ev.punta ? '.' : '') + '</p></section>';
-  }
-
   return out;
 }
 
@@ -881,16 +833,6 @@ temperatura, vento e umidità.</p>
     var N=numeriRegione(j, iso(new Date()), K, SITO);
     Object.keys(N.tasti).forEach(function(id){ var el=document.getElementById(id); if(el) el.href=N.tasti[id]; });
     document.getElementById('verdetto').innerHTML=N.verdetto;
-    // la modalita' evento (13/11/2026): la tabella giorno per giorno, e la foto grande sui giorni dell'evento solo
-    // se lo scatto c'e' ed e' di quei giorni (il giro delle anteprime parte dopo la pagina: fino ad allora resta la
-    // foto dei 20 giorni con la sua scritta)
-    var evx=document.getElementById('evento'); if(evx) evx.innerHTML=N.evento||'';
-    if(N.ev){ fetch('https://raw.githubusercontent.com/AvventureMicologiche/Mappa-Precipitazioni-Nord/anteprime/'+K+'-evento.json').then(function(r){ return r.ok?r.json():null; }).catch(function(){ return null; }).then(function(g){
-      if(!g||g.da!==N.ev.dal||g.a!==N.ev.al) return;
-      var im=document.getElementById('img-mappa'), br=document.getElementById('breve-img');
-      if(im){ im.src='https://raw.githubusercontent.com/AvventureMicologiche/Mappa-Precipitazioni-Nord/anteprime/'+K+'-evento.jpg?v='+encodeURIComponent(String(g.generato||'').slice(0,13)); im.alt='La mappa delle piogge del maltempo, '+N.ev.et; }
-      if(br) br.textContent='La pioggia del maltempo '+"in Toscana"+', '+N.ev.et+', pluviometro per pluviometro.';
-    }); }
     document.getElementById('grafico').innerHTML=N.grafico;
     ['7','20','30'].forEach(function(k){
       var x=N.periodi[k];
