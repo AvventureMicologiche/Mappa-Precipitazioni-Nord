@@ -1,50 +1,54 @@
 {
  "regione": "calabria",
- "generato": "2026-12-25T04:15:51.734Z",
+ "generato": "2026-12-26T04:16:06.529Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 2.6,
    "giorni": 1,
    "stazioni": 138,
-   "primo": "2026-12-24",
-   "ultimo": "2026-12-24",
+   "primo": "2026-12-25",
+   "ultimo": "2026-12-25",
    "top": [
     {
-     "n": "Monte Curcio-Camigl.",
-     "mm": 3
-    },
-    {
-     "n": "Cecita",
-     "mm": 2
-    },
-    {
-     "n": "Nocelle-Arvo",
-     "mm": 1.6
-    },
-    {
-     "n": "Pagliarelle",
-     "mm": 1.2
+     "n": "Platì",
+     "mm": 28
     },
     {
      "n": "Gambarie",
-     "mm": 1
+     "mm": 23.6
+    },
+    {
+     "n": "Cardeto",
+     "mm": 17.8
+    },
+    {
+     "n": "Roccaforte del Greco",
+     "mm": 16.4
+    },
+    {
+     "n": "Molochio",
+     "mm": 13.6
     }
    ]
   },
   "7": {
-   "media": 22.5,
+   "media": 25,
    "giorni": 7,
    "stazioni": 139,
-   "primo": "2026-12-18",
-   "ultimo": "2026-12-24",
+   "primo": "2026-12-19",
+   "ultimo": "2026-12-25",
    "top": [
+    {
+     "n": "Acri",
+     "mm": 58.2
+    },
+    {
+     "n": "Canolo Nuovo",
+     "mm": 55.2
+    },
     {
      "n": "Cetraro Superiore",
      "mm": 54
-    },
-    {
-     "n": "Acri",
-     "mm": 53
     },
     {
      "n": "Montalto Uffugo",
@@ -52,49 +56,45 @@
     },
     {
      "n": "Papasidero",
-     "mm": 49.6
-    },
-    {
-     "n": "Cenadi - Serralta",
-     "mm": 48
+     "mm": 50.4
     }
    ]
   },
   "20": {
-   "media": 40.8,
+   "media": 43.3,
    "giorni": 20,
    "stazioni": 139,
-   "primo": "2026-12-05",
-   "ultimo": "2026-12-24",
+   "primo": "2026-12-06",
+   "ultimo": "2026-12-25",
    "top": [
     {
      "n": "Montalto Uffugo",
      "mm": 105.8
     },
     {
-     "n": "Papasidero",
-     "mm": 93.4
-    },
-    {
      "n": "Canolo Nuovo",
-     "mm": 93
-    },
-    {
-     "n": "Cenadi - Serralta",
-     "mm": 90.4
+     "mm": 105.4
     },
     {
      "n": "Rizziconi",
-     "mm": 90.4
+     "mm": 96
+    },
+    {
+     "n": "Papasidero",
+     "mm": 94.2
+    },
+    {
+     "n": "Cenadi - Serralta",
+     "mm": 90.8
     }
    ]
   },
   "30": {
-   "media": 71,
+   "media": 72.8,
    "giorni": 30,
    "stazioni": 139,
-   "primo": "2026-11-25",
-   "ultimo": "2026-12-24",
+   "primo": "2026-11-26",
+   "ultimo": "2026-12-25",
    "top": [
     {
      "n": "Montalto Uffugo",
@@ -102,24 +102,25 @@
     },
     {
      "n": "Rizziconi",
-     "mm": 159.8
+     "mm": 165.2
     },
     {
      "n": "Palmi",
-     "mm": 154.2
-    },
-    {
-     "n": "Mormanno",
-     "mm": 147.8
+     "mm": 157.2
     },
     {
      "n": "Sinopoli",
-     "mm": 145
+     "mm": 153.6
+    },
+    {
+     "n": "Mormanno",
+     "mm": 149.8
     }
    ]
   }
  },
  "serie": [
+  2.6,
   0.1,
   6.2,
   6.4,
@@ -148,29 +149,28 @@
   0.7,
   8.8,
   3.8,
-  14.4,
-  0.8
+  14.4
  ],
- "serieDa": "2026-12-24",
+ "serieDa": "2026-12-25",
  "zone": [
   {
    "s": "serre-calabresi",
    "n": "Serre calabresi",
-   "ultimo": "2026-12-24",
-   "m1": 0,
-   "m7": 31.6,
-   "m30": 92.8,
-   "p1": false,
+   "ultimo": "2026-12-25",
+   "m1": 3.4,
+   "m7": 34.9,
+   "m30": 95.1,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "sila-grande",
    "n": "Sila Grande",
-   "ultimo": "2026-12-24",
+   "ultimo": "2026-12-25",
    "m1": 1.5,
-   "m7": 20.7,
-   "m30": 55.4,
+   "m7": 22.3,
+   "m30": 56.9,
    "p1": true,
    "p7": true,
    "p30": true

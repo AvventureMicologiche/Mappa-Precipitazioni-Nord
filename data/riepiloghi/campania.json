@@ -1,87 +1,87 @@
 {
  "regione": "campania",
- "generato": "2026-12-25T04:15:51.734Z",
+ "generato": "2026-12-26T04:16:06.528Z",
  "periodi": {
   "1": {
-   "media": 0,
+   "media": 1.3,
    "giorni": 1,
-   "stazioni": 174,
-   "primo": "2026-12-24",
-   "ultimo": "2026-12-24",
+   "stazioni": 176,
+   "primo": "2026-12-25",
+   "ultimo": "2026-12-25",
    "top": [
     {
-     "n": "Bagnoli Irpino",
-     "mm": 1.4
+     "n": "Ofanto a Monticchio",
+     "mm": 14.6
     },
     {
-     "n": "Bisaccia",
-     "mm": 1.2
+     "n": "Diga Osento",
+     "mm": 11.6
     },
     {
-     "n": "S.Bartolomeo METEO",
-     "mm": 1
+     "n": "Colle Sannita",
+     "mm": 8.8
     },
     {
-     "n": "Andretta",
-     "mm": 0.6
+     "n": "Sala Consilina",
+     "mm": 8.4
     },
     {
-     "n": "S.Angelo dei Lombardi",
-     "mm": 0.6
+     "n": "Cusano Mutri",
+     "mm": 7
     }
    ]
   },
   "7": {
-   "media": 60.9,
+   "media": 58.4,
    "giorni": 7,
-   "stazioni": 172,
-   "primo": "2026-12-18",
-   "ultimo": "2026-12-24",
+   "stazioni": 174,
+   "primo": "2026-12-19",
+   "ultimo": "2026-12-25",
    "top": [
     {
-     "n": "Letino",
-     "mm": 146
-    },
-    {
      "n": "Tramonti",
-     "mm": 143.5
+     "mm": 127.3
     },
     {
      "n": "Agerola METEO",
-     "mm": 121
+     "mm": 119.2
     },
     {
      "n": "Scala-S.Caterina",
-     "mm": 117.7
+     "mm": 116.1
     },
     {
-     "n": "Ravello-Sambuco",
-     "mm": 115.2
+     "n": "San Martino Valle Caudina",
+     "mm": 111.2
+    },
+    {
+     "n": "Cava Casa Riceri",
+     "mm": 110.2
     }
    ]
   },
   "20": {
-   "media": 81.9,
+   "media": 83.2,
    "giorni": 20,
    "stazioni": 176,
-   "primo": "2026-12-05",
-   "ultimo": "2026-12-24",
+   "primo": "2026-12-06",
+   "ultimo": "2026-12-25",
    "top": [
     {
      "n": "San Martino Valle Caudina",
-     "mm": 166.9
+     "mm": 170.3
     },
     {
      "n": "Agerola METEO",
      "mm": 166.7
     },
     {
-     "n": "Tramonti",
-     "mm": 165.5
+     "n": "Liberi",
+     "mm": 165.7
     },
     {
-     "n": "Liberi",
-     "mm": 165.1
+     "n": "Tramonti",
+     "mm": 165.5
     },
     {
      "n": "Letino",
@@ -90,36 +90,37 @@
    ]
   },
   "30": {
-   "media": 157.7,
+   "media": 123.7,
    "giorni": 30,
    "stazioni": 176,
-   "primo": "2026-11-25",
-   "ultimo": "2026-12-24",
+   "primo": "2026-11-26",
+   "ultimo": "2026-12-25",
    "top": [
     {
+     "n": "Corleto Monforte-Savuco Serra Nu",
+     "mm": 262.4
+    },
+    {
+     "n": "Casaletto Spartano-Melette Sorge",
+     "mm": 223.1
+    },
+    {
+     "n": "Mercogliano",
+     "mm": 218.2
+    },
+    {
      "n": "Tramonti",
-     "mm": 319
+     "mm": 217.8
     },
     {
      "n": "Cusano Mutri",
-     "mm": 309.7
-    },
-    {
-     "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 289.7
-    },
-    {
-     "n": "Scala-S.Caterina",
-     "mm": 287.5
-    },
-    {
-     "n": "Ponte Camerelle",
-     "mm": 286.8
+     "mm": 213.5
     }
    ]
   }
  },
  "serie": [
+  1.3,
   0,
   0.1,
   9,
@@ -148,18 +149,17 @@
   0.4,
   0.4,
   5.9,
-  33.5,
-  35.9
+  33.5
  ],
- "serieDa": "2026-12-24",
+ "serieDa": "2026-12-25",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-24",
+   "ultimo": "2026-12-25",
    "m1": 0,
-   "m7": 88.4,
-   "m30": 227.8,
+   "m7": 82.4,
+   "m30": 159.6,
    "p1": false,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-24",
-   "m1": 0,
-   "m7": 66.5,
-   "m30": 167.8,
+   "ultimo": "2026-12-25",
+   "m1": 0.3,
+   "m7": 66.8,
+   "m30": 160.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,22 +178,22 @@
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-24",
-   "m1": 0,
-   "m7": 93.7,
-   "m30": 207.1,
-   "p1": false,
+   "ultimo": "2026-12-25",
+   "m1": 2.7,
+   "m7": 91.6,
+   "m30": 185.6,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-24",
-   "m1": 0,
-   "m7": 70.8,
-   "m30": 231.1,
-   "p1": false,
+   "ultimo": "2026-12-25",
+   "m1": 3.7,
+   "m7": 69.4,
+   "m30": 198.1,
+   "p1": true,
    "p7": true,
    "p30": true
   }

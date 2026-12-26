@@ -1,71 +1,71 @@
 {
  "regione": "trentino",
- "generato": "2026-12-25T04:15:51.733Z",
+ "generato": "2026-12-26T04:16:06.528Z",
  "periodi": {
   "1": {
-   "media": 2,
+   "media": 1.1,
    "giorni": 1,
    "stazioni": 104,
-   "primo": "2026-12-24",
-   "ultimo": "2026-12-24",
+   "primo": "2026-12-25",
+   "ultimo": "2026-12-25",
    "top": [
     {
      "n": "Val Genova (Malga Caret)",
-     "mm": 31.4
+     "mm": 23
     },
     {
      "n": "Zuclo (Malga Casinot)",
-     "mm": 14.8
+     "mm": 18.2
     },
     {
-     "n": "Canazei (Ciampac)",
-     "mm": 14.6
+     "n": "Campitello (Malga Do Col D'Aura)",
+     "mm": 18
+    },
+    {
+     "n": "Rovereto (Malga Zugna)",
+     "mm": 15.8
     },
     {
      "n": "Bresimo (Malga Bordolona)",
-     "mm": 14
-    },
-    {
-     "n": "Pian Palù (Malga Giumella)",
-     "mm": 14
+     "mm": 10.8
     }
    ]
   },
   "7": {
-   "media": 101.7,
+   "media": 81.3,
    "giorni": 7,
    "stazioni": 103,
-   "primo": "2026-12-18",
-   "ultimo": "2026-12-24",
+   "primo": "2026-12-19",
+   "ultimo": "2026-12-25",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
-     "mm": 198.6
-    },
-    {
-     "n": "Dro (Marocche)",
-     "mm": 186.4
-    },
-    {
-     "n": "Paganella (Malga Terlago)",
-     "mm": 179.2
+     "mm": 170.6
     },
     {
      "n": "Monte Bondone (Viote)",
-     "mm": 174.2
+     "mm": 154.2
+    },
+    {
+     "n": "Dro (Marocche)",
+     "mm": 148.8
+    },
+    {
+     "n": "Paganella (Malga Terlago)",
+     "mm": 142.4
     },
     {
      "n": "Tremalzo",
-     "mm": 168.4
+     "mm": 134.8
     }
    ]
   },
   "20": {
-   "media": 99.8,
+   "media": 100.9,
    "giorni": 20,
    "stazioni": 106,
-   "primo": "2026-12-05",
-   "ultimo": "2026-12-24",
+   "primo": "2026-12-06",
+   "ultimo": "2026-12-25",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
@@ -90,36 +90,37 @@
    ]
   },
   "30": {
-   "media": 127.6,
+   "media": 123.4,
    "giorni": 30,
    "stazioni": 105,
-   "primo": "2026-11-25",
-   "ultimo": "2026-12-24",
+   "primo": "2026-11-26",
+   "ultimo": "2026-12-25",
    "top": [
     {
      "n": "Passo Pian Delle Fugazze",
-     "mm": 252.2
+     "mm": 236
     },
     {
      "n": "Paganella (Malga Terlago)",
-     "mm": 234.2
+     "mm": 221.2
     },
     {
      "n": "Monte Bondone (Viote)",
-     "mm": 209.2
+     "mm": 200.6
     },
     {
      "n": "Tremalzo",
-     "mm": 206.4
+     "mm": 192.2
     },
     {
      "n": "Molveno",
-     "mm": 202.8
+     "mm": 191.6
     }
    ]
   }
  },
  "serie": [
+  1.1,
   2,
   0.4,
   0.7,
@@ -148,18 +149,17 @@
   0.1,
   0.4,
   1,
-  20.3,
-  5.5
+  20.3
  ],
- "serieDa": "2026-12-24",
+ "serieDa": "2026-12-25",
  "zone": [
   {
    "s": "valle-del-chiese",
    "n": "Valle del Chiese",
-   "ultimo": "2026-12-24",
+   "ultimo": "2026-12-25",
    "m1": 0,
-   "m7": 153.8,
-   "m30": 193.8,
+   "m7": 114.9,
+   "m30": 181.7,
    "p1": false,
    "p7": true,
    "p30": true
@@ -167,21 +167,21 @@
   {
    "s": "altopiano-del-tesino",
    "n": "Altopiano del Tesino",
-   "ultimo": "2026-12-24",
-   "m1": 0.6,
-   "m7": 106.2,
-   "m30": 131.5,
-   "p1": true,
+   "ultimo": "2026-12-25",
+   "m1": 0,
+   "m7": 82.8,
+   "m30": 127,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-terragnolo",
    "n": "Val Terragnolo",
-   "ultimo": "2026-12-24",
+   "ultimo": "2026-12-25",
    "m1": 0,
-   "m7": 97,
-   "m30": 123.2,
+   "m7": 75,
+   "m30": 118.8,
    "p1": false,
    "p7": true,
    "p30": true
@@ -189,21 +189,21 @@
   {
    "s": "val-di-non",
    "n": "Val di Non",
-   "ultimo": "2026-12-24",
-   "m1": 0.7,
-   "m7": 95.9,
-   "m30": 120.8,
-   "p1": true,
+   "ultimo": "2026-12-25",
+   "m1": 0,
+   "m7": 72.6,
+   "m30": 117,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "giudicarie",
    "n": "Giudicarie",
-   "ultimo": "2026-12-24",
+   "ultimo": "2026-12-25",
    "m1": 0,
-   "m7": 112.4,
-   "m30": 145.5,
+   "m7": 82.5,
+   "m30": 135,
    "p1": false,
    "p7": true,
    "p30": true
@@ -211,10 +211,10 @@
   {
    "s": "valle-dei-laghi",
    "n": "Valle dei Laghi",
-   "ultimo": "2026-12-24",
+   "ultimo": "2026-12-25",
    "m1": 0,
-   "m7": 149.9,
-   "m30": 186.2,
+   "m7": 125.3,
+   "m30": 177.4,
    "p1": false,
    "p7": true,
    "p30": true

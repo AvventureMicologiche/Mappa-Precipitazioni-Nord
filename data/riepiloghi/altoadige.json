@@ -1,125 +1,126 @@
 {
  "regione": "altoadige",
- "generato": "2026-12-25T04:15:51.733Z",
+ "generato": "2026-12-26T04:16:06.528Z",
  "periodi": {
   "1": {
-   "media": 13.8,
+   "media": 7.8,
    "giorni": 1,
    "stazioni": 58,
-   "primo": "2026-12-24",
-   "ultimo": "2026-12-24",
+   "primo": "2026-12-25",
+   "ultimo": "2026-12-25",
    "top": [
     {
-     "n": "Riva di Tures",
-     "mm": 41.6
+     "n": "Predoi",
+     "mm": 53.7
     },
     {
      "n": "Val di Vizze San Giacomo",
-     "mm": 36.3
+     "mm": 30.8
     },
     {
-     "n": "Anterselva di Sopra",
-     "mm": 29.2
+     "n": "Riva di Tures",
+     "mm": 27.8
     },
     {
-     "n": "Predoi",
-     "mm": 29
+     "n": "Vallelunga Grub",
+     "mm": 26.1
     },
     {
-     "n": "Fundres",
-     "mm": 27
+     "n": "Selva dei Molini",
+     "mm": 22.3
     }
    ]
   },
   "7": {
-   "media": 73.3,
+   "media": 70.7,
    "giorni": 7,
    "stazioni": 58,
-   "primo": "2026-12-18",
-   "ultimo": "2026-12-24",
+   "primo": "2026-12-19",
+   "ultimo": "2026-12-25",
    "top": [
     {
+     "n": "Predoi",
+     "mm": 142.4
+    },
+    {
+     "n": "Riva di Tures",
+     "mm": 115.9
+    },
+    {
+     "n": "Val di Vizze San Giacomo",
+     "mm": 111.1
+    },
+    {
      "n": "Plata in Passiria",
-     "mm": 116.7
-    },
-    {
-     "n": "Salorno",
-     "mm": 110.1
-    },
-    {
-     "n": "San Martino in Passiria",
-     "mm": 110
+     "mm": 106.8
     },
     {
      "n": "Fundres",
-     "mm": 107.8
-    },
-    {
-     "n": "Valles",
-     "mm": 105
+     "mm": 105.3
     }
    ]
   },
   "20": {
-   "media": 77.5,
+   "media": 85.4,
    "giorni": 20,
    "stazioni": 58,
-   "primo": "2026-12-05",
-   "ultimo": "2026-12-24",
+   "primo": "2026-12-06",
+   "ultimo": "2026-12-25",
    "top": [
     {
-     "n": "Fleres",
-     "mm": 123.5
-    },
-    {
-     "n": "Plata in Passiria",
-     "mm": 120.5
+     "n": "Predoi",
+     "mm": 173
     },
     {
      "n": "Riva di Tures",
-     "mm": 120
+     "mm": 147.8
     },
     {
-     "n": "Predoi",
-     "mm": 119.3
+     "n": "Fleres",
+     "mm": 143
     },
     {
-     "n": "San Martino in Passiria",
-     "mm": 112.9
+     "n": "Plata in Passiria",
+     "mm": 128.2
+    },
+    {
+     "n": "Fundres",
+     "mm": 127.9
     }
    ]
   },
   "30": {
-   "media": 92.6,
+   "media": 98.7,
    "giorni": 30,
    "stazioni": 58,
-   "primo": "2026-11-25",
-   "ultimo": "2026-12-24",
+   "primo": "2026-11-26",
+   "ultimo": "2026-12-25",
    "top": [
     {
-     "n": "Plata in Passiria",
-     "mm": 147.1
+     "n": "Predoi",
+     "mm": 177.9
     },
     {
      "n": "Plan",
-     "mm": 143.4
+     "mm": 157.8
     },
     {
      "n": "Fleres",
-     "mm": 137.7
+     "mm": 156.1
     },
     {
-     "n": "Salorno",
-     "mm": 134.7
+     "n": "Riva di Tures",
+     "mm": 152.5
     },
     {
-     "n": "San Martino in Passiria",
-     "mm": 130.4
+     "n": "Plata in Passiria",
+     "mm": 152.3
     }
    ]
   }
  },
  "serie": [
+  7.8,
   13.8,
   0,
   0,
@@ -148,29 +149,28 @@
   0,
   0,
   0,
-  13.3,
-  1.8
+  13.3
  ],
- "serieDa": "2026-12-24",
+ "serieDa": "2026-12-25",
  "zone": [
   {
    "s": "monte-di-mezzo",
    "n": "Monte di Mezzo",
-   "ultimo": "2026-12-24",
-   "m1": 1.6,
-   "m7": 85,
-   "m30": 104.6,
-   "p1": true,
+   "ultimo": "2026-12-25",
+   "m1": 0,
+   "m7": 65.2,
+   "m30": 102.1,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-di-tires",
    "n": "Val di Tires",
-   "ultimo": "2026-12-24",
-   "m1": 8.8,
-   "m7": 67.7,
-   "m30": 78.4,
+   "ultimo": "2026-12-25",
+   "m1": 0.8,
+   "m7": 55.9,
+   "m30": 77.9,
    "p1": true,
    "p7": true,
    "p30": true

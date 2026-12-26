@@ -1,81 +1,81 @@
 {
  "regione": "veneto",
- "generato": "2026-12-25T04:15:51.733Z",
+ "generato": "2026-12-26T04:16:06.527Z",
  "periodi": {
   "1": {
-   "media": 0.7,
+   "media": 0.1,
    "giorni": 1,
    "stazioni": 164,
-   "primo": "2026-12-24",
-   "ultimo": "2026-12-24",
+   "primo": "2026-12-25",
+   "ultimo": "2026-12-25",
    "top": [
-    {
-     "n": "Passo Monte Croce Comelico (BL)",
-     "nb": "Passo Monte Croce Comelico",
-     "mm": 9.8
-    },
     {
      "n": "Passo Pordoi (BL)",
      "nb": "Passo Pordoi",
-     "mm": 9.8
+     "mm": 3
     },
     {
-     "n": "Rifugio Son Forca (rio Gere) (BL)",
-     "nb": "Rifugio Son Forca (rio Gere)",
-     "mm": 8.2
+     "n": "Podestagno (Cortina d'Ampezzo) (BL)",
+     "nb": "Podestagno (Cortina d'Ampezzo)",
+     "mm": 1.8
     },
     {
      "n": "Passo Falzarego (BL)",
      "nb": "Passo Falzarego",
-     "mm": 7.8
+     "mm": 1.6
+    },
+    {
+     "n": "Passo Monte Croce Comelico (BL)",
+     "nb": "Passo Monte Croce Comelico",
+     "mm": 1.2
     },
     {
      "n": "Misurina (BL)",
      "nb": "Misurina",
-     "mm": 7.6
+     "mm": 1
     }
    ]
   },
   "7": {
-   "media": 90,
+   "media": 63,
    "giorni": 7,
    "stazioni": 164,
-   "primo": "2026-12-18",
-   "ultimo": "2026-12-24",
+   "primo": "2026-12-19",
+   "ultimo": "2026-12-25",
    "top": [
     {
      "n": "Valli del Pasubio (VI)",
      "nb": "Valli del Pasubio",
-     "mm": 228
+     "mm": 181.8
     },
     {
      "n": "Cansiglio - Tramedere (BL)",
      "nb": "Cansiglio - Tramedere",
-     "mm": 227.6
+     "mm": 174.4
     },
     {
      "n": "Rifugio la Guardia (Recoaro Terme) (VI)",
      "nb": "Rifugio la Guardia (Recoaro Terme)",
-     "mm": 217.1
+     "mm": 172.9
+    },
+    {
+     "n": "Soffranco (BL)",
+     "nb": "Soffranco",
+     "mm": 164
     },
     {
      "n": "Valpore (Seren del Grappa) (BL)",
      "nb": "Valpore (Seren del Grappa)",
-     "mm": 210.6
-    },
-    {
-     "n": "Sant'Antonio Tortal (BL)",
-     "nb": "Sant'Antonio Tortal",
-     "mm": 202
+     "mm": 158.2
     }
    ]
   },
   "20": {
-   "media": 91.7,
+   "media": 91.8,
    "giorni": 20,
    "stazioni": 164,
-   "primo": "2026-12-05",
-   "ultimo": "2026-12-24",
+   "primo": "2026-12-06",
+   "ultimo": "2026-12-25",
    "top": [
     {
      "n": "Valli del Pasubio (VI)",
@@ -105,41 +105,42 @@
    ]
   },
   "30": {
-   "media": 128,
+   "media": 118.9,
    "giorni": 30,
    "stazioni": 164,
-   "primo": "2026-11-25",
-   "ultimo": "2026-12-24",
+   "primo": "2026-11-26",
+   "ultimo": "2026-12-25",
    "top": [
-    {
-     "n": "Rifugio la Guardia (Recoaro Terme) (VI)",
-     "nb": "Rifugio la Guardia (Recoaro Terme)",
-     "mm": 288.1
-    },
     {
      "n": "Valli del Pasubio (VI)",
      "nb": "Valli del Pasubio",
-     "mm": 287.3
+     "mm": 273.5
+    },
+    {
+     "n": "Rifugio la Guardia (Recoaro Terme) (VI)",
+     "nb": "Rifugio la Guardia (Recoaro Terme)",
+     "mm": 267.3
     },
     {
      "n": "Valpore (Seren del Grappa) (BL)",
      "nb": "Valpore (Seren del Grappa)",
-     "mm": 270.8
-    },
-    {
-     "n": "Turcati (Recoaro Terme) (VI)",
-     "nb": "Turcati (Recoaro Terme)",
-     "mm": 264.8
+     "mm": 260
     },
     {
      "n": "Cansiglio - Tramedere (BL)",
      "nb": "Cansiglio - Tramedere",
-     "mm": 264.4
+     "mm": 257.6
+    },
+    {
+     "n": "Turcati (Recoaro Terme) (VI)",
+     "nb": "Turcati (Recoaro Terme)",
+     "mm": 246.2
     }
    ]
   }
  },
  "serie": [
+  0.1,
   0.7,
   0,
   0.4,
@@ -168,18 +169,17 @@
   0,
   0,
   0.3,
-  26.9,
-  9.2
+  26.9
  ],
- "serieDa": "2026-12-24",
+ "serieDa": "2026-12-25",
  "zone": [
   {
    "s": "val-d-astico",
    "n": "Val d'Astico",
-   "ultimo": "2026-12-24",
+   "ultimo": "2026-12-25",
    "m1": 0,
-   "m7": 172.4,
-   "m30": 218.6,
+   "m7": 136.2,
+   "m30": 208.1,
    "p1": false,
    "p7": true,
    "p30": true
@@ -187,21 +187,21 @@
   {
    "s": "val-gallina",
    "n": "Val Gallina",
-   "ultimo": "2026-12-24",
+   "ultimo": "2026-12-25",
    "m1": 0,
-   "m7": 174.6,
-   "m30": 189.4,
-   "p1": true,
+   "m7": 131.5,
+   "m30": 182,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "comelico",
    "n": "Comelico",
-   "ultimo": "2026-12-24",
-   "m1": 3.9,
-   "m7": 70.9,
-   "m30": 94.5,
+   "ultimo": "2026-12-25",
+   "m1": 0.3,
+   "m7": 56.9,
+   "m30": 92.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -209,10 +209,10 @@
   {
    "s": "val-canale",
    "n": "Val Canale",
-   "ultimo": "2026-12-24",
+   "ultimo": "2026-12-25",
    "m1": 0,
-   "m7": 206.9,
-   "m30": 266.5,
+   "m7": 166.1,
+   "m30": 250.2,
    "p1": false,
    "p7": true,
    "p30": true
@@ -220,10 +220,10 @@
   {
    "s": "colli-asolani",
    "n": "Colli Asolani",
-   "ultimo": "2026-12-24",
+   "ultimo": "2026-12-25",
    "m1": 0,
-   "m7": 165.1,
-   "m30": 212,
+   "m7": 122.8,
+   "m30": 203.6,
    "p1": false,
    "p7": true,
    "p30": true
@@ -231,10 +231,10 @@
   {
    "s": "valbelluna",
    "n": "Valbelluna",
-   "ultimo": "2026-12-24",
+   "ultimo": "2026-12-25",
    "m1": 0,
-   "m7": 169.2,
-   "m30": 214,
+   "m7": 125.6,
+   "m30": 209,
    "p1": false,
    "p7": true,
    "p30": true
@@ -242,10 +242,10 @@
   {
    "s": "valle-del-boite",
    "n": "Valle del Boite",
-   "ultimo": "2026-12-24",
-   "m1": 4.5,
-   "m7": 92.2,
-   "m30": 112.8,
+   "ultimo": "2026-12-25",
+   "m1": 0.2,
+   "m7": 75.7,
+   "m30": 111.4,
    "p1": true,
    "p7": true,
    "p30": true
