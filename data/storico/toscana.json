@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-25",
+ "fine": "2026-12-26",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -640,9 +640,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-25",
+   "al": "2026-12-26",
    "intero": false,
-   "giorni": 25,
+   "giorni": 26,
    "stimati": 0,
    "stazioni": 376,
    "media": 108.4,
@@ -670,7 +670,7 @@
     {
      "n": "Fornovolasco",
      "p": "LU",
-     "mm": 291.5
+     "mm": 291.9
     },
     {
      "n": "Campagrina",
@@ -679,7 +679,7 @@
     }
    ],
    "province": {
-    "Carrara-Massa": 173,
+    "Carrara-Massa": 173.1,
     "Pisa": 88.4,
     "Arezzo": 72.2,
     "Siena": 63.5,
@@ -688,17 +688,17 @@
     "Pistoia": 213.7,
     "Livorno": 64.7,
     "Grosseto": 53.6,
-    "Lucca": 166.3
+    "Lucca": 166.4
    },
    "zone": {
     "val-di-magra": 172.3,
-    "lunigiana": 149,
-    "garfagnana": 184.2,
+    "lunigiana": 149.1,
+    "garfagnana": 184.3,
     "stretti-di-giaredo": 186.9,
     "mugello": 113.9,
     "casentino": 100.6,
     "calvana": 194.9,
-    "val-di-luce": 261.1,
+    "val-di-luce": 261.2,
     "val-d-orcia": 96.5,
     "valdinievole": 214,
     "alpe-di-poti": 58,
@@ -707,7 +707,7 @@
     "valdarno": 78.8,
     "media-valle-del-serchio": 170.8,
     "valdelsa": 64.9,
-    "candalla": 211.1,
+    "candalla": 211.2,
     "colline-metallifere-grossetane": 103.4,
     "monte-pisano": 189.4,
     "colline-livornesi": 126.5,
@@ -821,9 +821,13 @@
     [
      25,
      0
+    ],
+    [
+     26,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-26"
+ "aggiornato": "2026-12-27"
 }

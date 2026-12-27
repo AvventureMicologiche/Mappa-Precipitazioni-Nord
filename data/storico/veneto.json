@@ -2,7 +2,7 @@
  "regione": "veneto",
  "nome": "Veneto",
  "frontiera": "2026-05-05",
- "fine": "2026-12-25",
+ "fine": "2026-12-26",
  "zone": [
   {
    "slug": "val-d-astico",
@@ -635,9 +635,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-25",
+   "al": "2026-12-26",
    "intero": false,
-   "giorni": 25,
+   "giorni": 26,
    "stimati": 0,
    "stazioni": 164,
    "media": 92.2,
@@ -675,10 +675,10 @@
    ],
    "province": {
     "Treviso": 108.2,
-    "Rovigo": 36.8,
-    "Verona": 75.8,
+    "Rovigo": 36.9,
+    "Verona": 75.9,
     "Vicenza": 126.9,
-    "Padova": 55.7,
+    "Padova": 55.8,
     "Belluno": 115.4,
     "Venezia": 67.1
    },
@@ -799,9 +799,13 @@
     [
      25,
      0.1
+    ],
+    [
+     26,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-26"
+ "aggiornato": "2026-12-27"
 }

@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-25",
+ "fine": "2026-12-26",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -675,12 +675,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-25",
+   "al": "2026-12-26",
    "intero": false,
-   "giorni": 25,
+   "giorni": 26,
    "stimati": 0,
    "stazioni": 281,
-   "media": 49.1,
+   "media": 49.3,
    "giorniPioggia": 6,
    "giornoPiovoso": {
     "g": "2026-12-18",
@@ -714,10 +714,10 @@
     }
    ],
    "province": {
-    "Cuneo": 44.8,
-    "Torino": 23.4,
+    "Cuneo": 45.1,
+    "Torino": 23.7,
     "Vercelli": 61,
-    "Verbano-Cusio-Ossola": 73.3,
+    "Verbano-Cusio-Ossola": 73.6,
     "Alessandria": 95,
     "Asti": 37.6,
     "Novara": 80.5,
@@ -726,7 +726,7 @@
    "zone": {
     "val-d-ala": 20.3,
     "valle-sessera": 71.5,
-    "valle-vermenagna": 54.8,
+    "valle-vermenagna": 55.2,
     "valle-di-viu": 20.1,
     "val-borbera": 129.4,
     "valle-po": 17.9,
@@ -843,9 +843,13 @@
     [
      25,
      1.2
+    ],
+    [
+     26,
+     0.2
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-26"
+ "aggiornato": "2026-12-27"
 }

@@ -2,7 +2,7 @@
  "regione": "lazio",
  "nome": "Lazio",
  "frontiera": "2026-07-06",
- "fine": "2026-12-25",
+ "fine": "2026-12-26",
  "zone": [
   {
    "slug": "piana-del-cavaliere",
@@ -459,9 +459,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-25",
+   "al": "2026-12-26",
    "intero": false,
-   "giorni": 25,
+   "giorni": 26,
    "stimati": 0,
    "stazioni": 206,
    "media": 90.9,
@@ -479,12 +479,12 @@
     {
      "n": "San Biagio Saracinisco",
      "p": null,
-     "mm": 276.3
+     "mm": 279.1
     },
     {
      "n": "Valle del Rio",
      "p": null,
-     "mm": 214.8
+     "mm": 217.4
     },
     {
      "n": "Vallecorsa",
@@ -494,15 +494,15 @@
     {
      "n": "Filettino",
      "p": null,
-     "mm": 208.6
+     "mm": 208.8
     }
    ],
    "province": null,
    "zone": {
     "piana-del-cavaliere": 141.6,
-    "monti-prenestini": 153.5,
+    "monti-prenestini": 153.6,
     "sabina": 118.3,
-    "vallonina": 92.4,
+    "vallonina": 92.5,
     "monti-cantari": 188.2,
     "monti-reatini": 134.5,
     "monti-sabini": 74.6
@@ -615,9 +615,13 @@
     [
      25,
      0.1
+    ],
+    [
+     26,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-26"
+ "aggiornato": "2026-12-27"
 }

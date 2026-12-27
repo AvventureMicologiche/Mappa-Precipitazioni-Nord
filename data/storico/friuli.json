@@ -2,7 +2,7 @@
  "regione": "friuli",
  "nome": "Friuli Venezia Giulia",
  "frontiera": "2026-06-26",
- "fine": "2026-12-25",
+ "fine": "2026-12-26",
  "zone": [
   {
    "slug": "val-d-aupa",
@@ -539,12 +539,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-25",
+   "al": "2026-12-26",
    "intero": false,
-   "giorni": 25,
+   "giorni": 26,
    "stimati": 0,
-   "stazioni": 127,
-   "media": 172.2,
+   "stazioni": 126,
+   "media": 172.7,
    "giorniPioggia": 5,
    "giornoPiovoso": {
     "g": "2026-12-20",
@@ -580,11 +580,11 @@
    "province": null,
    "zone": {
     "val-d-aupa": 306,
-    "val-settimana": 300.3,
+    "val-settimana": 300.4,
     "val-chiarso": 158,
     "carnia": 187.6,
-    "val-rio-del-lago": 219.9,
-    "val-raccolana": 124.4,
+    "val-rio-del-lago": 220,
+    "val-raccolana": 125,
     "val-resia": 282.7,
     "val-pesarina": 152,
     "gran-monte": 316.7,
@@ -698,9 +698,13 @@
     [
      25,
      0.1
+    ],
+    [
+     26,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-26"
+ "aggiornato": "2026-12-27"
 }
