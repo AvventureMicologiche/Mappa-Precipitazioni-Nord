@@ -1,71 +1,71 @@
 {
  "regione": "umbria",
- "generato": "2026-12-26T04:16:06.528Z",
+ "generato": "2026-12-27T04:15:51.768Z",
  "periodi": {
   "1": {
-   "media": 0.3,
+   "media": 0.2,
    "giorni": 1,
    "stazioni": 74,
-   "primo": "2026-12-25",
-   "ultimo": "2026-12-25",
+   "primo": "2026-12-26",
+   "ultimo": "2026-12-26",
    "top": [
     {
      "n": "Bocca Serriola",
-     "mm": 10.9
+     "mm": 9.2
     },
     {
-     "n": "Nocera Umbra",
-     "mm": 3.6
+     "n": "Scheggia",
+     "mm": 0.8
+    },
+    {
+     "n": "Torre dell'Olmo",
+     "mm": 0.8
+    },
+    {
+     "n": "Casa Castalda",
+     "mm": 0.6
     },
     {
      "n": "Gualdo Tadino",
-     "mm": 3.4
-    },
-    {
-     "n": "Norcia",
-     "mm": 1.4
-    },
-    {
-     "n": "Forsivo",
-     "mm": 1.2
+     "mm": 0.6
     }
    ]
   },
   "7": {
-   "media": 46.6,
+   "media": 23.1,
    "giorni": 7,
    "stazioni": 74,
-   "primo": "2026-12-19",
-   "ultimo": "2026-12-25",
+   "primo": "2026-12-20",
+   "ultimo": "2026-12-26",
    "top": [
     {
-     "n": "Castagnacupa",
-     "mm": 118.8
+     "n": "Bocca Serriola",
+     "mm": 63
     },
     {
      "n": "Scheggia",
-     "mm": 78.6
+     "mm": 50.8
     },
     {
-     "n": "Nocera Umbra",
-     "mm": 77.2
+     "n": "Castagnacupa",
+     "mm": 47
     },
     {
-     "n": "Bocca Serriola",
-     "mm": 73.7
+     "n": "Carestello Meteo",
+     "mm": 46.4
     },
     {
-     "n": "Armenzano",
-     "mm": 73.2
+     "n": "Montelovesco",
+     "mm": 45.6
     }
    ]
   },
   "20": {
-   "media": 71.7,
+   "media": 71.8,
    "giorni": 20,
    "stazioni": 73,
-   "primo": "2026-12-06",
-   "ultimo": "2026-12-25",
+   "primo": "2026-12-07",
+   "ultimo": "2026-12-26",
    "top": [
     {
      "n": "Castagnacupa",
@@ -73,7 +73,7 @@
     },
     {
      "n": "Bocca Serriola",
-     "mm": 165.4
+     "mm": 174.6
     },
     {
      "n": "Avigliano Umbro",
@@ -90,36 +90,37 @@
    ]
   },
   "30": {
-   "media": 89.4,
+   "media": 81.1,
    "giorni": 30,
    "stazioni": 73,
-   "primo": "2026-11-26",
-   "ultimo": "2026-12-25",
+   "primo": "2026-11-27",
+   "ultimo": "2026-12-26",
    "top": [
     {
      "n": "Castagnacupa",
-     "mm": 201.8
+     "mm": 189
     },
     {
      "n": "Bocca Serriola",
-     "mm": 200.1
+     "mm": 177.5
     },
     {
      "n": "Avigliano Umbro",
-     "mm": 150.6
-    },
-    {
-     "n": "Armenzano",
-     "mm": 149.2
+     "mm": 148
     },
     {
      "n": "Montemartano",
-     "mm": 146.6
+     "mm": 140
+    },
+    {
+     "n": "Armenzano",
+     "mm": 132.6
     }
    ]
   }
  },
  "serie": [
+  0.2,
   0.3,
   0.2,
   0.2,
@@ -148,18 +149,17 @@
   0,
   0,
   1.8,
-  7.2,
-  8.5
+  7.2
  ],
- "serieDa": "2026-12-25",
+ "serieDa": "2026-12-26",
  "zone": [
   {
    "s": "valtiberina",
    "n": "Valtiberina",
-   "ultimo": "2026-12-25",
-   "m1": 2.2,
-   "m7": 65.9,
-   "m30": 126.8,
+   "ultimo": "2026-12-26",
+   "m1": 1.8,
+   "m7": 38.8,
+   "m30": 101,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "valnerina",
    "n": "Valnerina",
-   "ultimo": "2026-12-25",
-   "m1": 0.5,
-   "m7": 46.5,
-   "m30": 72.7,
+   "ultimo": "2026-12-26",
+   "m1": 0.1,
+   "m7": 27.9,
+   "m30": 60.5,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "monti-amerini",
    "n": "Monti Amerini",
-   "ultimo": "2026-12-25",
+   "ultimo": "2026-12-26",
    "m1": 0,
-   "m7": 54.5,
-   "m30": 101.8,
+   "m7": 22.9,
+   "m30": 94.1,
    "p1": false,
    "p7": true,
    "p30": true

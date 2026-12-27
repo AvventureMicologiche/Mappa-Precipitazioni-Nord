@@ -1,125 +1,126 @@
 {
  "regione": "campania",
- "generato": "2026-12-26T04:16:06.528Z",
+ "generato": "2026-12-27T04:15:51.769Z",
  "periodi": {
   "1": {
    "media": 1.3,
    "giorni": 1,
-   "stazioni": 176,
-   "primo": "2026-12-25",
-   "ultimo": "2026-12-25",
+   "stazioni": 174,
+   "primo": "2026-12-26",
+   "ultimo": "2026-12-26",
    "top": [
     {
-     "n": "Ofanto a Monticchio",
-     "mm": 14.6
+     "n": "Costa dei Corvi",
+     "mm": 83.8
     },
     {
-     "n": "Diga Osento",
-     "mm": 11.6
+     "n": "Mugnano Cardinale",
+     "mm": 9.8
     },
     {
-     "n": "Colle Sannita",
-     "mm": 8.8
+     "n": "Visciano",
+     "mm": 7.6
     },
     {
-     "n": "Sala Consilina",
-     "mm": 8.4
+     "n": "Avella",
+     "mm": 6.2
     },
     {
-     "n": "Cusano Mutri",
-     "mm": 7
+     "n": "Cicciano",
+     "mm": 5
     }
    ]
   },
   "7": {
-   "media": 58.4,
+   "media": 59.5,
    "giorni": 7,
    "stazioni": 174,
-   "primo": "2026-12-19",
-   "ultimo": "2026-12-25",
+   "primo": "2026-12-20",
+   "ultimo": "2026-12-26",
    "top": [
     {
      "n": "Tramonti",
-     "mm": 127.3
+     "mm": 127.7
     },
     {
      "n": "Agerola METEO",
-     "mm": 119.2
+     "mm": 119.4
     },
     {
      "n": "Scala-S.Caterina",
-     "mm": 116.1
+     "mm": 116.5
     },
     {
      "n": "San Martino Valle Caudina",
-     "mm": 111.2
+     "mm": 111.8
     },
     {
      "n": "Cava Casa Riceri",
-     "mm": 110.2
+     "mm": 110.6
     }
    ]
   },
   "20": {
-   "media": 83.2,
+   "media": 84.4,
    "giorni": 20,
    "stazioni": 176,
-   "primo": "2026-12-06",
-   "ultimo": "2026-12-25",
+   "primo": "2026-12-07",
+   "ultimo": "2026-12-26",
    "top": [
     {
      "n": "San Martino Valle Caudina",
-     "mm": 170.3
+     "mm": 170.9
     },
     {
      "n": "Agerola METEO",
-     "mm": 166.7
+     "mm": 166.9
     },
     {
      "n": "Liberi",
-     "mm": 165.7
+     "mm": 165.9
     },
     {
      "n": "Tramonti",
-     "mm": 165.5
+     "mm": 165.9
     },
     {
      "n": "Letino",
-     "mm": 164
+     "mm": 164.2
     }
    ]
   },
   "30": {
-   "media": 123.7,
+   "media": 92.3,
    "giorni": 30,
-   "stazioni": 176,
-   "primo": "2026-11-26",
-   "ultimo": "2026-12-25",
+   "stazioni": 175,
+   "primo": "2026-11-27",
+   "ultimo": "2026-12-26",
    "top": [
     {
-     "n": "Corleto Monforte-Savuco Serra Nu",
-     "mm": 262.4
-    },
-    {
      "n": "Casaletto Spartano-Melette Sorge",
-     "mm": 223.1
+     "mm": 179.3
     },
     {
-     "n": "Mercogliano",
-     "mm": 218.2
+     "n": "San Martino Valle Caudina",
+     "mm": 176.3
+    },
+    {
+     "n": "Gioi Cilento",
+     "mm": 176
     },
     {
      "n": "Tramonti",
-     "mm": 217.8
+     "mm": 172.3
     },
     {
-     "n": "Cusano Mutri",
-     "mm": 213.5
+     "n": "Corleto Monforte-Savuco Serra Nu",
+     "mm": 171.8
     }
    ]
   }
  },
  "serie": [
+  1.3,
   1.3,
   0,
   0.1,
@@ -148,29 +149,28 @@
   0.1,
   0.4,
   0.4,
-  5.9,
-  33.5
+  5.9
  ],
- "serieDa": "2026-12-25",
+ "serieDa": "2026-12-26",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-25",
-   "m1": 0,
-   "m7": 82.4,
-   "m30": 159.6,
-   "p1": false,
+   "ultimo": "2026-12-26",
+   "m1": 0.2,
+   "m7": 82.6,
+   "m30": 115.7,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-25",
-   "m1": 0.3,
-   "m7": 66.8,
-   "m30": 160.9,
+   "ultimo": "2026-12-26",
+   "m1": 0.6,
+   "m7": 67.4,
+   "m30": 131.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-25",
-   "m1": 2.7,
-   "m7": 91.6,
-   "m30": 185.6,
+   "ultimo": "2026-12-26",
+   "m1": 2,
+   "m7": 93.6,
+   "m30": 143.8,
    "p1": true,
    "p7": true,
    "p30": true
@@ -189,10 +189,10 @@
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-25",
-   "m1": 3.7,
-   "m7": 69.4,
-   "m30": 198.1,
+   "ultimo": "2026-12-26",
+   "m1": 0.4,
+   "m7": 69.8,
+   "m30": 116.2,
    "p1": true,
    "p7": true,
    "p30": true

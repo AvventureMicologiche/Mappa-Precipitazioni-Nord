@@ -1,62 +1,62 @@
 {
  "regione": "valledaosta",
- "generato": "2026-12-26T04:16:06.527Z",
+ "generato": "2026-12-27T04:15:51.766Z",
  "periodi": {
   "1": {
-   "media": 0.5,
+   "media": 0,
    "giorni": 1,
-   "stazioni": 59,
-   "primo": "2026-12-25",
-   "ultimo": "2026-12-25",
+   "stazioni": 58,
+   "primo": "2026-12-26",
+   "ultimo": "2026-12-26",
    "top": [
     {
-     "n": "Bionaz - Place Moulin",
-     "mm": 17.4
+     "n": "Aosta - Mont-Fleury",
+     "mm": 0
     },
     {
-     "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 5.5
+     "n": "Arvier - Chamençon",
+     "mm": 0
     },
     {
-     "n": "Courmayeur - Ferrachet",
-     "mm": 4.1
+     "n": "Arvier - Cooperativa Enfer",
+     "mm": 0
     },
     {
-     "n": "Saint-Rhémy-en-Bosses - Crévacol",
-     "mm": 1.4
+     "n": "Ayas - Alpe Aventine",
+     "mm": 0
     },
     {
-     "n": "Gressoney-la-Trinité - Diga Gabiet",
-     "mm": 1.1
+     "n": "Ayas - Champoluc",
+     "mm": 0
     }
    ]
   },
   "7": {
-   "media": 10.2,
+   "media": 5.5,
    "giorni": 7,
    "stazioni": 60,
-   "primo": "2026-12-19",
-   "ultimo": "2026-12-25",
+   "primo": "2026-12-20",
+   "ultimo": "2026-12-26",
    "top": [
     {
+     "n": "Bionaz - Place Moulin",
+     "mm": 24
+    },
+    {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 38.9
+     "mm": 23.8
     },
     {
      "n": "Courmayeur - Ferrachet",
-     "mm": 34.1
-    },
-    {
-     "n": "Courmayeur - Mont de la Saxe",
-     "mm": 30.3
-    },
-    {
-     "n": "Bionaz - Place Moulin",
-     "mm": 27.3
+     "mm": 22
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Crévacol",
-     "mm": 27.2
+     "mm": 18.6
+    },
+    {
+     "n": "La Thuile - Les Granges",
+     "mm": 14.2
     }
    ]
   },
@@ -64,8 +64,8 @@
    "media": 21.9,
    "giorni": 20,
    "stazioni": 61,
-   "primo": "2026-12-06",
-   "ultimo": "2026-12-25",
+   "primo": "2026-12-07",
+   "ultimo": "2026-12-26",
    "top": [
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
@@ -93,8 +93,8 @@
    "media": 21.7,
    "giorni": 30,
    "stazioni": 62,
-   "primo": "2026-11-26",
-   "ultimo": "2026-12-25",
+   "primo": "2026-11-27",
+   "ultimo": "2026-12-26",
    "top": [
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
@@ -102,7 +102,7 @@
     },
     {
      "n": "Courmayeur - Ferrachet",
-     "mm": 65.7
+     "mm": 63.3
     },
     {
      "n": "Bionaz - Place Moulin",
@@ -114,12 +114,13 @@
     },
     {
      "n": "Courmayeur - Mont de la Saxe",
-     "mm": 43.7
+     "mm": 43.5
     }
    ]
   }
  },
  "serie": [
+  0,
   0.5,
   0.1,
   0,
@@ -148,17 +149,16 @@
   0,
   0,
   0,
-  0,
   0
  ],
- "serieDa": "2026-12-25",
+ "serieDa": "2026-12-26",
  "zone": [
   {
    "s": "vallone-di-san-grato",
    "n": "Vallone di San Grato",
-   "ultimo": "2026-12-25",
+   "ultimo": "2026-12-26",
    "m1": 0,
-   "m7": 5.7,
+   "m7": 1.3,
    "m30": 21.1,
    "p1": false,
    "p7": true,
@@ -167,9 +167,9 @@
   {
    "s": "vallone-di-champdepraz",
    "n": "Vallone di Champdepraz",
-   "ultimo": "2026-12-25",
+   "ultimo": "2026-12-26",
    "m1": 0,
-   "m7": 4.2,
+   "m7": 2.5,
    "m30": 12.5,
    "p1": false,
    "p7": true,
@@ -178,20 +178,20 @@
   {
    "s": "valle-del-gran-san-bernardo",
    "n": "Valle del Gran San Bernardo",
-   "ultimo": "2026-12-25",
-   "m1": 0.1,
-   "m7": 9.9,
+   "ultimo": "2026-12-26",
+   "m1": 0,
+   "m7": 5.2,
    "m30": 16.8,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "valle-di-champorcher",
    "n": "Valle di Champorcher",
-   "ultimo": "2026-12-25",
+   "ultimo": "2026-12-26",
    "m1": 0,
-   "m7": 6.5,
+   "m7": 2.9,
    "m30": 24.5,
    "p1": false,
    "p7": true,
