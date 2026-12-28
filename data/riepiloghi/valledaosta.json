@@ -1,125 +1,126 @@
 {
  "regione": "valledaosta",
- "generato": "2026-12-27T04:15:51.766Z",
+ "generato": "2026-12-28T04:15:54.626Z",
  "periodi": {
   "1": {
-   "media": 0,
+   "media": 0.2,
    "giorni": 1,
-   "stazioni": 58,
-   "primo": "2026-12-26",
-   "ultimo": "2026-12-26",
+   "stazioni": 59,
+   "primo": "2026-12-27",
+   "ultimo": "2026-12-27",
    "top": [
     {
-     "n": "Aosta - Mont-Fleury",
-     "mm": 0
+     "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
+     "mm": 3.5
     },
     {
-     "n": "Arvier - Chamençon",
-     "mm": 0
+     "n": "Courmayeur - Ferrachet",
+     "mm": 1.8
     },
     {
-     "n": "Arvier - Cooperativa Enfer",
-     "mm": 0
+     "n": "Bionaz - Place Moulin",
+     "mm": 1
     },
     {
-     "n": "Ayas - Alpe Aventine",
-     "mm": 0
+     "n": "Morgex - Lavancher",
+     "mm": 0.9
     },
     {
-     "n": "Ayas - Champoluc",
-     "mm": 0
+     "n": "Gressoney-la-Trinité - Diga Gabiet",
+     "mm": 0.6
     }
    ]
   },
   "7": {
-   "media": 5.5,
+   "media": 0.9,
    "giorni": 7,
    "stazioni": 60,
-   "primo": "2026-12-20",
-   "ultimo": "2026-12-26",
+   "primo": "2026-12-21",
+   "ultimo": "2026-12-27",
    "top": [
     {
      "n": "Bionaz - Place Moulin",
-     "mm": 24
-    },
-    {
-     "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 23.8
+     "mm": 21.5
     },
     {
      "n": "Courmayeur - Ferrachet",
-     "mm": 22
+     "mm": 10.5
     },
     {
-     "n": "Saint-Rhémy-en-Bosses - Crévacol",
-     "mm": 18.6
+     "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
+     "mm": 9.4
     },
     {
-     "n": "La Thuile - Les Granges",
-     "mm": 14.2
+     "n": "Gressoney-la-Trinité - Diga Gabiet",
+     "mm": 3.6
+    },
+    {
+     "n": "Morgex - Lavancher",
+     "mm": 2
     }
    ]
   },
   "20": {
-   "media": 21.9,
+   "media": 22,
    "giorni": 20,
    "stazioni": 61,
-   "primo": "2026-12-07",
-   "ultimo": "2026-12-26",
+   "primo": "2026-12-08",
+   "ultimo": "2026-12-27",
    "top": [
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 78
+     "mm": 81.5
     },
     {
      "n": "Courmayeur - Ferrachet",
-     "mm": 63.3
+     "mm": 65.1
     },
     {
      "n": "Bionaz - Place Moulin",
-     "mm": 59.7
+     "mm": 60.7
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Crévacol",
-     "mm": 47
+     "mm": 47.4
     },
     {
      "n": "Courmayeur - Mont de la Saxe",
-     "mm": 43.5
+     "mm": 43.6
     }
    ]
   },
   "30": {
-   "media": 21.7,
+   "media": 21.8,
    "giorni": 30,
    "stazioni": 62,
-   "primo": "2026-11-27",
-   "ultimo": "2026-12-26",
+   "primo": "2026-11-28",
+   "ultimo": "2026-12-27",
    "top": [
     {
      "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
-     "mm": 78
+     "mm": 81.5
     },
     {
      "n": "Courmayeur - Ferrachet",
-     "mm": 63.3
+     "mm": 65.1
     },
     {
      "n": "Bionaz - Place Moulin",
-     "mm": 59.7
+     "mm": 60.7
     },
     {
      "n": "Saint-Rhémy-en-Bosses - Crévacol",
-     "mm": 47
+     "mm": 47.4
     },
     {
      "n": "Courmayeur - Mont de la Saxe",
-     "mm": 43.5
+     "mm": 43.6
     }
    ]
   }
  },
  "serie": [
+  0.2,
   0,
   0.5,
   0.1,
@@ -148,28 +149,27 @@
   0.1,
   0,
   0,
-  0,
   0
  ],
- "serieDa": "2026-12-26",
+ "serieDa": "2026-12-27",
  "zone": [
   {
    "s": "vallone-di-san-grato",
    "n": "Vallone di San Grato",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 1.3,
+   "m7": 0,
    "m30": 21.1,
    "p1": false,
-   "p7": true,
+   "p7": false,
    "p30": true
   },
   {
    "s": "vallone-di-champdepraz",
    "n": "Vallone di Champdepraz",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 2.5,
+   "m7": 0.2,
    "m30": 12.5,
    "p1": false,
    "p7": true,
@@ -178,9 +178,9 @@
   {
    "s": "valle-del-gran-san-bernardo",
    "n": "Valle del Gran San Bernardo",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 5.2,
+   "m7": 0.1,
    "m30": 16.8,
    "p1": false,
    "p7": true,
@@ -189,12 +189,12 @@
   {
    "s": "valle-di-champorcher",
    "n": "Valle di Champorcher",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 2.9,
+   "m7": 0,
    "m30": 24.5,
    "p1": false,
-   "p7": true,
+   "p7": false,
    "p30": true
   }
  ]

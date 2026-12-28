@@ -1,81 +1,81 @@
 {
  "regione": "emilia",
- "generato": "2026-12-27T04:15:51.767Z",
+ "generato": "2026-12-28T04:15:54.627Z",
  "periodi": {
   "1": {
-   "media": 0,
+   "media": 0.2,
    "giorni": 1,
-   "stazioni": 292,
-   "primo": "2026-12-26",
-   "ultimo": "2026-12-26",
+   "stazioni": 296,
+   "primo": "2026-12-27",
+   "ultimo": "2026-12-27",
    "top": [
     {
-     "n": "Dosso (Ferrara)",
-     "nb": "Dosso",
+     "n": "Sestola (Modena)",
+     "nb": "Sestola",
      "mm": 1.2
     },
     {
-     "n": "Canocchia Botte monte (Bologna)",
-     "nb": "Canocchia Botte monte",
-     "mm": 0.4
-    },
-    {
-     "n": "Chiavica Rossa (Parma)",
-     "nb": "Chiavica Rossa",
-     "mm": 0.4
-    },
-    {
-     "n": "Vetto Pluvio (Reggio nell'Emilia)",
-     "nb": "Vetto Pluvio",
-     "mm": 0.4
-    },
-    {
-     "n": "Albareto (Modena)",
-     "nb": "Albareto",
-     "mm": 0.2
-    }
-   ]
-  },
-  "7": {
-   "media": 29.1,
-   "giorni": 7,
-   "stazioni": 296,
-   "primo": "2026-12-20",
-   "ultimo": "2026-12-26",
-   "top": [
-    {
-     "n": "Lago Scaffaiolo (Modena)",
-     "nb": "Lago Scaffaiolo",
-     "mm": 218.2
+     "n": "Lago Pratignano (Modena)",
+     "nb": "Lago Pratignano",
+     "mm": 1
     },
     {
      "n": "Monteacuto delle Alpi (Bologna)",
      "nb": "Monteacuto delle Alpi",
-     "mm": 176.8
+     "mm": 1
     },
     {
-     "n": "Lago Ballano (Parma)",
-     "nb": "Lago Ballano",
-     "mm": 174.3
+     "n": "Sassostorno (Modena)",
+     "nb": "Sassostorno",
+     "mm": 1
     },
     {
-     "n": "Succiso (Reggio nell'Emilia)",
-     "nb": "Succiso",
-     "mm": 159.8
+     "n": "Bazzano (Bologna)",
+     "nb": "Bazzano",
+     "mm": 0.8
+    }
+   ]
+  },
+  "7": {
+   "media": 4.4,
+   "giorni": 7,
+   "stazioni": 296,
+   "primo": "2026-12-21",
+   "ultimo": "2026-12-27",
+   "top": [
+    {
+     "n": "Pratacci (Forlì-Cesena)",
+     "nb": "Pratacci",
+     "mm": 23.4
     },
     {
-     "n": "Bosco di Corniglio (Parma)",
-     "nb": "Bosco di Corniglio",
-     "mm": 141.4
+     "n": "Campigna (Forlì-Cesena)",
+     "nb": "Campigna",
+     "mm": 21.6
+    },
+    {
+     "n": "Ospitaletto (Reggio nell'Emilia)",
+     "nb": "Ospitaletto",
+     "mm": 19.7
+    },
+    {
+     "n": "Lama (Forlì-Cesena)",
+     "nb": "Lama",
+     "mm": 18.2
+    },
+    {
+     "n": "Loiano Renana (Bologna)",
+     "nb": "Loiano Renana",
+     "mm": 15.6
     }
    ]
   },
   "20": {
-   "media": 61.6,
+   "media": 61.8,
    "giorni": 20,
    "stazioni": 300,
-   "primo": "2026-12-07",
-   "ultimo": "2026-12-26",
+   "primo": "2026-12-08",
+   "ultimo": "2026-12-27",
    "top": [
     {
      "n": "Lago Scaffaiolo (Modena)",
@@ -85,12 +85,12 @@
     {
      "n": "Lago Ballano (Parma)",
      "nb": "Lago Ballano",
-     "mm": 371.3
+     "mm": 371.1
     },
     {
      "n": "Monteacuto delle Alpi (Bologna)",
      "nb": "Monteacuto delle Alpi",
-     "mm": 353.7
+     "mm": 354.7
     },
     {
      "n": "Succiso (Reggio nell'Emilia)",
@@ -105,31 +105,31 @@
    ]
   },
   "30": {
-   "media": 63.5,
+   "media": 63,
    "giorni": 30,
    "stazioni": 299,
-   "primo": "2026-11-27",
-   "ultimo": "2026-12-26",
+   "primo": "2026-11-28",
+   "ultimo": "2026-12-27",
    "top": [
     {
      "n": "Lago Scaffaiolo (Modena)",
      "nb": "Lago Scaffaiolo",
-     "mm": 511.5
+     "mm": 510.3
     },
     {
      "n": "Lago Ballano (Parma)",
      "nb": "Lago Ballano",
-     "mm": 377.7
+     "mm": 371.7
     },
     {
      "n": "Monteacuto delle Alpi (Bologna)",
      "nb": "Monteacuto delle Alpi",
-     "mm": 356.3
+     "mm": 355.9
     },
     {
      "n": "Succiso (Reggio nell'Emilia)",
      "nb": "Succiso",
-     "mm": 325.6
+     "mm": 325
     },
     {
      "n": "Tarsogno (Parma)",
@@ -140,6 +140,7 @@
   }
  },
  "serie": [
+  0.2,
   0,
   0,
   0.1,
@@ -168,17 +169,16 @@
   0,
   0,
   0,
-  0.9,
-  0.7
+  0.9
  ],
- "serieDa": "2026-12-26",
+ "serieDa": "2026-12-27",
  "zone": [
   {
    "s": "valle-del-carlone",
    "n": "Valle del Carlone",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0.1,
-   "m7": 24.6,
+   "m7": 3,
    "m30": 57.6,
    "p1": true,
    "p7": true,
@@ -187,10 +187,10 @@
   {
    "s": "alta-val-d-enza",
    "n": "Alta Val d'Enza",
-   "ultimo": "2026-12-26",
-   "m1": 0,
-   "m7": 101.4,
-   "m30": 202.2,
+   "ultimo": "2026-12-27",
+   "m1": 0.1,
+   "m7": 11.3,
+   "m30": 200.8,
    "p1": true,
    "p7": true,
    "p30": true
@@ -198,10 +198,10 @@
   {
    "s": "val-trebbia",
    "n": "Val Trebbia",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0.1,
-   "m7": 80.3,
-   "m30": 136.8,
+   "m7": 11.1,
+   "m30": 136.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -209,43 +209,43 @@
   {
    "s": "val-nure",
    "n": "Val Nure",
-   "ultimo": "2026-12-26",
-   "m1": 0,
-   "m7": 31.4,
-   "m30": 70,
-   "p1": false,
+   "ultimo": "2026-12-27",
+   "m1": 0.1,
+   "m7": 2.6,
+   "m30": 70.1,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-di-taro",
    "n": "Val di Taro",
-   "ultimo": "2026-12-26",
-   "m1": 0,
-   "m7": 44.1,
-   "m30": 75.5,
-   "p1": false,
+   "ultimo": "2026-12-27",
+   "m1": 0.2,
+   "m7": 2.9,
+   "m30": 75.6,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "romagna-toscana",
    "n": "Romagna toscana",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 24.6,
-   "m30": 50.4,
-   "p1": false,
+   "m7": 9.4,
+   "m30": 48,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-d-enza",
    "n": "Val d'Enza",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 70.9,
-   "m30": 153.4,
+   "m7": 8.9,
+   "m30": 152.6,
    "p1": false,
    "p7": true,
    "p30": true

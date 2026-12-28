@@ -1,86 +1,86 @@
 {
  "regione": "lombardia",
- "generato": "2026-12-27T04:15:51.766Z",
+ "generato": "2026-12-28T04:15:54.626Z",
  "periodi": {
   "1": {
-   "media": 0.5,
+   "media": 0.2,
    "giorni": 1,
-   "stazioni": 249,
-   "primo": "2026-12-26",
-   "ultimo": "2026-12-26",
+   "stazioni": 250,
+   "primo": "2026-12-27",
+   "ultimo": "2026-12-27",
    "top": [
     {
      "n": "Abbadia Lariana Torrioni di Rialba (LC)",
      "nb": "Abbadia Lariana Torrioni di Rialba",
-     "mm": 19.7
-    },
-    {
-     "n": "Valdidentro Arnoga (SO)",
-     "nb": "Valdidentro Arnoga",
-     "mm": 17
+     "mm": 24.7
     },
     {
      "n": "Valfurva Scè di Sotto (SO)",
      "nb": "Valfurva Scè di Sotto",
-     "mm": 15.2
+     "mm": 4
+    },
+    {
+     "n": "Edolo Pantano d`Avio (BS)",
+     "nb": "Edolo Pantano d`Avio",
+     "mm": 2
+    },
+    {
+     "n": "Ponte in Valtellina Lago Reguzzo (SO)",
+     "nb": "Ponte in Valtellina Lago Reguzzo",
+     "mm": 2
     },
     {
      "n": "Valdisotto Oga S. Colombano (SO)",
      "nb": "Valdisotto Oga S. Colombano",
-     "mm": 8.8
-    },
-    {
-     "n": "Valdisotto Val Pola RTU 004/5 (SO)",
-     "nb": "Valdisotto Val Pola RTU 004/5",
-     "mm": 8.2
+     "mm": 1.4
     }
    ]
   },
   "7": {
-   "media": 37.1,
+   "media": 12,
    "giorni": 7,
-   "stazioni": 249,
-   "primo": "2026-12-20",
-   "ultimo": "2026-12-26",
+   "stazioni": 250,
+   "primo": "2026-12-21",
+   "ultimo": "2026-12-27",
    "top": [
     {
      "n": "Abbadia Lariana Torrioni di Rialba (LC)",
      "nb": "Abbadia Lariana Torrioni di Rialba",
-     "mm": 154.9
+     "mm": 140.8
     },
     {
-     "n": "Gargnano (BS)",
-     "nb": "Gargnano",
-     "mm": 107.6
+     "n": "Valdidentro Semogo RTU 230 (SO)",
+     "nb": "Valdidentro Semogo RTU 230",
+     "mm": 59.8
     },
     {
-     "n": "Magasa Malga Corva (BS)",
-     "nb": "Magasa Malga Corva",
-     "mm": 88
+     "n": "Carona Lago Fregabolgia (BG)",
+     "nb": "Carona Lago Fregabolgia",
+     "mm": 56.6
     },
     {
-     "n": "Ardesio Valcanale (BG)",
-     "nb": "Ardesio Valcanale",
-     "mm": 81.2
+     "n": "Valdidentro Arnoga (SO)",
+     "nb": "Valdidentro Arnoga",
+     "mm": 49
     },
     {
-     "n": "Bagolino SP669 (BS)",
-     "nb": "Bagolino SP669",
-     "mm": 81.2
+     "n": "Lanzada Campo Franscia RTU 120 (SO)",
+     "nb": "Lanzada Campo Franscia RTU 120",
+     "mm": 48.6
     }
    ]
   },
   "20": {
-   "media": 83.9,
+   "media": 84,
    "giorni": 20,
    "stazioni": 251,
-   "primo": "2026-12-07",
-   "ultimo": "2026-12-26",
+   "primo": "2026-12-08",
+   "ultimo": "2026-12-27",
    "top": [
     {
      "n": "Abbadia Lariana Torrioni di Rialba (LC)",
      "nb": "Abbadia Lariana Torrioni di Rialba",
-     "mm": 233.2
+     "mm": 257.9
     },
     {
      "n": "Ardesio Valcanale (BG)",
@@ -105,16 +105,16 @@
    ]
   },
   "30": {
-   "media": 86.2,
+   "media": 85.9,
    "giorni": 30,
    "stazioni": 251,
-   "primo": "2026-11-27",
-   "ultimo": "2026-12-26",
+   "primo": "2026-11-28",
+   "ultimo": "2026-12-27",
    "top": [
     {
      "n": "Abbadia Lariana Torrioni di Rialba (LC)",
      "nb": "Abbadia Lariana Torrioni di Rialba",
-     "mm": 300.1
+     "mm": 308.5
     },
     {
      "n": "Ardesio Valcanale (BG)",
@@ -129,7 +129,7 @@
     {
      "n": "Gargnano (BS)",
      "nb": "Gargnano",
-     "mm": 183.6
+     "mm": 182.8
     },
     {
      "n": "Sormano rifugio Alpetto (CO)",
@@ -140,6 +140,7 @@
   }
  },
  "serie": [
+  0.2,
   0.5,
   1.9,
   1.2,
@@ -168,18 +169,17 @@
   0.2,
   0.3,
   0.3,
-  0.5,
   0.5
  ],
- "serieDa": "2026-12-26",
+ "serieDa": "2026-12-27",
  "zone": [
   {
    "s": "val-grigna",
    "n": "Val Grigna",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 51.8,
-   "m30": 101.2,
+   "m7": 17.7,
+   "m30": 101.1,
    "p1": false,
    "p7": true,
    "p30": true
@@ -187,21 +187,21 @@
   {
    "s": "valle-sabbia",
    "n": "Valle Sabbia",
-   "ultimo": "2026-12-26",
-   "m1": 0,
-   "m7": 60.9,
-   "m30": 130.1,
-   "p1": false,
+   "ultimo": "2026-12-27",
+   "m1": 0.1,
+   "m7": 17.4,
+   "m30": 129.6,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-trompia",
    "n": "Val Trompia",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0.1,
-   "m7": 53.6,
-   "m30": 111.2,
+   "m7": 18.1,
+   "m30": 111.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -209,9 +209,9 @@
   {
    "s": "val-brembana",
    "n": "Val Brembana",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 51.2,
+   "m7": 9.7,
    "m30": 126,
    "p1": false,
    "p7": true,
@@ -220,9 +220,9 @@
   {
    "s": "val-sedornia",
    "n": "Val Sedornia",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 57.7,
+   "m7": 13.1,
    "m30": 145.7,
    "p1": false,
    "p7": true,
@@ -231,20 +231,20 @@
   {
    "s": "val-cavargna",
    "n": "Val Cavargna",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 49,
+   "m7": 10.9,
    "m30": 118.6,
-   "p1": false,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-serina",
    "n": "Val Serina",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 45.6,
+   "m7": 11.3,
    "m30": 139.1,
    "p1": false,
    "p7": true,
@@ -253,10 +253,10 @@
   {
    "s": "valmalenco",
    "n": "Valmalenco",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 40.7,
-   "m30": 72.2,
+   "m7": 13.9,
+   "m30": 71.8,
    "p1": false,
    "p7": true,
    "p30": true
@@ -264,9 +264,9 @@
   {
    "s": "valsassina",
    "n": "Valsassina",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 58.8,
+   "m7": 19.3,
    "m30": 119,
    "p1": false,
    "p7": true,
@@ -275,20 +275,20 @@
   {
    "s": "monte-san-giorgio",
    "n": "Monte San Giorgio",
-   "ultimo": "2026-12-26",
-   "m1": 0,
-   "m7": 38.1,
+   "ultimo": "2026-12-27",
+   "m1": 0.1,
+   "m7": 6.8,
    "m30": 132.5,
-   "p1": false,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "valle-dei-ratti",
    "n": "Valle dei Ratti",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 33.7,
+   "m7": 11.4,
    "m30": 65.2,
    "p1": false,
    "p7": true,
@@ -297,20 +297,20 @@
   {
    "s": "val-paisco",
    "n": "Val Paisco",
-   "ultimo": "2026-12-26",
-   "m1": 0,
-   "m7": 68.3,
+   "ultimo": "2026-12-27",
+   "m1": 0.1,
+   "m7": 20.3,
    "m30": 130.2,
-   "p1": false,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "valle-san-giacomo",
    "n": "Valle San Giacomo",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 45.5,
+   "m7": 8.6,
    "m30": 95.8,
    "p1": false,
    "p7": true,
@@ -319,9 +319,9 @@
   {
    "s": "val-veddasca",
    "n": "Val Veddasca",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "m1": 0,
-   "m7": 58.2,
+   "m7": 7.1,
    "m30": 103.1,
    "p1": false,
    "p7": true,
