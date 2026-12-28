@@ -98,6 +98,7 @@ const LISTE = [
   { lista: 'EMILIA_ESCLUSE', dirs: ['emilia'] },
   { lista: 'TOSCANA_ESCLUSE', dirs: ['toscana'], anchePerNome: true },  // la mappa usa s.id||s.n
   { lista: 'FRIULI_ESCLUSE', dirs: ['friuli-osmer', 'meteohub-friuli'] },
+  { lista: 'TRENTINO_ESCLUSE', dirs: ['trentino'] },   // 28/12/2026 (scheda 163)
   { lista: 'FRANCIA_ESCLUSE', dirs: cartelle.filter(d => d.startsWith('francia-')) },
 ];
 const voci = [];   // { lista, reg (solo MH), chiave, dirs, perNome, anchePerNome }

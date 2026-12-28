@@ -361,7 +361,8 @@ const NEVE_QUOTA     = 1200;   // senza temperatura: sopra questa quota, da nove
 // sola (var LOMB_ESCLUSE={'2239':1,...};) e altri su cento, coi commenti.
 function leggiEscluseMappa() {
   const PREF = { LOMB: 'lombardia', PIEMONTE: 'piemonte', LIGURIA: 'liguria', EMILIA: 'emilia',
-                 FRANCIA: 'francia-', FRIULI: 'friuli', TOSCANA: 'toscana' };
+                 FRANCIA: 'francia-', FRIULI: 'friuli', TOSCANA: 'toscana',
+                 TRENTINO: 'trentino' };   // 28/12/2026, scheda 163: la lista del Trentino nasce con Pergine
   const fuori = [];
   try {
     const html = fs.readFileSync(path.join(__dirname, '..', '..', 'index.html'), 'utf8');

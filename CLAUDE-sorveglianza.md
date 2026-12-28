@@ -625,3 +625,23 @@ guardata su un iPhone» (`/?r=lombardia,puglia,sicilia&da=2026-10-01&a=2026-10-2
 - Rientrate a mano, suo «Sì, rimettile»: Osini, Trinità Diga R2 e Carlantino (`MH_ESCLUSE`), in riga coi vicini in tutti
   i giorni di pioggia da novembre. ⚠️ Il controllo del lunedì non le prendeva solo perché in 4 settimane i giorni di
   pioggia erano 3 o 4 su 5: col tempo secco del Sud un ripasso a mano sui 60 giorni serve ancora.
+
+## Otto escluse e tre rientrate a mano dalla mail del 28/12, e la lista del Trentino (28/12/2026, scheda 163)
+
+- **Escluse** (controllo del lunedì del 28/12, suo «Sì, procedi»), in riga coi vicini fino a metà dicembre e poi zero
+  o pochi decimi in tutti i giorni di pioggia dal 19-21/12, massime sopra i 3 gradi: Panissieres, Thimert, Lisieux e
+  St-Vincent (`FRANCIA_ESCLUSE`; il collettore salta le ore senza `rr1`, quindi gli zeri sono della fonte), San Mauro
+  Castelverde e Mastrostefano (`MH_ESCLUSE.sicilia`), Cavallina (`TOSCANA_ESCLUSE`) e Pergine Valsugana.
+- **`TRENTINO_ESCLUSE` è nuova** (Pergine `T0409` è la prima trentina): in `index.html` prima di `loadMeteotrentino`,
+  col filtro nel caricamento e in `_pallEscluso`; e in `lib-escluse.js` (`PER_LISTA`), `check-stazioni-ferme.js`
+  (`PREF` della terza porta) e `rientro-escluse.js` (`LISTE`). ⚠️ Una lista per una regione nuova va messa in tutti e
+  cinque i posti, come `FRIULI_ESCLUSE` il 31/10.
+- **Rientrate a mano**: Roccastrada (4 su 4 in riga dal 18/12, 73%), S. Margherita Ligure (4 su 4 dal 17/12, 118%) e
+  Riesi_DRPC (10/10, 2/11, 22/12, tutti forti). Il lunedì non le prendeva solo perché i giorni di pioggia in 4
+  settimane erano meno di 5. Stessa mattina Pradinas rientrata da sola (`rientro-escluse.js`).
+- **Lasciate (neve)**: Valdidentro Monte Trela (2.330 m) e Ponte in Valtellina Lago Reguzzo (2.440 m), massime sotto
+  zero nei giorni sordi. ⚠️ Le ha mandate la porta dei 45 giorni, che non ha la guardia della neve: ce l'ha solo la
+  terza porta (`neve()` in `check-stazioni-ferme.js`). Torneranno ogni lunedì fino a primavera.
+- Verifica: mappa (liste valutate come nel browser), `lib-escluse.js`, le due letture di `check-stazioni-ferme.js` e
+  `rientro-escluse.js` (55 voci) danno le stesse 8 uscite e 3 entrate (le pagine non leggono la lista francese,
+  apposta). Mappa sul Trentino a 7 giorni: 103 → 102 stazioni, Pergine sparita, nessun errore nella pagina.

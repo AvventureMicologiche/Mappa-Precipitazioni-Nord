@@ -6920,7 +6920,11 @@ var LIGURIA_ESCLUSE={
   // ESCE S. Margherita Ligure, che dal controllo del lunedi' del 30/11 misura poco da due mesi: ottobre 41% della
   // mediana dei cinque vicini, novembre 18%; il 12/11 3,8 mm contro 79-107, il 22/11 0,2 contro 34-55, il 25/11 3,2
   // contro 30-70. Restano Rapallo a 2,0 km, Monte Portofino a 3,4 e Camogli a 4,2.
-  'SMARG':1,
+  // ── RIENTRATA a mano il 28/12/2026 (scheda 163, suo «Sì, procedi»): in riga in tutti e quattro i giorni di pioggia
+  // dal 17/12 (17/12 6,4 contro 10,8; 18/12 19,8 contro 25,2; 19/12 22,6 contro 30,6; 20/12 52 contro 18,8, con Rapallo
+  // a 46,8 e Pian dei Ratti a 79), il 118% dei vicini. Il controllo del lunedi' non la prendeva solo perche' in 4
+  // settimane i giorni di pioggia erano 4.
+  /* rientrata a mano il 2026-12-28: era SMARG */
   // ── 21/12/2026 (scheda 159, controllo del lunedi' del 21/12, suo «Sì, tutte e cinque») ──
   // ESCE S. Stefano d'Aveto (SSTAV, 1019 m), che SI E' FERMATA: in riga coi vicini fino al 26/11 (12/11 56,3 contro
   // 101,8, 22/11 38,6 contro 56), poi ZERO in tutti e quattro i giorni di pioggia dal 17/12: 0 contro 14,4, 45,2,
@@ -7281,7 +7285,23 @@ var FRANCIA_ESCLUSE={
   // contro 17,9), poi zero in tutti e cinque i giorni di pioggia dal 10/12: 10/12 0 contro 5,4, 17/12 0,2 contro
   // 7,6, 18-20/12 0 contro 10,6, 19,9 e 17. Massime 8-14 gradi: non e' neve. Vicini: St-Come-D'Olt 4,6 km,
   // Villecomtal 15,8, St-Geniez-D'Olt 16,7.
-  '12096001':true
+  '12096001':true,
+  // ── Quattro escluse il 28/12/2026 (scheda 163, controllo del lunedi' del 28/12, suo «Sì, procedi»): SI SONO FERMATE.
+  // Gli zeri arrivano dalla fonte: il collettore salta le ore senza rr1, non le conta come zero. Massime 5-11 gradi
+  // in tutti i giorni sordi: non e' neve.
+  // Panissieres (Loire), 42165003, 614 m: in riga fino all'11/12 (5/11 25,5 contro 26,8; 10/12 13,4 contro 10,6;
+  // 11/12 6,5 contro 5,2), poi 1,8 contro 11,7 il 19/12 e zero il 20-22/12 contro 5,3, 6,8 e 17,5. Vicini: Ancy
+  // 14,2 km, Les Sauvages 15,1, Fourneaux 16.
+  '42165003':true,
+  // Thimert (Eure-et-Loir), 28386001, 225 m: in riga fino al 29/11 (15/11 16,1 contro 15,4; 22/11 15,1 contro 13,3;
+  // 29/11 7,8 contro 10,2), poi zero il 19-21/12 contro 12,1, 7,8 e 5,6. Vicini: Marville 13,1 km, Chartres 17,3.
+  '28386001':true,
+  // Lisieux (Calvados), 14366002, 62 m: in riga fino al 22/11 (17/11 19 contro 16,9; 22/11 19,3 contro 16,6), poi
+  // zero il 19-21/12 contro 5,8, 6,3 e 8,4. Vicini: Saint Michel De 19 km, Dozule 21,3, St Gatien Des B 22,6.
+  '14366002':true,
+  // St-Vincent (Tarn-et-Garonne), 82174001, 191 m: in riga fino al 20/11 (17/11 28,9 contro 26,9; 20/11 8,5 contro
+  // 7), poi 0,4-0,8 mm il 19-22/12 contro 10,4, 11,8, 9,2 e 5,6. Vicini: Saint-Paul-Flaugnac 13,4 km, Montauban 17,7.
+  '82174001':true
 };
 function loadFranciaRegion(regionKey,pastDate,nowDate,labelPeriodo,cb){
   var FR_RAW=PILOT_DATA_BASE+(REGIONS[regionKey].dataDir||regionKey);
@@ -7870,7 +7890,17 @@ var MH_ESCLUSE={
   // consegna, con i vicini a 40-73 mm il 2/11. Trovata dal controllo del lunedi' del 2/11.
   // ⚠️ Entro 10 km nessuno (Partinico SIAS a 10,1, Torretta a 10,9): fuori lo stesso, come
   // Ponte S.Maria, perche' un 10% e' una macchia secca falsa, non un dato da tenere.
-  sicilia:{'37.65500_14.52833':true,/* rientrata a mano il 2026-12-21: era 37.69194_12.75222 */ '37.29722_14.07111':true,'37.76556_15.05944':true,/* rientrata da sola il 2026-12-21 (rientro-escluse.js): era 37.74639_12.82722 */ '38.15500_13.11444':true},
+  // ── Riesi_DRPC RIENTRATA a mano il 28/12/2026 (scheda 163, suo «Sì, procedi»): in riga in tutti e tre i giorni di
+  // pioggia da quando misura di nuovo, tutti forti: 10/10 61,5 contro 55,8 di Riesi SIAS a 2,9 km, 2/11 18,1 contro
+  // 21,4, 22/12 16,6 contro 13,6. Col tempo secco del Sud il controllo del lunedi' non arriva mai a 5 giorni.
+  // San Mauro Castelverde (PA), 37.91583/14.18722, 920 m, e Mastrostefano (ME), 38.00528/14.90778, 1.117 m, escluse
+  // il 28/12/2026 (scheda 163, controllo del lunedi' del 28/12, suo «Sì, procedi»): SI SONO FERMATE. San Mauro in riga
+  // fino al 14/12 (2/11 26,7 contro 35,4; 26/11 13,1 contro 18,1; 14/12 13 contro 10,6), poi zero il 21, 23 e 25/12
+  // contro 5, 6 e 8,2. Mastrostefano in riga fino al 14/12 (2/11 46,6 contro 36,9; 28/11 28 contro 15; 14/12 19,2
+  // contro 9,4), poi zero in tutti e cinque i giorni di pioggia dal 21/12 (contro 5-11,6). Massime 4-9 gradi: non e'
+  // neve. Restano Colle Chiesa (2,9 km) e Raspante (8,8) per San Mauro, Tortorici Pagliara (5,2) e Montalbano
+  // Elicona (5,9) per Mastrostefano.
+  sicilia:{'37.65500_14.52833':true,/* rientrata a mano il 2026-12-21: era 37.69194_12.75222 */ /* rientrata a mano il 2026-12-28: era 37.29722_14.07111 */ '37.76556_15.05944':true,/* rientrata da sola il 2026-12-21 (rientro-escluse.js): era 37.74639_12.82722 */ '38.15500_13.11444':true,'37.91583_14.18722':true,'38.00528_14.90778':true},
   // Benevento METEO (BN), 41.11500/14.82500, esclusa il 30/9/2026: MORTA CON UNA DATA.
   // Misurava (60,9 mm in agosto, ultima pioggia 9,6 mm il 12/8), poi ZERO in tutto
   // settembre mentre Paduli a 3,9 km ne fa 66 e Benevento a 4,8 km 55. Gragnano (NA),
@@ -8061,6 +8091,16 @@ else if(!stMeta[key].q && s.q){ stMeta[key].q=s.q; stMeta[key].qt=s.qt; }   // l
   });
 }
 
+// ─── Pluviometri esclusi del Trentino (28/12/2026, scheda 163) ─────────────
+// La prima esclusa trentina: la lista nasce oggi, come FRIULI_ESCLUSE il 31/10. Per ID, la leggono anche
+// lib-escluse.js (pagine), check-stazioni-ferme.js (la terza porta la salta) e rientro-escluse.js (il lunedi').
+// Pergine Valsugana (TN), T0409, 498 m, esclusa il 28/12/2026 (controllo del lunedi' del 28/12, suo «Sì,
+// procedi»): SI E' FERMATA. In riga coi vicini fino al 18/12 (12/11 18,8 contro 16; 26/11 24,2 contro 23,2;
+// 18/12 21,4 contro 21,6), poi zero il 19, 20 e 21/12 contro 11, 52,6 e 12,6. Massime 5-10 gradi: non e' neve.
+// Restano Sant'Orsola Terme a 6,7 km, Levico (Terme) a 7,4 e Trento (Liceo Galilei) a 8,2.
+var TRENTINO_ESCLUSE={
+  'T0409':true
+};
 function loadMeteotrentino(pastDate,nowDate,labelPeriodo,cb){
   var GITHUB_RAW='https://raw.githubusercontent.com/AvventureMicologiche/Mappa-Precipitazioni-Nord/main/data/trentino';
   // Storico da GitHub: legge JSON giornalieri da GitHub
@@ -8083,6 +8123,7 @@ function loadMeteotrentino(pastDate,nowDate,labelPeriodo,cb){
       .then(function(data){
         if(data.stations){
           data.stations.forEach(function(s){
+            if(s.id&&TRENTINO_ESCLUSE[String(s.id)]) return;   // guasti, vedi TRENTINO_ESCLUSE
             var key=s.id||s.n;   // per ID: due stazioni omonime nello stesso file non vanno fuse in una
             if(!stMeta[key]) stMeta[key]={n:s.n,lat:s.lat,lon:s.lon,q:s.q,qt:s.qt,p:s.p||'TN'};
 else if(!stMeta[key].q && s.q){ stMeta[key].q=s.q; stMeta[key].qt=s.qt; }   // la quota arriva anche da un file dopo (col suo ~)
@@ -8171,7 +8212,11 @@ var TOSCANA_ESCLUSE={
   /* rientrata da sola il 2026-12-21 (rientro-escluse.js): era TOS03002613 */  // Monastero d'Ombrone (SI), esclusa il 3/11/2026: un imbuto che si intasa piano, come Vercelli e Carlantino. Luglio 89% della mediana dei cinque vicini, agosto 38%, settembre 39%, ottobre 14% (12,8 mm contro 90,8); sorda in 9 giorni bagnati su 15 in 120 giorni (8/10 4,2 contro 12-53, 21/10 1,0 contro 6-28). Trovata dal controllo del lunedi' del 2/11. ⚠️ Entro 10 km nessuno (Castelnuovo Berardenga a 11,7, Madonna a Brolio a 12,4): contro la regola dei tre, fuori lo stesso perche' un 14% e' una macchia secca falsa, e il colore lo danno i vicini a 12-14 km. Ricontrollo di tutta la lista lo stesso giorno: quattro rientrano, qui sotto.
   'TOS11000058':1, // Castiglione d'Orcia (SI), esclusa il 17/11/2026 (scheda 137, suo «Sì, tutte e tre»): SI E' FERMATA. Settembre 87% della mediana dei cinque vicini, ottobre 46%, poi ZERO in tutti e sette i giorni bagnati dal 1/11: 6/11 0 contro 19-38, 12/11 0 contro 15-108, 13/11 0 contro 16-30. Trovata dal controllo del lunedi' del 16/11 (terza porta). E' uno dei sei pluviometri della Val d'Orcia (funghi-zone.json): abbassava la pioggia della zona. Ne restano 5 entro 10 km (Vivo d'Orcia 3,3, Ripa d'Orcia 7,9, Vetta Amiata 1 7,9, Abbadia S. Salvatore 8,5, Laghetto Verde 9,4).
   /* rientrata da sola il 2026-12-21 (rientro-escluse.js): era TOS02000075 */  // Pomezzana (LU), 600 m, esclusa il 23/11/2026 (scheda 142, suo «Sì, tutti e tre»): SI E' INTASATA COL NUBIFRAGIO. Fino al 12/11 in riga (10/11 239,3 mm contro la mediana dei cinque vicini 169,9; 11/11 72 contro 76), dal 13/11 quasi muta: 17/11 2,2 contro 109,4, 19/11 1,6 contro 43,7, 22/11 3,2 contro 53,2. Trovata dal controllo del lunedi' del 23/11. Vicini: Vallelunga 2,4 km, Cardoso 2,8, Palagnana 4,0. ⚠️ Da ricontrollare a dicembre con le altre: quando l'ente la pulisce torna buona. Il 30/11 (scheda 148) di nuovo in riga il 25 e 26/11 (32,3 contro 31-51, 30,7 contro 27-49): forse pulita, si aspetta un'altra pioggia.
-  'TOS03002531':1, // Roccastrada (GR), 504 m, esclusa il 30/11/2026 (scheda 148, suo «Sì, procedi»): SI E' FERMATA. Ottobre 151% della mediana dei cinque vicini, novembre in riga fino al 16/11, poi sorda in tutti i giorni di pioggia: 19/11 0,4 contro 7-22, 22/11 0,2 contro 5-20, 25/11 0 contro 6-22, 26/11 0,2 contro 2-17. Il SIR pubblica quei numeri. Trovata dal controllo del lunedi' del 30/11 (terza porta). ⚠️ Entro 10 km solo Roccatederighi (8,4 km), poi Braccagni 11,7 e Paganico 12,9: contro la regola dei tre, fuori lo stesso come Monastero d'Ombrone, perche' uno zero fisso fa una macchia secca falsa.
+  /* rientrata a mano il 2026-12-28: era TOS03002531 */ // Roccastrada (GR), 504 m, esclusa il 30/11/2026 (scheda 148, suo «Sì, procedi»): SI E' FERMATA. Ottobre 151% della mediana dei cinque vicini, novembre in riga fino al 16/11, poi sorda in tutti i giorni di pioggia: 19/11 0,4 contro 7-22, 22/11 0,2 contro 5-20, 25/11 0 contro 6-22, 26/11 0,2 contro 2-17. Il SIR pubblica quei numeri. Trovata dal controllo del lunedi' del 30/11 (terza porta). ⚠️ Entro 10 km solo Roccatederighi (8,4 km), poi Braccagni 11,7 e Paganico 12,9: contro la regola dei tre, fuori lo stesso come Monastero d'Ombrone, perche' uno zero fisso fa una macchia secca falsa.
+  // ── Roccastrada RIENTRATA a mano il 28/12/2026 (scheda 163, suo «Sì, procedi»): in riga in tutti e quattro i giorni
+  // di pioggia dal 18/12 (18/12 8,4 contro 11,8; 19/12 19,2 contro 21,1; 20/12 6,4 contro 11,7; 21/12 3,0 contro 6,2),
+  // il 73% dei vicini. Il controllo del lunedi' non la prendeva solo perche' in 4 settimane i giorni di pioggia erano 4.
+  'TOS01000911':1, // Cavallina (FI), 256 m, esclusa il 28/12/2026 (scheda 163, controllo del lunedi' del 28/12, suo «Sì, procedi»): SI E' INTASATA. In riga coi vicini in tutti i giorni di pioggia fino al 18/12 (10/11 41,4 contro 41,9; 12/11 60,6 contro 56; 26/11 21 contro 25,5; 18/12 21 contro 33,7), poi pochi decimi: 19/12 1,8 contro 20, 20/12 1,2 contro 49,1, 21/12 0,6 contro 20,8. Restano Le Croci (Barberino) a 3,7 km, Le Croci di Calenzano a 4,7 e Vaiano acquedotto a 7,5.
   // ── Quattro rientrate il 3/11/2026 (ricontrollo della scheda 114 bis, sua scelta) ──────────
   // Sorde il 20-25/8, quando erano state escluse, e da settembre in riga coi cinque vicini in OGNI
   // giorno con la loro mediana >= 5 mm, sugli ultimi 90 giorni:
@@ -12298,6 +12343,7 @@ function _pallEscluso(rk,s){
   if(rk==='emilia')   return !!(s.id&&EMILIA_ESCLUSE[String(s.id)]);
   if(rk==='toscana')  return !!TOSCANA_ESCLUSE[s.id||s.n];     // per ID: quattro nomi doppi
   if(rk==='friuli')   return !!(s.id&&FRIULI_ESCLUSE[String(s.id)]);   // 31/10/2026, vedi FRIULI_ESCLUSE
+  if(rk==='trentino') return !!(s.id&&TRENTINO_ESCLUSE[String(s.id)]); // 28/12/2026, vedi TRENTINO_ESCLUSE
   return false;
 }
 var _pallCache={};
