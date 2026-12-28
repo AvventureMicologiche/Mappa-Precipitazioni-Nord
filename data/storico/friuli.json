@@ -2,7 +2,7 @@
  "regione": "friuli",
  "nome": "Friuli Venezia Giulia",
  "frontiera": "2026-06-26",
- "fine": "2026-12-26",
+ "fine": "2026-12-27",
  "zone": [
   {
    "slug": "val-d-aupa",
@@ -539,13 +539,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-26",
+   "al": "2026-12-27",
    "intero": false,
-   "giorni": 26,
+   "giorni": 27,
    "stimati": 0,
-   "stazioni": 126,
-   "media": 172.7,
-   "giorniPioggia": 5,
+   "stazioni": 125,
+   "media": 173.9,
+   "giorniPioggia": 6,
    "giornoPiovoso": {
     "g": "2026-12-20",
     "mm": 86.3
@@ -554,12 +554,12 @@
     {
      "n": "Musi",
      "p": null,
-     "mm": 482
+     "mm": 483
     },
     {
      "n": "Alesso",
      "p": null,
-     "mm": 441
+     "mm": 441.4
     },
     {
      "n": "Resia",
@@ -569,26 +569,26 @@
     {
      "n": "Chievolis",
      "p": null,
-     "mm": 390.7
+     "mm": 392.9
     },
     {
      "n": "Ca' Selva Invaso",
      "p": null,
-     "mm": 378.6
+     "mm": 381.6
     }
    ],
    "province": null,
    "zone": {
-    "val-d-aupa": 306,
-    "val-settimana": 300.4,
-    "val-chiarso": 158,
-    "carnia": 187.6,
-    "val-rio-del-lago": 220,
-    "val-raccolana": 125,
-    "val-resia": 282.7,
-    "val-pesarina": 152,
-    "gran-monte": 316.7,
-    "valle-del-but": 253.4
+    "val-d-aupa": 306.3,
+    "val-settimana": 304.6,
+    "val-chiarso": 168.1,
+    "carnia": 188.8,
+    "val-rio-del-lago": 220.8,
+    "val-raccolana": 125.2,
+    "val-resia": 282.8,
+    "val-pesarina": 152.9,
+    "gran-monte": 317.3,
+    "valle-del-but": 253.8
    },
    "record": {
     "n": "Alesso",
@@ -702,9 +702,13 @@
     [
      26,
      0
+    ],
+    [
+     27,
+     1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-27"
+ "aggiornato": "2026-12-28"
 }
