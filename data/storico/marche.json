@@ -2,7 +2,7 @@
  "regione": "marche",
  "nome": "Marche",
  "frontiera": "2026-07-13",
- "fine": "2026-12-27",
+ "fine": "2026-12-28",
  "zone": [
   {
    "slug": "montefeltro",
@@ -423,12 +423,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-27",
+   "al": "2026-12-28",
    "intero": false,
-   "giorni": 27,
+   "giorni": 28,
    "stimati": 0,
    "stazioni": 111,
-   "media": 31.9,
+   "media": 32,
    "giorniPioggia": 6,
    "giornoPiovoso": {
     "g": "2026-12-19",
@@ -464,8 +464,8 @@
    "province": null,
    "zone": {
     "montefeltro": 53.5,
-    "val-di-bove": 60.5,
-    "monti-sibillini": 40
+    "val-di-bove": 61,
+    "monti-sibillini": 40.2
    },
    "record": {
     "n": "Fonte Avellana",
@@ -583,9 +583,13 @@
     [
      27,
      0.1
+    ],
+    [
+     28,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-28"
+ "aggiornato": "2026-12-29"
 }

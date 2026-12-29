@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-12-27",
+ "fine": "2026-12-28",
  "zone": [
   {
    "slug": "val-grigna",
@@ -1067,12 +1067,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-27",
+   "al": "2026-12-28",
    "intero": false,
-   "giorni": 27,
+   "giorni": 28,
    "stimati": 0,
    "stazioni": 251,
-   "media": 84.7,
+   "media": 84.8,
    "giorniPioggia": 7,
    "giornoPiovoso": {
     "g": "2026-12-20",
@@ -1082,7 +1082,7 @@
     {
      "n": "Abbadia Lariana Torrioni di Rialba",
      "p": "LC",
-     "mm": 257.9
+     "mm": 274.9
     },
     {
      "n": "Ardesio Valcanale",
@@ -1106,18 +1106,18 @@
     }
    ],
    "province": {
-    "Sondrio": 54.9,
+    "Sondrio": 55.2,
     "Varese": 105.8,
-    "Lecco": 114.5,
-    "Lodi": 52.8,
-    "Brescia": 98.3,
+    "Lecco": 115.4,
+    "Lodi": 52.9,
+    "Brescia": 98.4,
     "Bergamo": 106.9,
-    "Cremona": 57.2,
-    "Pavia": 53.6,
-    "Milano": 72,
+    "Cremona": 57.3,
+    "Pavia": 53.7,
+    "Milano": 72.1,
     "Como": 112.5,
-    "Monza": 90.7,
-    "Mantova": 51.5
+    "Monza": 90.8,
+    "Mantova": 51.6
    },
    "zone": {
     "val-grigna": 101.1,
@@ -1131,7 +1131,7 @@
     "valsassina": 119,
     "monte-san-giorgio": 132.4,
     "valle-dei-ratti": 65.2,
-    "val-paisco": 130.2,
+    "val-paisco": 130.3,
     "valle-san-giacomo": 95.8,
     "val-veddasca": 103.1
    },
@@ -1251,9 +1251,13 @@
     [
      27,
      0.2
+    ],
+    [
+     28,
+     0.2
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-28"
+ "aggiornato": "2026-12-29"
 }

@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-27",
+ "fine": "2026-12-28",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -640,9 +640,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-27",
+   "al": "2026-12-28",
    "intero": false,
-   "giorni": 27,
+   "giorni": 28,
    "stimati": 0,
    "stazioni": 376,
    "media": 109.1,
@@ -680,12 +680,12 @@
    ],
    "province": {
     "Carrara-Massa": 173.2,
-    "Pisa": 90.2,
-    "Arezzo": 72.7,
-    "Siena": 64.1,
+    "Pisa": 90.3,
+    "Arezzo": 72.8,
+    "Siena": 64.2,
     "Firenze": 92,
     "Prato": 164.3,
-    "Pistoia": 213.8,
+    "Pistoia": 214,
     "Livorno": 67.2,
     "Grosseto": 53.6,
     "Lucca": 166.5
@@ -693,18 +693,18 @@
    "zone": {
     "val-di-magra": 172.3,
     "lunigiana": 149.2,
-    "garfagnana": 184.3,
+    "garfagnana": 184.4,
     "stretti-di-giaredo": 187,
     "mugello": 113.9,
     "casentino": 100.8,
-    "calvana": 194.9,
-    "val-di-luce": 261.2,
+    "calvana": 195,
+    "val-di-luce": 261.3,
     "val-d-orcia": 96.8,
     "valdinievole": 214,
-    "alpe-di-poti": 59.1,
+    "alpe-di-poti": 59.3,
     "colline-metallifere": 83.8,
     "alpi-apuane": 151.1,
-    "valdarno": 79.6,
+    "valdarno": 79.7,
     "media-valle-del-serchio": 170.8,
     "valdelsa": 66.4,
     "candalla": 211.3,
@@ -829,9 +829,13 @@
     [
      27,
      0.6
+    ],
+    [
+     28,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-28"
+ "aggiornato": "2026-12-29"
 }

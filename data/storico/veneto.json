@@ -2,7 +2,7 @@
  "regione": "veneto",
  "nome": "Veneto",
  "frontiera": "2026-05-05",
- "fine": "2026-12-27",
+ "fine": "2026-12-28",
  "zone": [
   {
    "slug": "val-d-astico",
@@ -635,12 +635,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-27",
+   "al": "2026-12-28",
    "intero": false,
-   "giorni": 27,
+   "giorni": 28,
    "stimati": 0,
    "stazioni": 164,
-   "media": 92.9,
+   "media": 93,
    "giorniPioggia": 5,
    "giornoPiovoso": {
     "g": "2026-12-20",
@@ -650,7 +650,7 @@
     {
      "n": "Valli del Pasubio",
      "p": "VI",
-     "mm": 239.1
+     "mm": 239.3
     },
     {
      "n": "Cansiglio - Tramedere",
@@ -660,7 +660,7 @@
     {
      "n": "Rifugio la Guardia (Recoaro Terme)",
      "p": "VI",
-     "mm": 219.1
+     "mm": 219.5
     },
     {
      "n": "Valpore (Seren del Grappa)",
@@ -676,18 +676,18 @@
    "province": {
     "Treviso": 108.5,
     "Rovigo": 37.1,
-    "Verona": 76.2,
+    "Verona": 76.4,
     "Vicenza": 127.5,
-    "Padova": 55.9,
+    "Padova": 56.2,
     "Belluno": 117.5,
     "Venezia": 67.2
    },
    "zone": {
-    "val-d-astico": 173.7,
+    "val-d-astico": 173.8,
     "val-gallina": 178.6,
     "comelico": 73.5,
-    "val-canale": 210.6,
-    "colli-asolani": 167.2,
+    "val-canale": 210.7,
+    "colli-asolani": 167.3,
     "valbelluna": 170.8,
     "valle-del-boite": 93.3
    },
@@ -807,9 +807,13 @@
     [
      27,
      0.7
+    ],
+    [
+     28,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-28"
+ "aggiornato": "2026-12-29"
 }
