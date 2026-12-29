@@ -1,14 +1,6 @@
 {
   "giri": [
     {
-      "quando": "2026-12-17T05:30:42.893Z",
-      "inRitardo": [],
-      "lanciati": [
-        "riepiloghi.yml"
-      ],
-      "mancanti": []
-    },
-    {
       "quando": "2026-12-17T06:00:58.166Z",
       "inRitardo": [],
       "lanciati": [],
@@ -1865,8 +1857,20 @@
           "buco": 2
         }
       ]
+    },
+    {
+      "quando": "2026-12-29T05:30:48.095Z",
+      "inRitardo": [],
+      "lanciati": [],
+      "mancanti": [
+        {
+          "dir": "meteohub-sardegna",
+          "giorno": "2026-12-28",
+          "buco": 1
+        }
+      ]
     }
   ],
-  "aggiornato": "2026-12-29T05:00:48.542Z",
-  "riassunto": "48 giri con qualcosa ri-lanciato su 120 · 94 con qualche giorno mancante · 18 con un buco di 2+ giorni"
+  "aggiornato": "2026-12-29T05:30:48.095Z",
+  "riassunto": "48 giri con qualcosa ri-lanciato su 120 · 95 con qualche giorno mancante · 18 con un buco di 2+ giorni"
 }
