@@ -1,72 +1,72 @@
 {
  "regione": "liguria",
- "generato": "2026-12-28T13:43:10.704Z",
+ "generato": "2026-12-29T04:15:49.869Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
    "stazioni": 173,
-   "primo": "2026-12-27",
-   "ultimo": "2026-12-27",
+   "primo": "2026-12-28",
+   "ultimo": "2026-12-28",
    "top": [
     {
-     "n": "Testico (Testico)",
-     "nb": "Testico",
-     "mm": 0.6
+     "n": "Cairo Montenotte (Cairo Montenotte)",
+     "nb": "Cairo Montenotte",
+     "mm": 0.2
     },
     {
-     "n": "Brugnato (Brugnato)",
-     "nb": "Brugnato",
-     "mm": 0.4
+     "n": "Campo Ligure (Campo Ligure)",
+     "nb": "Campo Ligure",
+     "mm": 0.2
     },
     {
-     "n": "Padivarma (Beverino)",
-     "nb": "Padivarma",
-     "mm": 0.4
+     "n": "Dego - Girini (Dego)",
+     "nb": "Dego - Girini",
+     "mm": 0.2
     },
     {
-     "n": "Varese Ligure (Varese Ligure)",
-     "nb": "Varese Ligure",
-     "mm": 0.4
+     "n": "Ferrania (Cairo Montenotte)",
+     "nb": "Ferrania",
+     "mm": 0.2
     },
     {
-     "n": "Borgomaro (Borgomaro)",
-     "nb": "Borgomaro",
+     "n": "Loco Carchelli (Rovegno)",
+     "nb": "Loco Carchelli",
      "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 4.7,
+   "media": 1.6,
    "giorni": 7,
    "stazioni": 172,
-   "primo": "2026-12-21",
-   "ultimo": "2026-12-27",
+   "primo": "2026-12-22",
+   "ultimo": "2026-12-28",
    "top": [
-    {
-     "n": "Rovegno (Rovegno)",
-     "nb": "Rovegno",
-     "mm": 43.3
-    },
-    {
-     "n": "Mignanego (Mignanego)",
-     "nb": "Mignanego",
-     "mm": 26.6
-    },
-    {
-     "n": "Busalla (Busalla)",
-     "nb": "Busalla",
-     "mm": 24.2
-    },
-    {
-     "n": "Barbagelata (Lorsica)",
-     "nb": "Barbagelata",
-     "mm": 23.9
-    },
     {
      "n": "Poggio Fearza (Montegrosso Pian Latte)",
      "nb": "Poggio Fearza",
-     "mm": 20.2
+     "mm": 18
+    },
+    {
+     "n": "Urbe - Vara Sup. (Urbe)",
+     "nb": "Urbe - Vara Sup.",
+     "mm": 11.8
+    },
+    {
+     "n": "Sciarborasca (Cogoleto)",
+     "nb": "Sciarborasca",
+     "mm": 11.4
+    },
+    {
+     "n": "Piampaludo (Sassello)",
+     "nb": "Piampaludo",
+     "mm": 11.2
+    },
+    {
+     "n": "Bolsine (Varazze)",
+     "nb": "Bolsine",
+     "mm": 9.4
     }
    ]
   },
@@ -74,8 +74,8 @@
    "media": 138.3,
    "giorni": 20,
    "stazioni": 173,
-   "primo": "2026-12-08",
-   "ultimo": "2026-12-27",
+   "primo": "2026-12-09",
+   "ultimo": "2026-12-28",
    "top": [
     {
      "n": "Fiorino (Genova)",
@@ -85,7 +85,7 @@
     {
      "n": "Urbe - Vara Sup. (Urbe)",
      "nb": "Urbe - Vara Sup.",
-     "mm": 265.8
+     "mm": 266
     },
     {
      "n": "Monte Pennello (Genova)",
@@ -105,11 +105,11 @@
    ]
   },
   "30": {
-   "media": 138.7,
+   "media": 138.6,
    "giorni": 30,
    "stazioni": 173,
-   "primo": "2026-11-28",
-   "ultimo": "2026-12-27",
+   "primo": "2026-11-29",
+   "ultimo": "2026-12-28",
    "top": [
     {
      "n": "Fiorino (Genova)",
@@ -119,7 +119,7 @@
     {
      "n": "Urbe - Vara Sup. (Urbe)",
      "nb": "Urbe - Vara Sup.",
-     "mm": 266.4
+     "mm": 266.6
     },
     {
      "n": "Monte Pennello (Genova)",
@@ -134,12 +134,13 @@
     {
      "n": "Prai (Campo Ligure)",
      "nb": "Prai",
-     "mm": 250.2
+     "mm": 249.8
     }
    ]
   }
  },
  "serie": [
+  0,
   0,
   0,
   0,
@@ -168,28 +169,27 @@
   0,
   0,
   0,
-  0.1,
   0.1
  ],
- "serieDa": "2026-12-27",
+ "serieDa": "2026-12-28",
  "zone": [
   {
    "s": "valle-dei-campassi",
    "n": "Valle dei Campassi",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "m1": 0,
-   "m7": 5.2,
-   "m30": 116.8,
-   "p1": true,
+   "m7": 0.6,
+   "m30": 116.5,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-bormida",
    "n": "Val Bormida",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "m1": 0,
-   "m7": 1.7,
+   "m7": 1.6,
    "m30": 105.5,
    "p1": true,
    "p7": true,
@@ -198,9 +198,9 @@
   {
    "s": "val-varenna",
    "n": "Val Varenna",
-   "ultimo": "2026-12-27",
-   "m1": 0,
-   "m7": 6.3,
+   "ultimo": "2026-12-28",
+   "m1": 0.1,
+   "m7": 5.2,
    "m30": 211,
    "p1": true,
    "p7": true,
@@ -209,20 +209,20 @@
   {
    "s": "val-neva",
    "n": "Val Neva",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "m1": 0,
-   "m7": 1.9,
+   "m7": 1.1,
    "m30": 112.3,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "terra-brigasca",
    "n": "Terra brigasca",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "m1": 0,
-   "m7": 0.2,
+   "m7": 0,
    "m30": 119.4,
    "p1": false,
    "p7": true,
@@ -231,10 +231,10 @@
   {
    "s": "riviera-di-levante",
    "n": "Riviera di Levante",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "m1": 0,
-   "m7": 9.8,
-   "m30": 130.7,
+   "m7": 0.5,
+   "m30": 130.6,
    "p1": false,
    "p7": true,
    "p30": true
@@ -242,9 +242,9 @@
   {
    "s": "val-bisagno",
    "n": "Val Bisagno",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "m1": 0,
-   "m7": 3.8,
+   "m7": 0.3,
    "m30": 168.3,
    "p1": false,
    "p7": true,
@@ -253,21 +253,21 @@
   {
    "s": "val-cichero",
    "n": "Val Cichero",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "m1": 0,
-   "m7": 5.7,
-   "m30": 185.7,
-   "p1": true,
+   "m7": 0.7,
+   "m30": 185.6,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-di-vara",
    "n": "Val di Vara",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "m1": 0,
-   "m7": 10.6,
-   "m30": 222.8,
+   "m7": 1.6,
+   "m30": 222.7,
    "p1": false,
    "p7": true,
    "p30": true
@@ -275,21 +275,21 @@
   {
    "s": "val-d-aveto",
    "n": "Val d'Aveto",
-   "ultimo": "2026-12-27",
-   "m1": 0.1,
-   "m7": 9.9,
-   "m30": 213.1,
-   "p1": true,
+   "ultimo": "2026-12-28",
+   "m1": 0,
+   "m7": 2.8,
+   "m30": 211.7,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "val-varatella",
    "n": "Val Varatella",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "m1": 0,
    "m7": 0.7,
-   "m30": 134,
+   "m30": 133.8,
    "p1": false,
    "p7": true,
    "p30": true
@@ -297,9 +297,9 @@
   {
    "s": "val-roia",
    "n": "Val Roia",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "m1": 0,
-   "m7": 0.2,
+   "m7": 0,
    "m30": 117.6,
    "p1": false,
    "p7": true,

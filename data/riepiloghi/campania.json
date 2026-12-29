@@ -1,62 +1,62 @@
 {
  "regione": "campania",
- "generato": "2026-12-28T04:15:54.628Z",
+ "generato": "2026-12-29T04:15:49.871Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
-   "stazioni": 176,
-   "primo": "2026-12-27",
-   "ultimo": "2026-12-27",
+   "stazioni": 174,
+   "primo": "2026-12-28",
+   "ultimo": "2026-12-28",
    "top": [
     {
-     "n": "Cassano Irpino",
+     "n": "Costa dei Corvi",
+     "mm": 1.7
+    },
+    {
+     "n": "Andretta",
      "mm": 0.2
     },
     {
-     "n": "Melito Irpino",
+     "n": "Ceraso-Isca Vivaio Forestale",
      "mm": 0.2
     },
     {
-     "n": "Pago Veiano",
+     "n": "Diga Osento",
      "mm": 0.2
     },
     {
-     "n": "San Salvatore Telesino METEO",
+     "n": "Ofanto a Monticchio",
      "mm": 0.2
-    },
-    {
-     "n": "Agerola",
-     "mm": 0
     }
    ]
   },
   "7": {
-   "media": 47.1,
+   "media": 11.7,
    "giorni": 7,
    "stazioni": 174,
-   "primo": "2026-12-21",
-   "ultimo": "2026-12-27",
+   "primo": "2026-12-22",
+   "ultimo": "2026-12-28",
    "top": [
     {
-     "n": "Tramonti",
-     "mm": 114.2
-    },
-    {
      "n": "Costa dei Corvi",
-     "mm": 106.5
+     "mm": 90.3
     },
     {
-     "n": "Agerola METEO",
-     "mm": 105.7
+     "n": "Massa Lubrense",
+     "mm": 49.6
     },
     {
-     "n": "Cava Casa Riceri",
-     "mm": 101.5
+     "n": "Sorrento",
+     "mm": 38.8
     },
     {
      "n": "Scala-S.Caterina",
-     "mm": 101.3
+     "mm": 34.8
+    },
+    {
+     "n": "Ravello-Sambuco",
+     "mm": 29.4
     }
    ]
   },
@@ -64,8 +64,8 @@
    "media": 84.4,
    "giorni": 20,
    "stazioni": 176,
-   "primo": "2026-12-08",
-   "ultimo": "2026-12-27",
+   "primo": "2026-12-09",
+   "ultimo": "2026-12-28",
    "top": [
     {
      "n": "San Martino Valle Caudina",
@@ -90,15 +90,15 @@
    ]
   },
   "30": {
-   "media": 86.4,
+   "media": 86,
    "giorni": 30,
    "stazioni": 175,
-   "primo": "2026-11-28",
-   "ultimo": "2026-12-27",
+   "primo": "2026-11-29",
+   "ultimo": "2026-12-28",
    "top": [
     {
      "n": "San Martino Valle Caudina",
-     "mm": 174.7
+     "mm": 174.3
     },
     {
      "n": "Agerola METEO",
@@ -109,17 +109,18 @@
      "mm": 166.1
     },
     {
-     "n": "Letino",
+     "n": "Tramonti",
      "mm": 165.9
     },
     {
-     "n": "Tramonti",
-     "mm": 165.9
+     "n": "Letino",
+     "mm": 165.4
     }
    ]
   }
  },
  "serie": [
+  0,
   0,
   1.3,
   1.3,
@@ -148,18 +149,17 @@
   0.1,
   0.5,
   0.1,
-  0.4,
   0.4
  ],
- "serieDa": "2026-12-27",
+ "serieDa": "2026-12-28",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "m1": 0,
-   "m7": 69.8,
-   "m30": 111.1,
+   "m7": 23.2,
+   "m30": 111,
    "p1": false,
    "p7": true,
    "p30": true
@@ -167,21 +167,21 @@
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "m1": 0,
-   "m7": 55.1,
-   "m30": 109.7,
-   "p1": false,
+   "m7": 17.6,
+   "m30": 109.5,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "m1": 0,
-   "m7": 73,
-   "m30": 142.6,
+   "m7": 17.1,
+   "m30": 142.4,
    "p1": false,
    "p7": true,
    "p30": true
@@ -189,10 +189,10 @@
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "m1": 0,
-   "m7": 55.1,
-   "m30": 112.4,
+   "m7": 16.3,
+   "m30": 111.9,
    "p1": false,
    "p7": true,
    "p30": true

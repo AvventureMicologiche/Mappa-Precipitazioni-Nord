@@ -1,62 +1,62 @@
 {
  "regione": "altoadige",
- "generato": "2026-12-28T04:15:54.627Z",
+ "generato": "2026-12-29T04:15:49.870Z",
  "periodi": {
   "1": {
-   "media": 0.2,
+   "media": 0,
    "giorni": 1,
    "stazioni": 58,
-   "primo": "2026-12-27",
-   "ultimo": "2026-12-27",
+   "primo": "2026-12-28",
+   "ultimo": "2026-12-28",
    "top": [
     {
-     "n": "Dobbiaco",
-     "mm": 2.5
+     "n": "Riva di Tures",
+     "mm": 0.4
     },
     {
-     "n": "Fleres",
-     "mm": 1.9
+     "n": "Fundres",
+     "mm": 0.1
     },
     {
-     "n": "Sesto",
-     "mm": 1.8
+     "n": "Predoi",
+     "mm": 0.1
     },
     {
-     "n": "San Martino in Badia",
-     "mm": 1.7
+     "n": "Val di Vizze San Giacomo",
+     "mm": 0.1
     },
     {
-     "n": "San Vito di Braies",
-     "mm": 1.5
+     "n": "Alta Val Martello",
+     "mm": 0
     }
    ]
   },
   "7": {
-   "media": 26.5,
+   "media": 21.9,
    "giorni": 7,
    "stazioni": 58,
-   "primo": "2026-12-21",
-   "ultimo": "2026-12-27",
+   "primo": "2026-12-22",
+   "ultimo": "2026-12-28",
    "top": [
     {
      "n": "Predoi",
-     "mm": 82.9
+     "mm": 83
     },
     {
      "n": "Riva di Tures",
-     "mm": 69.6
+     "mm": 70
     },
     {
      "n": "Val di Vizze San Giacomo",
-     "mm": 68.1
+     "mm": 67.5
     },
     {
-     "n": "Plan",
-     "mm": 57.6
+     "n": "Anterselva di Sopra",
+     "mm": 48.5
     },
     {
-     "n": "Ridanna",
-     "mm": 50.9
+     "n": "Fleres",
+     "mm": 46.9
     }
    ]
   },
@@ -64,16 +64,16 @@
    "media": 85.6,
    "giorni": 20,
    "stazioni": 58,
-   "primo": "2026-12-08",
-   "ultimo": "2026-12-27",
+   "primo": "2026-12-09",
+   "ultimo": "2026-12-28",
    "top": [
     {
      "n": "Predoi",
-     "mm": 173.2
+     "mm": 173.3
     },
     {
      "n": "Riva di Tures",
-     "mm": 148
+     "mm": 148.4
     },
     {
      "n": "Fleres",
@@ -85,7 +85,7 @@
     },
     {
      "n": "Fundres",
-     "mm": 127.9
+     "mm": 128
     }
    ]
   },
@@ -93,16 +93,16 @@
    "media": 85.6,
    "giorni": 30,
    "stazioni": 58,
-   "primo": "2026-11-28",
-   "ultimo": "2026-12-27",
+   "primo": "2026-11-29",
+   "ultimo": "2026-12-28",
    "top": [
     {
      "n": "Predoi",
-     "mm": 173.2
+     "mm": 173.3
     },
     {
      "n": "Riva di Tures",
-     "mm": 148
+     "mm": 148.4
     },
     {
      "n": "Fleres",
@@ -114,12 +114,13 @@
     },
     {
      "n": "Fundres",
-     "mm": 127.9
+     "mm": 128
     }
    ]
   }
  },
  "serie": [
+  0,
   0.2,
   0,
   7.8,
@@ -148,17 +149,16 @@
   0,
   0,
   0,
-  0,
   0
  ],
- "serieDa": "2026-12-27",
+ "serieDa": "2026-12-28",
  "zone": [
   {
    "s": "monte-di-mezzo",
    "n": "Monte di Mezzo",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "m1": 0,
-   "m7": 5.3,
+   "m7": 1.6,
    "m30": 86.2,
    "p1": false,
    "p7": true,
@@ -167,11 +167,11 @@
   {
    "s": "val-di-tires",
    "n": "Val di Tires",
-   "ultimo": "2026-12-27",
-   "m1": 0.1,
-   "m7": 13.2,
+   "ultimo": "2026-12-28",
+   "m1": 0,
+   "m7": 9.7,
    "m30": 69.2,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   }
