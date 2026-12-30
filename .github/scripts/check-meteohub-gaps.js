@@ -122,12 +122,23 @@ async function main() {
     // anagrafe (union dei file reali della finestra) + mediana stazioni
     const registry = new Map();
     const counts = [];
-    for (const day of days) {
+    // tieniNuove: la stazione gia' in anagrafe (vista in un giorno piu' recente) non si riscrive con una voce piu' vecchia
+    const leggi = (day, tieniNuove) => {
       const j = loadDay(region, day);
-      if (!isReal(j)) continue;
+      if (!isReal(j)) return;
       counts.push(j.count || j.stations.length);
       // qt si copia (20/10/2026, sesto check, bug 20): senza, la stazione stimata mostrava la quota del terreno senza «~»
-      for (const s of j.stations) if (!s.om) registry.set(s.id, registroStazione(s));
+      for (const s of j.stations) if (!s.om && !(tieniNuove && registry.has(s.id))) registry.set(s.id, registroStazione(s));
+    };
+    for (const day of days) leggi(day, false);
+    // ⚠️ IL BLOCCO LUNGO (30/12/2026, scheda 164). La Sardegna e' ferma dal 22/12 (la fonte): il 30/12 la finestra di 10
+    // giorni aveva solo 2 file veri (20 e 21/12) e qui sotto si saltava la regione, cosi' dal 28/12 restava senza file,
+    // ne' veri ne' stime. Quando i 10 giorni sono scarni l'anagrafe si prende fino a CHIUDI_FINO giorni indietro (i
+    // buchi si cercano sempre e solo nei 10): le stime continuano finche' nei 20 giorni restano 3 file veri, poi si
+    // fermano da sole, cosi' una rete chiusa per sempre non resta a stime per sempre.
+    if (counts.length < 3) {
+      for (let i = WINDOW_DAYS + 1; i <= CHIUDI_FINO; i++) leggi(fmtDate(new Date(noon - i * 86400000)), true);
+      if (counts.length >= 3) console.log(`-- ${region}: blocco lungo, anagrafe presa fino a ${CHIUDI_FINO} giorni indietro (${counts.length} file reali)`);
     }
     const tipico = median(counts);
     if (counts.length < 3 || tipico < 10) { console.log(`-- ${region}: finestra troppo scarna (${counts.length} file reali), salto`); continue; }

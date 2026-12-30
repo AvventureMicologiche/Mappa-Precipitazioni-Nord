@@ -276,6 +276,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - Le escluse rientrano da sole il lunedì (9/12, 152): esame di 4 settimane
 - Cinque escluse e tre rientrate a mano dalla mail del 21/12 (21/12, 159)
 - Otto escluse e tre rientrate a mano dalla mail del 28/12, nasce `TRENTINO_ESCLUSE` (28/12, 163)
+- Le stime MeteoHub nel blocco lungo (30/12, 164): anagrafe presa più indietro
 
 ### `CLAUDE-prod-e-test.md`: prod e test, migrazioni e promozioni, la ricetta del pubblicare
 

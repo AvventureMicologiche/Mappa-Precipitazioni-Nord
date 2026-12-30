@@ -645,3 +645,12 @@ guardata su un iPhone» (`/?r=lombardia,puglia,sicilia&da=2026-10-01&a=2026-10-2
 - Verifica: mappa (liste valutate come nel browser), `lib-escluse.js`, le due letture di `check-stazioni-ferme.js` e
   `rientro-escluse.js` (55 voci) danno le stesse 8 uscite e 3 entrate (le pagine non leggono la lista francese,
   apposta). Mappa sul Trentino a 7 giorni: 103 → 102 stazioni, Pergine sparita, nessun errore nella pagina.
+
+## Le stime MeteoHub nel blocco lungo (30/12/2026, scheda 164)
+
+- **Cosa cambia**: se i 10 giorni di `check-meteohub-gaps.js` hanno meno di 3 file veri, l'anagrafe delle stazioni da
+  stimare si prende fino a `CHIUDI_FINO` (20) giorni indietro; i buchi si cercano sempre e solo nei 10. Nato dalla
+  Sardegna ferma dal 22/12: il 30/12 i file veri erano 2, la regione si saltava («finestra troppo scarna») e il 28/12
+  restava senza file. Dove: `leggi()` e il commento ⚠️ IL BLOCCO LUNGO in `main()`.
+- ⚠️ **Le stime si fermano da sole** quando nei 20 giorni restano meno di 3 file veri (Sardegna: il 9/1/2027, ultimo
+  giorno coperto ~6/1): una rete chiusa per sempre non resta a stime. Provato con un finto ICON su una copia dei dati.
