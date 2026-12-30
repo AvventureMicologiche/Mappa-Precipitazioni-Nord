@@ -2,7 +2,13 @@
  "nota": "collect-meteohub.js: giorni vecchi gia' riprovati. ultimo = giorno italiano del tentativo, vuoti = volte di fila con meno di 10 stazioni",
  "reti": {
   "dpcn-marche": {},
-  "dpcn-umbria": {},
+  "dpcn-umbria": {
+   "2026-12-27": {
+    "ultimo": "2026-12-30",
+    "vuoti": 0,
+    "stazioni": 65
+   }
+  },
   "dpcn-lazio": {},
   "dpcn-campania": {
    "2026-12-20": {
@@ -13,7 +19,7 @@
   },
   "dpcn-puglia": {
    "2026-12-17": {
-    "ultimo": "2026-12-29",
+    "ultimo": "2026-12-30",
     "vuoti": 0,
     "stazioni": 116
    },
@@ -29,13 +35,7 @@
    }
   },
   "dpcn-calabria": {},
-  "dpcn-sicilia": {
-   "2026-12-08": {
-    "ultimo": "2026-12-28",
-    "vuoti": 0,
-    "stazioni": 335
-   }
-  },
+  "dpcn-sicilia": {},
   "dpcn-sardegna": {
    "2026-12-22": {
     "ultimo": "2026-12-26",
@@ -58,26 +58,31 @@
     "stazioni": 0
    },
    "2026-12-26": {
-    "ultimo": "2026-12-29",
+    "ultimo": "2026-12-30",
+    "vuoti": 2,
+    "stazioni": 0
+   },
+   "2026-12-27": {
+    "ultimo": "2026-12-30",
     "vuoti": 1,
     "stazioni": 0
    }
   },
   "dpcn-basilicata": {
    "2026-12-18": {
-    "ultimo": "2026-12-29",
+    "ultimo": "2026-12-30",
     "vuoti": 0,
     "stazioni": 50
    },
    "2026-12-21": {
-    "ultimo": "2026-12-29",
+    "ultimo": "2026-12-30",
     "vuoti": 0,
     "stazioni": 50
    }
   },
   "dpcn-molise": {
    "2026-12-20": {
-    "ultimo": "2026-12-29",
+    "ultimo": "2026-12-30",
     "vuoti": 0,
     "stazioni": 21
    }
