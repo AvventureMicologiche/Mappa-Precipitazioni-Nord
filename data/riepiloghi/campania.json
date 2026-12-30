@@ -1,20 +1,24 @@
 {
  "regione": "campania",
- "generato": "2026-12-29T04:15:49.871Z",
+ "generato": "2026-12-30T04:15:44.839Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
-   "stazioni": 174,
-   "primo": "2026-12-28",
-   "ultimo": "2026-12-28",
+   "stazioni": 175,
+   "primo": "2026-12-29",
+   "ultimo": "2026-12-29",
    "top": [
     {
-     "n": "Costa dei Corvi",
-     "mm": 1.7
+     "n": "Benevento METEO",
+     "mm": 0.2
     },
     {
-     "n": "Andretta",
+     "n": "Casaletto Spartano-Melette Sorge",
+     "mm": 0.2
+    },
+    {
+     "n": "Cassano Irpino",
      "mm": 0.2
     },
     {
@@ -24,85 +28,48 @@
     {
      "n": "Diga Osento",
      "mm": 0.2
-    },
-    {
-     "n": "Ofanto a Monticchio",
-     "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 11.7,
+   "media": 2.7,
    "giorni": 7,
    "stazioni": 174,
-   "primo": "2026-12-22",
-   "ultimo": "2026-12-28",
+   "primo": "2026-12-23",
+   "ultimo": "2026-12-29",
    "top": [
     {
      "n": "Costa dei Corvi",
-     "mm": 90.3
+     "mm": 85.7
     },
     {
-     "n": "Massa Lubrense",
-     "mm": 49.6
+     "n": "Ofanto a Monticchio",
+     "mm": 17
     },
     {
-     "n": "Sorrento",
-     "mm": 38.8
+     "n": "Mugnano Cardinale",
+     "mm": 15.8
     },
     {
-     "n": "Scala-S.Caterina",
-     "mm": 34.8
+     "n": "Diga Osento",
+     "mm": 13.8
     },
     {
-     "n": "Ravello-Sambuco",
-     "mm": 29.4
+     "n": "Colle Sannita",
+     "mm": 12.2
     }
    ]
   },
   "20": {
-   "media": 84.4,
+   "media": 83.9,
    "giorni": 20,
    "stazioni": 176,
-   "primo": "2026-12-09",
-   "ultimo": "2026-12-28",
+   "primo": "2026-12-10",
+   "ultimo": "2026-12-29",
    "top": [
     {
      "n": "San Martino Valle Caudina",
      "mm": 170.9
-    },
-    {
-     "n": "Agerola METEO",
-     "mm": 166.9
-    },
-    {
-     "n": "Liberi",
-     "mm": 165.9
-    },
-    {
-     "n": "Tramonti",
-     "mm": 165.9
-    },
-    {
-     "n": "Letino",
-     "mm": 164.2
-    }
-   ]
-  },
-  "30": {
-   "media": 86,
-   "giorni": 30,
-   "stazioni": 175,
-   "primo": "2026-11-29",
-   "ultimo": "2026-12-28",
-   "top": [
-    {
-     "n": "San Martino Valle Caudina",
-     "mm": 174.3
-    },
-    {
-     "n": "Agerola METEO",
-     "mm": 166.9
     },
     {
      "n": "Liberi",
@@ -113,13 +80,47 @@
      "mm": 165.9
     },
     {
+     "n": "Agerola METEO",
+     "mm": 164.7
+    },
+    {
      "n": "Letino",
-     "mm": 165.4
+     "mm": 164.2
+    }
+   ]
+  },
+  "30": {
+   "media": 85.7,
+   "giorni": 30,
+   "stazioni": 175,
+   "primo": "2026-11-30",
+   "ultimo": "2026-12-29",
+   "top": [
+    {
+     "n": "San Martino Valle Caudina",
+     "mm": 173.7
+    },
+    {
+     "n": "Agerola METEO",
+     "mm": 166.9
+    },
+    {
+     "n": "Liberi",
+     "mm": 166.3
+    },
+    {
+     "n": "Tramonti",
+     "mm": 165.9
+    },
+    {
+     "n": "Letino",
+     "mm": 164.2
     }
    ]
   }
  },
  "serie": [
+  0,
   0,
   0,
   1.3,
@@ -148,17 +149,16 @@
   0,
   0.1,
   0.5,
-  0.1,
-  0.4
+  0.1
  ],
- "serieDa": "2026-12-28",
+ "serieDa": "2026-12-29",
  "zone": [
   {
    "s": "monti-lattari",
    "n": "Monti Lattari",
-   "ultimo": "2026-12-28",
+   "ultimo": "2026-12-29",
    "m1": 0,
-   "m7": 23.2,
+   "m7": 0.2,
    "m30": 111,
    "p1": false,
    "p7": true,
@@ -167,10 +167,10 @@
   {
    "s": "cilento",
    "n": "Cilento",
-   "ultimo": "2026-12-28",
+   "ultimo": "2026-12-29",
    "m1": 0,
-   "m7": 17.6,
-   "m30": 109.5,
+   "m7": 1.1,
+   "m30": 109.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "valle-caudina",
    "n": "Valle Caudina",
-   "ultimo": "2026-12-28",
+   "ultimo": "2026-12-29",
    "m1": 0,
-   "m7": 17.1,
-   "m30": 142.4,
+   "m7": 4.7,
+   "m30": 142.2,
    "p1": false,
    "p7": true,
    "p30": true
@@ -189,10 +189,10 @@
   {
    "s": "monti-del-partenio",
    "n": "Monti del Partenio",
-   "ultimo": "2026-12-28",
+   "ultimo": "2026-12-29",
    "m1": 0,
-   "m7": 16.3,
-   "m30": 111.9,
+   "m7": 4.1,
+   "m30": 111.4,
    "p1": false,
    "p7": true,
    "p30": true

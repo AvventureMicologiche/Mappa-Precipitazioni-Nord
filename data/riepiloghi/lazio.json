@@ -1,71 +1,71 @@
 {
  "regione": "lazio",
- "generato": "2026-12-29T04:15:49.871Z",
+ "generato": "2026-12-30T04:15:44.839Z",
  "periodi": {
   "1": {
    "media": 0,
    "giorni": 1,
-   "stazioni": 205,
-   "primo": "2026-12-28",
-   "ultimo": "2026-12-28",
+   "stazioni": 206,
+   "primo": "2026-12-29",
+   "ultimo": "2026-12-29",
    "top": [
     {
      "n": "Amatrice",
-     "mm": 3
+     "mm": 4.6
     },
     {
-     "n": "Aniene a Subiaco",
+     "n": "Aniene a Lunghezza",
      "mm": 0.2
     },
     {
-     "n": "Abbazia Trisulti",
-     "mm": 0
+     "n": "Borgorose",
+     "mm": 0.2
     },
     {
-     "n": "Acilia",
-     "mm": 0
+     "n": "Ceccano rlazio",
+     "mm": 0.2
     },
     {
-     "n": "Acqua Acetosa",
-     "mm": 0
+     "n": "Cittareale",
+     "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 1.7,
+   "media": 0.3,
    "giorni": 7,
    "stazioni": 205,
-   "primo": "2026-12-22",
-   "ultimo": "2026-12-28",
+   "primo": "2026-12-23",
+   "ultimo": "2026-12-29",
    "top": [
     {
      "n": "Amatrice",
-     "mm": 23
+     "mm": 24.1
     },
     {
-     "n": "Rio Cassano",
-     "mm": 21.5
+     "n": "Cittareale",
+     "mm": 4.2
     },
     {
-     "n": "Sabaudia",
-     "mm": 15.5
+     "n": "Monte Terminillo",
+     "mm": 3.8
     },
     {
-     "n": "Terracina",
-     "mm": 12.4
+     "n": "San Biagio Saracinisco",
+     "mm": 3.8
     },
     {
-     "n": "Latina",
-     "mm": 11.2
+     "n": "Valle del Rio",
+     "mm": 3.4
     }
    ]
   },
   "20": {
-   "media": 90.7,
+   "media": 90.2,
    "giorni": 20,
-   "stazioni": 208,
-   "primo": "2026-12-09",
-   "ultimo": "2026-12-28",
+   "stazioni": 207,
+   "primo": "2026-12-10",
+   "ultimo": "2026-12-29",
    "top": [
     {
      "n": "Supino",
@@ -85,16 +85,16 @@
     },
     {
      "n": "Filettino",
-     "mm": 208.8
+     "mm": 207.4
     }
    ]
   },
   "30": {
-   "media": 91,
+   "media": 91.4,
    "giorni": 30,
-   "stazioni": 206,
-   "primo": "2026-11-29",
-   "ultimo": "2026-12-28",
+   "stazioni": 207,
+   "primo": "2026-11-30",
+   "ultimo": "2026-12-29",
    "top": [
     {
      "n": "Supino",
@@ -120,6 +120,7 @@
   }
  },
  "serie": [
+  0,
   0,
   0,
   0.1,
@@ -148,17 +149,16 @@
   0,
   0,
   0.1,
-  0,
   0
  ],
- "serieDa": "2026-12-28",
+ "serieDa": "2026-12-29",
  "zone": [
   {
    "s": "piana-del-cavaliere",
    "n": "Piana del Cavaliere",
-   "ultimo": "2026-12-28",
+   "ultimo": "2026-12-29",
    "m1": 0,
-   "m7": 1.1,
+   "m7": 0.2,
    "m30": 141.7,
    "p1": false,
    "p7": true,
@@ -167,20 +167,20 @@
   {
    "s": "monti-prenestini",
    "n": "Monti Prenestini",
-   "ultimo": "2026-12-28",
+   "ultimo": "2026-12-29",
    "m1": 0,
-   "m7": 1.2,
+   "m7": 0.1,
    "m30": 153.7,
-   "p1": true,
+   "p1": false,
    "p7": true,
    "p30": true
   },
   {
    "s": "sabina",
    "n": "Sabina",
-   "ultimo": "2026-12-28",
+   "ultimo": "2026-12-29",
    "m1": 0,
-   "m7": 0.3,
+   "m7": 0.1,
    "m30": 118.3,
    "p1": false,
    "p7": true,
@@ -189,20 +189,20 @@
   {
    "s": "vallonina",
    "n": "Vallonina",
-   "ultimo": "2026-12-28",
-   "m1": 0,
+   "ultimo": "2026-12-29",
+   "m1": 0.1,
    "m7": 1.5,
-   "m30": 92.7,
-   "p1": false,
+   "m30": 92.8,
+   "p1": true,
    "p7": true,
    "p30": true
   },
   {
    "s": "monti-cantari",
    "n": "Monti Cantari",
-   "ultimo": "2026-12-28",
+   "ultimo": "2026-12-29",
    "m1": 0,
-   "m7": 0.9,
+   "m7": 0.1,
    "m30": 188.2,
    "p1": false,
    "p7": true,
@@ -211,10 +211,10 @@
   {
    "s": "monti-reatini",
    "n": "Monti Reatini",
-   "ultimo": "2026-12-28",
+   "ultimo": "2026-12-29",
    "m1": 0,
-   "m7": 2.8,
-   "m30": 135.2,
+   "m7": 1.5,
+   "m30": 134.7,
    "p1": false,
    "p7": true,
    "p30": true
@@ -222,11 +222,11 @@
   {
    "s": "monti-sabini",
    "n": "Monti Sabini",
-   "ultimo": "2026-12-28",
-   "m1": 0,
-   "m7": 0.3,
-   "m30": 74.6,
-   "p1": false,
+   "ultimo": "2026-12-29",
+   "m1": 0.1,
+   "m7": 0.1,
+   "m30": 74.7,
+   "p1": true,
    "p7": true,
    "p30": true
   }

@@ -1,116 +1,116 @@
 {
  "regione": "calabria",
- "generato": "2026-12-29T04:15:49.871Z",
+ "generato": "2026-12-30T04:15:44.839Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 0,
    "giorni": 1,
-   "stazioni": 137,
-   "primo": "2026-12-28",
-   "ultimo": "2026-12-28",
+   "stazioni": 136,
+   "primo": "2026-12-29",
+   "ultimo": "2026-12-29",
    "top": [
     {
-     "n": "S.Caterina dello Ionio",
-     "mm": 7.4
+     "n": "Belsito",
+     "mm": 0.2
     },
     {
-     "n": "Punta Stilo",
-     "mm": 4.2
+     "n": "Canolo Nuovo",
+     "mm": 0.2
+    },
+    {
+     "n": "Cardeto",
+     "mm": 0.2
     },
     {
      "n": "Chiaravalle",
-     "mm": 1.4
+     "mm": 0.2
     },
     {
-     "n": "Stignano",
-     "mm": 1.2
-    },
-    {
-     "n": "Palermiti",
-     "mm": 0.8
+     "n": "Decollatura",
+     "mm": 0.2
     }
    ]
   },
   "7": {
-   "media": 15.7,
+   "media": 9.3,
    "giorni": 7,
    "stazioni": 137,
-   "primo": "2026-12-22",
-   "ultimo": "2026-12-28",
+   "primo": "2026-12-23",
+   "ultimo": "2026-12-29",
    "top": [
     {
      "n": "Punta Stilo",
      "mm": 52.2
     },
     {
-     "n": "Platì",
-     "mm": 47.8
-    },
-    {
      "n": "S.Caterina dello Ionio",
-     "mm": 46
-    },
-    {
-     "n": "Cecita",
-     "mm": 45.4
+     "mm": 45.8
     },
     {
      "n": "Salica",
      "mm": 44.8
+    },
+    {
+     "n": "Cecita",
+     "mm": 41.2
+    },
+    {
+     "n": "Crucoli",
+     "mm": 39
     }
    ]
   },
   "20": {
-   "media": 42.9,
+   "media": 42.1,
    "giorni": 20,
    "stazioni": 139,
-   "primo": "2026-12-09",
-   "ultimo": "2026-12-28",
+   "primo": "2026-12-10",
+   "ultimo": "2026-12-29",
    "top": [
     {
-     "n": "Montalto Uffugo",
-     "mm": 105.8
+     "n": "Canolo Nuovo",
+     "mm": 105.6
     },
     {
-     "n": "Canolo Nuovo",
-     "mm": 105.4
+     "n": "Montalto Uffugo",
+     "mm": 101.2
     },
     {
      "n": "Rizziconi",
      "mm": 96.2
     },
     {
-     "n": "Papasidero",
-     "mm": 94.6
+     "n": "Cenadi - Serralta",
+     "mm": 90.6
     },
     {
-     "n": "Cenadi - Serralta",
-     "mm": 91
+     "n": "Gioia Tauro SS18",
+     "mm": 88
     }
    ]
   },
   "30": {
-   "media": 46.3,
+   "media": 45.6,
    "giorni": 30,
    "stazioni": 139,
-   "primo": "2026-11-29",
-   "ultimo": "2026-12-28",
+   "primo": "2026-11-30",
+   "ultimo": "2026-12-29",
    "top": [
     {
      "n": "Longobucco",
-     "mm": 129
+     "mm": 122
+    },
+    {
+     "n": "Canolo Nuovo",
+     "mm": 105.8
     },
     {
      "n": "Montalto Uffugo",
      "mm": 105.8
     },
     {
-     "n": "Canolo Nuovo",
-     "mm": 105.6
-    },
-    {
      "n": "Rizziconi",
-     "mm": 96.4
+     "mm": 96.2
     },
     {
      "n": "Papasidero",
@@ -120,6 +120,7 @@
   }
  },
  "serie": [
+  0,
   0.1,
   0,
   0.4,
@@ -148,18 +149,17 @@
   0,
   0.1,
   1.3,
-  0.1,
-  0.7
+  0.1
  ],
- "serieDa": "2026-12-28",
+ "serieDa": "2026-12-29",
  "zone": [
   {
    "s": "serre-calabresi",
    "n": "Serre calabresi",
-   "ultimo": "2026-12-28",
-   "m1": 0,
-   "m7": 19.8,
-   "m30": 70.9,
+   "ultimo": "2026-12-29",
+   "m1": 0.1,
+   "m7": 11.9,
+   "m30": 70.4,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "sila-grande",
    "n": "Sila Grande",
-   "ultimo": "2026-12-28",
+   "ultimo": "2026-12-29",
    "m1": 0,
-   "m7": 17.2,
-   "m30": 46.6,
+   "m7": 12.4,
+   "m30": 46.1,
    "p1": false,
    "p7": true,
    "p30": true
