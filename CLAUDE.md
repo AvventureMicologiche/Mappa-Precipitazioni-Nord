@@ -159,6 +159,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - La barra di Natale del libro, come il Corriere (17/12, 157): tutte le pagine, mappa e home, fino al 31/12 (dal 24/12, in attesa dell'eBook)
 - Mapbox spento (21/12, 160): il conto demo non riparte; satellite al 15, poi Esri di nuovo solo dal 14 (22/12)
 - Il Kindle: due tasti e test A/B in barra, vetrina e pillola (24/12, 161): fino al 31/1/2027, meno pillola al telefono
+- La barra del Kindle verso i 900 px (30/12, 164): la × non copre il tasto
 
 ### `CLAUDE-pagine.md`: le pagine del sito (regioni, zone, funghi, SEO)
 
@@ -206,6 +207,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - La modalità evento non cambia più il titolo (21/12, 159): riquadro sì, titolo no
 - La modalità evento tolta del tutto (26/12, 162): pagine, foto e mail
 - Il sottotitolo della testata letto bene da Google (26/12, 163): niente frasi attaccate
+- Via il ramo evento della striscia (30/12, 164): le pagine al loro giro
 
 ### `CLAUDE-previsioni.md`: le previsioni meteo
 

@@ -1603,3 +1603,11 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
 - **Dove.** `testata()` di `lib-testata.js` e lo stesso pezzo in 1.588 pagine. Le regole `.t-tel` del CSS restano, senza effetto.
 - ⚠️ Le 1.130 pagine con la data dall'impronta (funghi, mappa forestale, guida, fonti) prendono nella sitemap la data
   del primo giro dopo il push, come dopo la testata del 28/10.
+
+## Via il ramo evento della striscia (30/12/2026, scheda 164)
+
+- **Cosa.** In `strisciaScript()` di `lib-striscia.js` tolto il ramo della modalità evento (i `data-ev` e la cartina
+  `<reg>-evento`): la modalità evento è finita il 26/12 e nessuna pagina scriveva più i `data-ev`. Nessuna pagina rifatta
+  apposta: regioni e zone piogge lo perdono col giro del mattino, funghi, paesi e zone col rinnovo mensile (2-6/1).
+- ⚠️ Date della sitemap: paesi e zone cambiano comunque col rinnovo (il 3/12 era successo); solo le 19 funghi regione
+  prendono la data del rinnovo per questo. Toscana rigenerata in locale: cambiano solo le righe tolte, striscia uguale.

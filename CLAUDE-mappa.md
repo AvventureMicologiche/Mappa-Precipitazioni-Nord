@@ -2494,3 +2494,11 @@ chiazze grigie. Scene: prima quelle intere, perche' quella a meta' (orlo dell'or
 - `index.html`: vetrina e pillola restano un `<a>` verso l'eBook; il tasto del cartaceo è uno `<span role="link">` con `tastoCarta()` (preventDefault + stopPropagation + `window.open`). CSS «KINDLE» dopo quello della pillola del libro. La pillola coi due tasti è alta 97 px invece di 61.
 - `uscita-libro.js`: `KINDLE` (= c'è la barra del Kindle) spegne il Natale; il promemoria del telefono dice «Ora anche su Kindle / L’eBook a 2,99 €» e porta all'eBook; **«meno pillola»** (suo): col Kindle la pillola esce una analisi su tre (visita con la barra 3a, 6a, 9a; le altre 1a, 4a, 7a), il resto il tasto delle Previsioni. Prima era metà e metà.
 - Dopo il 31/1 tutto torna da solo (barra spenta, scheda della mappa, strisce); la vetrina del libro scade con `fino` e resta «Iscriviti» finché non si cambia `mostra`.
+
+## La barra del Kindle verso i 900 px (30/12/2026, scheda 164)
+
+- Rimisurata da 880 a 1220 px, pagine e mappa, testi A e B: il difetto della barra di Natale (prezzo sopra il titolo
+  verso i 1000 px) non c'è più. Nuovo: verso i 900 il tasto «Cartaceo» finiva sotto la × e la sua zona del tocco (sulla
+  mappa, larga 20 px meno, fino a 930). Fra 900 e 959 px gli spazi e la × di sotto i 900, in `barra-natale.js` e nella
+  sua copia della home, che restano uguali.
+- ⚠️ Si misura anche la zona del tocco della × (il `::before`, 8 px intorno), non solo il suo riquadro.

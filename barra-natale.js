@@ -128,6 +128,9 @@
     '@media (max-height:500px) and (min-width:560px){#bn-barra .bn-tasti{flex:none;gap:8px}#bn-barra .bn-t{flex:none;padding:6px 12px 7px}#bn-barra .bn-t .f{font-size:9.5px}#bn-barra .bn-t .p{font-size:22px;margin-top:3px}#bn-barra .bn-t .s{display:none}}' +
     // computer piccolo e tablet: via la riga, poi tutto più piccolo
     '#bn-barra .bn-kc{display:none}' +'@media (max-width:1199px){#bn-barra .bn-riga{display:none}#bn-barra .bn-kl{display:none}#bn-barra .bn-kc{display:inline}#bn-barra .bn-in{gap:28px;padding:0 44px}#bn-barra .bn-tit{font-size:32px}' + '#bn-barra .bn-prezzo .e{font-size:78px}#bn-barra .bn-prezzo .c{font-size:39px;padding-top:4px}#bn-barra .bn-prezzo .eu{font-size:28px;padding-top:6px}#bn-barra .bn-btn{padding:13px 30px;font-size:22px}}' +
+    // 900-959 px (30/12/2026, scheda 164): il tasto «Cartaceo» arrivava sotto la × e sotto la sua zona del tocco (sulla mappa,
+    // larga 20 px meno, fino a 930): gli spazi e la × di sotto i 900, così un tocco sul tasto non chiude la barra
+    '@media (min-width:900px) and (max-width:959px){#bn-barra .bn-in{gap:18px}#bn-barra .bn-x{top:6px;right:8px}}' +
     '@media (max-width:899px){#bn-barra .bn-in{gap:18px;height:112px;padding:0 52px 0 20px}#bn-barra .bn-lb{height:92px}#bn-barra .bn-kick{font-size:11.5px;letter-spacing:.1em}' +
       '#bn-barra .bn-tit{font-size:28px}#bn-barra .bn-prezzo .e{font-size:60px}#bn-barra .bn-prezzo .c{font-size:30px;padding-top:3px}#bn-barra .bn-prezzo .eu{font-size:22px;padding-top:4px;margin-left:2px}' +
       '#bn-barra .bn-btn{font-size:18px;padding:11px 22px}#bn-barra .bn-x{top:6px;right:8px}}' +
