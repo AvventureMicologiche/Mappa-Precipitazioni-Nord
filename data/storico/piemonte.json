@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-28",
+ "fine": "2026-12-29",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -675,9 +675,9 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-28",
+   "al": "2026-12-29",
    "intero": false,
-   "giorni": 28,
+   "giorni": 29,
    "stimati": 0,
    "stazioni": 281,
    "media": 49.4,
@@ -690,7 +690,7 @@
     {
      "n": "FRACONALTO",
      "p": "Alessandria",
-     "mm": 258.4
+     "mm": 258.8
     },
     {
      "n": "PIANI DI CARREGA",
@@ -719,7 +719,7 @@
     "Vercelli": 61,
     "Verbano-Cusio-Ossola": 73.7,
     "Alessandria": 95.1,
-    "Asti": 37.7,
+    "Asti": 37.8,
     "Novara": 80.7,
     "Biella": 59.3
    },
@@ -728,7 +728,7 @@
     "valle-sessera": 71.5,
     "valle-vermenagna": 55.2,
     "valle-di-viu": 20.1,
-    "val-borbera": 129.4,
+    "val-borbera": 129.5,
     "valle-po": 17.9,
     "val-mastallone": 86.6,
     "val-loana": 92.4,
@@ -855,9 +855,13 @@
     [
      28,
      0.1
+    ],
+    [
+     29,
+     0
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-29"
+ "aggiornato": "2026-12-30"
 }

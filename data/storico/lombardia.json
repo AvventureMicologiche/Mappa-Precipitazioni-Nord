@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-12-28",
+ "fine": "2026-12-29",
  "zone": [
   {
    "slug": "val-grigna",
@@ -1067,12 +1067,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-28",
+   "al": "2026-12-29",
    "intero": false,
-   "giorni": 28,
+   "giorni": 29,
    "stimati": 0,
    "stazioni": 251,
-   "media": 84.8,
+   "media": 84.9,
    "giorniPioggia": 7,
    "giornoPiovoso": {
     "g": "2026-12-20",
@@ -1107,17 +1107,17 @@
    ],
    "province": {
     "Sondrio": 55.2,
-    "Varese": 105.8,
-    "Lecco": 115.4,
-    "Lodi": 52.9,
+    "Varese": 105.9,
+    "Lecco": 115.5,
+    "Lodi": 53.2,
     "Brescia": 98.4,
-    "Bergamo": 106.9,
-    "Cremona": 57.3,
-    "Pavia": 53.7,
-    "Milano": 72.1,
+    "Bergamo": 107,
+    "Cremona": 57.4,
+    "Pavia": 53.8,
+    "Milano": 72.2,
     "Como": 112.5,
-    "Monza": 90.8,
-    "Mantova": 51.6
+    "Monza": 91,
+    "Mantova": 51.8
    },
    "zone": {
     "val-grigna": 101.1,
@@ -1126,7 +1126,7 @@
     "val-brembana": 125.8,
     "val-sedornia": 145.7,
     "val-cavargna": 118.5,
-    "val-serina": 139,
+    "val-serina": 139.4,
     "valmalenco": 71.7,
     "valsassina": 119,
     "monte-san-giorgio": 132.4,
@@ -1255,9 +1255,13 @@
     [
      28,
      0.2
+    ],
+    [
+     29,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-29"
+ "aggiornato": "2026-12-30"
 }
