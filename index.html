@@ -13126,9 +13126,17 @@ function loadDefaultMarkers(){
     return false;
   }
   function primaDiDa(v, ora){ return !!(v && v.da && ora < new Date(v.da).getTime() && !nelFeed(v)); }
+  // ⚠️ IL GIRO A TEMPO (30/12/2026, scheda 164, suo: «da oggi per 5 gg metti sia nella vetrina che nella pillola il video
+  // youtube corto di auguri, fallo alternato col libro, dopo i 5 gg torna solo libro»). `giro` in data/vetrina.json
+  // (facoltativo) e' l'elenco della vetrina del computer e della pillola del telefono, e vale piu' di `mostra`: le voci si
+  // danno il cambio come con 'alterna'; quando una scade (`fino`) restano le altre, e con una sola rimasta e' come `mostra`
+  // inchiodata su quella. `mostra` resta per un index.html di prima, che `giro` non lo legge. Il `sorteggio` non si tocca:
+  // lo legge anche la cassetta dei video (`curata`, `videoDiRiserva`).
+  function giroDi(cfg){ return (cfg && cfg.giro && cfg.giro.length) ? cfg.giro : null; }
   function aspettaFeed(cfg){
     var vv=(cfg&&cfg.vetrine)||{}, s=(cfg&&cfg.sorteggio)||[], ora=Date.now();
     if(cfg && cfg.mostra && cfg.mostra!=='alterna') s=[cfg.mostra];
+    if(giroDi(cfg)) s=giroDi(cfg);
     for(var i=0;i<s.length;i++){ var v=vv[s[i]]; if(v && v.da && ora < new Date(v.da).getTime() && idVideo(v)) return true; }
     return false;
   }
@@ -13529,6 +13537,7 @@ function loadDefaultMarkers(){
     // lo legge anche la cassetta dei video (`curata`, copertine e titoli scelti da lui; `videoDiRiserva`).
     var elenco=cfg.sorteggio||[];
     if(cfg.mostra && cfg.mostra!=='alterna' && vv[cfg.mostra]) elenco=[cfg.mostra];
+    if(giroDi(cfg)) elenco=giroDi(cfg);   // il giro a tempo (30/12/2026), vedi `giroDi`
     // le stesse voci, nello stesso ordine, della scheda del computer (vedi `costruisci`, ramo 'alterna')
     elenco.forEach(function(k){
       var v=vv[k]; if(!v){ if(k==='iscriviti') voci.push(k); return; }
@@ -13547,10 +13556,10 @@ function loadDefaultMarkers(){
   window._vetrinaGira=function(){
     if(telefonoV()){ if(window._turnoPillola()) try{ giroTelefono(); }catch(e){ if(window.console&&console.warn) console.warn('[vetrina] giro del telefono fallito', e); } return; }
     if(!montata || !_cfgMontata || !_giro.scelte || _giro.scelte.length<2) return;
-    if((_cfgMontata.mostra||'alterna')!=='alterna') return;
+    if(!giroDi(_cfgMontata) && (_cfgMontata.mostra||'alterna')!=='alterna') return;
     try{
       ripristinaPillola();
-      costruisci('alterna', _cfgMontata.vetrine||{}, _cfgMontata.sorteggio||[], true);
+      costruisci('alterna', _cfgMontata.vetrine||{}, giroDi(_cfgMontata)||_cfgMontata.sorteggio||[], true);
     }catch(e){ if(window.console&&console.warn) console.warn('[vetrina] giro fallito', e); }
   };
   var _attesaFeed=false;
@@ -13575,8 +13584,9 @@ function loadDefaultMarkers(){
       if(_p) _pillOrig=_p.cloneNode(true);
       var _b=document.getElementById('channel-logo');
       if(_b) _boxOrig={html:_b.innerHTML, href:_b.getAttribute('href'), onclick:_b.getAttribute('onclick')};
-      costruisci(cfg.mostra||'alterna', cfg.vetrine||{}, cfg.sorteggio||[]);
-      window._vetrinaCfg=cfg;              // la legge la cassetta dei video (quiz, copertine curate), 4/11/2026
+      if(giroDi(cfg)) costruisci('alterna', cfg.vetrine||{}, giroDi(cfg));   // il giro a tempo (30/12/2026), vedi `giroDi`
+      else costruisci(cfg.mostra||'alterna', cfg.vetrine||{}, cfg.sorteggio||[]);
+      window._vetrinaCfg=cfg;             // la legge la cassetta dei video (quiz, copertine curate), 4/11/2026
       if(telefonoV()) giroTelefono();      // al telefono la pillola parte gia' da una voce del giro suo
       if(window.console&&console.info) console.info('[vetrina] '+da);
     }catch(e){ if(window.console&&console.warn) console.warn('[vetrina] montaggio fallito', e); }

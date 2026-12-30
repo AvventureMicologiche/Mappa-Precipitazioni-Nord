@@ -15,9 +15,11 @@
   "'tipo': 'libro' (dal 20/11/2026): il libro 3D che gira al posto della copertina, fondo blu, bottone giallo. 'copertina' e 'dorso' sono le due facce (in data/vetrine/), 'occhiello' puo' avere <br>. Dal 26/11/2026 il libro e' su Amazon: link diretto alla pagina Amazon, bottone «COMPRALO SU AMAZON». Lancio: 'mostra':'libro' (da sola) per tre giorni, poi di nuovo 'alterna' con il libro una volta su due fino a Natale.",
   "LIBRO, 28/11/2026 (scheda 144): 'mostra' resta 'libro' (suo: «per il momento spingerei sul libro»). 'foto' (facoltativo, in data/vetrine/): al computer la foto a sinistra (Archie che abbraccia il libro) col libro 3D piccolo nell'angolo; senza 'foto' torna il libro grande. Testi suoi: «Questo progetto è gratuito / Sostienici con un libro», bottone «ORA SU AMAZON»; nella pillola del telefono invertiti (gancioP in alto, occhielloP sotto).",
   "NATALE (7/12/2026, Promo libro 2): 'natale' dentro la vetrina del libro sostituisce i testi (occhiello, gancio2, gancioP, occhielloP) e la colora di rosso con neve, campanelli e alberello (CSS «NATALE» in index.html) fino a natale.fino; dopo torna da sola la vetrina di sempre. Con un index.html di prima del 7/12 il campo viene ignorato.",
-  "KINDLE (24/12/2026, scheda 161, mockup approvato da lui): 'natale' tolto, la vetrina del libro diventa quella del Kindle fino al 31/1/2027. 'ab': i testi A e B del test (index.html li sceglie con kindleTesto, la stessa lettera della barra: a ogni visita si cambia). 'tasti': i due tasti eBook (giallo) e cartaceo (bianco) al posto del tasto unico, ognuno col suo link. 'libretto': false toglie il libro 3D dall'angolo della foto. 'foto' libro-tartufi.jpg (il libro col tartufo nero e i bianchi). I campi fuori da 'ab' sono quelli di A, per un index.html di prima del 24/12 (un tasto solo, verso l'eBook). 'ganciopx' misurati: A 57,5, B 43."
+  "KINDLE (24/12/2026, scheda 161, mockup approvato da lui): 'natale' tolto, la vetrina del libro diventa quella del Kindle fino al 31/1/2027. 'ab': i testi A e B del test (index.html li sceglie con kindleTesto, la stessa lettera della barra: a ogni visita si cambia). 'tasti': i due tasti eBook (giallo) e cartaceo (bianco) al posto del tasto unico, ognuno col suo link. 'libretto': false toglie il libro 3D dall'angolo della foto. 'foto' libro-tartufi.jpg (il libro col tartufo nero e i bianchi). I campi fuori da 'ab' sono quelli di A, per un index.html di prima del 24/12 (un tasto solo, verso l'eBook). 'ganciopx' misurati: A 57,5, B 43.",
+  "GIRO A TEMPO (30/12/2026, scheda 164, suo: «da oggi per 5 gg metti sia nella vetrina che nella pillola il video youtube corto di auguri, fallo alternato col libro, dopo i 5 gg torna solo libro»): 'giro' (facoltativo) e' l'elenco della vetrina del computer e della pillola del telefono e vale piu' di 'mostra': le voci si danno il cambio a ogni analisi, la prima a caso. Quando una scade ('fino') restano le altre: con il solo libro e' come 'mostra':'libro'. 'mostra' resta per un index.html di prima del 30/12, che 'giro' non lo legge. Il 'sorteggio' non si tocca: lo legge la cassetta dei video. Lo Short degli auguri (J9TlZFM7X3w) scade il 3/1/2027 alle 23:59: poi si puo' togliere 'giro' e la sua voce, ma non serve."
  ],
  "mostra": "libro",
+ "giro": ["libro", "auguri2026"],
  "sorteggio": [
   "libro",
   "bagno2026",
@@ -290,6 +292,23 @@
    "canale": "Avventure Micologiche",
    "ganciopx": 18,
    "gancioP": "[SONG] Come va la stagione<br>del tartufo?"
+  },
+  "auguri2026": {
+   "da": "2026-12-30T00:00:00+01:00",
+   "fino": "2027-01-03T23:59:59+01:00",
+   "link": "https://youtube.com/shorts/J9TlZFM7X3w",
+   "id": "J9TlZFM7X3w",
+   "facebook": "",
+   "instagram": "",
+   "copertina": "vetrina-auguri-2026.jpg",
+   "occhiello": "Short",
+   "occhielloP": "Short",
+   "bottone": "GUARDA LO SHORT",
+   "gancio1": "Buon anno da Archie:",
+   "gancio2": "il nostro 2026",
+   "canale": "Avventure Micologiche",
+   "ganciopx": 19,
+   "gancioP": "Buon anno da Archie:<br>il nostro 2026"
   },
   "social-yt-colpa": {
    "tipo": "social",

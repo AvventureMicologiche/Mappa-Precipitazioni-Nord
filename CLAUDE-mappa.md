@@ -2502,3 +2502,19 @@ chiazze grigie. Scene: prima quelle intere, perche' quella a meta' (orlo dell'or
   mappa, larga 20 px meno, fino a 930). Fra 900 e 959 px gli spazi e la × di sotto i 900, in `barra-natale.js` e nella
   sua copia della home, che restano uguali.
 - ⚠️ Si misura anche la zona del tocco della × (il `::before`, 8 px intorno), non solo il suo riquadro.
+
+## Il giro a tempo: libro e Short degli auguri (30/12/2026, scheda 164)
+
+- Suo: «da oggi per 5 gg metti sia nella vetrina che nella pillola il video youtube corto di auguri, fallo alternato col
+  libro, dopo i 5 gg torna solo libro». Lo Short è il riepilogo dell'anno «Un anno con Archie» (`J9TlZFM7X3w`).
+- Campo nuovo `giro` in `data/vetrina.json` (`["libro","auguri2026"]`): elenco della vetrina del PC e della pillola del
+  telefono, vale più di `mostra` (`giroDi()` in `index.html`, letto da `aspettaFeed`, `monta`, `_vetrinaGira`,
+  `giroTelefono`). Le voci si danno il cambio a ogni analisi, la prima a caso; scaduta una (`fino`) restano le altre, e
+  col solo libro è come `mostra:"libro"`. `mostra` resta `libro` per un `index.html` di prima, che `giro` non lo legge:
+  il dato si può spingere prima della pubblicazione senza che la pagina vecchia mostri altro. Il `sorteggio` NON si tocca.
+- Voce `auguri2026`: `da` 30/12, `fino` 3/1/2027 23:59; copertina `vetrina-auguri-2026.jpg` (la spiaggia di febbraio con
+  Archie e l'isola, dal video, 480×270); occhiello «Short», «Buon anno da Archie: / il nostro 2026», «GUARDA LO SHORT»;
+  `ganciopx` 19 misurato (a 21 la prima riga va a capo).
+- Prova `scratchpad/auguri/prova-giro.js` (index e dato dal disco): PC e telefono a turno, scaduto solo libro, sito vero
+  col dato nuovo solo libro, 0 errori; foto in `claudio\immagini\ritocchi-164\auguri-*.png` (pillola 61 px a 393 e 360).
+- Dopo il 3/1 `giro` e la voce si possono togliere, ma non serve: da soli non fanno più niente.

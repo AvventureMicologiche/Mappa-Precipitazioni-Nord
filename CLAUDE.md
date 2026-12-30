@@ -160,6 +160,7 @@ dopo la data è la scheda. I file stanno tutti qui in radice, accanto a questo.
 - Mapbox spento (21/12, 160): il conto demo non riparte; satellite al 15, poi Esri di nuovo solo dal 14 (22/12)
 - Il Kindle: due tasti e test A/B in barra, vetrina e pillola (24/12, 161): fino al 31/1/2027, meno pillola al telefono
 - La barra del Kindle verso i 900 px (30/12, 164): la × non copre il tasto
+- Il giro a tempo: libro e Short degli auguri (30/12, 164): `giro` in vetrina.json
 
 ### `CLAUDE-pagine.md`: le pagine del sito (regioni, zone, funghi, SEO)
 
