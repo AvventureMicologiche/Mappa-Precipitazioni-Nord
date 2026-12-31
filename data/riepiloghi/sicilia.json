@@ -1,125 +1,126 @@
 {
  "regione": "sicilia",
- "generato": "2026-12-30T04:15:44.839Z",
+ "generato": "2026-12-31T04:16:04.386Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 0.2,
    "giorni": 1,
    "stazioni": 414,
-   "primo": "2026-12-29",
-   "ultimo": "2026-12-29",
+   "primo": "2026-12-30",
+   "ultimo": "2026-12-30",
    "top": [
     {
-     "n": "Linguaglossa Etna Nord",
-     "mm": 5
+     "n": "Ragusa SIAS",
+     "mm": 4
     },
     {
-     "n": "Ventimiglia di Sicilia",
-     "mm": 1
+     "n": "Donnafugata",
+     "mm": 3.4
     },
     {
-     "n": "Mistretta",
-     "mm": 0.9
+     "n": "Piano di Leone Diga R2",
+     "mm": 2
     },
     {
-     "n": "Belmonte Mezzagno",
-     "mm": 0.8
+     "n": "Portella Caterina",
+     "mm": 2
     },
     {
-     "n": "Capo d'Orlando Ovest",
-     "mm": 0.8
+     "n": "Modica",
+     "mm": 1.8
     }
    ]
   },
   "7": {
-   "media": 10.8,
+   "media": 8.1,
    "giorni": 7,
-   "stazioni": 411,
-   "primo": "2026-12-23",
-   "ultimo": "2026-12-29",
+   "stazioni": 412,
+   "primo": "2026-12-24",
+   "ultimo": "2026-12-30",
    "top": [
     {
-     "n": "Santa Domenica Vittoria",
-     "mm": 52.2
-    },
-    {
      "n": "Montagna Grande",
-     "mm": 51.2
+     "mm": 44.4
     },
     {
      "n": "Malvagna",
-     "mm": 47.6
-    },
-    {
-     "n": "Monte Colla",
-     "mm": 43.6
+     "mm": 44
     },
     {
      "n": "Borgo Schisina",
-     "mm": 42.2
+     "mm": 39.4
+    },
+    {
+     "n": "Monte Colla",
+     "mm": 38.8
+    },
+    {
+     "n": "Piedimonte Etneo",
+     "mm": 37
     }
    ]
   },
   "20": {
-   "media": 39.6,
+   "media": 38.5,
    "giorni": 20,
-   "stazioni": 413,
-   "primo": "2026-12-10",
-   "ultimo": "2026-12-29",
+   "stazioni": 414,
+   "primo": "2026-12-11",
+   "ultimo": "2026-12-30",
    "top": [
     {
      "n": "Napola",
-     "mm": 120.4
+     "mm": 118.6
     },
     {
      "n": "Isnello SP54",
-     "mm": 107.8
+     "mm": 103.8
     },
     {
      "n": "Cesarò Monte Soro SIAS",
-     "mm": 103
+     "mm": 99
     },
     {
      "n": "Erice SIAS",
-     "mm": 93.6
+     "mm": 87.4
     },
     {
-     "n": "Miraglia",
-     "mm": 87.6
+     "n": "Case Mangalaviti",
+     "mm": 84.7
     }
    ]
   },
   "30": {
-   "media": 48.1,
+   "media": 47.9,
    "giorni": 30,
    "stazioni": 417,
-   "primo": "2026-11-30",
-   "ultimo": "2026-12-29",
+   "primo": "2026-12-01",
+   "ultimo": "2026-12-30",
    "top": [
     {
      "n": "Solarino",
-     "mm": 187.2
-    },
-    {
-     "n": "Cesarò Monte Soro SIAS",
-     "mm": 145.4
+     "mm": 186.2
     },
     {
      "n": "Siracusa SIAS",
-     "mm": 144.6
+     "mm": 144
     },
     {
      "n": "Cozzo su Cola",
-     "mm": 137.6
+     "mm": 136.8
     },
     {
      "n": "Albareseda",
-     "mm": 132.8
+     "mm": 133.2
+    },
+    {
+     "n": "Cesarò Monte Soro SIAS",
+     "mm": 129
     }
    ]
   }
  },
  "serie": [
+  0.2,
   0.1,
   2.3,
   0.1,
@@ -148,18 +149,17 @@
   0.1,
   0,
   2.4,
-  3.8,
-  0.4
+  3.8
  ],
- "serieDa": "2026-12-29",
+ "serieDa": "2026-12-30",
  "zone": [
   {
    "s": "valle-del-fitalia",
    "n": "Valle del Fitalia",
-   "ultimo": "2026-12-29",
+   "ultimo": "2026-12-30",
    "m1": 0.1,
-   "m7": 27,
-   "m30": 83.4,
+   "m7": 19,
+   "m30": 78.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "nebrodi",
    "n": "Nebrodi",
-   "ultimo": "2026-12-29",
+   "ultimo": "2026-12-30",
    "m1": 0.1,
-   "m7": 26.9,
-   "m30": 80.1,
+   "m7": 21.6,
+   "m30": 74.4,
    "p1": true,
    "p7": true,
    "p30": true
