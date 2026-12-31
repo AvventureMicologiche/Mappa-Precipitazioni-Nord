@@ -1,20 +1,6 @@
 {
   "giri": [
     {
-      "quando": "2026-12-19T05:30:44.518Z",
-      "inRitardo": [],
-      "lanciati": [
-        "riepiloghi.yml"
-      ],
-      "mancanti": [
-        {
-          "dir": "meteohub-puglia",
-          "giorno": "2026-12-18",
-          "buco": 1
-        }
-      ]
-    },
-    {
       "quando": "2026-12-19T06:00:53.857Z",
       "inRitardo": [],
       "lanciati": [],
@@ -2000,8 +1986,22 @@
           "buco": 2
         }
       ]
+    },
+    {
+      "quando": "2026-12-31T05:30:47.667Z",
+      "inRitardo": [],
+      "lanciati": [
+        "riepiloghi.yml"
+      ],
+      "mancanti": [
+        {
+          "dir": "meteohub-sardegna",
+          "giorno": "2026-12-30",
+          "buco": 1
+        }
+      ]
     }
   ],
-  "aggiornato": "2026-12-31T05:00:43.305Z",
+  "aggiornato": "2026-12-31T05:30:47.667Z",
   "riassunto": "50 giri con qualcosa ri-lanciato su 120 · 112 con qualche giorno mancante · 27 con un buco di 2+ giorni"
 }
