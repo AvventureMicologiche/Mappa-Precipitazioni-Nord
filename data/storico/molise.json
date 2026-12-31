@@ -2,7 +2,7 @@
  "regione": "molise",
  "nome": "Molise",
  "frontiera": "2026-07-19",
- "fine": "2026-12-29",
+ "fine": "2026-12-30",
  "zone": [],
  "mesi": [
   {
@@ -390,12 +390,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-29",
+   "al": "2026-12-30",
    "intero": false,
-   "giorni": 29,
+   "giorni": 30,
    "stimati": 0,
    "stazioni": 21,
-   "media": 80.7,
+   "media": 81.4,
    "giorniPioggia": 11,
    "giornoPiovoso": {
     "g": "2026-12-19",
@@ -405,12 +405,17 @@
     {
      "n": "Roccamandolfi",
      "p": null,
-     "mm": 309
+     "mm": 309.2
     },
     {
      "n": "Colli al Volturno",
      "p": null,
-     "mm": 175.7
+     "mm": 178.3
+    },
+    {
+     "n": "Vandra a Fornelli",
+     "p": null,
+     "mm": 147.5
     },
     {
      "n": "Campochiaro",
@@ -418,14 +423,9 @@
      "mm": 147.2
     },
     {
-     "n": "Vandra a Fornelli",
-     "p": null,
-     "mm": 145.7
-    },
-    {
      "n": "Campochiaro Quirino",
      "p": null,
-     "mm": 135.2
+     "mm": 135.4
     }
    ],
    "province": null,
@@ -554,9 +554,13 @@
     [
      29,
      0.1
+    ],
+    [
+     30,
+     0.6
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-30"
+ "aggiornato": "2026-12-31"
 }

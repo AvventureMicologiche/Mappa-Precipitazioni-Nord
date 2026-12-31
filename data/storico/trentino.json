@@ -2,7 +2,7 @@
  "regione": "trentino",
  "nome": "Trentino",
  "frontiera": "2026-05-16",
- "fine": "2026-12-29",
+ "fine": "2026-12-30",
  "zone": [
   {
    "slug": "valle-del-chiese",
@@ -568,12 +568,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-29",
+   "al": "2026-12-30",
    "intero": false,
-   "giorni": 29,
+   "giorni": 30,
    "stimati": 0,
    "stazioni": 104,
-   "media": 103.1,
+   "media": 103.7,
    "giorniPioggia": 6,
    "giornoPiovoso": {
     "g": "2026-12-20",
@@ -588,32 +588,32 @@
     {
      "n": "Dro (Marocche)",
      "p": null,
-     "mm": 187.4
+     "mm": 188.4
     },
     {
      "n": "Paganella (Malga Terlago)",
      "p": null,
-     "mm": 180.2
+     "mm": 180.8
     },
     {
      "n": "Monte Bondone (Viote)",
      "p": null,
-     "mm": 174.8
+     "mm": 175
     },
     {
      "n": "Tremalzo",
      "p": null,
-     "mm": 170.2
+     "mm": 172
     }
    ],
    "province": null,
    "zone": {
-    "valle-del-chiese": 157.9,
-    "altopiano-del-tesino": 106.7,
-    "val-terragnolo": 98.1,
-    "val-di-non": 96,
-    "giudicarie": 114.5,
-    "valle-dei-laghi": 150.7
+    "valle-del-chiese": 162.3,
+    "altopiano-del-tesino": 107.4,
+    "val-terragnolo": 98.8,
+    "val-di-non": 96.3,
+    "giudicarie": 114.8,
+    "valle-dei-laghi": 150.8
    },
    "record": {
     "n": "Monte Bondone (Viote)",
@@ -739,9 +739,13 @@
     [
      29,
      0
+    ],
+    [
+     30,
+     0.6
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-30"
+ "aggiornato": "2026-12-31"
 }

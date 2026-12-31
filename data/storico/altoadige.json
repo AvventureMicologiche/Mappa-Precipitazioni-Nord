@@ -2,7 +2,7 @@
  "regione": "altoadige",
  "nome": "Alto Adige",
  "frontiera": "2026-05-22",
- "fine": "2026-12-29",
+ "fine": "2026-12-30",
  "zone": [
   {
    "slug": "monte-di-mezzo",
@@ -524,12 +524,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-29",
+   "al": "2026-12-30",
    "intero": false,
-   "giorni": 29,
+   "giorni": 30,
    "stimati": 0,
    "stazioni": 58,
-   "media": 85.6,
+   "media": 85.9,
    "giorniPioggia": 7,
    "giornoPiovoso": {
     "g": "2026-12-20",
@@ -552,19 +552,19 @@
      "mm": 145
     },
     {
+     "n": "Fundres",
+     "p": null,
+     "mm": 129.3
+    },
+    {
      "n": "Plata in Passiria",
      "p": null,
      "mm": 128.2
-    },
-    {
-     "n": "Fundres",
-     "p": null,
-     "mm": 128
     }
    ],
    "province": null,
    "zone": {
-    "monte-di-mezzo": 86.2,
+    "monte-di-mezzo": 86.5,
     "val-di-tires": 69.2
    },
    "record": {
@@ -691,9 +691,13 @@
     [
      29,
      0
+    ],
+    [
+     30,
+     0.3
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-30"
+ "aggiornato": "2026-12-31"
 }

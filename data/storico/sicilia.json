@@ -2,7 +2,7 @@
  "regione": "sicilia",
  "nome": "Sicilia",
  "frontiera": "2026-07-19",
- "fine": "2026-12-29",
+ "fine": "2026-12-30",
  "zone": [
   {
    "slug": "valle-del-fitalia",
@@ -414,12 +414,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-29",
+   "al": "2026-12-30",
    "intero": false,
-   "giorni": 29,
+   "giorni": 30,
    "stimati": 0,
    "stazioni": 417,
-   "media": 47.7,
+   "media": 47.9,
    "giorniPioggia": 14,
    "giornoPiovoso": {
     "g": "2026-12-21",
@@ -429,12 +429,12 @@
     {
      "n": "Solarino",
      "p": null,
-     "mm": 186
+     "mm": 186.2
     },
     {
      "n": "Siracusa SIAS",
      "p": null,
-     "mm": 143.8
+     "mm": 144
     },
     {
      "n": "Cozzo su Cola",
@@ -444,18 +444,18 @@
     {
      "n": "Albareseda",
      "p": null,
-     "mm": 132.8
+     "mm": 133.2
     },
     {
      "n": "Cesarò Monte Soro SIAS",
      "p": null,
-     "mm": 128.8
+     "mm": 129
     }
    ],
    "province": null,
    "zone": {
-    "valle-del-fitalia": 78,
-    "nebrodi": 74.3
+    "valle-del-fitalia": 78.1,
+    "nebrodi": 74.4
    },
    "record": {
     "n": "Solarino",
@@ -581,9 +581,13 @@
     [
      29,
      0.1
+    ],
+    [
+     30,
+     0.2
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-30"
+ "aggiornato": "2026-12-31"
 }
