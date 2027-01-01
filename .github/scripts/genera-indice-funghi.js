@@ -210,19 +210,8 @@ destra i boschi, colorati tipo per tipo. Sulla mappa scegli il periodo e vai dov
 <div class="regg">
 ${CON_FUNGHI.map(r => `  <a href="${SITO}/funghi/${r.k}/"><b>${nomeDi(r)}</b><span>${POSTI[r.k].length} posti</span></a>`).join('\n')}
 </div>
-${require('./lib-fungo-mese.js').FUNGO_MESE}
-<h2 style="margin-top:30px">Come scegliamo i posti</h2>
-<div class="metodo">
-  <div><span class="n">1</span><b>C'è un pluviometro vero.</b> Non una stima su griglia: uno
-  strumento di un ente pubblico, col suo nome e la sua quota.</div>
-  <div><span class="n">2</span><b>Quota fra 200 e 1600 metri.</b> Sotto è pianura, sopra il bosco
-  finisce.</div>
-  <div><span class="n">3</span><b>Tanto bosco intorno</b>: almeno il 37% entro 3 km sulle mappe di
-  OpenStreetMap, o il 50% sulle carte forestali delle regioni, che al sud vedono boschi che
-  OpenStreetMap non ha.</div>
-</div>
-<p class="nota">Resta fuori l'Abruzzo, che non ha una rete di pluviometri con i dati aperti: una
-pagina fatta di stime non direbbe dove ha piovuto davvero.</p>
+${require('./lib-fungo-mese.js').FUNGO_MESE}${/* 1/1/2027, scheda 164: tolto «Come scegliamo i posti» (pluviometro vero, quota 200-1600 m, bosco intorno, fuori
+     l'Abruzzo), suo: «questo pezzo non mi piace toglilo». Non rimetterlo. */''}
 
 <h2 style="margin-top:30px">Le valli e le zone</h2>
 <p class="nota">Una zona mette insieme i pluviometri di tutta la valle: comoda quando il posto
