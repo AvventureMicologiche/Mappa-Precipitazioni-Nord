@@ -46,6 +46,20 @@
         + '<p>Commestibile, ritenuto di discreta qualità. Si distingue dal tartufo bianco pregiato per l’odore '
         + 'agliaceo, il periodo di maturazione e l’ornamentazione delle spore. La ricerca si fa con il cane, nei '
         + 'periodi fissati dai calendari regionali.</p>' };
+  // il dormiente (1/1/2027, scheda 164, suo: febbraio = «l'hygrophorus marzuolus o dormiente o marzuolo più il
+  // bianchetto»): dalla voce Wikipedia «Hygrophorus marzuolus», senza misure né zone. Copertina = quella del video lungo
+  // del 2026 («Maledetti dormienti»), in maxresdefault come gennaio
+  var DORMIENTE = { nome: 'dormiente', lat: 'Hygrophorus marzuolus', aut: '(Fr.) Bres.', foto: 'xcMY_mYYiV0', fotoQ: 'maxresdefault',
+      testo: '<p>Conosciuto come dormiente o marzuolo, è un fungo della famiglia delle Hygrophoraceae. Cresce in gruppi '
+        + 'numerosi, spesso nascosto sotto il fogliame o gli aghi di conifera, di preferenza nei boschi misti; compare a '
+        + 'fine inverno, subito dopo il disgelo, e più in alto dura fino alla primavera inoltrata.</p>'
+        + '<p>Il cappello, prima convesso poi aperto, ha il margine ondulato; è carnoso, sodo e liscio, non igrofano né '
+        + 'viscoso, di colore dal bianco al grigio. Le lamelle, bianche poi grigiastre, sono fitte e ventricose, poi '
+        + 'spaziate, decorrenti sul gambo. Il gambo è pieno e carnoso, bianco o grigio satinato, pruinoso verso l’alto. '
+        + 'La carne è bianca, spessa ma tenera, grigiastra sotto la cuticola; l’odore è lieve e gradevole. Le spore sono '
+        + 'ellittiche, bianche in massa.</p>'
+        + '<p>Commestibile, da molti considerato eccellente; è molto ricercato per la sua precocità. Il nome viene dal '
+        + 'latino <i>marzuolus</i>, «di marzo», il mese in cui compare.</p>' };
   function con(o, x) { var r = {}, k; for (k in o) r[k] = o[k]; for (k in x) r[k] = x[k]; return r; }
   var MESI = {
     11: { quando: 'novembre', specie: [BIANCO], cerca: 'tartufo bianco',
@@ -77,6 +91,19 @@
         ['pI3Rd1P57rw', 'Tartufo bianchetto 2026: Archie contro i cinghiali'],
         ['9Z_veF7-hg0', 'Tartufo nero pregiato e bianchetto a fine gennaio'],
         ['8cOim_oSi_8', 'Tartufo nero pregiato 2026: ultima uscita folle']
+      ] },
+    // febbraio (suo, 1/1/2027, scheda 164): PRIMA il dormiente, POI il bianchetto. Dormiente = il corto e il lungo del
+    // 2026 (suo). Bianchetto = video di al massimo 2 anni e diversi da gennaio (suo): il corto del 2026 più visto e
+    // l'unico lungo rimasto (inizio 2025); copertina = quella del lungo, così non ripete gennaio. Titoli senza posti.
+    // Il dormiente non è un tartufo: «Tutti i video» qui sono due link (`tutti`), la ricerca del canale con due parole
+    // insieme non trova niente
+    2: { quando: 'febbraio', specie: [DORMIENTE, con(BIANCHETTO, { foto: 'YAkq2G0k5VE', fotoQ: 'maxresdefault' })],
+      tutti: [['Tutti i video sul dormiente', 'dormienti'], ['Tutti i video sul bianchetto', 'bianchetto']],
+      video: [
+        ['Qa-Pde4Kgak', 'Dormienti 2026: il fungo più dispettoso di tutti'],
+        ['xcMY_mYYiV0', 'Dormienti 2026: che fatica trovarli!'],
+        ['Zp0rNMgGGWA', 'Tartufo bianchetto 2026 in 60 secondi'],
+        ['YAkq2G0k5VE', 'Asparagi selvatici e tartufo bianchetto: è quasi primavera']
       ] }
   };
   var q = /[?&]fungomese=(\d+)/.exec(location.search);
@@ -113,7 +140,7 @@
     + '.fdm-pre:after{content:"";position:absolute;left:50%;top:50%;width:46px;height:32px;margin:-16px 0 0 -23px;border-radius:9px;background:rgba(220,0,0,.88)}'
     + '.fdm-pre:before{content:"";position:absolute;left:50%;top:50%;margin:-7px 0 0 -4px;border-left:13px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent;z-index:1}'
     + '.fdm-vid span{display:block;font-size:14px;line-height:1.35;margin-top:6px;font-weight:600}'
-    + '.fdm-tutti{display:inline-block;margin-top:14px;font-size:15px;font-weight:700;color:var(--blu,#1b3f6e)}'
+    + '.fdm-tutti{display:inline-block;margin-top:14px;font-size:15px;font-weight:700;color:var(--blu,#1b3f6e)}.fdm-tutti:not(:last-child){margin-right:28px}'
     + '.fdm-fonte{font-size:13px;color:#777;margin-top:10px}.fdm-fonte a{color:#777}'
     + '@media(max-width:600px){.fdm-foto{float:none;width:100%;margin:0 0 12px}}'
     + '@media(max-width:483px){.fdm-testa{padding:19px 12px}.fdm-mese{font-size:10px;line-height:12px;top:4px}.fdm-prem{font-size:17px}'
@@ -151,8 +178,11 @@
     + '<p class="fdm-prem">Sul territorio italiano ' + (piu ? 'i funghi di ' + f.quando + ' sono ' : 'il fungo di ' + f.quando + ' è ') + nomi + '.</p>'
     + schede
     + '<h3>I nostri video sul ' + sul + '</h3><div class="fdm-vid">' + v + '</div>'
-    + '<a class="fdm-tutti" href="https://www.youtube.com/@avventuremicologiche/search?query=' + encodeURIComponent(f.cerca)
-    + '" target="_blank" rel="noopener" ' + clic('fungo-mese') + '>Tutti i video sul ' + (piu ? 'tartufo' : f.specie[0].nome) + ' →</a></section>';
+    // `tutti` (febbraio 2027): più link, uno per specie; senza, il link unico di sempre
+    + (f.tutti || [['Tutti i video sul ' + (piu ? 'tartufo' : f.specie[0].nome), f.cerca]]).map(function (t) {
+      return '<a class="fdm-tutti" href="https://www.youtube.com/@avventuremicologiche/search?query=' + encodeURIComponent(t[1])
+        + '" target="_blank" rel="noopener" ' + clic('fungo-mese') + '>' + t[0] + ' →</a>';
+    }).join('') + '</section>';
   // ⚠️ niente riga «Descrizione riassunta da Wikipedia» sotto la sezione: tolta su sua richiesta (21/11/2026)
   // il titolo MAIUSCOLO che riempie tutta la fascia (lui: «scrivi maiuscolo, riempi gli spazi»): si misura e si
   // allarga il carattere finché la scritta occupa la larghezza della fascia, a ogni cambio di larghezza

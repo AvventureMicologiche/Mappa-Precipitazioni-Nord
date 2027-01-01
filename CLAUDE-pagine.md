@@ -1424,6 +1424,11 @@ nel banco: `proposte-132\pagine\mockup-evento\`, `proposte-132\pagine\mockup-rad
 - In stagione la frase «Il fungo del mese è il …» sta DENTRO il riquadro della riga di stagione (#stagione, `.fdm-stag`),
   come d'inverno sta nel riquadro della pausa; l'etichetta verde resta solo per i mesi senza riga di stagione.
   Le righe di stagione dicono «dei funghi epigei» (TESTI di lib-stagione). «I nostri video», mai «i miei».
+- Febbraio 2027 (scelta sua, 1/1/2027, scheda 164): PRIMA il dormiente (`DORMIENTE`, *Hygrophorus marzuolus*), POI il
+  bianchetto. Il dormiente non è un tartufo: campo `tutti` nella voce del mese = un link «Tutti i video sul …» per specie
+  (la ricerca del canale con due parole insieme non trova niente); senza `tutti` resta il link unico di sempre.
+  Il `?v=` di lib-fungo-mese non serve alzarlo: Cloudflare Pages manda il file con `max-age=0, must-revalidate`
+  (verificato il 1/1/2027), i browser lo ricontrollano a ogni visita; gennaio e febbraio fatti così, senza rifare pagine.
 - `/funghi/`: niente asterischi né riga gialla delle stime nella classifica (genera-indice-funghi.js).
 - L'avviso giallo delle stime nelle pagine funghi esce SOLO se mancano ieri o l'altro ieri (suo: «un conto se sono
   giorni recentissimi, altrimenti non dire nulla»), in `stime()` di lib-pagina-funghi. Le pagine piogge e la classifica
