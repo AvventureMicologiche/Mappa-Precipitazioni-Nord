@@ -1,23 +1,6 @@
 {
   "giri": [
     {
-      "quando": "2026-12-20T05:30:58.108Z",
-      "inRitardo": [
-        "abruzzo"
-      ],
-      "lanciati": [
-        "abruzzo.yml",
-        "riepiloghi.yml"
-      ],
-      "mancanti": [
-        {
-          "dir": "abruzzo",
-          "giorno": "2026-12-19",
-          "buco": 1
-        }
-      ]
-    },
-    {
       "quando": "2026-12-20T06:00:44.929Z",
       "inRitardo": [],
       "lanciati": [],
@@ -1995,8 +1978,16 @@
           "buco": 1
         }
       ]
+    },
+    {
+      "quando": "2027-01-01T05:30:41.275Z",
+      "inRitardo": [],
+      "lanciati": [
+        "riepiloghi.yml"
+      ],
+      "mancanti": []
     }
   ],
-  "aggiornato": "2027-01-01T05:01:06.930Z",
-  "riassunto": "50 giri con qualcosa ri-lanciato su 120 · 112 con qualche giorno mancante · 27 con un buco di 2+ giorni"
+  "aggiornato": "2027-01-01T05:30:41.275Z",
+  "riassunto": "49 giri con qualcosa ri-lanciato su 120 · 111 con qualche giorno mancante · 27 con un buco di 2+ giorni"
 }
