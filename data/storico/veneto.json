@@ -2,7 +2,7 @@
  "regione": "veneto",
  "nome": "Veneto",
  "frontiera": "2026-05-05",
- "fine": "2026-12-30",
+ "fine": "2026-12-31",
  "zone": [
   {
    "slug": "val-d-astico",
@@ -635,13 +635,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-30",
-   "intero": false,
-   "giorni": 30,
+   "al": "2026-12-31",
+   "intero": true,
+   "giorni": 31,
    "stimati": 0,
    "stazioni": 164,
-   "media": 94,
-   "giorniPioggia": 5,
+   "media": 107.4,
+   "giorniPioggia": 6,
    "giornoPiovoso": {
     "g": "2026-12-20",
     "mm": 41.8
@@ -650,46 +650,46 @@
     {
      "n": "Valli del Pasubio",
      "p": "VI",
-     "mm": 241.3
+     "mm": 260.9
     },
     {
      "n": "Cansiglio - Tramedere",
      "p": "BL",
-     "mm": 231
+     "mm": 254
     },
     {
      "n": "Rifugio la Guardia (Recoaro Terme)",
      "p": "VI",
-     "mm": 223.3
-    },
-    {
-     "n": "Valpore (Seren del Grappa)",
-     "p": "BL",
-     "mm": 216.8
+     "mm": 247.9
     },
     {
      "n": "Turcati (Recoaro Terme)",
      "p": "VI",
-     "mm": 207.2
+     "mm": 240.4
+    },
+    {
+     "n": "Valpore (Seren del Grappa)",
+     "p": "BL",
+     "mm": 238.6
     }
    ],
    "province": {
-    "Treviso": 109.3,
-    "Rovigo": 37.6,
-    "Verona": 78.7,
-    "Vicenza": 129.5,
-    "Padova": 56.4,
-    "Belluno": 117.9,
-    "Venezia": 67.7
+    "Treviso": 127,
+    "Rovigo": 38.8,
+    "Verona": 96.7,
+    "Vicenza": 150.9,
+    "Padova": 63.8,
+    "Belluno": 130.9,
+    "Venezia": 73.8
    },
    "zone": {
-    "val-d-astico": 174.7,
-    "val-gallina": 180.5,
-    "comelico": 73.5,
-    "val-canale": 213.4,
-    "colli-asolani": 168.3,
-    "valbelluna": 171.6,
-    "valle-del-boite": 93.3
+    "val-d-astico": 188.1,
+    "val-gallina": 200.6,
+    "comelico": 84.9,
+    "val-canale": 234.3,
+    "colli-asolani": 188.7,
+    "valbelluna": 190.6,
+    "valle-del-boite": 96.6
    },
    "record": {
     "n": "Soffranco",
@@ -819,9 +819,13 @@
     [
      30,
      0.9
+    ],
+    [
+     31,
+     13.5
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-31"
+ "aggiornato": "2027-01-01"
 }

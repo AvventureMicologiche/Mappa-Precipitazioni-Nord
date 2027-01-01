@@ -2,7 +2,7 @@
  "regione": "altoadige",
  "nome": "Alto Adige",
  "frontiera": "2026-05-22",
- "fine": "2026-12-30",
+ "fine": "2026-12-31",
  "zone": [
   {
    "slug": "monte-di-mezzo",
@@ -524,13 +524,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-30",
-   "intero": false,
-   "giorni": 30,
+   "al": "2026-12-31",
+   "intero": true,
+   "giorni": 31,
    "stimati": 0,
    "stazioni": 58,
-   "media": 85.9,
-   "giorniPioggia": 7,
+   "media": 92.9,
+   "giorniPioggia": 8,
    "giornoPiovoso": {
     "g": "2026-12-20",
     "mm": 38.1
@@ -539,33 +539,33 @@
     {
      "n": "Predoi",
      "p": null,
-     "mm": 173.3
+     "mm": 186.2
     },
     {
      "n": "Riva di Tures",
      "p": null,
-     "mm": 148.4
+     "mm": 157.4
     },
     {
      "n": "Fleres",
      "p": null,
-     "mm": 145
+     "mm": 152.6
     },
     {
      "n": "Fundres",
      "p": null,
-     "mm": 129.3
+     "mm": 148.2
     },
     {
      "n": "Plata in Passiria",
      "p": null,
-     "mm": 128.2
+     "mm": 138.2
     }
    ],
    "province": null,
    "zone": {
-    "monte-di-mezzo": 86.5,
-    "val-di-tires": 69.2
+    "monte-di-mezzo": 92.2,
+    "val-di-tires": 71.3
    },
    "record": {
     "n": "Salorno",
@@ -695,9 +695,13 @@
     [
      30,
      0.3
+    ],
+    [
+     31,
+     7
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-31"
+ "aggiornato": "2027-01-01"
 }

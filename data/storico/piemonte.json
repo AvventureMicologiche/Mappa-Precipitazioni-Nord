@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-30",
+ "fine": "2026-12-31",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -675,13 +675,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-30",
-   "intero": false,
-   "giorni": 30,
+   "al": "2026-12-31",
+   "intero": true,
+   "giorni": 31,
    "stimati": 0,
    "stazioni": 281,
-   "media": 51,
-   "giorniPioggia": 7,
+   "media": 52.4,
+   "giorniPioggia": 8,
    "giornoPiovoso": {
     "g": "2026-12-18",
     "mm": 16.3
@@ -690,50 +690,50 @@
     {
      "n": "FRACONALTO",
      "p": "Alessandria",
-     "mm": 275.4
+     "mm": 283.8
     },
     {
      "n": "PIANI DI CARREGA",
      "p": "Alessandria",
-     "mm": 233.4
+     "mm": 254.2
     },
     {
      "n": "CAPANNE MARCAROLO",
      "p": "Alessandria",
-     "mm": 209.9
+     "mm": 212.7
     },
     {
      "n": "COLLE SAN BERNARDO",
      "p": "Cuneo",
-     "mm": 169.6
+     "mm": 171.2
     },
     {
      "n": "ROCCAFORTE LIGURE",
      "p": "Alessandria",
-     "mm": 152.8
+     "mm": 164
     }
    ],
    "province": {
-    "Cuneo": 45.5,
-    "Torino": 24.2,
-    "Vercelli": 63.5,
-    "Verbano-Cusio-Ossola": 75.6,
-    "Alessandria": 101.7,
-    "Asti": 38.5,
-    "Novara": 86.4,
-    "Biella": 61.9
+    "Cuneo": 46.3,
+    "Torino": 24.8,
+    "Vercelli": 65.2,
+    "Verbano-Cusio-Ossola": 78.5,
+    "Alessandria": 105.6,
+    "Asti": 38.7,
+    "Novara": 89.5,
+    "Biella": 62.8
    },
    "zone": {
-    "val-d-ala": 20.3,
-    "valle-sessera": 73.6,
-    "valle-vermenagna": 55.2,
-    "valle-di-viu": 20.1,
-    "val-borbera": 139,
+    "val-d-ala": 20.5,
+    "valle-sessera": 75.1,
+    "valle-vermenagna": 55.4,
+    "valle-di-viu": 21.1,
+    "val-borbera": 144.2,
     "valle-po": 17.9,
-    "val-mastallone": 90,
-    "val-loana": 96.5,
-    "valle-germanasca": 19.9,
-    "val-clarea": 25.8
+    "val-mastallone": 92.5,
+    "val-loana": 100.4,
+    "valle-germanasca": 20,
+    "val-clarea": 26.5
    },
    "record": {
     "n": "PIAGGIA",
@@ -863,9 +863,13 @@
     [
      30,
      1.5
+    ],
+    [
+     31,
+     1.5
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-31"
+ "aggiornato": "2027-01-01"
 }

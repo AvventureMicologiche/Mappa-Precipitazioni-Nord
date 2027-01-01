@@ -2,7 +2,7 @@
  "regione": "friuli",
  "nome": "Friuli Venezia Giulia",
  "frontiera": "2026-06-26",
- "fine": "2026-12-30",
+ "fine": "2026-12-31",
  "zone": [
   {
    "slug": "val-d-aupa",
@@ -539,13 +539,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-30",
-   "intero": false,
-   "giorni": 30,
+   "al": "2026-12-31",
+   "intero": true,
+   "giorni": 31,
    "stimati": 0,
    "stazioni": 123,
-   "media": 174.6,
-   "giorniPioggia": 7,
+   "media": 201.7,
+   "giorniPioggia": 8,
    "giornoPiovoso": {
     "g": "2026-12-20",
     "mm": 86.3
@@ -554,41 +554,41 @@
     {
      "n": "Musi",
      "p": null,
-     "mm": 487
+     "mm": 604.9
     },
     {
      "n": "Alesso",
      "p": null,
-     "mm": 444.6
+     "mm": 506.6
     },
     {
      "n": "Resia",
      "p": null,
-     "mm": 410
+     "mm": 461.4
+    },
+    {
+     "n": "Passo Predil",
+     "p": null,
+     "mm": 434.3
     },
     {
      "n": "Chievolis",
      "p": null,
-     "mm": 394.9
-    },
-    {
-     "n": "Malga Valine",
-     "p": null,
-     "mm": 382.7
+     "mm": 426.1
     }
    ],
    "province": null,
    "zone": {
-    "val-d-aupa": 308.9,
-    "val-settimana": 306,
+    "val-d-aupa": 362.6,
+    "val-settimana": 326.8,
     "val-chiarso": 168.8,
-    "carnia": 189.1,
-    "val-rio-del-lago": 223.5,
-    "val-raccolana": 126.2,
-    "val-resia": 285.2,
-    "val-pesarina": 152.9,
-    "gran-monte": 321.3,
-    "valle-del-but": 254.4
+    "carnia": 205.8,
+    "val-rio-del-lago": 260.2,
+    "val-raccolana": 150.6,
+    "val-resia": 312.2,
+    "val-pesarina": 165.1,
+    "gran-monte": 389.8,
+    "valle-del-but": 274.9
    },
    "record": {
     "n": "Alesso",
@@ -717,10 +717,14 @@
     ],
     [
      30,
-     1.5
+     1.4
+    ],
+    [
+     31,
+     28.5
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-31"
+ "aggiornato": "2027-01-01"
 }

@@ -2,7 +2,7 @@
  "regione": "liguria",
  "nome": "Liguria",
  "frontiera": "2026-05-15",
- "fine": "2026-12-30",
+ "fine": "2026-12-31",
  "zone": [
   {
    "slug": "valle-dei-campassi",
@@ -634,58 +634,58 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-30",
-   "intero": false,
-   "giorni": 30,
+   "al": "2026-12-31",
+   "intero": true,
+   "giorni": 31,
    "stimati": 0,
    "stazioni": 173,
-   "media": 143.5,
-   "giorniPioggia": 7,
+   "media": 161.4,
+   "giorniPioggia": 8,
    "giornoPiovoso": {
     "g": "2026-12-18",
     "mm": 43.2
    },
    "top": [
     {
-     "n": "Fiorino",
+     "n": "Cuccarello",
      "p": null,
-     "mm": 283
+     "mm": 317.8
     },
     {
-     "n": "Urbe - Vara Sup.",
+     "n": "Fiorino",
      "p": null,
-     "mm": 280
+     "mm": 285.2
     },
     {
      "n": "Monte Pennello",
      "p": null,
-     "mm": 276
+     "mm": 283.2
     },
     {
-     "n": "Mele",
+     "n": "Urbe - Vara Sup.",
      "p": null,
-     "mm": 264
+     "mm": 281.6
     },
     {
-     "n": "Prai",
+     "n": "Amborzasco",
      "p": null,
-     "mm": 262.6
+     "mm": 279.4
     }
    ],
    "province": null,
    "zone": {
-    "valle-dei-campassi": 123.4,
-    "val-bormida": 109.7,
-    "val-varenna": 221.2,
-    "val-neva": 108.6,
-    "terra-brigasca": 119.4,
-    "riviera-di-levante": 147.5,
-    "val-bisagno": 179.1,
-    "val-cichero": 193.1,
-    "val-di-vara": 230.6,
-    "val-d-aveto": 216.9,
-    "val-varatella": 136.7,
-    "val-roia": 117.6
+    "valle-dei-campassi": 141.5,
+    "val-bormida": 109.9,
+    "val-varenna": 223.5,
+    "val-neva": 109.5,
+    "terra-brigasca": 123.6,
+    "riviera-di-levante": 189.2,
+    "val-bisagno": 214.8,
+    "val-cichero": 238.1,
+    "val-di-vara": 283.6,
+    "val-d-aveto": 265.9,
+    "val-varatella": 137.6,
+    "val-roia": 121.5
    },
    "record": {
     "n": "Cabanne",
@@ -815,9 +815,13 @@
     [
      30,
      4.9
+    ],
+    [
+     31,
+     17.9
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-31"
+ "aggiornato": "2027-01-01"
 }

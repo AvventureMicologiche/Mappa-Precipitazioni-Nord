@@ -2,7 +2,7 @@
  "regione": "sardegna",
  "nome": "Sardegna",
  "frontiera": "2026-07-19",
- "fine": "2026-12-30",
+ "fine": "2026-12-31",
  "zone": [],
  "mesi": [
   {
@@ -390,12 +390,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-29",
-   "intero": false,
-   "giorni": 29,
+   "al": "2026-12-31",
+   "intero": true,
+   "giorni": 30,
    "stimati": 8,
    "stazioni": 93,
-   "media": 52.3,
+   "media": 53.2,
    "giorniPioggia": 7,
    "giornoPiovoso": {
     "g": "2026-12-19",
@@ -405,27 +405,27 @@
     {
      "n": "Macomer",
      "p": null,
-     "mm": 112.6
+     "mm": 113.8
     },
     {
      "n": "Monte Rasu",
      "p": null,
-     "mm": 110.1
+     "mm": 113.1
     },
     {
      "n": "Abbasanta",
      "p": null,
-     "mm": 104
+     "mm": 106
+    },
+    {
+     "n": "Tempio",
+     "p": null,
+     "mm": 101.9
     },
     {
      "n": "Montresta",
      "p": null,
-     "mm": 99.7
-    },
-    {
-     "n": "San Michele",
-     "p": null,
-     "mm": 98.1
+     "mm": 100.3
     }
    ],
    "province": null,
@@ -554,9 +554,13 @@
     [
      29,
      0
+    ],
+    [
+     31,
+     0.9
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-31"
+ "aggiornato": "2027-01-01"
 }

@@ -2,7 +2,7 @@
  "regione": "campania",
  "nome": "Campania",
  "frontiera": "2026-07-19",
- "fine": "2026-12-30",
+ "fine": "2026-12-31",
  "zone": [
   {
    "slug": "monti-lattari",
@@ -432,13 +432,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-30",
-   "intero": false,
-   "giorni": 30,
+   "al": "2026-12-31",
+   "intero": true,
+   "giorni": 31,
    "stimati": 1,
    "stazioni": 175,
-   "media": 86.2,
-   "giorniPioggia": 8,
+   "media": 93.3,
+   "giorniPioggia": 9,
    "giornoPiovoso": {
     "g": "2026-12-21",
     "mm": 37.6
@@ -447,35 +447,35 @@
     {
      "n": "S.Martino Valle Caudina",
      "p": null,
-     "mm": 173.3
-    },
-    {
-     "n": "Agerola METEO",
-     "p": null,
-     "mm": 169.1
-    },
-    {
-     "n": "Tramonti",
-     "p": null,
-     "mm": 168.7
+     "mm": 203
     },
     {
      "n": "Liberi",
      "p": null,
-     "mm": 167.1
+     "mm": 194.9
+    },
+    {
+     "n": "Cusano Mutri",
+     "p": null,
+     "mm": 189
+    },
+    {
+     "n": "Tramonti",
+     "p": null,
+     "mm": 180.9
     },
     {
      "n": "Letino",
      "p": null,
-     "mm": 166.2
+     "mm": 179.3
     }
    ],
    "province": null,
    "zone": {
-    "monti-lattari": 113.5,
-    "cilento": 109.6,
-    "valle-caudina": 142.2,
-    "monti-del-partenio": 111.5
+    "monti-lattari": 126.6,
+    "cilento": 114.1,
+    "valle-caudina": 163.2,
+    "monti-del-partenio": 122.6
    },
    "record": {
     "n": "Tramonti",
@@ -605,9 +605,13 @@
     [
      30,
      0.6
+    ],
+    [
+     31,
+     7.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-31"
+ "aggiornato": "2027-01-01"
 }

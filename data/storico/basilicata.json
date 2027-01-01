@@ -2,7 +2,7 @@
  "regione": "basilicata",
  "nome": "Basilicata",
  "frontiera": "2026-07-19",
- "fine": "2026-12-30",
+ "fine": "2026-12-31",
  "zone": [],
  "mesi": [
   {
@@ -390,12 +390,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-30",
-   "intero": false,
-   "giorni": 30,
+   "al": "2026-12-31",
+   "intero": true,
+   "giorni": 31,
    "stimati": 0,
    "stazioni": 62,
-   "media": 32,
+   "media": 32.9,
    "giorniPioggia": 9,
    "giornoPiovoso": {
     "g": "2026-12-21",
@@ -403,29 +403,29 @@
    },
    "top": [
     {
-     "n": "Castrocucco",
-     "p": null,
-     "mm": 112.4
-    },
-    {
      "n": "Maratea",
      "p": null,
-     "mm": 112
+     "mm": 122
+    },
+    {
+     "n": "Castrocucco",
+     "p": null,
+     "mm": 120
     },
     {
      "n": "Lagonegro",
      "p": null,
-     "mm": 101.9
+     "mm": 108.9
     },
     {
      "n": "Castelsaraceno",
      "p": null,
-     "mm": 78.7
+     "mm": 88.3
     },
     {
      "n": "Abriola a Sellata Pierfaone",
      "p": null,
-     "mm": 64
+     "mm": 65
     }
    ],
    "province": null,
@@ -558,9 +558,13 @@
     [
      30,
      0
+    ],
+    [
+     31,
+     0.9
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-31"
+ "aggiornato": "2027-01-01"
 }

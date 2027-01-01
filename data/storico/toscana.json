@@ -2,7 +2,7 @@
  "regione": "toscana",
  "nome": "Toscana",
  "frontiera": "2026-07-12",
- "fine": "2026-12-30",
+ "fine": "2026-12-31",
  "zone": [
   {
    "slug": "val-di-magra",
@@ -640,13 +640,13 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-30",
-   "intero": false,
-   "giorni": 30,
+   "al": "2026-12-31",
+   "intero": true,
+   "giorni": 31,
    "stimati": 0,
    "stazioni": 376,
-   "media": 112.2,
-   "giorniPioggia": 8,
+   "media": 130.8,
+   "giorniPioggia": 9,
    "giornoPiovoso": {
     "g": "2026-12-20",
     "mm": 35
@@ -655,63 +655,63 @@
     {
      "n": "Boscolungo",
      "p": "PT",
-     "mm": 367.9
-    },
-    {
-     "n": "Monte Oppio",
-     "p": "PT",
-     "mm": 367.1
-    },
-    {
-     "n": "Pracchia",
-     "p": "PT",
-     "mm": 316.6
+     "mm": 478.3
     },
     {
      "n": "Campagrina",
      "p": "LU",
-     "mm": 306
+     "mm": 447.4
+    },
+    {
+     "n": "Monte Oppio",
+     "p": "PT",
+     "mm": 430.8
     },
     {
      "n": "Fornovolasco",
      "p": "LU",
-     "mm": 298.3
+     "mm": 393.8
+    },
+    {
+     "n": "Pracchia",
+     "p": "PT",
+     "mm": 393
     }
    ],
    "province": {
-    "Carrara-Massa": 178.6,
-    "Pisa": 91.8,
-    "Arezzo": 75.8,
-    "Siena": 67,
-    "Firenze": 94.5,
-    "Prato": 166.4,
-    "Pistoia": 219.4,
-    "Livorno": 68.2,
-    "Grosseto": 56.3,
-    "Lucca": 170.5
+    "Carrara-Massa": 224.5,
+    "Pisa": 97.9,
+    "Arezzo": 87.3,
+    "Siena": 77,
+    "Firenze": 102.1,
+    "Prato": 191.4,
+    "Pistoia": 261.7,
+    "Livorno": 71.3,
+    "Grosseto": 63.2,
+    "Lucca": 209.8
    },
    "zone": {
-    "val-di-magra": 177,
-    "lunigiana": 153.4,
-    "garfagnana": 188.3,
-    "stretti-di-giaredo": 192.4,
-    "mugello": 117,
-    "casentino": 104.2,
-    "calvana": 199.4,
-    "val-di-luce": 266.6,
-    "val-d-orcia": 100.9,
-    "valdinievole": 219.2,
-    "alpe-di-poti": 61.5,
-    "colline-metallifere": 85.5,
-    "alpi-apuane": 155.3,
-    "valdarno": 83.9,
-    "media-valle-del-serchio": 175.9,
-    "valdelsa": 69.3,
-    "candalla": 216.5,
-    "colline-metallifere-grossetane": 94.8,
-    "monte-pisano": 194,
-    "colline-livornesi": 133.1,
-    "val-di-merse": 81.1
+    "val-di-magra": 212.8,
+    "lunigiana": 199.8,
+    "garfagnana": 235.3,
+    "stretti-di-giaredo": 229.9,
+    "mugello": 127.4,
+    "casentino": 119,
+    "calvana": 233.2,
+    "val-di-luce": 324.5,
+    "val-d-orcia": 115.7,
+    "valdinievole": 260.3,
+    "alpe-di-poti": 75.1,
+    "colline-metallifere": 93.3,
+    "alpi-apuane": 189.7,
+    "valdarno": 94,
+    "media-valle-del-serchio": 224.6,
+    "valdelsa": 77.6,
+    "candalla": 281.5,
+    "colline-metallifere-grossetane": 100.4,
+    "monte-pisano": 206,
+    "colline-livornesi": 136.8,
+    "val-di-merse": 88
    },
    "record": {
     "n": "Treppio",
@@ -841,9 +841,13 @@
     [
      30,
      3
+    ],
+    [
+     31,
+     18.8
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-31"
+ "aggiornato": "2027-01-01"
 }

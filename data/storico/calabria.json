@@ -2,7 +2,7 @@
  "regione": "calabria",
  "nome": "Calabria",
  "frontiera": "2026-07-19",
- "fine": "2026-12-30",
+ "fine": "2026-12-31",
  "zone": [
   {
    "slug": "serre-calabresi",
@@ -414,12 +414,12 @@
   {
    "mese": "2026-12",
    "dal": "2026-12-01",
-   "al": "2026-12-30",
-   "intero": false,
-   "giorni": 30,
+   "al": "2026-12-31",
+   "intero": true,
+   "giorni": 31,
    "stimati": 0,
    "stazioni": 139,
-   "media": 45.4,
+   "media": 45.5,
    "giorniPioggia": 8,
    "giornoPiovoso": {
     "g": "2026-12-21",
@@ -442,20 +442,20 @@
      "mm": 105.8
     },
     {
+     "n": "Papasidero",
+     "p": null,
+     "mm": 97.2
+    },
+    {
      "n": "Rizziconi",
      "p": null,
      "mm": 96.2
-    },
-    {
-     "n": "Papasidero",
-     "p": null,
-     "mm": 94.6
     }
    ],
    "province": null,
    "zone": {
-    "serre-calabresi": 70.4,
-    "sila-grande": 45.1
+    "serre-calabresi": 70.5,
+    "sila-grande": 45.3
    },
    "record": {
     "n": "Punta Stilo",
@@ -585,9 +585,13 @@
     [
      30,
      0
+    ],
+    [
+     31,
+     0.1
     ]
    ]
   }
  ],
- "aggiornato": "2026-12-31"
+ "aggiornato": "2027-01-01"
 }
