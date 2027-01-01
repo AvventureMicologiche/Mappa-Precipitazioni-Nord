@@ -1,66 +1,95 @@
 {
  "regione": "sardegna",
- "generato": "2026-12-31T05:31:21.448Z",
+ "generato": "2027-01-01T04:15:49.090Z",
  "periodi": {
-  "7": {
-   "media": 2.5,
-   "giorni": 7,
+  "1": {
+   "media": 0.9,
+   "giorni": 1,
    "stazioni": 93,
-   "primo": "2026-12-23",
-   "ultimo": "2026-12-29",
+   "primo": "2026-12-31",
+   "ultimo": "2026-12-31",
    "top": [
     {
-     "n": "Capoterra",
-     "mm": 16.1
+     "n": "Villanova Monteleone",
+     "mm": 6.2
     },
     {
-     "n": "Lanusei",
-     "mm": 14.5
+     "n": "Pianu",
+     "mm": 5.6
     },
     {
-     "n": "Punta Tricoli",
-     "mm": 13.2
+     "n": "Tempio",
+     "mm": 4.6
     },
     {
-     "n": "Genna Silana",
-     "mm": 11.2
+     "n": "Mannu di Porto Torres",
+     "mm": 3.2
     },
     {
-     "n": "Jerzu",
-     "mm": 11
+     "n": "Monte Rasu",
+     "mm": 3
+    }
+   ]
+  },
+  "7": {
+   "media": 1.1,
+   "giorni": 6,
+   "stazioni": 93,
+   "primo": "2026-12-25",
+   "ultimo": "2026-12-31",
+   "top": [
+    {
+     "n": "Villanova Monteleone",
+     "mm": 6.6
+    },
+    {
+     "n": "Pianu",
+     "mm": 5.9
+    },
+    {
+     "n": "Sa Pianedda",
+     "mm": 5.5
+    },
+    {
+     "n": "Tempio",
+     "mm": 4.7
+    },
+    {
+     "n": "Monte Novo",
+     "mm": 4
     }
    ],
    "stime": {
-    "dal": "2026-12-23",
+    "dal": "2026-12-25",
     "al": "2026-12-29"
    }
   },
   "20": {
-   "media": 51.1,
-   "giorni": 20,
+   "media": 47.2,
+   "giorni": 19,
    "stazioni": 93,
-   "primo": "2026-12-10",
-   "ultimo": "2026-12-29",
+   "primo": "2026-12-12",
+   "ultimo": "2026-12-31",
    "top": [
     {
      "n": "Macomer",
-     "mm": 111.8
+     "mm": 106.8
     },
     {
      "n": "Monte Rasu",
-     "mm": 107.9
+     "mm": 99.3
     },
     {
      "n": "Abbasanta",
-     "mm": 103
+     "mm": 96
     },
     {
      "n": "Montresta",
-     "mm": 98.7
+     "mm": 93.1
     },
     {
-     "n": "San Michele",
-     "mm": 96.9
+     "n": "Fonni",
+     "mm": 87.8
     }
    ],
    "stime": {
@@ -69,31 +98,31 @@
    }
   },
   "30": {
-   "media": 52.4,
-   "giorni": 30,
+   "media": 53,
+   "giorni": 29,
    "stazioni": 93,
-   "primo": "2026-11-30",
-   "ultimo": "2026-12-29",
+   "primo": "2026-12-02",
+   "ultimo": "2026-12-31",
    "top": [
     {
      "n": "Macomer",
-     "mm": 112.6
+     "mm": 113.8
     },
     {
      "n": "Monte Rasu",
-     "mm": 110.1
+     "mm": 113.1
     },
     {
      "n": "Abbasanta",
-     "mm": 104
+     "mm": 106
+    },
+    {
+     "n": "Tempio",
+     "mm": 101.7
     },
     {
      "n": "Montresta",
-     "mm": 99.7
-    },
-    {
-     "n": "San Michele",
-     "mm": 98.1
+     "mm": 100.1
     }
    ],
    "stime": {
@@ -103,6 +132,8 @@
   }
  },
  "serie": [
+  0.9,
+  null,
   0,
   0.2,
   0,
@@ -130,10 +161,8 @@
   0.1,
   0.1,
   0.1,
-  0.4,
-  0.2,
-  0.1
+  0.4
  ],
- "serieDa": "2026-12-29",
+ "serieDa": "2026-12-31",
  "zone": []
 }
