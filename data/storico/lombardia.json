@@ -2,7 +2,7 @@
  "regione": "lombardia",
  "nome": "Lombardia",
  "frontiera": "2026-01-01",
- "fine": "2026-12-31",
+ "fine": "2027-01-01",
  "zone": [
   {
    "slug": "val-grigna",
@@ -940,129 +940,7 @@
     "mm": 48.6,
     "lat": 45.51829,
     "lon": 10.50612
-   },
-   "giorniMm": [
-    [
-     1,
-     0.2
-    ],
-    [
-     2,
-     0
-    ],
-    [
-     3,
-     0
-    ],
-    [
-     4,
-     0.2
-    ],
-    [
-     5,
-     0
-    ],
-    [
-     6,
-     2.9
-    ],
-    [
-     7,
-     3.6
-    ],
-    [
-     8,
-     0.2
-    ],
-    [
-     9,
-     0.6
-    ],
-    [
-     10,
-     2.6
-    ],
-    [
-     11,
-     1.2
-    ],
-    [
-     12,
-     26
-    ],
-    [
-     13,
-     1.1
-    ],
-    [
-     14,
-     0.1
-    ],
-    [
-     15,
-     0.3
-    ],
-    [
-     16,
-     0.1
-    ],
-    [
-     17,
-     2.2
-    ],
-    [
-     18,
-     0.2
-    ],
-    [
-     19,
-     9.8
-    ],
-    [
-     20,
-     0.5
-    ],
-    [
-     21,
-     0.2
-    ],
-    [
-     22,
-     10.4
-    ],
-    [
-     23,
-     0.5
-    ],
-    [
-     24,
-     1.2
-    ],
-    [
-     25,
-     13.5
-    ],
-    [
-     26,
-     14
-    ],
-    [
-     27,
-     0.5
-    ],
-    [
-     28,
-     0.5
-    ],
-    [
-     29,
-     0.3
-    ],
-    [
-     30,
-     0.3
-    ]
-   ]
+   }
   },
   {
    "mese": "2026-12",
@@ -1269,7 +1147,93 @@
      9.8
     ]
    ]
+  },
+  {
+   "mese": "2027-01",
+   "dal": "2027-01-01",
+   "al": "2027-01-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 251,
+   "media": 0.8,
+   "giorniPioggia": 0,
+   "giornoPiovoso": {
+    "g": "2027-01-01",
+    "mm": 0.8
+   },
+   "top": [
+    {
+     "n": "Azzone Dezzo di Scalve",
+     "p": "BG",
+     "mm": 7
+    },
+    {
+     "n": "Valdidentro Semogo RTU 230",
+     "p": "SO",
+     "mm": 6.6
+    },
+    {
+     "n": "Castione della Presolana",
+     "p": "BG",
+     "mm": 6.4
+    },
+    {
+     "n": "Limone sul Garda",
+     "p": "BS",
+     "mm": 5.8
+    },
+    {
+     "n": "Clusone SP 671",
+     "p": "BG",
+     "mm": 5.2
+    }
+   ],
+   "province": {
+    "Sondrio": 0.8,
+    "Varese": 0.6,
+    "Lecco": 0.4,
+    "Lodi": 0.4,
+    "Brescia": 1.1,
+    "Bergamo": 1.6,
+    "Cremona": 0.1,
+    "Pavia": 0.2,
+    "Milano": 0.1,
+    "Como": 0.3,
+    "Monza": 0.2,
+    "Mantova": 0.8
+   },
+   "zone": {
+    "val-grigna": 0.8,
+    "valle-sabbia": 1.6,
+    "val-trompia": 1.8,
+    "val-brembana": 1.4,
+    "val-sedornia": 2.3,
+    "val-cavargna": 0.5,
+    "val-serina": 1.1,
+    "valmalenco": 0.9,
+    "valsassina": 0.6,
+    "monte-san-giorgio": 0.8,
+    "valle-dei-ratti": 0.3,
+    "val-paisco": 1.1,
+    "valle-san-giacomo": 0.1,
+    "val-veddasca": 1.5
+   },
+   "record": {
+    "n": "Azzone Dezzo di Scalve",
+    "p": "BG",
+    "g": "2027-01-01",
+    "mm": 7,
+    "lat": 45.97746,
+    "lon": 10.10276
+   },
+   "giorniMm": [
+    [
+     1,
+     0.8
+    ]
+   ]
   }
  ],
- "aggiornato": "2027-01-01"
+ "aggiornato": "2027-01-02"
 }

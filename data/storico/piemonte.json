@@ -2,7 +2,7 @@
  "regione": "piemonte",
  "nome": "Piemonte",
  "frontiera": "2026-05-03",
- "fine": "2026-12-31",
+ "fine": "2027-01-01",
  "zone": [
   {
    "slug": "val-d-ala",
@@ -548,129 +548,7 @@
     "mm": 67.4,
     "lat": 44.5919,
     "lon": 8.8797
-   },
-   "giorniMm": [
-    [
-     1,
-     1.1
-    ],
-    [
-     2,
-     0.1
-    ],
-    [
-     3,
-     0.1
-    ],
-    [
-     4,
-     6.9
-    ],
-    [
-     5,
-     10.1
-    ],
-    [
-     6,
-     8.4
-    ],
-    [
-     7,
-     1.5
-    ],
-    [
-     8,
-     0.5
-    ],
-    [
-     9,
-     1.7
-    ],
-    [
-     10,
-     3.2
-    ],
-    [
-     11,
-     0.7
-    ],
-    [
-     12,
-     23.8
-    ],
-    [
-     13,
-     1.6
-    ],
-    [
-     14,
-     3.2
-    ],
-    [
-     15,
-     1.6
-    ],
-    [
-     16,
-     0.6
-    ],
-    [
-     17,
-     3.1
-    ],
-    [
-     18,
-     1.3
-    ],
-    [
-     19,
-     6.7
-    ],
-    [
-     20,
-     0.2
-    ],
-    [
-     21,
-     0.1
-    ],
-    [
-     22,
-     8.3
-    ],
-    [
-     23,
-     0.2
-    ],
-    [
-     24,
-     2.6
-    ],
-    [
-     25,
-     13
-    ],
-    [
-     26,
-     5.6
-    ],
-    [
-     27,
-     0.5
-    ],
-    [
-     28,
-     0.3
-    ],
-    [
-     29,
-     0.2
-    ],
-    [
-     30,
-     0.2
-    ]
-   ]
+   }
   },
   {
    "mese": "2026-12",
@@ -866,10 +744,88 @@
     ],
     [
      31,
-     1.5
+     1.4
+    ]
+   ]
+  },
+  {
+   "mese": "2027-01",
+   "dal": "2027-01-01",
+   "al": "2027-01-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 279,
+   "media": 1.7,
+   "giorniPioggia": 1,
+   "giornoPiovoso": {
+    "g": "2027-01-01",
+    "mm": 1.7
+   },
+   "top": [
+    {
+     "n": "ROCHEMOLLES",
+     "p": "Torino",
+     "mm": 28.8
+    },
+    {
+     "n": "LAGO AGNEL",
+     "p": "Torino",
+     "mm": 22.4
+    },
+    {
+     "n": "FORNO ALPI GRAIE",
+     "p": "Torino",
+     "mm": 20.4
+    },
+    {
+     "n": "NOASCA",
+     "p": "Torino",
+     "mm": 19
+    },
+    {
+     "n": "CERESOLE VILLA",
+     "p": "Torino",
+     "mm": 16.2
+    }
+   ],
+   "province": {
+    "Cuneo": 0.2,
+    "Torino": 3.7,
+    "Vercelli": 1.5,
+    "Verbano-Cusio-Ossola": 2.2,
+    "Alessandria": 0.3,
+    "Asti": 0.1,
+    "Novara": 0.2,
+    "Biella": 0.8
+   },
+   "zone": {
+    "val-d-ala": 4.5,
+    "valle-sessera": 1.1,
+    "valle-vermenagna": 0,
+    "valle-di-viu": 6.5,
+    "val-borbera": 0.1,
+    "valle-po": 0,
+    "val-mastallone": 1.7,
+    "val-loana": 2.3,
+    "valle-germanasca": 1.1,
+    "val-clarea": 9.1
+   },
+   "record": {
+    "n": "ROCHEMOLLES",
+    "p": "Torino",
+    "g": "2027-01-01",
+    "mm": 28.8,
+    "lat": 45.1308,
+    "lon": 6.7653
+   },
+   "giorniMm": [
+    [
+     1,
+     1.7
     ]
    ]
   }
  ],
- "aggiornato": "2027-01-01"
+ "aggiornato": "2027-01-02"
 }

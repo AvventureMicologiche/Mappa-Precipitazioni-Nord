@@ -2,7 +2,7 @@
  "regione": "valledaosta",
  "nome": "Valle d'Aosta",
  "frontiera": "2026-07-16",
- "fine": "2026-12-31",
+ "fine": "2027-01-01",
  "zone": [
   {
    "slug": "vallone-di-san-grato",
@@ -305,129 +305,7 @@
     "mm": 53.9,
     "lat": 45.7664,
     "lon": 6.8383
-   },
-   "giorniMm": [
-    [
-     1,
-     0.2
-    ],
-    [
-     2,
-     0
-    ],
-    [
-     3,
-     0.2
-    ],
-    [
-     4,
-     1
-    ],
-    [
-     5,
-     6.9
-    ],
-    [
-     6,
-     4.9
-    ],
-    [
-     7,
-     0
-    ],
-    [
-     8,
-     0.1
-    ],
-    [
-     9,
-     1.9
-    ],
-    [
-     10,
-     3.9
-    ],
-    [
-     11,
-     1.6
-    ],
-    [
-     12,
-     20.1
-    ],
-    [
-     13,
-     0.3
-    ],
-    [
-     14,
-     1.4
-    ],
-    [
-     15,
-     4.5
-    ],
-    [
-     16,
-     2.1
-    ],
-    [
-     17,
-     20.4
-    ],
-    [
-     18,
-     8.5
-    ],
-    [
-     19,
-     15.8
-    ],
-    [
-     20,
-     3.8
-    ],
-    [
-     21,
-     1.5
-    ],
-    [
-     22,
-     14.4
-    ],
-    [
-     23,
-     1.2
-    ],
-    [
-     24,
-     2.5
-    ],
-    [
-     25,
-     7.6
-    ],
-    [
-     26,
-     0
-    ],
-    [
-     27,
-     0
-    ],
-    [
-     28,
-     0
-    ],
-    [
-     29,
-     0
-    ],
-    [
-     30,
-     0
-    ]
-   ]
+   }
   },
   {
    "mese": "2026-12",
@@ -611,7 +489,70 @@
      6
     ]
    ]
+  },
+  {
+   "mese": "2027-01",
+   "dal": "2027-01-01",
+   "al": "2027-01-01",
+   "intero": false,
+   "giorni": 1,
+   "stimati": 0,
+   "stazioni": 61,
+   "media": 14.8,
+   "giorniPioggia": 1,
+   "giornoPiovoso": {
+    "g": "2027-01-01",
+    "mm": 14.8
+   },
+   "top": [
+    {
+     "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
+     "p": null,
+     "mm": 30.6
+    },
+    {
+     "n": "Saint-Pierre - Lago delle Rane",
+     "p": null,
+     "mm": 30.3
+    },
+    {
+     "n": "La Thuile - Les Granges",
+     "p": null,
+     "mm": 29.8
+    },
+    {
+     "n": "Ollomont - By",
+     "p": null,
+     "mm": 29.6
+    },
+    {
+     "n": "La Thuile - Villaret",
+     "p": null,
+     "mm": 29
+    }
+   ],
+   "province": null,
+   "zone": {
+    "vallone-di-san-grato": 2.8,
+    "vallone-di-champdepraz": 5.8,
+    "valle-del-gran-san-bernardo": 16,
+    "valle-di-champorcher": 6
+   },
+   "record": {
+    "n": "Saint-Rhémy-en-Bosses - Gran San Bernardo",
+    "p": null,
+    "g": "2027-01-01",
+    "mm": 30.6,
+    "lat": 45.8695,
+    "lon": 7.1536
+   },
+   "giorniMm": [
+    [
+     1,
+     14.8
+    ]
+   ]
   }
  ],
- "aggiornato": "2027-01-01"
+ "aggiornato": "2027-01-02"
 }
