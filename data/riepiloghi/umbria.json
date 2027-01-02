@@ -1,87 +1,87 @@
 {
  "regione": "umbria",
- "generato": "2027-01-01T04:15:49.089Z",
+ "generato": "2027-01-02T04:15:43.469Z",
  "periodi": {
   "1": {
-   "media": 10.6,
+   "media": 1.1,
    "giorni": 1,
-   "stazioni": 70,
-   "primo": "2026-12-31",
-   "ultimo": "2026-12-31",
+   "stazioni": 74,
+   "primo": "2027-01-01",
+   "ultimo": "2027-01-01",
    "top": [
     {
-     "n": "Pornello",
-     "mm": 26
+     "n": "Bocca Serriola",
+     "mm": 12.8
     },
     {
-     "n": "Armenzano",
-     "mm": 24.6
+     "n": "Norcia",
+     "mm": 5.2
     },
     {
-     "n": "Bevagna",
-     "mm": 23.2
+     "n": "Narni Scalo",
+     "mm": 4.8
     },
     {
-     "n": "Foligno",
-     "mm": 20.4
+     "n": "Castagnacupa",
+     "mm": 4.6
     },
     {
-     "n": "Bastia Umbra",
-     "mm": 18.2
+     "n": "Forsivo",
+     "mm": 4
     }
    ]
   },
   "7": {
-   "media": 12.5,
+   "media": 13.3,
    "giorni": 7,
    "stazioni": 72,
-   "primo": "2026-12-25",
-   "ultimo": "2026-12-31",
+   "primo": "2026-12-26",
+   "ultimo": "2027-01-01",
    "top": [
     {
      "n": "Bocca Serriola",
-     "mm": 58.3
+     "mm": 60.2
     },
     {
      "n": "Pornello",
-     "mm": 26.2
+     "mm": 27.4
     },
     {
      "n": "Armenzano",
-     "mm": 25.6
+     "mm": 25.4
     },
     {
      "n": "Bevagna",
-     "mm": 23.6
+     "mm": 23.8
     },
     {
      "n": "Foligno",
-     "mm": 20.8
+     "mm": 21
     }
    ]
   },
   "20": {
-   "media": 79.2,
+   "media": 80,
    "giorni": 20,
    "stazioni": 75,
-   "primo": "2026-12-12",
-   "ultimo": "2026-12-31",
+   "primo": "2026-12-13",
+   "ultimo": "2027-01-01",
    "top": [
     {
      "n": "Bocca Serriola",
-     "mm": 201.8
+     "mm": 199.7
     },
     {
      "n": "Castagnacupa",
-     "mm": 188.4
+     "mm": 192.8
     },
     {
      "n": "Avigliano Umbro",
-     "mm": 135.8
+     "mm": 136.4
     },
     {
      "n": "S.Gemini",
-     "mm": 131.4
+     "mm": 135
     },
     {
      "n": "Armenzano",
@@ -90,36 +90,37 @@
    ]
   },
   "30": {
-   "media": 83.7,
+   "media": 84.8,
    "giorni": 30,
    "stazioni": 73,
-   "primo": "2026-12-02",
-   "ultimo": "2026-12-31",
+   "primo": "2026-12-03",
+   "ultimo": "2027-01-01",
    "top": [
     {
      "n": "Bocca Serriola",
-     "mm": 212.8
+     "mm": 225.6
     },
     {
      "n": "Castagnacupa",
-     "mm": 198.8
+     "mm": 203.4
+    },
+    {
+     "n": "S.Gemini",
+     "mm": 141.6
     },
     {
      "n": "Avigliano Umbro",
-     "mm": 139.8
+     "mm": 140.6
     },
     {
      "n": "Armenzano",
      "mm": 138.8
-    },
-    {
-     "n": "S.Gemini",
-     "mm": 137.8
     }
    ]
   }
  },
  "serie": [
+  1.1,
   10.6,
   1.5,
   0.1,
@@ -148,18 +149,17 @@
   0,
   0.1,
   0.1,
-  0.1,
-  0
+  0.1
  ],
- "serieDa": "2026-12-31",
+ "serieDa": "2027-01-01",
  "zone": [
   {
    "s": "valtiberina",
    "n": "Valtiberina",
-   "ultimo": "2026-12-31",
-   "m1": 14.4,
-   "m7": 26.6,
-   "m30": 120.9,
+   "ultimo": "2027-01-01",
+   "m1": 3.4,
+   "m7": 27.9,
+   "m30": 124.4,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "valnerina",
    "n": "Valnerina",
-   "ultimo": "2026-12-31",
-   "m1": 11.3,
-   "m7": 11.9,
-   "m30": 68.9,
+   "ultimo": "2027-01-01",
+   "m1": 3,
+   "m7": 14.5,
+   "m30": 71.8,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "monti-amerini",
    "n": "Monti Amerini",
-   "ultimo": "2026-12-31",
-   "m1": 12.6,
-   "m7": 13.8,
-   "m30": 97.9,
+   "ultimo": "2027-01-01",
+   "m1": 1.4,
+   "m7": 15.1,
+   "m30": 99.3,
    "p1": true,
    "p7": true,
    "p30": true

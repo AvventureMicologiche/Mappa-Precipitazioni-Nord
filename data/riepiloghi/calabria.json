@@ -1,125 +1,126 @@
 {
  "regione": "calabria",
- "generato": "2027-01-01T04:15:49.090Z",
+ "generato": "2027-01-02T04:15:43.470Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 2.2,
    "giorni": 1,
    "stazioni": 139,
-   "primo": "2026-12-31",
-   "ultimo": "2026-12-31",
+   "primo": "2027-01-01",
+   "ultimo": "2027-01-01",
    "top": [
     {
-     "n": "Serrarossa",
-     "mm": 3.2
+     "n": "Gambarie",
+     "mm": 15.2
     },
     {
-     "n": "Papasidero",
-     "mm": 2.6
+     "n": "Scilla - Solano",
+     "mm": 11.6
     },
     {
-     "n": "Tortora",
-     "mm": 2.6
+     "n": "Montalto Uffugo",
+     "mm": 10.6
+    },
+    {
+     "n": "Sant'Alessio in Aspromonte",
+     "mm": 9.8
     },
     {
      "n": "Mormanno",
-     "mm": 2
-    },
-    {
-     "n": "Laino Borgo",
-     "mm": 1.4
+     "mm": 9.6
     }
    ]
   },
   "7": {
-   "media": 3.3,
+   "media": 2.9,
    "giorni": 7,
    "stazioni": 136,
-   "primo": "2026-12-25",
-   "ultimo": "2026-12-31",
+   "primo": "2026-12-26",
+   "ultimo": "2027-01-01",
    "top": [
     {
-     "n": "Platì",
-     "mm": 28.2
-    },
-    {
      "n": "Gambarie",
-     "mm": 24
+     "mm": 15.6
     },
     {
-     "n": "Cardeto",
-     "mm": 18
+     "n": "Mormanno",
+     "mm": 12.2
     },
     {
-     "n": "Roccaforte del Greco",
-     "mm": 16.6
+     "n": "Laino Borgo",
+     "mm": 12
     },
     {
-     "n": "Cecita",
-     "mm": 13.8
+     "n": "Scilla - Solano",
+     "mm": 11.6
+    },
+    {
+     "n": "Montalto Uffugo",
+     "mm": 10.6
     }
    ]
   },
   "20": {
-   "media": 33.2,
+   "media": 28.9,
    "giorni": 20,
    "stazioni": 139,
-   "primo": "2026-12-12",
-   "ultimo": "2026-12-31",
+   "primo": "2026-12-13",
+   "ultimo": "2027-01-01",
    "top": [
     {
      "n": "Canolo Nuovo",
-     "mm": 87.4
+     "mm": 64.2
     },
     {
-     "n": "Rizziconi",
-     "mm": 77.4
-    },
-    {
-     "n": "Gioia Tauro SS18",
-     "mm": 76.6
+     "n": "Mormanno",
+     "mm": 61.6
     },
     {
      "n": "Montalto Uffugo",
-     "mm": 73.4
+     "mm": 61.4
     },
     {
-     "n": "Limina",
-     "mm": 68
+     "n": "Acri",
+     "mm": 60
+    },
+    {
+     "n": "Papasidero",
+     "mm": 59.6
     }
    ]
   },
   "30": {
-   "media": 44.2,
+   "media": 46.2,
    "giorni": 30,
    "stazioni": 139,
-   "primo": "2026-12-02",
-   "ultimo": "2026-12-31",
+   "primo": "2026-12-03",
+   "ultimo": "2027-01-01",
    "top": [
     {
-     "n": "Canolo Nuovo",
-     "mm": 106
+     "n": "Montalto Uffugo",
+     "mm": 116.4
     },
     {
-     "n": "Montalto Uffugo",
-     "mm": 105.8
+     "n": "Canolo Nuovo",
+     "mm": 113.6
     },
     {
      "n": "Papasidero",
+     "mm": 103.4
+    },
+    {
+     "n": "Gambarie",
+     "mm": 100
+    },
+    {
+     "n": "Mormanno",
      "mm": 97.2
-    },
-    {
-     "n": "Rizziconi",
-     "mm": 96.2
-    },
-    {
-     "n": "Cenadi - Serralta",
-     "mm": 91
     }
    ]
   }
  },
  "serie": [
+  2.2,
   0.1,
   0,
   0,
@@ -148,18 +149,17 @@
   0.4,
   0,
   0.1,
-  0,
-  0.1
+  0
  ],
- "serieDa": "2026-12-31",
+ "serieDa": "2027-01-01",
  "zone": [
   {
    "s": "serre-calabresi",
    "n": "Serre calabresi",
-   "ultimo": "2026-12-31",
-   "m1": 0,
-   "m7": 3.7,
-   "m30": 70.5,
+   "ultimo": "2027-01-01",
+   "m1": 2.4,
+   "m7": 2.7,
+   "m30": 72.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "sila-grande",
    "n": "Sila Grande",
-   "ultimo": "2026-12-31",
-   "m1": 0.1,
-   "m7": 7.7,
-   "m30": 42.9,
+   "ultimo": "2027-01-01",
+   "m1": 1.6,
+   "m7": 8,
+   "m30": 44.3,
    "p1": true,
    "p7": true,
    "p30": true

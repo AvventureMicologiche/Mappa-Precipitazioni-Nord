@@ -1,125 +1,126 @@
 {
  "regione": "marche",
- "generato": "2027-01-01T04:15:49.089Z",
+ "generato": "2027-01-02T04:15:43.469Z",
  "periodi": {
   "1": {
-   "media": 4.3,
+   "media": 0.5,
    "giorni": 1,
    "stazioni": 111,
-   "primo": "2026-12-31",
-   "ultimo": "2026-12-31",
+   "primo": "2027-01-01",
+   "ultimo": "2027-01-01",
    "top": [
     {
-     "n": "Sorti",
-     "mm": 23.3
-    },
-    {
      "n": "Monte Petrano",
-     "mm": 21
+     "mm": 4.6
     },
     {
-     "n": "Sefro",
-     "mm": 15.2
+     "n": "Endesa",
+     "mm": 4
     },
     {
-     "n": "Serravalle di Carda",
-     "mm": 15.2
+     "n": "Gualdo",
+     "mm": 3.6
     },
     {
-     "n": "Serravalle di Chienti",
-     "mm": 15
+     "n": "Ussita",
+     "mm": 3.6
+    },
+    {
+     "n": "Capodacqua",
+     "mm": 3.1
     }
    ]
   },
   "7": {
-   "media": 5.9,
+   "media": 5.5,
    "giorni": 7,
    "stazioni": 110,
-   "primo": "2026-12-25",
-   "ultimo": "2026-12-31",
+   "primo": "2026-12-26",
+   "ultimo": "2027-01-01",
    "top": [
     {
-     "n": "Sorti",
-     "mm": 27.2
-    },
-    {
      "n": "Monte Petrano",
-     "mm": 25.8
+     "mm": 30.4
     },
     {
-     "n": "Sefro",
-     "mm": 21
+     "n": "Sorti",
+     "mm": 24.9
     },
     {
      "n": "Serravalle di Carda",
-     "mm": 20.2
+     "mm": 21.9
     },
     {
-     "n": "Serravalle di Chienti",
-     "mm": 20.1
+     "n": "Pianello di Cagli",
+     "mm": 19.6
+    },
+    {
+     "n": "Biscubio",
+     "mm": 19.4
     }
    ]
   },
   "20": {
-   "media": 35.8,
+   "media": 35.3,
    "giorni": 20,
    "stazioni": 111,
-   "primo": "2026-12-12",
-   "ultimo": "2026-12-31",
+   "primo": "2026-12-13",
+   "ultimo": "2027-01-01",
    "top": [
     {
      "n": "Fonte Avellana",
-     "mm": 143.8
+     "mm": 146.4
     },
     {
      "n": "Monte Petrano",
-     "mm": 125.4
+     "mm": 130
     },
     {
      "n": "Sorti",
-     "mm": 122.4
+     "mm": 121.1
     },
     {
      "n": "Montecavallo",
-     "mm": 117.8
+     "mm": 119.6
     },
     {
      "n": "Cantiano",
-     "mm": 104.4
+     "mm": 106
     }
    ]
   },
   "30": {
-   "media": 36.7,
+   "media": 37.2,
    "giorni": 30,
    "stazioni": 111,
-   "primo": "2026-12-02",
-   "ultimo": "2026-12-31",
+   "primo": "2026-12-03",
+   "ultimo": "2027-01-01",
    "top": [
     {
      "n": "Fonte Avellana",
-     "mm": 144.8
+     "mm": 147.4
     },
     {
      "n": "Monte Petrano",
-     "mm": 128.8
+     "mm": 133.4
     },
     {
      "n": "Sorti",
-     "mm": 127.1
+     "mm": 127.7
     },
     {
      "n": "Montecavallo",
-     "mm": 121.4
+     "mm": 123.2
     },
     {
      "n": "Cantiano",
-     "mm": 106.8
+     "mm": 108.2
     }
    ]
   }
  },
  "serie": [
+  0.5,
   4.3,
   0.3,
   0.1,
@@ -148,18 +149,17 @@
   0.1,
   0,
   0,
-  0.1,
-  0
+  0.1
  ],
- "serieDa": "2026-12-31",
+ "serieDa": "2027-01-01",
  "zone": [
   {
    "s": "montefeltro",
    "n": "Montefeltro",
-   "ultimo": "2026-12-31",
-   "m1": 8.4,
-   "m7": 9.6,
-   "m30": 63,
+   "ultimo": "2027-01-01",
+   "m1": 0.9,
+   "m7": 10.5,
+   "m30": 63.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,10 +167,10 @@
   {
    "s": "val-di-bove",
    "n": "Val di Bove",
-   "ultimo": "2026-12-31",
-   "m1": 6.8,
-   "m7": 10.9,
-   "m30": 68,
+   "ultimo": "2027-01-01",
+   "m1": 2.3,
+   "m7": 10,
+   "m30": 70.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -178,10 +178,10 @@
   {
    "s": "monti-sibillini",
    "n": "Monti Sibillini",
-   "ultimo": "2026-12-31",
-   "m1": 3.5,
-   "m7": 7.8,
-   "m30": 43.7,
+   "ultimo": "2027-01-01",
+   "m1": 1.8,
+   "m7": 5.8,
+   "m30": 45.5,
    "p1": true,
    "p7": true,
    "p30": true

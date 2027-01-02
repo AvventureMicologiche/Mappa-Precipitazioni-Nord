@@ -1,125 +1,126 @@
 {
  "regione": "sicilia",
- "generato": "2027-01-01T04:15:49.090Z",
+ "generato": "2027-01-02T04:15:43.470Z",
  "periodi": {
   "1": {
-   "media": 0.1,
+   "media": 2.1,
    "giorni": 1,
-   "stazioni": 420,
-   "primo": "2026-12-31",
-   "ultimo": "2026-12-31",
+   "stazioni": 407,
+   "primo": "2027-01-01",
+   "ultimo": "2027-01-01",
    "top": [
     {
-     "n": "Cesarò Monte Soro SIAS",
-     "mm": 1.2
+     "n": "Alcara Li Fusi",
+     "mm": 39.4
     },
     {
-     "n": "Monte Colla",
-     "mm": 1.2
+     "n": "Galati Mamertino",
+     "mm": 30.2
     },
     {
-     "n": "Niscemi",
-     "mm": 1.2
+     "n": "San Piero Patti",
+     "mm": 25.5
     },
     {
-     "n": "Pozzallo",
-     "mm": 1.2
+     "n": "Case Migliardo",
+     "mm": 20.8
     },
     {
-     "n": "Caltagirone SP227",
-     "mm": 0.8
+     "n": "Cumia",
+     "mm": 17.6
     }
    ]
   },
   "7": {
-   "media": 6.9,
+   "media": 6.7,
    "giorni": 7,
-   "stazioni": 414,
-   "primo": "2026-12-25",
-   "ultimo": "2026-12-31",
+   "stazioni": 413,
+   "primo": "2026-12-26",
+   "ultimo": "2027-01-01",
    "top": [
     {
+     "n": "Alcara Li Fusi",
+     "mm": 40.8
+    },
+    {
      "n": "Malvagna",
-     "mm": 43.4
+     "mm": 36
     },
     {
-     "n": "Montagna Grande",
-     "mm": 42.4
+     "n": "Viagrande",
+     "mm": 34.4
     },
     {
-     "n": "Borgo Schisina",
-     "mm": 38.6
+     "n": "Lavinaio",
+     "mm": 33.4
     },
     {
-     "n": "Piedimonte Etneo",
-     "mm": 37
-    },
-    {
-     "n": "Castiglione di Sicilia",
-     "mm": 36.2
+     "n": "Galati Mamertino",
+     "mm": 31.2
     }
    ]
   },
   "20": {
-   "media": 36.1,
+   "media": 35,
    "giorni": 20,
    "stazioni": 415,
-   "primo": "2026-12-12",
-   "ultimo": "2026-12-31",
+   "primo": "2026-12-13",
+   "ultimo": "2027-01-01",
    "top": [
     {
-     "n": "Napola",
-     "mm": 114.6
-    },
-    {
      "n": "Isnello SP54",
-     "mm": 101.4
+     "mm": 90
     },
     {
      "n": "Cesarò Monte Soro SIAS",
-     "mm": 90.4
+     "mm": 83.2
     },
     {
-     "n": "Erice SIAS",
-     "mm": 85.6
+     "n": "Napola",
+     "mm": 80.5
     },
     {
-     "n": "Case Mangalaviti",
-     "mm": 84.5
+     "n": "Scopello",
+     "mm": 77.4
+    },
+    {
+     "n": "Alcara Li Fusi",
+     "mm": 77
     }
    ]
   },
   "30": {
-   "media": 44.2,
+   "media": 43.8,
    "giorni": 30,
    "stazioni": 417,
-   "primo": "2026-12-02",
-   "ultimo": "2026-12-31",
+   "primo": "2026-12-03",
+   "ultimo": "2027-01-01",
    "top": [
     {
      "n": "Cesarò Monte Soro SIAS",
-     "mm": 124.6
+     "mm": 122.6
     },
     {
      "n": "Napola",
      "mm": 120.6
     },
     {
-     "n": "Solarino",
-     "mm": 110.7
-    },
-    {
      "n": "Isnello SP54",
-     "mm": 110.4
+     "mm": 111
     },
     {
-     "n": "Albareseda",
-     "mm": 108.6
+     "n": "Cumia",
+     "mm": 100.8
+    },
+    {
+     "n": "Case Mangalaviti",
+     "mm": 95.5
     }
    ]
   }
  },
  "serie": [
+  2.1,
   0.1,
   0.2,
   0.1,
@@ -148,18 +149,17 @@
   0.3,
   0,
   0.1,
-  0,
-  2.4
+  0
  ],
- "serieDa": "2026-12-31",
+ "serieDa": "2027-01-01",
  "zone": [
   {
    "s": "valle-del-fitalia",
    "n": "Valle del Fitalia",
-   "ultimo": "2026-12-31",
-   "m1": 0.1,
-   "m7": 14.8,
-   "m30": 73.1,
+   "ultimo": "2027-01-01",
+   "m1": 10.9,
+   "m7": 15.9,
+   "m30": 82.7,
    "p1": true,
    "p7": true,
    "p30": true
@@ -167,11 +167,11 @@
   {
    "s": "nebrodi",
    "n": "Nebrodi",
-   "ultimo": "2026-12-31",
-   "m1": 0,
-   "m7": 14.6,
-   "m30": 69.5,
-   "p1": false,
+   "ultimo": "2027-01-01",
+   "m1": 1.9,
+   "m7": 8.2,
+   "m30": 70.1,
+   "p1": true,
    "p7": true,
    "p30": true
   }
