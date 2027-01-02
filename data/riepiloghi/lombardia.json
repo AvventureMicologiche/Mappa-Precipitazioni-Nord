@@ -1,9 +1,9 @@
 {
  "regione": "lombardia",
- "generato": "2027-01-02T04:15:43.462Z",
+ "generato": "2027-01-02T11:47:03.842Z",
  "periodi": {
   "1": {
-   "media": 0.8,
+   "media": 1.1,
    "giorni": 1,
    "stazioni": 251,
    "primo": "2027-01-01",
@@ -12,32 +12,32 @@
     {
      "n": "Azzone Dezzo di Scalve (BG)",
      "nb": "Azzone Dezzo di Scalve",
-     "mm": 7
+     "mm": 8.8
+    },
+    {
+     "n": "Bienno Piazze (BS)",
+     "nb": "Bienno Piazze",
+     "mm": 8.6
+    },
+    {
+     "n": "Castione della Presolana (BG)",
+     "nb": "Castione della Presolana",
+     "mm": 7.8
+    },
+    {
+     "n": "Darfo Boario Terme Cappellino (BS)",
+     "nb": "Darfo Boario Terme Cappellino",
+     "mm": 6.8
     },
     {
      "n": "Valdidentro Semogo RTU 230 (SO)",
      "nb": "Valdidentro Semogo RTU 230",
      "mm": 6.6
-    },
-    {
-     "n": "Castione della Presolana (BG)",
-     "nb": "Castione della Presolana",
-     "mm": 6.4
-    },
-    {
-     "n": "Limone sul Garda (BS)",
-     "nb": "Limone sul Garda",
-     "mm": 5.8
-    },
-    {
-     "n": "Clusone SP 671 (BG)",
-     "nb": "Clusone SP 671",
-     "mm": 5.2
     }
    ]
   },
   "7": {
-   "media": 14.5,
+   "media": 14.8,
    "giorni": 7,
    "stazioni": 250,
    "primo": "2026-12-26",
@@ -46,12 +46,17 @@
     {
      "n": "Abbadia Lariana Torrioni di Rialba (LC)",
      "nb": "Abbadia Lariana Torrioni di Rialba",
-     "mm": 60.5
+     "mm": 64.9
     },
     {
      "n": "Valbondione (BG)",
      "nb": "Valbondione",
-     "mm": 36.6
+     "mm": 37
+    },
+    {
+     "n": "Bienno Piazze (BS)",
+     "nb": "Bienno Piazze",
+     "mm": 32.6
     },
     {
      "n": "Lozio (BS)",
@@ -59,19 +64,14 @@
      "mm": 32.6
     },
     {
-     "n": "Sellero Zinvill S1 (BS)",
-     "nb": "Sellero Zinvill S1",
-     "mm": 31.4
-    },
-    {
-     "n": "Capo di Ponte v.Briscioli (BS)",
-     "nb": "Capo di Ponte v.Briscioli",
-     "mm": 30.6
+     "n": "Azzone Dezzo di Scalve (BG)",
+     "nb": "Azzone Dezzo di Scalve",
+     "mm": 31.6
     }
    ]
   },
   "20": {
-   "media": 97.5,
+   "media": 97.8,
    "giorni": 20,
    "stazioni": 251,
    "primo": "2026-12-13",
@@ -80,7 +80,7 @@
     {
      "n": "Abbadia Lariana Torrioni di Rialba (LC)",
      "nb": "Abbadia Lariana Torrioni di Rialba",
-     "mm": 274
+     "mm": 278.4
     },
     {
      "n": "Ardesio Valcanale (BG)",
@@ -100,12 +100,12 @@
     {
      "n": "Valbondione (BG)",
      "nb": "Valbondione",
-     "mm": 197
+     "mm": 197.4
     }
    ]
   },
   "30": {
-   "media": 98.1,
+   "media": 98.4,
    "giorni": 30,
    "stazioni": 251,
    "primo": "2026-12-03",
@@ -114,7 +114,7 @@
     {
      "n": "Abbadia Lariana Torrioni di Rialba (LC)",
      "nb": "Abbadia Lariana Torrioni di Rialba",
-     "mm": 274
+     "mm": 278.4
     },
     {
      "n": "Ardesio Valcanale (BG)",
@@ -134,13 +134,13 @@
     {
      "n": "Valbondione (BG)",
      "nb": "Valbondione",
-     "mm": 197
+     "mm": 197.4
     }
    ]
   }
  },
  "serie": [
-  0.8,
+  1.1,
   9.8,
   3,
   0.1,
@@ -177,9 +177,9 @@
    "s": "val-grigna",
    "n": "Val Grigna",
    "ultimo": "2027-01-01",
-   "m1": 0.9,
-   "m7": 22.7,
-   "m30": 123.8,
+   "m1": 3.9,
+   "m7": 25.7,
+   "m30": 126.7,
    "p1": true,
    "p7": true,
    "p30": true
@@ -199,9 +199,9 @@
    "s": "val-trompia",
    "n": "Val Trompia",
    "ultimo": "2027-01-01",
-   "m1": 1.8,
-   "m7": 22.1,
-   "m30": 132.5,
+   "m1": 3.9,
+   "m7": 24.1,
+   "m30": 134.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -210,9 +210,9 @@
    "s": "val-brembana",
    "n": "Val Brembana",
    "ultimo": "2027-01-01",
-   "m1": 1.4,
-   "m7": 21.3,
-   "m30": 146.8,
+   "m1": 2.1,
+   "m7": 22,
+   "m30": 147.5,
    "p1": true,
    "p7": true,
    "p30": true
@@ -221,9 +221,9 @@
    "s": "val-sedornia",
    "n": "Val Sedornia",
    "ultimo": "2027-01-01",
-   "m1": 2.3,
-   "m7": 25.5,
-   "m30": 171.1,
+   "m1": 2.8,
+   "m7": 25.9,
+   "m30": 171.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -232,9 +232,9 @@
    "s": "val-cavargna",
    "n": "Val Cavargna",
    "ultimo": "2027-01-01",
-   "m1": 0.5,
-   "m7": 17,
-   "m30": 135.3,
+   "m1": 1.1,
+   "m7": 17.6,
+   "m30": 135.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -265,9 +265,9 @@
    "s": "valsassina",
    "n": "Valsassina",
    "ultimo": "2027-01-01",
-   "m1": 0.6,
-   "m7": 13.5,
-   "m30": 132.5,
+   "m1": 0.7,
+   "m7": 13.6,
+   "m30": 132.6,
    "p1": true,
    "p7": true,
    "p30": true
@@ -276,9 +276,9 @@
    "s": "monte-san-giorgio",
    "n": "Monte San Giorgio",
    "ultimo": "2027-01-01",
-   "m1": 0.8,
-   "m7": 11.5,
-   "m30": 143.6,
+   "m1": 1.5,
+   "m7": 12.2,
+   "m30": 144.4,
    "p1": true,
    "p7": true,
    "p30": true
@@ -287,9 +287,9 @@
    "s": "valle-dei-ratti",
    "n": "Valle dei Ratti",
    "ultimo": "2027-01-01",
-   "m1": 0.3,
-   "m7": 17,
-   "m30": 82.1,
+   "m1": 0.7,
+   "m7": 17.4,
+   "m30": 82.5,
    "p1": true,
    "p7": true,
    "p30": true
@@ -298,9 +298,9 @@
    "s": "val-paisco",
    "n": "Val Paisco",
    "ultimo": "2027-01-01",
-   "m1": 1.1,
-   "m7": 19.5,
-   "m30": 149.7,
+   "m1": 1.4,
+   "m7": 19.8,
+   "m30": 149.9,
    "p1": true,
    "p7": true,
    "p30": true
@@ -309,9 +309,9 @@
    "s": "valle-san-giacomo",
    "n": "Valle San Giacomo",
    "ultimo": "2027-01-01",
-   "m1": 0.1,
-   "m7": 11.2,
-   "m30": 107,
+   "m1": 0.2,
+   "m7": 11.3,
+   "m30": 107.1,
    "p1": true,
    "p7": true,
    "p30": true
@@ -320,9 +320,9 @@
    "s": "val-veddasca",
    "n": "Val Veddasca",
    "ultimo": "2027-01-01",
-   "m1": 1.5,
-   "m7": 8.3,
-   "m30": 111.4,
+   "m1": 1.6,
+   "m7": 8.4,
+   "m30": 111.5,
    "p1": true,
    "p7": true,
    "p30": true
