@@ -64,9 +64,9 @@
   var MESI = {
     11: { quando: 'novembre', specie: [BIANCO], cerca: 'tartufo bianco',
       video: [
-        ['Amc9fHriz9g', 'Tartufo bianco pregiato, aggiornamento di novembre'],
-        ['bq8tyRNS6JI', 'Tartufo bianco pregiato, aggiornamento di fine ottobre'],
-        ['m84Y1jb-r80', 'Tartufo bianco: il lagotto Archie a caccia dopo la pioggia'],
+        ['Amc9fHriz9g', 'TARTUFO BIANCO PREGIATO: AGGIORNAMENTO DI NOVEMBRE'],
+        ['bq8tyRNS6JI', 'TARTUFO BIANCO PREGIATO: AGGIORNAMENTO FINE OTTOBRE'],
+        ['m84Y1jb-r80', 'TARTUFO BIANCO: IL LAGOTTO ARCHIE A CACCIA DOPO LA PIOGGIA'],
         ['mN2aw83PHwE', 'Apertura tartufo bianco col lagotto: illusione e realtà']
       ] },
     // dicembre (suo, 21/11/2026): PRIMA il nero pregiato, POI il bianco, in testi, descrizioni e video; nero = i due link suoi; bianco = i due video sul bianco con più visualizzazioni
@@ -76,9 +76,9 @@
     // con `fondo` (scelta sua, versione B, 21/11/2026)
     12: { quando: 'dicembre', specie: [con(NERO, { foto: 'VsFqrrwGcpw', fondo: 'url(https://i.ytimg.com/vi/VsFqrrwGcpw/maxres3.jpg) 50% 72%/316% auto' }), con(BIANCO, { foto: 'Amc9fHriz9g' })], cerca: 'tartufo',
       video: [
-        ['B8LSnSkYLfA', 'Tartufo nero a Milano: è possibile?'],
-        ['VsFqrrwGcpw', 'Tartufo nero pregiato 2026: fa troppo freddo'],
-        ['chKmM1sLzhs', 'Alla ricerca del tartufo bianco: 2 giorni a caccia con Archie'],
+        ['B8LSnSkYLfA', 'TARTUFO NERO A MILANO E\' POSSIBILE?'],
+        ['VsFqrrwGcpw', 'TARTUFO NERO PREGIATO Portami a casa #@#!!! fa troppo freddo'],
+        ['chKmM1sLzhs', 'ALLA RICERCA DEL TARTUFO BIANCO: 2 GIORNI A CACCIA CON ARCHIE'],
         ['mN2aw83PHwE', 'Apertura tartufo bianco col lagotto: illusione e realtà']
       ] },
     // gennaio (suo, 28/11/2026, scheda 144 ter): PRIMA il bianchetto, POI il nero pregiato. Bianchetto = i due link suoi,
@@ -87,10 +87,10 @@
     // hqdefault «Tartufi a gennaio» esce tagliata in alto
     1: { quando: 'gennaio', specie: [con(BIANCHETTO, { fotoQ: 'maxresdefault' }), con(NERO, { foto: '9Z_veF7-hg0', fotoQ: 'maxresdefault' })], cerca: 'tartufo',
       video: [
-        ['LpLnFd-X5pI', 'Tartufo bianchetto, prima uscita della stagione'],
-        ['pI3Rd1P57rw', 'Tartufo bianchetto 2026: Archie contro i cinghiali'],
-        ['9Z_veF7-hg0', 'Tartufo nero pregiato e bianchetto a fine gennaio'],
-        ['8cOim_oSi_8', 'Tartufo nero pregiato 2026: ultima uscita folle']
+        ['LpLnFd-X5pI', 'Tartufo Bianchetto Liguria prima uscita della stagione'],
+        ['pI3Rd1P57rw', 'TARTUFO BIANCHETTO: ARCHIE CONTRO I CINGHIALI IN LIGURIA!'],
+        ['9Z_veF7-hg0', 'Tartufo Nero Pregiato e Bianchetto aggiornamento fine Gennaio 2025'],
+        ['8cOim_oSi_8', 'TARTUFO NERO PREGIATO ULTIMA USCITA FOLLE']
       ] },
     // febbraio (suo, 1/1/2027, scheda 164): PRIMA il dormiente, POI il bianchetto. Dormiente = il corto e il lungo del
     // 2026 (suo). Bianchetto = video di al massimo 2 anni e diversi da gennaio (suo): il corto del 2026 più visto e
@@ -100,10 +100,10 @@
     2: { quando: 'febbraio', specie: [DORMIENTE, con(BIANCHETTO, { foto: 'YAkq2G0k5VE', fotoQ: 'maxresdefault' })],
       tutti: [['Tutti i video sul dormiente', 'dormienti'], ['Tutti i video sul bianchetto', 'bianchetto']],
       video: [
-        ['Qa-Pde4Kgak', 'Dormienti 2026: il fungo più dispettoso di tutti'],
-        ['xcMY_mYYiV0', 'Dormienti 2026: che fatica trovarli!'],
-        ['Zp0rNMgGGWA', 'Tartufo bianchetto 2026 in 60 secondi'],
-        ['YAkq2G0k5VE', 'Asparagi selvatici e tartufo bianchetto: è quasi primavera']
+        ['Qa-Pde4Kgak', 'Dormienti il fungo più dispettoso di tutti Hygrophorus Marzuolus'],
+        ['xcMY_mYYiV0', 'DORMIENTI Che fatica trovarli! Marzuoli in Liguria con Archie'],
+        ['Zp0rNMgGGWA', 'Tartufo Bianchetto 60 secondi di fantastica Liguria!!!!'],
+        ['YAkq2G0k5VE', 'Asparagi Selvatici e Tartufo Bianchetto in Liguria è quasi primavera']
       ] }
   };
   var q = /[?&]fungomese=(\d+)/.exec(location.search);
