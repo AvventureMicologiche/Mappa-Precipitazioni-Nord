@@ -619,12 +619,12 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/colli-asolani/">dove ha piovuto sui Colli Asolani</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a dicembre 2026, in 179 giorni di misura, i 3 pluviometri
+<p>Da giugno 2026 a gennaio 2027, in 209 giorni di misura, i 3 pluviometri
 dei Colli Asolani hanno contato
-<b>460 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Valpore (Seren del Grappa)</b> con
-548 mm, il più asciutto Quero con 396 mm.
-La giornata più piovosa è stata il <b>21 ottobre 2026</b> a Valpore (Seren del Grappa),
-con <b>91,0 mm</b>.</p>
+<b>655 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Valpore (Seren del Grappa)</b> con
+793 mm, il più asciutto Quero con 578 mm.
+La giornata più piovosa è stata il <b>20 dicembre 2026</b> a Valpore (Seren del Grappa),
+con <b>94,2 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
 valgono regole proprie.</p>
 <p>Dati di ARPA Veneto via il nostro archivio. Le percentuali di bosco vengono dalle
@@ -1332,7 +1332,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   }
   function carica(tipo, base) {
     if (geo[tipo]) return geo[tipo];
-    var f = OPZ.reg + (tipo === 'ieri' ? '-ieri' : tipo === '7g' ? '-7g' : tipo === 'evento' ? '-evento' : '-mappa');
+    var f = OPZ.reg + (tipo === 'ieri' ? '-ieri' : tipo === '7g' ? '-7g' : '-mappa');
     geo[tipo] = fetch(base + f + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) { return { j: j, url: base + f + '.webp' + (j.generato ? '?v=' + encodeURIComponent(j.generato.slice(0, 13)) : '') }; })
       .catch(function () { return null; });
@@ -1369,18 +1369,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
         if (opp) { opp.parentNode.removeChild(opp); a1.setAttribute('href', vecchio.getAttribute('href')); a1.setAttribute('data-t', 'ieri'); sp.innerHTML = ieriHtml; }
         carica('ieri', PIOGGIA).then(function (g) { if (g && (!daL || !g.j.da || g.j.da === daL)) { a1._g = g; ritaglia(a1, g); } });
       }); };
-      var vd = document.querySelector('#verdetto .verdetto[data-ev-da]');
-      var evDa = vd && vd.getAttribute('data-ev-da'), evA = vd && vd.getAttribute('data-ev-a'), evEt = vd && vd.getAttribute('data-ev-et');
-      if (evDa && evA && c7) {
-        var c7h = c7.getAttribute('href'), sp7 = sp.innerHTML;
-        a1.setAttribute('href', c7h.replace(/([?&]da=)[^&]+/, '$1' + evDa).replace(/([?&]a=)[^&]+/, '$1' + evA)); a1.setAttribute('data-t', 'evento');
-        sp.innerHTML = '<b>💧 Pioggia ' + evEt + '<em> · apri la mappa</em> →</b>';
-        carica('evento', PIOGGIA).then(function (ge) {
-          if (ge && ge.j.da === evDa && ge.j.a === evA) { a1._g = ge; ritaglia(a1, ge); return; }
-          a1.setAttribute('href', c7h); a1.setAttribute('data-t', '7giorni'); sp.innerHTML = sp7;
-          sette();
-        });
-      } else sette();
+      sette();
       return;
     }
     if (vecchio.textContent.replace(/\s+/g, ' ').trim() !== 'Vedi sulla mappa') return;

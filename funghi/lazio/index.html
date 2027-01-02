@@ -689,7 +689,7 @@ pluviometri vicini. Sono pluviometri in mezzo al bosco del Lazio.</p>
         «Reppia (Ne)»: uniforme su diciannove regioni, un'informazione in meno
         qui. Deciso il 2/9/2026. */
   var POSTI = [["41.77944_13.40667","Abbazia Trisulti","FR",683,41.7794,13.4067,84],["41.99972_13.01694","Aniene a Marano Equo","RM",431,41.9997,13.0169,72],["41.93194_13.08472","Aniene a Subiaco","RM",473,41.9319,13.0847,60],["42.03389_13.01694","Arsoli","RM",375,42.0339,13.0169,68],["42.18639_13.22028","Borgorose","RI",719,42.1864,13.2203,34],["42.27111_13.13556","Brusciano","RI",1290,42.2711,13.1356,60],["41.98278_13.10167","Campaegli","RM",1345,41.9828,13.1017,75],["42.59306_12.15250","Castel Cellesi","VT",297,42.5931,12.1525,54],["42.42361_12.20333","Cimino","VT",731,42.4236,12.2033,70],["42.38972_12.96583","Cittaducale","RI",616,42.3897,12.9658,54],["42.59306_13.15250","Cittareale","RI",855,42.5931,13.1525,55],["42.13556_13.03389","Collalto Sabino","RI",656,42.1356,13.0339,59],["42.57611_13.01694","Colle la Croce","RI",894,42.5761,13.0169,44],["42.42361_12.66083","Configni","RI",406,42.4236,12.6608,39],["41.89806_13.32194","Filettino","FR",1230,41.8981,13.3219,89],["41.81333_13.23722","Fiuggi","FR",842,41.8133,13.2372,29],["42.06778_12.89806","Licenza","RM",430,42.0678,12.8981,82],["42.44056_12.93194","Lugnano","RI",701,42.4406,12.9319,53],["42.45750_13.05083","Micigliano","RI",1038,42.4575,13.0508,72],["42.37278_12.69472","Montasola","RI",712,42.3728,12.6947,75],["42.45750_12.99972","Monte Terminillo","RI",1544,42.4575,12.9997,57],["42.20333_12.89806","Poggio Moiano","RI",609,42.2033,12.8981,39],["42.35583_12.76250","Poggio Perugino","RI",616,42.3558,12.7625,63],["42.52528_13.10167","Posta","RI",812,42.5253,13.1017,42],["42.23722_12.94889","Posticciola","RI",622,42.2372,12.9489,48],["42.52528_12.86417","Rivodutri","RI",906,42.5253,12.8642,60],["41.76250_12.71167","Rocca di Papa","RM",628,41.7625,12.7117,63],["41.91500_13.01694","Rocca Santo Stefano","RM",491,41.915,13.0169,82],["41.88111_12.98278","San Vito Romano","RM",647,41.8811,12.9828,74],["42.32194_12.99972","Salto a San Martino","RI",592,42.3219,12.9997,68],["41.99972_12.94889","Sambuci","RM",610,41.9997,12.9489,69],["41.67778_13.86417","Settefrati","FR",975,41.6778,13.8642,63],["42.35583_13.00000","Sorgenti Peschiera","RI",571,42.3558,13,46],["41.93194_13.10167","Subiaco (Scolastica)","RM",560,41.9319,13.1017,66],["41.61000_13.16944","Supino","FR",1397,41.61,13.1694,80],["41.86417_13.23722","Trevi nel Lazio","FR",862,41.8642,13.2372,61],["42.28806_12.91500","Turano a Rocca Sinibalda","RI",417,42.2881,12.915,63],["41.76250_13.72861","Valle del Rio","FR",1199,41.7625,13.7286,68],["42.10167_13.00000","Vivaro Romano","RM",786,42.1017,13,60]];
-  var SOSPESI = {};
+  var SOSPESI = {"42.42361_12.20333":1};
 
   var REG = 'lazio', DIRS = ["meteohub-lazio"], NOME = "Lazio";
   var PROPRIE = ["meteohub-lazio"];   /* le cartelle di casa: solo loro fanno «buono» un giorno (bug 4, 20/10/2026) */
@@ -1715,7 +1715,7 @@ pluviometri vicini. Sono pluviometri in mezzo al bosco del Lazio.</p>
   }
   function carica(tipo, base) {
     if (geo[tipo]) return geo[tipo];
-    var f = OPZ.reg + (tipo === 'ieri' ? '-ieri' : tipo === '7g' ? '-7g' : tipo === 'evento' ? '-evento' : '-mappa');
+    var f = OPZ.reg + (tipo === 'ieri' ? '-ieri' : tipo === '7g' ? '-7g' : '-mappa');
     geo[tipo] = fetch(base + f + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) { return { j: j, url: base + f + '.webp' + (j.generato ? '?v=' + encodeURIComponent(j.generato.slice(0, 13)) : '') }; })
       .catch(function () { return null; });
@@ -1770,22 +1770,10 @@ pluviometri vicini. Sono pluviometri in mezzo al bosco del Lazio.</p>
         if (opp) { opp.parentNode.removeChild(opp); a1.setAttribute('href', vecchio.getAttribute('href')); a1.setAttribute('data-t', 'ieri'); sp.innerHTML = ieriHtml; }
         carica('ieri', PIOGGIA).then(function (g) { if (g && (!daL || !g.j.da || g.j.da === daL)) { a1._g = g; ritaglia(a1, g); } });
       }); };
-      /* ⚠️ LA MODALITA' EVENTO (13/11/2026, scheda 132): se la scheda ha i data-ev (numeriRegione, quando il riepilogo dice
-         che c'e' un nubifragio), la cartina e' quella dei giorni dell'evento (<reg>-evento, dal giro delle anteprime), la
-         pillola dice quei giorni e il riquadro apre la mappa di quei giorni. Se lo scatto manca o e' di altri giorni (il
-         giro delle anteprime parte dopo la pagina), tutto come sempre: i 7 giorni. */
-      var vd = document.querySelector('#verdetto .verdetto[data-ev-da]');
-      var evDa = vd && vd.getAttribute('data-ev-da'), evA = vd && vd.getAttribute('data-ev-a'), evEt = vd && vd.getAttribute('data-ev-et');
-      if (evDa && evA && c7) {
-        var c7h = c7.getAttribute('href'), sp7 = sp.innerHTML;
-        a1.setAttribute('href', c7h.replace(/([?&]da=)[^&]+/, '$1' + evDa).replace(/([?&]a=)[^&]+/, '$1' + evA)); a1.setAttribute('data-t', 'evento');
-        sp.innerHTML = '<b>💧 Pioggia ' + evEt + '<em> · apri la mappa</em> →</b>';
-        carica('evento', PIOGGIA).then(function (ge) {
-          if (ge && ge.j.da === evDa && ge.j.a === evA) { a1._g = ge; ritaglia(a1, ge); return; }
-          a1.setAttribute('href', c7h); a1.setAttribute('data-t', '7giorni'); sp.innerHTML = sp7;
-          sette();
-        });
-      } else sette();
+      /* (30/12/2026, scheda 164) Qui c'era il ramo della modalita' evento (data-ev, <reg>-evento): la modalita' evento e'
+         tolta dal 26/12 (scheda 162) e nessuna pagina scrive piu' i data-ev. Tolto con lui: le pagine lo perdono al loro
+         giro (le regioni ogni mattina, le altre col rinnovo mensile), nessuna si rifa' apposta. */
+      sette();
       return;
     }
     // (21/10/2026, ottavo check, bug 9) solo il bottone NORMALE diventa la striscia: «Vedi i vicini sulla mappa» (pluviometro

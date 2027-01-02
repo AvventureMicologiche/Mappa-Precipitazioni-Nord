@@ -626,10 +626,10 @@ a spuntare, di più se fa freddo. La pioggia di ieri serve ai funghi fra due set
 <p>Ti serve un altro periodo? Per ieri e gli ultimi 30 giorni c’è
 <a href="https://precipitazioni.avventuremicologiche.it/zone/val-varenna/">dove ha piovuto in Val Varenna</a>.</p>
 <h2>L'archivio della zona</h2>
-<p>Da giugno 2026 a dicembre 2026, in 163 giorni di misura, i 10 pluviometri
+<p>Da giugno 2026 a gennaio 2027, in 193 giorni di misura, i 10 pluviometri
 della Val Varenna hanno contato
-<b>600 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Piampaludo</b> con
-664 mm, il più asciutto Rossiglione con 438 mm.
+<b>823 mm</b> di pioggia a testa, in media. Il più bagnato è <b>Urbe - Vara Sup.</b> con
+939 mm, il più asciutto Ponzone Bric Berton con 501 mm.
 La giornata più piovosa è stata il <b>20 ottobre 2026</b> a Piampaludo,
 con <b>169,0 mm</b>.</p>
 <p><b>Ricordati</b> che in molte regioni per raccogliere funghi serve il tesserino, e che nei parchi
@@ -1339,7 +1339,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
   }
   function carica(tipo, base) {
     if (geo[tipo]) return geo[tipo];
-    var f = OPZ.reg + (tipo === 'ieri' ? '-ieri' : tipo === '7g' ? '-7g' : tipo === 'evento' ? '-evento' : '-mappa');
+    var f = OPZ.reg + (tipo === 'ieri' ? '-ieri' : tipo === '7g' ? '-7g' : '-mappa');
     geo[tipo] = fetch(base + f + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) { return { j: j, url: base + f + '.webp' + (j.generato ? '?v=' + encodeURIComponent(j.generato.slice(0, 13)) : '') }; })
       .catch(function () { return null; });
@@ -1376,18 +1376,7 @@ carte forestali delle regioni; per scegliere i posti usiamo anche OpenStreetMap,
         if (opp) { opp.parentNode.removeChild(opp); a1.setAttribute('href', vecchio.getAttribute('href')); a1.setAttribute('data-t', 'ieri'); sp.innerHTML = ieriHtml; }
         carica('ieri', PIOGGIA).then(function (g) { if (g && (!daL || !g.j.da || g.j.da === daL)) { a1._g = g; ritaglia(a1, g); } });
       }); };
-      var vd = document.querySelector('#verdetto .verdetto[data-ev-da]');
-      var evDa = vd && vd.getAttribute('data-ev-da'), evA = vd && vd.getAttribute('data-ev-a'), evEt = vd && vd.getAttribute('data-ev-et');
-      if (evDa && evA && c7) {
-        var c7h = c7.getAttribute('href'), sp7 = sp.innerHTML;
-        a1.setAttribute('href', c7h.replace(/([?&]da=)[^&]+/, '$1' + evDa).replace(/([?&]a=)[^&]+/, '$1' + evA)); a1.setAttribute('data-t', 'evento');
-        sp.innerHTML = '<b>💧 Pioggia ' + evEt + '<em> · apri la mappa</em> →</b>';
-        carica('evento', PIOGGIA).then(function (ge) {
-          if (ge && ge.j.da === evDa && ge.j.a === evA) { a1._g = ge; ritaglia(a1, ge); return; }
-          a1.setAttribute('href', c7h); a1.setAttribute('data-t', '7giorni'); sp.innerHTML = sp7;
-          sette();
-        });
-      } else sette();
+      sette();
       return;
     }
     if (vecchio.textContent.replace(/\s+/g, ' ').trim() !== 'Vedi sulla mappa') return;

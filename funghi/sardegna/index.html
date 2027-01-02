@@ -649,7 +649,7 @@ pluviometri vicini. Sono pluviometri in mezzo al bosco della Sardegna.</p>
         «Reppia (Ne)»: uniforme su diciannove regioni, un'informazione in meno
         qui. Deciso il 2/9/2026. */
   var POSTI = [["40.04417_9.65000","Baunei","OG",453,40.0442,9.65,62],["39.30500_9.39583","Campuomu","CA",429,39.305,9.3958,89],["40.15917_9.50917","Genna Silana","OG",1009,40.1592,9.5092,67],["39.03306_8.84889","Is Cannoneris","CA",724,39.0331,8.8489,89],["40.26528_9.58972","Monte Tului","NU",851,40.2653,9.5897,43],["39.83719_9.47661","Osini - Punta su Scrau","OG",1009,39.8372,9.4766,47],["39.04750_8.83167","Punta Sebera","SU",946,39.0475,8.8317,77],["39.33917_8.60417","San Michele","SU",885,39.3392,8.6042,49],["40.64667_9.32417","Alà dei Sardi","OT",665,40.6467,9.3242,65],["40.33306_9.36917","Farcana","NU",760,40.3331,9.3692,57],["40.11333_9.25333","Fonni","NU",1068,40.1133,9.2533,53],["39.79556_9.51306","Jerzu","OG",578,39.7956,9.5131,61],["39.20694_9.48667","Minni Minni","CA",709,39.2069,9.4867,77],["40.10917_9.41167","Monte Novo","NU",1203,40.1092,9.4117,61],["40.42167_9.00444","Monte Rasu","SS",1225,40.4217,9.0044,79],["39.92556_9.15611","Monte sa Scova","NU",1168,39.9256,9.1561,72],["40.41194_9.35389","Orune","NU",875,40.4119,9.3539,56]];
-  var SOSPESI = {"39.83719_9.47661":1};
+  var SOSPESI = {};
 
   var REG = 'sardegna', DIRS = ["meteohub-sardegna"], NOME = "Sardegna";
   var PROPRIE = ["meteohub-sardegna"];   /* le cartelle di casa: solo loro fanno «buono» un giorno (bug 4, 20/10/2026) */
@@ -1675,7 +1675,7 @@ pluviometri vicini. Sono pluviometri in mezzo al bosco della Sardegna.</p>
   }
   function carica(tipo, base) {
     if (geo[tipo]) return geo[tipo];
-    var f = OPZ.reg + (tipo === 'ieri' ? '-ieri' : tipo === '7g' ? '-7g' : tipo === 'evento' ? '-evento' : '-mappa');
+    var f = OPZ.reg + (tipo === 'ieri' ? '-ieri' : tipo === '7g' ? '-7g' : '-mappa');
     geo[tipo] = fetch(base + f + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) { return { j: j, url: base + f + '.webp' + (j.generato ? '?v=' + encodeURIComponent(j.generato.slice(0, 13)) : '') }; })
       .catch(function () { return null; });
@@ -1730,22 +1730,10 @@ pluviometri vicini. Sono pluviometri in mezzo al bosco della Sardegna.</p>
         if (opp) { opp.parentNode.removeChild(opp); a1.setAttribute('href', vecchio.getAttribute('href')); a1.setAttribute('data-t', 'ieri'); sp.innerHTML = ieriHtml; }
         carica('ieri', PIOGGIA).then(function (g) { if (g && (!daL || !g.j.da || g.j.da === daL)) { a1._g = g; ritaglia(a1, g); } });
       }); };
-      /* ⚠️ LA MODALITA' EVENTO (13/11/2026, scheda 132): se la scheda ha i data-ev (numeriRegione, quando il riepilogo dice
-         che c'e' un nubifragio), la cartina e' quella dei giorni dell'evento (<reg>-evento, dal giro delle anteprime), la
-         pillola dice quei giorni e il riquadro apre la mappa di quei giorni. Se lo scatto manca o e' di altri giorni (il
-         giro delle anteprime parte dopo la pagina), tutto come sempre: i 7 giorni. */
-      var vd = document.querySelector('#verdetto .verdetto[data-ev-da]');
-      var evDa = vd && vd.getAttribute('data-ev-da'), evA = vd && vd.getAttribute('data-ev-a'), evEt = vd && vd.getAttribute('data-ev-et');
-      if (evDa && evA && c7) {
-        var c7h = c7.getAttribute('href'), sp7 = sp.innerHTML;
-        a1.setAttribute('href', c7h.replace(/([?&]da=)[^&]+/, '$1' + evDa).replace(/([?&]a=)[^&]+/, '$1' + evA)); a1.setAttribute('data-t', 'evento');
-        sp.innerHTML = '<b>💧 Pioggia ' + evEt + '<em> · apri la mappa</em> →</b>';
-        carica('evento', PIOGGIA).then(function (ge) {
-          if (ge && ge.j.da === evDa && ge.j.a === evA) { a1._g = ge; ritaglia(a1, ge); return; }
-          a1.setAttribute('href', c7h); a1.setAttribute('data-t', '7giorni'); sp.innerHTML = sp7;
-          sette();
-        });
-      } else sette();
+      /* (30/12/2026, scheda 164) Qui c'era il ramo della modalita' evento (data-ev, <reg>-evento): la modalita' evento e'
+         tolta dal 26/12 (scheda 162) e nessuna pagina scrive piu' i data-ev. Tolto con lui: le pagine lo perdono al loro
+         giro (le regioni ogni mattina, le altre col rinnovo mensile), nessuna si rifa' apposta. */
+      sette();
       return;
     }
     // (21/10/2026, ottavo check, bug 9) solo il bottone NORMALE diventa la striscia: «Vedi i vicini sulla mappa» (pluviometro
