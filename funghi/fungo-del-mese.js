@@ -64,10 +64,10 @@
   var MESI = {
     11: { quando: 'novembre', specie: [BIANCO], cerca: 'tartufo bianco',
       video: [
-        ['Amc9fHriz9g', 'Tartufo bianco 2026, aggiornamento di novembre'],
-        ['bq8tyRNS6JI', 'Tartufo bianco 2026, aggiornamento di fine ottobre'],
-        ['m84Y1jb-r80', 'Tartufo bianco 2026: la pioggia copre l’odore?'],
-        ['mN2aw83PHwE', 'Apertura tartufo bianco 2026: illusione e realtà']
+        ['Amc9fHriz9g', 'Tartufo bianco pregiato, aggiornamento di novembre'],
+        ['bq8tyRNS6JI', 'Tartufo bianco pregiato, aggiornamento di fine ottobre'],
+        ['m84Y1jb-r80', 'Tartufo bianco: il lagotto Archie a caccia dopo la pioggia'],
+        ['mN2aw83PHwE', 'Apertura tartufo bianco col lagotto: illusione e realtà']
       ] },
     // dicembre (suo, 21/11/2026): PRIMA il nero pregiato, POI il bianco, in testi, descrizioni e video; nero = i due link suoi; bianco = i due video sul bianco con più visualizzazioni
     // (al 21/11: 97.045 e 19.119). La copertina del bianco qui è un'altra, per non ripetere un video della fila sotto.
@@ -78,8 +78,8 @@
       video: [
         ['B8LSnSkYLfA', 'Tartufo nero a Milano: è possibile?'],
         ['VsFqrrwGcpw', 'Tartufo nero pregiato 2026: fa troppo freddo'],
-        ['chKmM1sLzhs', 'Tartufo bianco 2026, 2 giorni a caccia con Archie'],
-        ['mN2aw83PHwE', 'Apertura tartufo bianco 2026: illusione e realtà']
+        ['chKmM1sLzhs', 'Alla ricerca del tartufo bianco: 2 giorni a caccia con Archie'],
+        ['mN2aw83PHwE', 'Apertura tartufo bianco col lagotto: illusione e realtà']
       ] },
     // gennaio (suo, 28/11/2026, scheda 144 ter): PRIMA il bianchetto, POI il nero pregiato. Bianchetto = i due link suoi,
     // copertina = quella del primo video sui bianchetti (scelta sua). Nero = i due video scelti da me, che lui ha tenuto.
